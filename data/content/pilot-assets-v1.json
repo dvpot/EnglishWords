@@ -1,0 +1,1005 @@
+{
+  "schemaVersion": 1,
+  "title": "Task 002B — пилотный комплект из восьми иллюстраций",
+  "styleVersion": "1.0",
+  "styleApproval": {
+    "status": "owner-approved",
+    "approvedOn": "2026-12-15",
+    "scope": "Общий художественный стиль Visual Style v1; решение не утверждает отдельные изображения."
+  },
+  "releaseEligible": false,
+  "assets": [
+    {
+      "id": "ew-0025",
+      "lemma": "apple",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "outputId": "exec-0eb6de91-3881-4eb6-9e9d-c33bd7e7ce04.png",
+        "generatedOn": "2026-12-15",
+        "referencePrompt": "docs/content/REFERENCE_PROMPTS.md",
+        "referencePromptId": "ew-0025",
+        "promptNote": "Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные."
+      },
+      "source": {
+        "path": "assets/pilot/v1/source/ew-0025.png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "d472fa78109937fafdeaeae877dcd9f75264d86a4de2a031a033dee4dcdbf75f"
+      },
+      "master": {
+        "path": "assets/pilot/v1/master/ew-0025.png",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "colorSpace": "sRGB",
+        "sha256": "77008097451ea0b7a5609bcd9d496a7b1632d88a2be99de3e95af287b3f4b2d8",
+        "bytes": 1043516
+      },
+      "productionCandidate": {
+        "path": "assets/pilot/v1/review-webp/ew-0025.webp",
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "sha256": "008cf889c41ed7f7d1ccf6cefdb4568b2d0ad97d75a2de4fd602702ea1d2c33f",
+        "bytes": 10494,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+        "inPublic": false
+      },
+      "checks": {
+        "sourceAndMasterIntegrity": {
+          "status": "passed",
+          "sourceDimensions": {
+            "width": 1254,
+            "height": 1254
+          },
+          "masterDimensions": {
+            "width": 1024,
+            "height": 1024
+          }
+        },
+        "productionFormatAndDimensions": {
+          "status": "passed",
+          "dimensions": {
+            "width": 512,
+            "height": 512
+          },
+          "format": "webp",
+          "opaque": true,
+          "metadata": "stripped",
+          "budget": "below-target"
+        },
+        "background": {
+          "status": "pending-owner-review",
+          "machineSamples": {
+            "expectedHex": "#F7F8FA",
+            "sampleInsetPx": 2,
+            "samples": [
+              {
+                "position": "top-left",
+                "rgb": [
+                  243,
+                  246,
+                  249
+                ]
+              },
+              {
+                "position": "top-right",
+                "rgb": [
+                  245,
+                  247,
+                  250
+                ]
+              },
+              {
+                "position": "bottom-left",
+                "rgb": [
+                  244,
+                  246,
+                  250
+                ]
+              },
+              {
+                "position": "bottom-right",
+                "rgb": [
+                  245,
+                  247,
+                  251
+                ]
+              }
+            ],
+            "maxChannelDeltaFromTarget": 4,
+            "cornerChannelRanges": [
+              2,
+              1,
+              2
+            ],
+            "allCornersWithin3": false,
+            "cornersUniformWithin3": true
+          }
+        },
+        "visualBrief": {
+          "status": "pending-owner-review"
+        }
+      },
+      "ownerReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "decision": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0033",
+      "lemma": "book",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "outputId": "exec-501ec304-38fa-4e8d-b5f0-7fd7ce415120.png",
+        "generatedOn": "2026-12-15",
+        "referencePrompt": "docs/content/REFERENCE_PROMPTS.md",
+        "referencePromptId": "ew-0033",
+        "promptNote": "Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные."
+      },
+      "source": {
+        "path": "assets/pilot/v1/source/ew-0033.png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "24731b2b9f1bfd19975bd64e23f58de42b4597a2dc84d7776394c345eee67952"
+      },
+      "master": {
+        "path": "assets/pilot/v1/master/ew-0033.png",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "colorSpace": "sRGB",
+        "sha256": "33dbc9b65c483ab0bdc7188156fa40001f30c94b60a4dfe5531bc75ac8d6701d",
+        "bytes": 1120802
+      },
+      "productionCandidate": {
+        "path": "assets/pilot/v1/review-webp/ew-0033.webp",
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "sha256": "7c11a075ec2c0ecc5bef1122383aa4c74c9c4dce703849113e5a96fc7fab1088",
+        "bytes": 8296,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+        "inPublic": false
+      },
+      "checks": {
+        "sourceAndMasterIntegrity": {
+          "status": "passed",
+          "sourceDimensions": {
+            "width": 1254,
+            "height": 1254
+          },
+          "masterDimensions": {
+            "width": 1024,
+            "height": 1024
+          }
+        },
+        "productionFormatAndDimensions": {
+          "status": "passed",
+          "dimensions": {
+            "width": 512,
+            "height": 512
+          },
+          "format": "webp",
+          "opaque": true,
+          "metadata": "stripped",
+          "budget": "below-target"
+        },
+        "background": {
+          "status": "pending-owner-review",
+          "machineSamples": {
+            "expectedHex": "#F7F8FA",
+            "sampleInsetPx": 2,
+            "samples": [
+              {
+                "position": "top-left",
+                "rgb": [
+                  243,
+                  245,
+                  248
+                ]
+              },
+              {
+                "position": "top-right",
+                "rgb": [
+                  244,
+                  245,
+                  248
+                ]
+              },
+              {
+                "position": "bottom-left",
+                "rgb": [
+                  243,
+                  245,
+                  248
+                ]
+              },
+              {
+                "position": "bottom-right",
+                "rgb": [
+                  244,
+                  245,
+                  249
+                ]
+              }
+            ],
+            "maxChannelDeltaFromTarget": 4,
+            "cornerChannelRanges": [
+              1,
+              0,
+              1
+            ],
+            "allCornersWithin3": false,
+            "cornersUniformWithin3": true
+          }
+        },
+        "visualBrief": {
+          "status": "pending-owner-review"
+        }
+      },
+      "ownerReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "decision": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0067",
+      "lemma": "dog",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "outputId": "exec-251c0edb-9a2c-4e84-a393-7c47b854da73.png",
+        "generatedOn": "2026-12-15",
+        "referencePrompt": "docs/content/REFERENCE_PROMPTS.md",
+        "referencePromptId": "ew-0067",
+        "promptNote": "Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные."
+      },
+      "source": {
+        "path": "assets/pilot/v1/source/ew-0067.png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "c3ffe0b864c4ced4bb5cca48d6c13ba7ff3366c3852bd8c933de2103a880733c"
+      },
+      "master": {
+        "path": "assets/pilot/v1/master/ew-0067.png",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "colorSpace": "sRGB",
+        "sha256": "a92937c2553d8de8bbebe4b1d62c556eecfc148a30daed5c6c9b3e258e2e6cd6",
+        "bytes": 1134543
+      },
+      "productionCandidate": {
+        "path": "assets/pilot/v1/review-webp/ew-0067.webp",
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "sha256": "33dab4cb0ebe413abc92556bbd21166039a2c9dcc20c2c6b29571b495d5e43ae",
+        "bytes": 15484,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+        "inPublic": false
+      },
+      "checks": {
+        "sourceAndMasterIntegrity": {
+          "status": "passed",
+          "sourceDimensions": {
+            "width": 1254,
+            "height": 1254
+          },
+          "masterDimensions": {
+            "width": 1024,
+            "height": 1024
+          }
+        },
+        "productionFormatAndDimensions": {
+          "status": "passed",
+          "dimensions": {
+            "width": 512,
+            "height": 512
+          },
+          "format": "webp",
+          "opaque": true,
+          "metadata": "stripped",
+          "budget": "below-target"
+        },
+        "background": {
+          "status": "pending-owner-review",
+          "machineSamples": {
+            "expectedHex": "#F7F8FA",
+            "sampleInsetPx": 2,
+            "samples": [
+              {
+                "position": "top-left",
+                "rgb": [
+                  242,
+                  245,
+                  248
+                ]
+              },
+              {
+                "position": "top-right",
+                "rgb": [
+                  244,
+                  246,
+                  249
+                ]
+              },
+              {
+                "position": "bottom-left",
+                "rgb": [
+                  243,
+                  245,
+                  249
+                ]
+              },
+              {
+                "position": "bottom-right",
+                "rgb": [
+                  243,
+                  246,
+                  249
+                ]
+              }
+            ],
+            "maxChannelDeltaFromTarget": 5,
+            "cornerChannelRanges": [
+              2,
+              1,
+              1
+            ],
+            "allCornersWithin3": false,
+            "cornersUniformWithin3": true
+          }
+        },
+        "visualBrief": {
+          "status": "pending-owner-review"
+        }
+      },
+      "ownerReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "decision": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0087",
+      "lemma": "drink",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "outputId": "exec-58ae22f6-a63e-4189-bab9-b434fbea59ef.png",
+        "generatedOn": "2026-12-15",
+        "referencePrompt": "docs/content/REFERENCE_PROMPTS.md",
+        "referencePromptId": "ew-0087",
+        "promptNote": "Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные."
+      },
+      "source": {
+        "path": "assets/pilot/v1/source/ew-0087.png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "ceeee102ddcbb28223f6e4b1fa1afeaf81f8e90d88759efda3ac278bbdff9162"
+      },
+      "master": {
+        "path": "assets/pilot/v1/master/ew-0087.png",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "colorSpace": "sRGB",
+        "sha256": "ddb8e3822c9152588ad75b4ee5f61fc34e52df5e39e5080c0be9459c727bc6d7",
+        "bytes": 1237858
+      },
+      "productionCandidate": {
+        "path": "assets/pilot/v1/review-webp/ew-0087.webp",
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "sha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+        "bytes": 15070,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+        "inPublic": false
+      },
+      "checks": {
+        "sourceAndMasterIntegrity": {
+          "status": "passed",
+          "sourceDimensions": {
+            "width": 1254,
+            "height": 1254
+          },
+          "masterDimensions": {
+            "width": 1024,
+            "height": 1024
+          }
+        },
+        "productionFormatAndDimensions": {
+          "status": "passed",
+          "dimensions": {
+            "width": 512,
+            "height": 512
+          },
+          "format": "webp",
+          "opaque": true,
+          "metadata": "stripped",
+          "budget": "below-target"
+        },
+        "background": {
+          "status": "pending-owner-review",
+          "machineSamples": {
+            "expectedHex": "#F7F8FA",
+            "sampleInsetPx": 2,
+            "samples": [
+              {
+                "position": "top-left",
+                "rgb": [
+                  241,
+                  244,
+                  248
+                ]
+              },
+              {
+                "position": "top-right",
+                "rgb": [
+                  243,
+                  245,
+                  248
+                ]
+              },
+              {
+                "position": "bottom-left",
+                "rgb": [
+                  242,
+                  244,
+                  248
+                ]
+              },
+              {
+                "position": "bottom-right",
+                "rgb": [
+                  243,
+                  245,
+                  249
+                ]
+              }
+            ],
+            "maxChannelDeltaFromTarget": 6,
+            "cornerChannelRanges": [
+              2,
+              1,
+              1
+            ],
+            "allCornersWithin3": false,
+            "cornersUniformWithin3": true
+          }
+        },
+        "visualBrief": {
+          "status": "pending-owner-review"
+        }
+      },
+      "ownerReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "decision": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0101",
+      "lemma": "big",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "outputId": "exec-dc9e71c6-44d6-49b6-9187-79bb09215a65.png",
+        "generatedOn": "2026-12-15",
+        "referencePrompt": "docs/content/REFERENCE_PROMPTS.md",
+        "referencePromptId": "ew-0101",
+        "promptNote": "Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные."
+      },
+      "source": {
+        "path": "assets/pilot/v1/source/ew-0101.png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "684ec4a0c69a8e1f8b85f31d4b7d7ee283a6714f3077f486e889b5b259d8edc4"
+      },
+      "master": {
+        "path": "assets/pilot/v1/master/ew-0101.png",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "colorSpace": "sRGB",
+        "sha256": "2764c763fa9ff7f5698e9d3157f8166ecdd40f4235632c400050a011b756c46b",
+        "bytes": 982176
+      },
+      "productionCandidate": {
+        "path": "assets/pilot/v1/review-webp/ew-0101.webp",
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "sha256": "ce3270d6f6a86dcf0f738b3e7d85eb80eee0f5a847070a40aa617752495fd674",
+        "bytes": 7302,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+        "inPublic": false
+      },
+      "checks": {
+        "sourceAndMasterIntegrity": {
+          "status": "passed",
+          "sourceDimensions": {
+            "width": 1254,
+            "height": 1254
+          },
+          "masterDimensions": {
+            "width": 1024,
+            "height": 1024
+          }
+        },
+        "productionFormatAndDimensions": {
+          "status": "passed",
+          "dimensions": {
+            "width": 512,
+            "height": 512
+          },
+          "format": "webp",
+          "opaque": true,
+          "metadata": "stripped",
+          "budget": "below-target"
+        },
+        "background": {
+          "status": "pending-owner-review",
+          "machineSamples": {
+            "expectedHex": "#F7F8FA",
+            "sampleInsetPx": 2,
+            "samples": [
+              {
+                "position": "top-left",
+                "rgb": [
+                  243,
+                  245,
+                  249
+                ]
+              },
+              {
+                "position": "top-right",
+                "rgb": [
+                  244,
+                  246,
+                  249
+                ]
+              },
+              {
+                "position": "bottom-left",
+                "rgb": [
+                  244,
+                  246,
+                  249
+                ]
+              },
+              {
+                "position": "bottom-right",
+                "rgb": [
+                  244,
+                  246,
+                  249
+                ]
+              }
+            ],
+            "maxChannelDeltaFromTarget": 4,
+            "cornerChannelRanges": [
+              1,
+              1,
+              0
+            ],
+            "allCornersWithin3": false,
+            "cornersUniformWithin3": true
+          }
+        },
+        "visualBrief": {
+          "status": "pending-owner-review"
+        }
+      },
+      "ownerReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "decision": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0121",
+      "lemma": "red",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "outputId": "exec-1014afb1-a80f-4480-a25f-2911012c4397.png",
+        "generatedOn": "2026-12-15",
+        "referencePrompt": "docs/content/REFERENCE_PROMPTS.md",
+        "referencePromptId": "ew-0121",
+        "promptNote": "Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные."
+      },
+      "source": {
+        "path": "assets/pilot/v1/source/ew-0121.png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "9419b064e7c12e835b1fa44b13cfbdc6525f69a9c91bd9e90dce3877c2c21609"
+      },
+      "master": {
+        "path": "assets/pilot/v1/master/ew-0121.png",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "colorSpace": "sRGB",
+        "sha256": "2822118122e880d0a6cf97481a4d67c390b550063a71e807fb9bcadddcbca411",
+        "bytes": 932306
+      },
+      "productionCandidate": {
+        "path": "assets/pilot/v1/review-webp/ew-0121.webp",
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38",
+        "bytes": 6638,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+        "inPublic": false
+      },
+      "checks": {
+        "sourceAndMasterIntegrity": {
+          "status": "passed",
+          "sourceDimensions": {
+            "width": 1254,
+            "height": 1254
+          },
+          "masterDimensions": {
+            "width": 1024,
+            "height": 1024
+          }
+        },
+        "productionFormatAndDimensions": {
+          "status": "passed",
+          "dimensions": {
+            "width": 512,
+            "height": 512
+          },
+          "format": "webp",
+          "opaque": true,
+          "metadata": "stripped",
+          "budget": "below-target"
+        },
+        "background": {
+          "status": "pending-owner-review",
+          "machineSamples": {
+            "expectedHex": "#F7F8FA",
+            "sampleInsetPx": 2,
+            "samples": [
+              {
+                "position": "top-left",
+                "rgb": [
+                  243,
+                  246,
+                  249
+                ]
+              },
+              {
+                "position": "top-right",
+                "rgb": [
+                  244,
+                  246,
+                  249
+                ]
+              },
+              {
+                "position": "bottom-left",
+                "rgb": [
+                  244,
+                  246,
+                  249
+                ]
+              },
+              {
+                "position": "bottom-right",
+                "rgb": [
+                  244,
+                  246,
+                  250
+                ]
+              }
+            ],
+            "maxChannelDeltaFromTarget": 4,
+            "cornerChannelRanges": [
+              1,
+              0,
+              1
+            ],
+            "allCornersWithin3": false,
+            "cornersUniformWithin3": true
+          }
+        },
+        "visualBrief": {
+          "status": "pending-owner-review"
+        }
+      },
+      "ownerReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "decision": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0133",
+      "lemma": "three",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "outputId": "exec-00ad0713-c8d2-49fe-875c-5356e0715428.png",
+        "generatedOn": "2026-12-15",
+        "referencePrompt": "docs/content/REFERENCE_PROMPTS.md",
+        "referencePromptId": "ew-0133",
+        "promptNote": "Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные."
+      },
+      "source": {
+        "path": "assets/pilot/v1/source/ew-0133.png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "293e62dfd0376f3df4d6700dc2e7002e3f1f3966eec2698299aa8d15e2c84932"
+      },
+      "master": {
+        "path": "assets/pilot/v1/master/ew-0133.png",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "colorSpace": "sRGB",
+        "sha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f",
+        "bytes": 996132
+      },
+      "productionCandidate": {
+        "path": "assets/pilot/v1/review-webp/ew-0133.webp",
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "sha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+        "bytes": 9024,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+        "inPublic": false
+      },
+      "checks": {
+        "sourceAndMasterIntegrity": {
+          "status": "passed",
+          "sourceDimensions": {
+            "width": 1254,
+            "height": 1254
+          },
+          "masterDimensions": {
+            "width": 1024,
+            "height": 1024
+          }
+        },
+        "productionFormatAndDimensions": {
+          "status": "passed",
+          "dimensions": {
+            "width": 512,
+            "height": 512
+          },
+          "format": "webp",
+          "opaque": true,
+          "metadata": "stripped",
+          "budget": "below-target"
+        },
+        "background": {
+          "status": "pending-owner-review",
+          "machineSamples": {
+            "expectedHex": "#F7F8FA",
+            "sampleInsetPx": 2,
+            "samples": [
+              {
+                "position": "top-left",
+                "rgb": [
+                  243,
+                  245,
+                  248
+                ]
+              },
+              {
+                "position": "top-right",
+                "rgb": [
+                  244,
+                  245,
+                  248
+                ]
+              },
+              {
+                "position": "bottom-left",
+                "rgb": [
+                  244,
+                  245,
+                  248
+                ]
+              },
+              {
+                "position": "bottom-right",
+                "rgb": [
+                  244,
+                  245,
+                  249
+                ]
+              }
+            ],
+            "maxChannelDeltaFromTarget": 4,
+            "cornerChannelRanges": [
+              1,
+              0,
+              1
+            ],
+            "allCornersWithin3": false,
+            "cornersUniformWithin3": true
+          }
+        },
+        "visualBrief": {
+          "status": "pending-owner-review"
+        }
+      },
+      "ownerReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "decision": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0143",
+      "lemma": "under",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "outputId": "exec-6d4246cc-77d2-4d49-92ee-2b04521961bc.png",
+        "generatedOn": "2026-12-15",
+        "referencePrompt": "docs/content/REFERENCE_PROMPTS.md",
+        "referencePromptId": "ew-0143",
+        "promptNote": "Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные."
+      },
+      "source": {
+        "path": "assets/pilot/v1/source/ew-0143.png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "eea3cd8dd8427607de9d3618051c8509ccf137eaa7f6c0c8b895808d46cbf95a"
+      },
+      "master": {
+        "path": "assets/pilot/v1/master/ew-0143.png",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "colorSpace": "sRGB",
+        "sha256": "05854db44e3014c86d0bdf8ccb8b49cb62980893ff952cabe19d42b77b6e5912",
+        "bytes": 1030211
+      },
+      "productionCandidate": {
+        "path": "assets/pilot/v1/review-webp/ew-0143.webp",
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "sha256": "7b0a53069999929f5af9c59f5c4847fcf4d51e13d5d829ba0f3cacaf99361d50",
+        "bytes": 10368,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+        "inPublic": false
+      },
+      "checks": {
+        "sourceAndMasterIntegrity": {
+          "status": "passed",
+          "sourceDimensions": {
+            "width": 1254,
+            "height": 1254
+          },
+          "masterDimensions": {
+            "width": 1024,
+            "height": 1024
+          }
+        },
+        "productionFormatAndDimensions": {
+          "status": "passed",
+          "dimensions": {
+            "width": 512,
+            "height": 512
+          },
+          "format": "webp",
+          "opaque": true,
+          "metadata": "stripped",
+          "budget": "below-target"
+        },
+        "background": {
+          "status": "pending-owner-review",
+          "machineSamples": {
+            "expectedHex": "#F7F8FA",
+            "sampleInsetPx": 2,
+            "samples": [
+              {
+                "position": "top-left",
+                "rgb": [
+                  242,
+                  246,
+                  249
+                ]
+              },
+              {
+                "position": "top-right",
+                "rgb": [
+                  243,
+                  246,
+                  249
+                ]
+              },
+              {
+                "position": "bottom-left",
+                "rgb": [
+                  243,
+                  246,
+                  249
+                ]
+              },
+              {
+                "position": "bottom-right",
+                "rgb": [
+                  243,
+                  246,
+                  250
+                ]
+              }
+            ],
+            "maxChannelDeltaFromTarget": 5,
+            "cornerChannelRanges": [
+              1,
+              0,
+              1
+            ],
+            "allCornersWithin3": false,
+            "cornersUniformWithin3": true
+          }
+        },
+        "visualBrief": {
+          "status": "pending-owner-review"
+        }
+      },
+      "ownerReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "decision": null,
+        "notes": null
+      }
+    }
+  ]
+}
