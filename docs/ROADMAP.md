@@ -1,9 +1,9 @@
 # Roadmap
 
-1. Task 001 — Serverless-ready foundation, catalog migration, test/build/CI and runtime-safe layout. In progress; no deploy.
-2. Task 002 — minimal Telegram bot /start and platform adapter, verified endpoints, SQLite schema and concurrency-safe account progress. Finalize data retention/reset/deletion.
-3. Task 003 — learning experience (categories, study sessions without repeats, quizzes and progress); product requirements and UX review first.
-4. Task 004 — spaced repetition design, due-date review, pronunciation and catalog editorial/asset rights audit; evaluate opt-in reminders using native schedules/tasks.
-5. Task 005 — staging release and device QA, verified app identity, reproducible deploy and rollback; production release only with explicit approval.
+1. Task 001 — Serverless-ready foundation, new 150-entry draft catalog integration, asset pipeline, test/build/CI and runtime-safe layout. In progress; no deploy.
+2. Task 002 — editorial and asset production: style pilot with 8 new illustrations, owner approval, verify IPA and examples, generate and review 150 new assets. May be coordinated alongside subsequent software work, but not bypass release gate.
+3. Task 003 — minimal Telegram bot /start and platform adapter, verified endpoints, SQLite and concurrency-safe account progress, reset/deletion.
+4. Task 004 — learning modes, mixed/topic sessions, review and progress; SRS design, optional reminders after explicit product decision.
+5. Task 005 — staging, device QA, verified app identity, reproducible deploy and rollback. No release until all content and runtime gates pass and owner authorizes.
 
 Sequence and later features are proposals, subject to owner decisions. Do not implement later scope during Task 001.

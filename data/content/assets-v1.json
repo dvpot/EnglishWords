@@ -1,0 +1,1506 @@
+{
+  "schemaVersion": 1,
+  "styleVersion": "1.0-draft",
+  "assets": [
+    {
+      "id": "ew-0001",
+      "path": "assets/vocabulary/ew-0001.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0002",
+      "path": "assets/vocabulary/ew-0002.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0003",
+      "path": "assets/vocabulary/ew-0003.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0004",
+      "path": "assets/vocabulary/ew-0004.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0005",
+      "path": "assets/vocabulary/ew-0005.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0006",
+      "path": "assets/vocabulary/ew-0006.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0007",
+      "path": "assets/vocabulary/ew-0007.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0008",
+      "path": "assets/vocabulary/ew-0008.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0009",
+      "path": "assets/vocabulary/ew-0009.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0010",
+      "path": "assets/vocabulary/ew-0010.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0011",
+      "path": "assets/vocabulary/ew-0011.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0012",
+      "path": "assets/vocabulary/ew-0012.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0013",
+      "path": "assets/vocabulary/ew-0013.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0014",
+      "path": "assets/vocabulary/ew-0014.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0015",
+      "path": "assets/vocabulary/ew-0015.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0016",
+      "path": "assets/vocabulary/ew-0016.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0017",
+      "path": "assets/vocabulary/ew-0017.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0018",
+      "path": "assets/vocabulary/ew-0018.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0019",
+      "path": "assets/vocabulary/ew-0019.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0020",
+      "path": "assets/vocabulary/ew-0020.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0021",
+      "path": "assets/vocabulary/ew-0021.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0022",
+      "path": "assets/vocabulary/ew-0022.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0023",
+      "path": "assets/vocabulary/ew-0023.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0024",
+      "path": "assets/vocabulary/ew-0024.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0025",
+      "path": "assets/vocabulary/ew-0025.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0026",
+      "path": "assets/vocabulary/ew-0026.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0027",
+      "path": "assets/vocabulary/ew-0027.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0028",
+      "path": "assets/vocabulary/ew-0028.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0029",
+      "path": "assets/vocabulary/ew-0029.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0030",
+      "path": "assets/vocabulary/ew-0030.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0031",
+      "path": "assets/vocabulary/ew-0031.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0032",
+      "path": "assets/vocabulary/ew-0032.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0033",
+      "path": "assets/vocabulary/ew-0033.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0034",
+      "path": "assets/vocabulary/ew-0034.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0035",
+      "path": "assets/vocabulary/ew-0035.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0036",
+      "path": "assets/vocabulary/ew-0036.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0037",
+      "path": "assets/vocabulary/ew-0037.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0038",
+      "path": "assets/vocabulary/ew-0038.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0039",
+      "path": "assets/vocabulary/ew-0039.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0040",
+      "path": "assets/vocabulary/ew-0040.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0041",
+      "path": "assets/vocabulary/ew-0041.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0042",
+      "path": "assets/vocabulary/ew-0042.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0043",
+      "path": "assets/vocabulary/ew-0043.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0044",
+      "path": "assets/vocabulary/ew-0044.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0045",
+      "path": "assets/vocabulary/ew-0045.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0046",
+      "path": "assets/vocabulary/ew-0046.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0047",
+      "path": "assets/vocabulary/ew-0047.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0048",
+      "path": "assets/vocabulary/ew-0048.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0049",
+      "path": "assets/vocabulary/ew-0049.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0050",
+      "path": "assets/vocabulary/ew-0050.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0051",
+      "path": "assets/vocabulary/ew-0051.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0052",
+      "path": "assets/vocabulary/ew-0052.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0053",
+      "path": "assets/vocabulary/ew-0053.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0054",
+      "path": "assets/vocabulary/ew-0054.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0055",
+      "path": "assets/vocabulary/ew-0055.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0056",
+      "path": "assets/vocabulary/ew-0056.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0057",
+      "path": "assets/vocabulary/ew-0057.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0058",
+      "path": "assets/vocabulary/ew-0058.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0059",
+      "path": "assets/vocabulary/ew-0059.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0060",
+      "path": "assets/vocabulary/ew-0060.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0061",
+      "path": "assets/vocabulary/ew-0061.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0062",
+      "path": "assets/vocabulary/ew-0062.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0063",
+      "path": "assets/vocabulary/ew-0063.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0064",
+      "path": "assets/vocabulary/ew-0064.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0065",
+      "path": "assets/vocabulary/ew-0065.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0066",
+      "path": "assets/vocabulary/ew-0066.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0067",
+      "path": "assets/vocabulary/ew-0067.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0068",
+      "path": "assets/vocabulary/ew-0068.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0069",
+      "path": "assets/vocabulary/ew-0069.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0070",
+      "path": "assets/vocabulary/ew-0070.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0071",
+      "path": "assets/vocabulary/ew-0071.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0072",
+      "path": "assets/vocabulary/ew-0072.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0073",
+      "path": "assets/vocabulary/ew-0073.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0074",
+      "path": "assets/vocabulary/ew-0074.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0075",
+      "path": "assets/vocabulary/ew-0075.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0076",
+      "path": "assets/vocabulary/ew-0076.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0077",
+      "path": "assets/vocabulary/ew-0077.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0078",
+      "path": "assets/vocabulary/ew-0078.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0079",
+      "path": "assets/vocabulary/ew-0079.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0080",
+      "path": "assets/vocabulary/ew-0080.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0081",
+      "path": "assets/vocabulary/ew-0081.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0082",
+      "path": "assets/vocabulary/ew-0082.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0083",
+      "path": "assets/vocabulary/ew-0083.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0084",
+      "path": "assets/vocabulary/ew-0084.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0085",
+      "path": "assets/vocabulary/ew-0085.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0086",
+      "path": "assets/vocabulary/ew-0086.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0087",
+      "path": "assets/vocabulary/ew-0087.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0088",
+      "path": "assets/vocabulary/ew-0088.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0089",
+      "path": "assets/vocabulary/ew-0089.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0090",
+      "path": "assets/vocabulary/ew-0090.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0091",
+      "path": "assets/vocabulary/ew-0091.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0092",
+      "path": "assets/vocabulary/ew-0092.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0093",
+      "path": "assets/vocabulary/ew-0093.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0094",
+      "path": "assets/vocabulary/ew-0094.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0095",
+      "path": "assets/vocabulary/ew-0095.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0096",
+      "path": "assets/vocabulary/ew-0096.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0097",
+      "path": "assets/vocabulary/ew-0097.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0098",
+      "path": "assets/vocabulary/ew-0098.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0099",
+      "path": "assets/vocabulary/ew-0099.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0100",
+      "path": "assets/vocabulary/ew-0100.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0101",
+      "path": "assets/vocabulary/ew-0101.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0102",
+      "path": "assets/vocabulary/ew-0102.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0103",
+      "path": "assets/vocabulary/ew-0103.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0104",
+      "path": "assets/vocabulary/ew-0104.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0105",
+      "path": "assets/vocabulary/ew-0105.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0106",
+      "path": "assets/vocabulary/ew-0106.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0107",
+      "path": "assets/vocabulary/ew-0107.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0108",
+      "path": "assets/vocabulary/ew-0108.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0109",
+      "path": "assets/vocabulary/ew-0109.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0110",
+      "path": "assets/vocabulary/ew-0110.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0111",
+      "path": "assets/vocabulary/ew-0111.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0112",
+      "path": "assets/vocabulary/ew-0112.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0113",
+      "path": "assets/vocabulary/ew-0113.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0114",
+      "path": "assets/vocabulary/ew-0114.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0115",
+      "path": "assets/vocabulary/ew-0115.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0116",
+      "path": "assets/vocabulary/ew-0116.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0117",
+      "path": "assets/vocabulary/ew-0117.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0118",
+      "path": "assets/vocabulary/ew-0118.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0119",
+      "path": "assets/vocabulary/ew-0119.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0120",
+      "path": "assets/vocabulary/ew-0120.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0121",
+      "path": "assets/vocabulary/ew-0121.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0122",
+      "path": "assets/vocabulary/ew-0122.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0123",
+      "path": "assets/vocabulary/ew-0123.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0124",
+      "path": "assets/vocabulary/ew-0124.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0125",
+      "path": "assets/vocabulary/ew-0125.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0126",
+      "path": "assets/vocabulary/ew-0126.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0127",
+      "path": "assets/vocabulary/ew-0127.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0128",
+      "path": "assets/vocabulary/ew-0128.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0129",
+      "path": "assets/vocabulary/ew-0129.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0130",
+      "path": "assets/vocabulary/ew-0130.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0131",
+      "path": "assets/vocabulary/ew-0131.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0132",
+      "path": "assets/vocabulary/ew-0132.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0133",
+      "path": "assets/vocabulary/ew-0133.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0134",
+      "path": "assets/vocabulary/ew-0134.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0135",
+      "path": "assets/vocabulary/ew-0135.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0136",
+      "path": "assets/vocabulary/ew-0136.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0137",
+      "path": "assets/vocabulary/ew-0137.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0138",
+      "path": "assets/vocabulary/ew-0138.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0139",
+      "path": "assets/vocabulary/ew-0139.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0140",
+      "path": "assets/vocabulary/ew-0140.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0141",
+      "path": "assets/vocabulary/ew-0141.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0142",
+      "path": "assets/vocabulary/ew-0142.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0143",
+      "path": "assets/vocabulary/ew-0143.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0144",
+      "path": "assets/vocabulary/ew-0144.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0145",
+      "path": "assets/vocabulary/ew-0145.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0146",
+      "path": "assets/vocabulary/ew-0146.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0147",
+      "path": "assets/vocabulary/ew-0147.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0148",
+      "path": "assets/vocabulary/ew-0148.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0149",
+      "path": "assets/vocabulary/ew-0149.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    },
+    {
+      "id": "ew-0150",
+      "path": "assets/vocabulary/ew-0150.webp",
+      "status": "planned",
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "sha256": null,
+      "provenance": null
+    }
+  ]
+}

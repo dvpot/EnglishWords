@@ -17,4 +17,4 @@ After Task 001 produces the lockfile: `npm ci`, `npm run check`, `npm run dev`. 
 - [Task 001](codex/tasks/001-serverless-foundation.md)
 - [Deployment](docs/TELEGRAM_SERVERLESS.md)
 
-The source catalog is `data/catalog.json`. Preserve stable sense IDs and validate all changes. No live credentials, account data or generated deployment artifacts belong in Git.
+The target content source is `data/content/starter-v1.json` (150 original draft entries). The earlier `data/catalog.json` is a legacy migration fixture until Task 001 integrates the new catalog. See [content strategy](docs/content/CONTENT_STRATEGY.md), [illustration guide](docs/content/IMAGE_STYLE_GUIDE.md) and [content pipeline](docs/content/CONTENT_PIPELINE.md). Preserve stable sense IDs and validate all changes. No live credentials, account data or generated deployment artifacts belong in Git.
