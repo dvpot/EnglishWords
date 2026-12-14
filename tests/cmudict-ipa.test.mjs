@@ -17,13 +17,19 @@ import {
   parseCMUDict,
   rebuildCandidateIPA,
 } from '../scripts/cmudict-ipa.mjs';
+import { assertEvidenceMatchesCandidate } from '../scripts/cmudict-evidence.mjs';
 import { validateContent } from '../scripts/content-validation.mjs';
+import { plannedContentFixture } from './helpers/content-fixtures.mjs';
+import { prepareProjectSandbox, writeSandboxContent } from './helpers/project-sandbox.mjs';
 
 const candidate = JSON.parse(readFileSync(new URL('../data/content/cmudict-ipa-candidate-v1.json', import.meta.url), 'utf8'));
 const catalog = JSON.parse(readFileSync(new URL('../data/content/starter-v1.json', import.meta.url), 'utf8'));
 const candidateSchema = JSON.parse(readFileSync(new URL('../data/content/cmudict-ipa-candidate-v1.schema.json', import.meta.url), 'utf8'));
 const manifest = JSON.parse(readFileSync(new URL('../data/content/assets-v1.json', import.meta.url), 'utf8'));
-const evidence = JSON.parse(readFileSync(new URL('../data/content/pronunciation-evidence-v1.json', import.meta.url), 'utf8'));
+const evidence = JSON.parse(readFileSync(new URL('../data/content/pronunciation-evidence-v2.json', import.meta.url), 'utf8'));
+const acceptance = JSON.parse(readFileSync(new URL('../data/content/cmudict-ipa-acceptance-v1.json', import.meta.url), 'utf8'));
+const evidenceSchema = JSON.parse(readFileSync(new URL('../data/content/pronunciation-evidence-v2.schema.json', import.meta.url), 'utf8'));
+const evidenceBytes = readFileSync(new URL('../data/content/cmudict-ipa-candidate-v1.json', import.meta.url));
 const projectRoot = fileURLToPath(new URL('../', import.meta.url));
 
 test('maps ARPAbet phones, vowel reduction, rhotics, affricates, and syllable stress', () => {
@@ -67,8 +73,6 @@ test('builds the independent 150-entry candidate without reading historical IPA'
   assert.equal(candidate.source.commit, CMUDICT_REVISION);
   assert.equal(candidate.source.dictionarySha256, CMUDICT_SHA256);
   assert.equal(candidate.source.licenseSha256, CMUDICT_LICENSE_SHA256);
-  assert.equal(candidate.redistributionStatus, 'review-required');
-  assert.equal(candidate.catalogIntegration, 'not-integrated');
   assert.equal(candidate.entries.length, 150);
   assert.equal(new Set(candidate.entries.map((entry) => entry.id)).size, 150);
   assert.deepEqual(candidate.entries.map(({ id, lemma, partOfSpeech }) => ({ id, lemma, partOfSpeech })),
@@ -80,7 +84,6 @@ test('builds the independent 150-entry candidate without reading historical IPA'
 
   for (const entry of candidate.entries) {
     assert.equal(rebuildCandidateIPA(entry), entry.phonemicIPA, entry.id);
-    assert.equal(entry.editorialApproval, 'pending', `${entry.id} candidate must not be marked as approved`);
     const sourceLines = entry.selectedSource ? [entry.selectedSource] : entry.sourceComponents.map(({ source }) => source);
     for (const source of sourceLines) {
       assert.ok(source.url.startsWith(`https://github.com/cmusphinx/cmudict/blob/${CMUDICT_REVISION}/cmudict.dict#L`), entry.id);
@@ -100,6 +103,20 @@ test('builds the independent 150-entry candidate without reading historical IPA'
   assert.equal(candidate.entries.find((entry) => entry.id === 'ew-0148').phonemicIPA, '/ˈnɛkst tə/');
 });
 
+test('active evidence is the exact accepted projection of all 150 candidate rows', () => {
+  const ajv = new Ajv2020({ allErrors: true, strict: true, validateFormats: false });
+  const validate = ajv.compile(evidenceSchema);
+  assert.equal(validate(evidence), true, JSON.stringify(validate.errors));
+  assert.equal(acceptance.decision.status, 'accepted-for-integration');
+  assert.equal(acceptance.redistribution.status, 'approved');
+  assert.equal(evidence.datasetId, candidate.candidateId);
+  assert.equal(evidence.entries.length, 150);
+  assert.equal(evidence.entries.filter((entry) => entry.status === 'direct-cmudict-entry').length, 148);
+  assert.equal(evidence.entries.filter((entry) => entry.status === 'editorial-phrase-composition').length, 2);
+  assert.ok(evidence.entries.every((entry) => entry.verificationStatus === 'verified' && entry.editorialApproval === 'accepted'));
+  assertEvidenceMatchesCandidate(evidence, candidate, acceptance, evidenceBytes);
+});
+
 test('rejects a different CMUdict source hash and preserves the original license verbatim', () => {
   assert.throws(() => buildCMUDictCandidate([], new Map(), 'wrong source'), /SHA-256 mismatch/);
   const dataLicense = readFileSync(new URL('../data/content/CMUDICT-LICENSE.txt', import.meta.url));
@@ -113,13 +130,13 @@ test('rejects a different CMUdict source hash and preserves the original license
 test('content validation rejects a modified public CMUdict license notice', async (t) => {
   const root = mkdtempSync(join(tmpdir(), 'englishwords-cmudict-license-'));
   t.after(() => rmSync(root, { recursive: true, force: true }));
+  const fixture = plannedContentFixture();
+  prepareProjectSandbox(root);
+  writeSandboxContent(root, fixture);
   const licensePath = join(root, 'app/public/licenses/CMUDICT-LICENSE.txt');
-  mkdirSync(join(root, 'app/public/licenses'), { recursive: true });
   writeFileSync(licensePath, 'altered license text');
   await assert.rejects(validateContent({
-    catalog,
-    manifest,
-    pronunciationEvidence: evidence,
+    ...fixture,
     rootDir: root,
     mode: 'draft',
   }), (error) => error.name === 'ContentValidationError'

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "cmudict-en-us-ipa-v1",
+  "candidateSha256": "3446f3b9e3ab31be00bdddb1ee70aa735cd1c60bc0cad803bc908c55cddf1b4a",
+  "sourceCommit": "74790861f652b15e4ac49015a90074ad62a27690",
+  "sourceDictionarySha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+  "decision": {
+    "status": "accepted-for-integration",
+    "reviewer": "ChatGPT",
+    "decidedAt": "2026-12-14",
+    "referenceUrl": "https://github.com/dvpot/EnglishWords/blob/7f7b7d1c8dec5d58723b8ee5e49b5e74385630c1/codex/reviews/002-cmudict-acceptance.md",
+    "directEntries": 148,
+    "editorialPhraseCompositions": 2,
+    "phraseDecision": "Приняты как широкие учебные транскрипции в контексте примеров; это не прямые записи CMUdict и не заключение сертифицированного лингвиста.",
+    "variantDecision": "Выбранные варианты подходят указанным леммам и учебным контекстам; альтернативы сохранены, единственно допустимым американским произношением они не объявляются."
+  },
+  "redistribution": {
+    "status": "approved",
+    "scope": "Только IPA-набор, производный от закреплённого CMUdict, при сохранении оригинального полного LICENSE и его условий.",
+    "projectLicenseChanged": false,
+    "legalReviewPerformed": false
+  },
+  "editorialReview": {
+    "reviewer": "Codex (AI-редакционная проверка)",
+    "reviewedAt": "2026-12-14T19:44:28Z",
+    "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+  }
+}

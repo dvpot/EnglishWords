@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { approvedAssetPath, isCurrentImageRequest, pickEntry, toCard } from '../app/src/engine.js';
 import { initializeTelegram } from '../app/src/platform.js';
+import { CMUDICT_REVISION, CMUDICT_SHA256, rebuildCandidateIPA } from '../scripts/cmudict-ipa.mjs';
 import { ipaNormalizationRules, normalizeIpa } from '../scripts/ipa-normalization.mjs';
 import { inspectWebp, validateContent } from '../scripts/content-validation.mjs';
 import {
@@ -19,7 +20,7 @@ import {
 const rootDir = fileURLToPath(new URL('..', import.meta.url));
 const liveCatalog = JSON.parse(readFileSync(new URL('../data/content/starter-v1.json', import.meta.url), 'utf8'));
 const liveManifest = JSON.parse(readFileSync(new URL('../data/content/assets-v1.json', import.meta.url), 'utf8'));
-const livePronunciationEvidence = JSON.parse(readFileSync(new URL('../data/content/pronunciation-evidence-v1.json', import.meta.url), 'utf8'));
+const livePronunciationEvidence = JSON.parse(readFileSync(new URL('../data/content/pronunciation-evidence-v2.json', import.meta.url), 'utf8'));
 
 test('validates live starter content and derives status counts from its current state', async () => {
   const summary = await validateContent({ catalog: liveCatalog, manifest: liveManifest, rootDir, mode: 'draft' });
@@ -31,7 +32,7 @@ test('validates live starter content and derives status counts from its current 
   assert.equal(summary.approvedAssetCount, liveManifest.assets.filter((asset) => asset.status === 'approved').length);
 });
 
-test('binds each verified IPA to its source transcription and keeps unresolved IPA pending', async () => {
+test('binds each active IPA to the accepted CMUdict ARPAbet projection', async () => {
   const evidenceById = new Map(livePronunciationEvidence.entries.map((row) => [row.id, row]));
   const summary = await validateContent({
     catalog: liveCatalog,
@@ -41,29 +42,23 @@ test('binds each verified IPA to its source transcription and keeps unresolved I
     mode: 'draft',
   });
 
-  assert.equal(summary.verifiedIpaCount, 149);
-  assert.equal(summary.pendingIpaCount, 1);
+  assert.equal(livePronunciationEvidence.datasetId, 'cmudict-en-us-ipa-v1');
+  assert.equal(summary.verifiedIpaCount, liveCatalog.entries.length);
   for (const entry of liveCatalog.entries) {
     const evidence = evidenceById.get(entry.id);
     assert.ok(evidence, `missing evidence row for ${entry.id}`);
-    if (entry.pronunciation.verificationStatus === 'verified') {
-      assert.equal(evidence.transcription.selectedSourceIPA, evidence.transcription.sourceIPA, entry.id);
-      assert.equal(normalizeIpa(evidence.transcription.selectedSourceIPA), entry.pronunciation.ipa, entry.id);
-      assert.deepEqual(ipaNormalizationRules(evidence.transcription.sourceIPA), evidence.transcription.normalization, entry.id);
-      assert.equal(evidence.transcription.normalizedIPA, entry.pronunciation.ipa, entry.id);
-    } else {
-      assert.equal(entry.pronunciation.ipa, null, entry.id);
-      assert.equal(evidence.transcription.selectedSourceIPA, null, entry.id);
-      assert.equal(evidence.transcription.normalizedIPA, null, entry.id);
-    }
+    assert.equal(entry.pronunciation.verificationStatus, 'verified', entry.id);
+    assert.equal(evidence.verificationStatus, 'verified', entry.id);
+    assert.equal(evidence.phonemicIPA, entry.pronunciation.ipa, entry.id);
+    assert.equal(rebuildCandidateIPA(evidence), entry.pronunciation.ipa, entry.id);
+    assert.ok(evidence.selectedSource || evidence.sourceComponents, entry.id);
   }
-  assert.equal(liveCatalog.entries.find(({ id }) => id === 'ew-0146').pronunciation.ipa, null);
 });
 
-test('rejects a catalog IPA that no longer matches its recorded source normalization', async () => {
+test('rejects a catalog IPA that no longer matches accepted CMUdict evidence', async () => {
   const mismatchedEvidence = structuredClone(livePronunciationEvidence);
   const row = mismatchedEvidence.entries.find(({ id }) => id === 'ew-0001');
-  row.transcription.normalizedIPA = '/incorrect/';
+  row.phonemicIPA = '/incorrect/';
   await assert.rejects(
     validateContent({
       catalog: liveCatalog,
@@ -73,14 +68,14 @@ test('rejects a catalog IPA that no longer matches its recorded source normaliza
       mode: 'draft',
     }),
     (error) => error.name === 'ContentValidationError'
-      && error.errors.some((message) => message.includes('normalized IPA does not match its source transcription at ew-0001'))
+      && error.errors.some((message) => message.includes('Active pronunciation evidence is not the exact accepted projection'))
   );
 });
 
-test('rejects a Wiktionary comparison URL that no longer points to its recorded revision', async () => {
+test('rejects a CMUdict source URL that no longer points to its pinned line', async () => {
   const mismatchedEvidence = structuredClone(livePronunciationEvidence);
-  const row = mismatchedEvidence.entries.find(({ id }) => id === 'ew-0013');
-  row.source.corroboration.find((source) => source.site === 'Wiktionary').url = 'https://en.wiktionary.org/wiki/door';
+  const row = mismatchedEvidence.entries.find(({ id }) => id === 'ew-0001');
+  row.selectedSource.url = 'https://github.com/cmusphinx/cmudict/blob/main/cmudict.dict';
   await assert.rejects(
     validateContent({
       catalog: liveCatalog,
@@ -90,8 +85,21 @@ test('rejects a Wiktionary comparison URL that no longer points to its recorded 
       mode: 'draft',
     }),
     (error) => error.name === 'ContentValidationError'
-      && error.errors.some((message) => message.includes('Wiktionary corroboration at ew-0013'))
+      && error.errors.some((message) => message.includes('Active pronunciation evidence is not the exact accepted projection'))
   );
+});
+
+test('requires each reviewed card to carry the accepted editorial review record', async () => {
+  const mismatchedCatalog = structuredClone(liveCatalog);
+  mismatchedCatalog.entries[0].editorialReview.source = 'unattributed test edit';
+  await assert.rejects(validateContent({
+    catalog: mismatchedCatalog,
+    manifest: liveManifest,
+    pronunciationEvidence: livePronunciationEvidence,
+    rootDir,
+    mode: 'draft',
+  }), (error) => error.name === 'ContentValidationError'
+    && error.errors.some((message) => message.includes('editorial review evidence does not match the accepted card review at ew-0001')));
 });
 
 test('normalizes source notation using the documented broad en-US rules', () => {
@@ -108,28 +116,16 @@ test('normalizes source notation using the documented broad en-US rules', () => 
   assert.equal(normalizeIpa(null), null);
 });
 
-test('records the three Cambridge confirmations without inventing revision IDs', () => {
-  const byId = new Map(livePronunciationEvidence.entries.map((row) => [row.id, row]));
-  const expected = [
-    ['ew-0013', '/dɔr/', ['/doʊr/'], '/dɔɹ/'],
-    ['ew-0116', '/ˈdɪf.ə.kəlt/', ['/ˈdɪf·ɪ·kəlt, -ˌkʌlt/'], '/ˈdɪfəkəlt/'],
-    ['ew-0134', '/fɔːr/', ['/fɔr/', '/foʊr/'], '/fɔɹ/'],
-  ];
-  for (const [id, sourceIPA, alternatives, normalizedIPA] of expected) {
-    const row = byId.get(id);
-    assert.equal(row.source.site, 'Cambridge Dictionary', id);
-    assert.equal(row.source.revisionId, null, id);
-    assert.equal(row.source.reuseStatus, 'permission-review-required', id);
-    assert.equal(row.transcription.sourceIPA, sourceIPA, id);
-    assert.deepEqual(row.transcription.alternatives, alternatives, id);
-    assert.equal(row.transcription.normalizedIPA, normalizedIPA, id);
-  }
-  const fourSources = byId.get('ew-0134').source.corroboration;
-  assert.ok(fourSources.some((source) => source.site === 'Cambridge American Dictionary'
-    && source.revisionId === null && source.evidence === '/fɔr, foʊr/'));
+test('active pronunciation registry contains only accepted CMUdict evidence', () => {
+  assert.equal(livePronunciationEvidence.redistributionStatus, 'approved');
+  assert.equal(livePronunciationEvidence.source.commit, CMUDICT_REVISION);
+  assert.equal(livePronunciationEvidence.source.dictionarySha256, CMUDICT_SHA256);
+  assert.equal(livePronunciationEvidence.entries.length, liveCatalog.entries.length);
+  assert.ok(livePronunciationEvidence.entries.every((entry) => entry.editorialApproval === 'accepted'));
+  assert.ok(livePronunciationEvidence.entries.every((entry) => entry.status !== 'test-fixture'));
 });
 
-test('draft mode accepts all-draft and mixed synthetic content; release rejects the mixed remainder', async (t) => {
+test('draft mode accepts incomplete editorial and artwork state; release rejects the remainder', async (t) => {
   const allDraft = plannedContentFixture();
   const draftSummary = await validateContent({ ...allDraft, rootDir, mode: 'draft' });
   assert.equal(draftSummary.draftEntryCount, allDraft.catalog.entries.length);
@@ -145,11 +141,12 @@ test('draft mode accepts all-draft and mixed synthetic content; release rejects 
   assert.equal(mixedSummary.draftEntryCount, 2);
   assert.equal(mixedSummary.approvedAssetCount, 1);
   assert.equal(mixedSummary.plannedAssetCount, 2);
+  const remainingId = mixed.catalog.entries[1].id;
   await assert.rejects(
     validateContent({ ...mixed, rootDir: fixtureRoot, mode: 'release' }),
     (error) => error.name === 'ContentValidationError'
-      && error.errors.some((message) => message.includes('ew-9002') && message.includes('draft'))
-      && error.errors.some((message) => message.includes('ew-9002') && message.includes('planned'))
+      && error.errors.some((message) => message.includes(remainingId) && message.includes('draft'))
+      && error.errors.some((message) => message.includes(remainingId) && message.includes('planned'))
   );
 });
 
@@ -163,21 +160,19 @@ test('release remains blocked until pronunciation redistribution review is appro
   );
 });
 
-test('release rejects a source with unresolved redistribution permission', async () => {
+test('release rejects altered active CMUdict evidence before evaluating artwork', async () => {
   const fixture = plannedContentFixture();
-  fixture.pronunciationEvidence.redistributionStatus = 'approved';
-  fixture.pronunciationEvidence.entries[0].source.site = 'Cambridge Dictionary';
-  fixture.pronunciationEvidence.entries[0].source.reuseStatus = 'permission-review-required';
+  fixture.pronunciationEvidence.entries[0].phonemicIPA = '/incorrect/';
   await assert.rejects(
     validateContent({ ...fixture, rootDir, mode: 'release' }),
     (error) => error.name === 'ContentValidationError'
-      && error.errors.some((message) => message.includes('ew-9001')
-        && message.includes('requires redistribution permission review'))
+      && error.errors.some((message) => message.includes('Active pronunciation evidence is not the exact accepted projection'))
   );
 });
 
-test('release accepts a fully reviewed synthetic catalog and real single-frame WebP assets', async (t) => {
+test('release accepts CMUdict evidence for reviewed fixture entries with real single-frame WebP assets', async (t) => {
   const fixture = plannedContentFixture();
+  assert.equal(fixture.pronunciationEvidence.datasetId, 'cmudict-en-us-ipa-v1');
   const webps = await decodedWebpFixtures(fixture.catalog.entries.length);
   approveFixtureEntries(fixture, fixture.catalog.entries.length, webps);
   const fixtureRoot = mkdtempSync(join(tmpdir(), 'englishwords-reviewed-state-'));
@@ -259,23 +254,25 @@ test('Chromium pixel decoding rejects the historical 26-byte fake WebP fixture',
   await assert.rejects(
     validateContent({ ...fixture, rootDir: fixtureRoot, mode: 'draft' }),
     (error) => error.name === 'ContentValidationError'
-      && error.errors.some((message) => message.includes('ew-9001') && message.includes('Chromium WebP pixel decoding'))
+      && error.errors.some((message) => message.includes(fixture.catalog.entries[0].id) && message.includes('Chromium WebP pixel decoding'))
   );
 });
 
 test('maps catalog fields to the card without assuming production IPA state', () => {
   const fixture = plannedContentFixture();
-  assert.deepEqual(toCard(fixture.catalog.entries[0]), {
-    id: 'ew-9001',
-    lemma: 'apple',
-    meaning: 'яблоко',
+  const entry = structuredClone(fixture.catalog.entries[0]);
+  entry.pronunciation.ipa = null;
+  assert.deepEqual(toCard(entry), {
+    id: entry.id,
+    lemma: entry.lemma,
+    meaning: entry.meaning.ru,
     ipa: null,
-    exampleEn: 'This is apple.',
-    exampleRu: 'Это слово «яблоко».',
-    assetId: 'ew-9001',
+    exampleEn: entry.example.en,
+    exampleRu: entry.example.ru,
+    assetId: entry.visual.assetId,
   });
   assert.equal(toCard(liveCatalog.entries.find(({ id }) => id === 'ew-0005')).ipa, '/ˈfæməli/');
-  assert.equal(toCard(liveCatalog.entries.find(({ id }) => id === 'ew-0146')).ipa, null);
+  assert.equal(toCard(liveCatalog.entries.find(({ id }) => id === 'ew-0146')).ipa, '/ɪn ˈfɹʌnt əv/');
 });
 
 test('only exposes an approved illustration path and ignores stale image callbacks', () => {
@@ -283,7 +280,7 @@ test('only exposes an approved illustration path and ignores stale image callbac
   assert.equal(approvedAssetPath(fixture.catalog.entries[0], fixture.manifest), null);
   const approved = structuredClone(fixture.manifest);
   approved.assets[0].status = 'approved';
-  assert.equal(approvedAssetPath(fixture.catalog.entries[0], approved), 'assets/vocabulary/ew-9001.webp');
+  assert.equal(approvedAssetPath(fixture.catalog.entries[0], approved), `assets/vocabulary/${fixture.catalog.entries[0].id}.webp`);
   assert.equal(isCurrentImageRequest(4, 5, 'ew-9001', 'ew-9002'), false);
   assert.equal(isCurrentImageRequest(5, 5, 'ew-9002', 'ew-9002'), true);
 });

@@ -34,18 +34,18 @@ export function validateStaticPayload(outputDir, manifest) {
   assert.ok(html.includes('./assets/'), 'built HTML must use root-relative Telegram-hosted asset paths');
   assert.doesNotMatch(html, /(?:src|href)=["']\/assets\//, 'built HTML must not reference host-root assets');
   assert.ok(html.includes('id="pronunciationAttribution"'), 'Mini App must expose the pronunciation attribution disclosure');
-  assert.ok(html.includes('data/content/pronunciation-evidence-v1.json'), 'attribution must link to the source evidence registry');
-  assert.ok(html.includes('creativecommons.org/licenses/by-sa/4.0/'), 'attribution must link to CC BY-SA 4.0');
-  assert.ok(html.includes('gnu.org/licenses/fdl-1.3.html'), 'attribution must link to GFDL');
+  assert.ok(html.includes('github.com/cmusphinx/cmudict/tree/74790861f652b15e4ac49015a90074ad62a27690'),
+    'attribution must link to the pinned CMUdict revision');
+  assert.match(html, /ARPAbet[^<]+IPA/u, 'attribution must explain ARPAbet-to-IPA conversion');
   assert.ok(html.includes('./licenses/CMUDICT-LICENSE.txt'), 'Mini App must link to the complete local CMUdict license');
-  assert.ok(html.includes('data/content/cmudict-ipa-candidate-v1.json'), 'Mini App attribution must identify the independent CMUdict candidate');
-  assert.ok(html.includes('002-cmudict-ipa-comparison.md'), 'Mini App must link to the CMUdict candidate report');
+  assert.doesNotMatch(html, /Wiktionary|Cambridge|pronunciation-evidence-v1|cmudict-ipa-candidate-v1|002-cmudict-ipa-comparison/u,
+    'Mini App attribution must not expose historical sources or pre-acceptance comparison data');
   const cmudictLicense = readFileSync(join(outputDir, 'licenses/CMUDICT-LICENSE.txt'), 'utf8');
   assert.ok(cmudictLicense.includes('Copyright (C) 1993-2015 Carnegie Mellon University'), 'static payload must include the full original CMUdict license');
   assert.ok(!relativeFiles.some((path) => path.includes('images/')), 'legacy image paths must not enter static output');
   const bundle = readFileSync(join(outputDir, scriptFile), 'utf8');
   assert.doesNotMatch(bundle, /https?:\/\/[^\s"'`]*github\.com/i, 'runtime bundle must not depend on GitHub');
-  assert.doesNotMatch(bundle, /en\.wiktionary\.org|pronunciation-evidence-v1|oldid=/i,
+  assert.doesNotMatch(bundle, /en\.wiktionary\.org|dictionary\.cambridge\.org|pronunciation-evidence-v[12]|oldid=/i,
     'full source evidence must remain outside the client bundle');
   assert.doesNotMatch(bundle, /cmudict-ipa-candidate-v1|cmudict-en-us-ipa-v1/i,
     'independent CMUdict candidate must remain outside the active catalog bundle');

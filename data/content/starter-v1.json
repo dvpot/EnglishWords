@@ -30,7 +30,12 @@
         "assetId": "ew-0001",
         "brief": "An adult mother smiling at her child"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0002",
@@ -55,7 +60,12 @@
         "assetId": "ew-0002",
         "brief": "A father greeting his child"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0003",
@@ -80,7 +90,12 @@
         "assetId": "ew-0003",
         "brief": "One school-age child with a toy"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0004",
@@ -105,7 +120,12 @@
         "assetId": "ew-0004",
         "brief": "Two friends waving to each other"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0005",
@@ -120,7 +140,7 @@
         "locale": "en-US",
         "ipa": "/ˈfæməli/",
         "verificationStatus": "verified",
-        "reviewConfidence": "high"
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "This is my family.",
@@ -130,7 +150,12 @@
         "assetId": "ew-0005",
         "brief": "A family group of adults and children together"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0006",
@@ -143,7 +168,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈmæn/",
+        "ipa": "/mæn/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -155,7 +180,12 @@
         "assetId": "ew-0006",
         "brief": "One adult man standing neutrally"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0007",
@@ -170,7 +200,7 @@
         "locale": "en-US",
         "ipa": "/ˈwʊmən/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The woman is walking.",
@@ -180,7 +210,12 @@
         "assetId": "ew-0007",
         "brief": "One adult woman standing neutrally"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0008",
@@ -205,7 +240,12 @@
         "assetId": "ew-0008",
         "brief": "Teacher beside a classroom board with no writing"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0009",
@@ -220,7 +260,7 @@
         "locale": "en-US",
         "ipa": "/ˈdɑktɚ/",
         "verificationStatus": "verified",
-        "reviewConfidence": "high"
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The doctor is here.",
@@ -230,7 +270,12 @@
         "assetId": "ew-0009",
         "brief": "Doctor wearing a stethoscope in a simple clinic"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0010",
@@ -255,7 +300,12 @@
         "assetId": "ew-0010",
         "brief": "One neutral adult figure standing alone"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0011",
@@ -280,7 +330,12 @@
         "assetId": "ew-0011",
         "brief": "A small detached house"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0012",
@@ -305,7 +360,12 @@
         "assetId": "ew-0012",
         "brief": "Cutaway of one simple furnished room"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0013",
@@ -320,7 +380,7 @@
         "locale": "en-US",
         "ipa": "/dɔɹ/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Open the door.",
@@ -330,7 +390,12 @@
         "assetId": "ew-0013",
         "brief": "A single closed wooden door"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0014",
@@ -355,7 +420,12 @@
         "assetId": "ew-0014",
         "brief": "A simple four-pane window"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0015",
@@ -368,9 +438,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈteɪbl̩/",
+        "ipa": "/ˈteɪbəl/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The book is on the table.",
@@ -380,7 +450,12 @@
         "assetId": "ew-0015",
         "brief": "One dining table"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0016",
@@ -393,9 +468,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/t͡ʃɛɚ/",
+        "ipa": "/t͡ʃɛɹ/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Sit on the chair.",
@@ -405,7 +480,12 @@
         "assetId": "ew-0016",
         "brief": "One wooden chair"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0017",
@@ -430,7 +510,12 @@
         "assetId": "ew-0017",
         "brief": "A single made bed"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0018",
@@ -455,7 +540,12 @@
         "assetId": "ew-0018",
         "brief": "Simple kitchen with sink and cabinets"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0019",
@@ -470,7 +560,7 @@
         "locale": "en-US",
         "ipa": "/ˈbæθˌɹum/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The bathroom is clean.",
@@ -480,7 +570,12 @@
         "assetId": "ew-0019",
         "brief": "Bathroom with sink and bathtub"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0020",
@@ -493,7 +588,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈlæmp/",
+        "ipa": "/læmp/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -505,7 +600,12 @@
         "assetId": "ew-0020",
         "brief": "One illuminated table lamp"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0021",
@@ -520,7 +620,7 @@
         "locale": "en-US",
         "ipa": "/ˈwɔtɚ/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I drink water.",
@@ -530,7 +630,12 @@
         "assetId": "ew-0021",
         "brief": "Clear glass of water"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0022",
@@ -555,7 +660,12 @@
         "assetId": "ew-0022",
         "brief": "Loaf of bread with one slice"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0023",
@@ -580,7 +690,12 @@
         "assetId": "ew-0023",
         "brief": "Glass and plain jug of white milk"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0024",
@@ -605,7 +720,12 @@
         "assetId": "ew-0024",
         "brief": "One whole egg and one boiled half"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0025",
@@ -630,7 +750,12 @@
         "assetId": "ew-0025",
         "brief": "One red apple with leaf"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0026",
@@ -655,7 +780,12 @@
         "assetId": "ew-0026",
         "brief": "One yellow banana"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0027",
@@ -680,7 +810,12 @@
         "assetId": "ew-0027",
         "brief": "Bowl of cooked white rice"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0028",
@@ -705,7 +840,12 @@
         "assetId": "ew-0028",
         "brief": "Simple cooked meat portion on a plate, non-graphic"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0029",
@@ -730,7 +870,12 @@
         "assetId": "ew-0029",
         "brief": "Cooked fish fillet on plate, clearly food"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0030",
@@ -755,7 +900,12 @@
         "assetId": "ew-0030",
         "brief": "Bowl of vegetable soup with steam"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0031",
@@ -768,9 +918,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈfoʊn/",
+        "ipa": "/foʊn/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This is my phone.",
@@ -780,7 +930,12 @@
         "assetId": "ew-0031",
         "brief": "One smartphone with blank screen"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0032",
@@ -805,7 +960,12 @@
         "assetId": "ew-0032",
         "brief": "One ordinary house key"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0033",
@@ -830,7 +990,12 @@
         "assetId": "ew-0033",
         "brief": "One closed book with blank cover"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0034",
@@ -855,7 +1020,12 @@
         "assetId": "ew-0034",
         "brief": "One everyday shoulder bag"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0035",
@@ -870,7 +1040,7 @@
         "locale": "en-US",
         "ipa": "/pɛn/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I write with a pen.",
@@ -880,7 +1050,12 @@
         "assetId": "ew-0035",
         "brief": "One ballpoint pen"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0036",
@@ -893,7 +1068,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈkʌp/",
+        "ipa": "/kʌp/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -905,7 +1080,12 @@
         "assetId": "ew-0036",
         "brief": "One ceramic cup with handle"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0037",
@@ -930,7 +1110,12 @@
         "assetId": "ew-0037",
         "brief": "One simple everyday shoe"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0038",
@@ -943,7 +1128,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ʃɜɹt/",
+        "ipa": "/ʃɝt/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -955,7 +1140,12 @@
         "assetId": "ew-0038",
         "brief": "One button-up shirt"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0039",
@@ -980,7 +1170,12 @@
         "assetId": "ew-0039",
         "brief": "Generic coins and banknotes without markings"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0040",
@@ -1005,7 +1200,12 @@
         "assetId": "ew-0040",
         "brief": "Analog wall clock with tick marks and hands, no numerals"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0041",
@@ -1030,7 +1230,12 @@
         "assetId": "ew-0041",
         "brief": "Neutral fully clothed character pointing to head"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0042",
@@ -1043,7 +1248,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈaɪ/",
+        "ipa": "/aɪ/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1055,7 +1260,12 @@
         "assetId": "ew-0042",
         "brief": "Neutral face with one eye gently highlighted"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0043",
@@ -1068,7 +1278,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ɪɚ/",
+        "ipa": "/iɹ/",
         "verificationStatus": "verified",
         "reviewConfidence": "medium"
       },
@@ -1080,7 +1290,12 @@
         "assetId": "ew-0043",
         "brief": "Side view of neutral head with ear highlighted"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0044",
@@ -1105,7 +1320,12 @@
         "assetId": "ew-0044",
         "brief": "Neutral face with nose highlighted"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0045",
@@ -1120,7 +1340,7 @@
         "locale": "en-US",
         "ipa": "/maʊθ/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Open your mouth.",
@@ -1130,7 +1350,12 @@
         "assetId": "ew-0045",
         "brief": "Neutral face with mouth highlighted"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0046",
@@ -1155,7 +1380,12 @@
         "assetId": "ew-0046",
         "brief": "One open hand with wrist visible"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0047",
@@ -1180,7 +1410,12 @@
         "assetId": "ew-0047",
         "brief": "Fully clothed character with entire arm highlighted"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0048",
@@ -1205,7 +1440,12 @@
         "assetId": "ew-0048",
         "brief": "Fully clothed character with one leg highlighted"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0049",
@@ -1230,7 +1470,12 @@
         "assetId": "ew-0049",
         "brief": "Neutral foot in a plain sock, ankle visible"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0050",
@@ -1243,7 +1488,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈhɛɚ/",
+        "ipa": "/hɛɹ/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1255,7 +1500,12 @@
         "assetId": "ew-0050",
         "brief": "Neutral head with hair highlighted"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0051",
@@ -1280,7 +1530,12 @@
         "assetId": "ew-0051",
         "brief": "Recognizable school building without signage"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0052",
@@ -1305,7 +1560,12 @@
         "assetId": "ew-0052",
         "brief": "Small shop with display window and unlettered awning"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0053",
@@ -1318,9 +1578,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈhɑspɪtl̩/",
+        "ipa": "/ˈhɑsˌpɪtəl/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The doctor works at the hospital.",
@@ -1330,7 +1590,12 @@
         "assetId": "ew-0053",
         "brief": "Hospital building with neutral medical cross symbol"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0054",
@@ -1355,7 +1620,12 @@
         "assetId": "ew-0054",
         "brief": "Park with path, grass, tree and bench"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0055",
@@ -1380,7 +1650,12 @@
         "assetId": "ew-0055",
         "brief": "Simple city street with pavement and buildings"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0056",
@@ -1405,7 +1680,12 @@
         "assetId": "ew-0056",
         "brief": "One ordinary car"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0057",
@@ -1418,7 +1698,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/bɔs/",
+        "ipa": "/bʌs/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1430,7 +1710,12 @@
         "assetId": "ew-0057",
         "brief": "One city bus with no route text"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0058",
@@ -1443,7 +1728,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈtɹeɪn/",
+        "ipa": "/tɹeɪn/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1455,7 +1740,12 @@
         "assetId": "ew-0058",
         "brief": "One passenger train"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0059",
@@ -1480,7 +1770,12 @@
         "assetId": "ew-0059",
         "brief": "One bicycle"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0060",
@@ -1505,7 +1800,12 @@
         "assetId": "ew-0060",
         "brief": "Simple skyline with several buildings"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0061",
@@ -1530,7 +1830,12 @@
         "assetId": "ew-0061",
         "brief": "Yellow sun in a pale sky"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0062",
@@ -1555,7 +1860,12 @@
         "assetId": "ew-0062",
         "brief": "One crescent moon on neutral pale sky"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0063",
@@ -1580,7 +1890,12 @@
         "assetId": "ew-0063",
         "brief": "One leafy tree"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0064",
@@ -1595,7 +1910,7 @@
         "locale": "en-US",
         "ipa": "/ˈflaʊɚ/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This flower is red.",
@@ -1605,7 +1920,12 @@
         "assetId": "ew-0064",
         "brief": "One flower with stem and leaves"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0065",
@@ -1630,7 +1950,12 @@
         "assetId": "ew-0065",
         "brief": "Cloud with falling raindrops"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0066",
@@ -1655,7 +1980,12 @@
         "assetId": "ew-0066",
         "brief": "Falling snowflakes over a small snowy patch"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0067",
@@ -1670,7 +2000,7 @@
         "locale": "en-US",
         "ipa": "/dɔɡ/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The dog is standing.",
@@ -1680,7 +2010,12 @@
         "assetId": "ew-0067",
         "brief": "One friendly dog standing"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0068",
@@ -1693,7 +2028,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈkæt/",
+        "ipa": "/kæt/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1705,7 +2040,12 @@
         "assetId": "ew-0068",
         "brief": "One cat sitting"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0069",
@@ -1718,9 +2058,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈbɝd/",
+        "ipa": "/bɝd/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The bird is in the tree.",
@@ -1730,7 +2070,12 @@
         "assetId": "ew-0069",
         "brief": "One small bird perched on a twig"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0070",
@@ -1743,7 +2088,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/hoɹs/",
+        "ipa": "/hɔɹs/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1755,7 +2100,12 @@
         "assetId": "ew-0070",
         "brief": "One horse standing"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0071",
@@ -1780,7 +2130,12 @@
         "assetId": "ew-0071",
         "brief": "Person walking away from a house toward a school, directional cue"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0072",
@@ -1805,7 +2160,12 @@
         "assetId": "ew-0072",
         "brief": "Person approaching a waiting person, directional cue"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0073",
@@ -1820,7 +2180,7 @@
         "locale": "en-US",
         "ipa": "/ɡɛt/",
         "verificationStatus": "verified",
-        "reviewConfidence": "high"
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "I get a letter.",
@@ -1830,7 +2190,12 @@
         "assetId": "ew-0073",
         "brief": "Recipient taking a letter from a delivery person"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0074",
@@ -1843,7 +2208,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈɡɪv/",
+        "ipa": "/ɡɪv/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1855,7 +2220,12 @@
         "assetId": "ew-0074",
         "brief": "Giver extending a book toward another person"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0075",
@@ -1868,7 +2238,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈteɪk/",
+        "ipa": "/teɪk/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1880,7 +2250,12 @@
         "assetId": "ew-0075",
         "brief": "Hand picking up a cup from a table"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0076",
@@ -1905,7 +2280,12 @@
         "assetId": "ew-0076",
         "brief": "Person assembling a sandwich"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0077",
@@ -1918,7 +2298,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/doʊ/",
+        "ipa": "/du/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1930,7 +2310,12 @@
         "assetId": "ew-0077",
         "brief": "Person completing homework at a desk, paper without legible text"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0078",
@@ -1955,7 +2340,12 @@
         "assetId": "ew-0078",
         "brief": "Person noticing a bird within line of sight"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0079",
@@ -1980,7 +2370,12 @@
         "assetId": "ew-0079",
         "brief": "Person intentionally looking toward a tree"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0080",
@@ -1993,7 +2388,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈhɪɚ/",
+        "ipa": "/hiɹ/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -2005,7 +2400,12 @@
         "assetId": "ew-0080",
         "brief": "Person noticing a bird sound, simple sound arcs"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0081",
@@ -2030,7 +2430,12 @@
         "assetId": "ew-0081",
         "brief": "Person attentively listening to headphones"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0082",
@@ -2055,7 +2460,12 @@
         "assetId": "ew-0082",
         "brief": "Person briefly greeting another person with a raised hand and a small empty speech bubble"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0083",
@@ -2080,7 +2490,12 @@
         "assetId": "ew-0083",
         "brief": "Two people in conversation, facing one another with natural speaking and listening gestures; no text or speech bubbles"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0084",
@@ -2105,7 +2520,12 @@
         "assetId": "ew-0084",
         "brief": "Person reading an open book"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0085",
@@ -2130,7 +2550,12 @@
         "assetId": "ew-0085",
         "brief": "Hand writing on blank paper with non-letter strokes"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0086",
@@ -2155,7 +2580,12 @@
         "assetId": "ew-0086",
         "brief": "Person eating an apple"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0087",
@@ -2168,7 +2598,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈdɹɪŋk/",
+        "ipa": "/dɹɪŋk/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -2180,7 +2610,12 @@
         "assetId": "ew-0087",
         "brief": "Person drinking from a glass"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0088",
@@ -2205,7 +2640,12 @@
         "assetId": "ew-0088",
         "brief": "Person asleep in bed under a blanket, with a small moon visible through a window"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0089",
@@ -2230,7 +2670,12 @@
         "assetId": "ew-0089",
         "brief": "Person walking at an ordinary pace"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0090",
@@ -2255,7 +2700,12 @@
         "assetId": "ew-0090",
         "brief": "Person running in a park"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0091",
@@ -2280,7 +2730,12 @@
         "assetId": "ew-0091",
         "brief": "Person seated on a chair"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0092",
@@ -2305,7 +2760,12 @@
         "assetId": "ew-0092",
         "brief": "Person standing upright next to a chair"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0093",
@@ -2330,7 +2790,12 @@
         "assetId": "ew-0093",
         "brief": "Hands lifting lid of a box"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0094",
@@ -2343,7 +2808,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈkloʊz/",
+        "ipa": "/kloʊz/",
         "verificationStatus": "verified",
         "reviewConfidence": "medium"
       },
@@ -2355,7 +2820,12 @@
         "assetId": "ew-0094",
         "brief": "Hands lowering lid of a box"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0095",
@@ -2380,7 +2850,12 @@
         "assetId": "ew-0095",
         "brief": "Customer exchanging money for bread at counter"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0096",
@@ -2405,7 +2880,12 @@
         "assetId": "ew-0096",
         "brief": "Person assisting another in carrying a small box"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0097",
@@ -2430,7 +2910,12 @@
         "assetId": "ew-0097",
         "brief": "Adult working at a desk with laptop"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0098",
@@ -2455,7 +2940,12 @@
         "assetId": "ew-0098",
         "brief": "Two people playing with a ball"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0099",
@@ -2480,7 +2970,12 @@
         "assetId": "ew-0099",
         "brief": "Hands under running tap with soap bubbles"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0100",
@@ -2505,7 +3000,12 @@
         "assetId": "ew-0100",
         "brief": "Person looking at a banana depicted in a small thought bubble"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0101",
@@ -2530,7 +3030,12 @@
         "assetId": "ew-0101",
         "brief": "Two same-shape balls, large target foreground and smaller reference"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0102",
@@ -2545,7 +3050,7 @@
         "locale": "en-US",
         "ipa": "/smɔl/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is small.",
@@ -2555,7 +3060,12 @@
         "assetId": "ew-0102",
         "brief": "Same balls, small target foreground and larger reference"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0103",
@@ -2568,9 +3078,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/lɑŋ/",
+        "ipa": "/lɔŋ/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This pencil is long.",
@@ -2580,7 +3090,12 @@
         "assetId": "ew-0103",
         "brief": "Long pencil and shorter reference, same orientation"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0104",
@@ -2593,7 +3108,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ʃoɹt/",
+        "ipa": "/ʃɔɹt/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -2605,7 +3120,12 @@
         "assetId": "ew-0104",
         "brief": "Short pencil and longer reference, same orientation"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0105",
@@ -2620,7 +3140,7 @@
         "locale": "en-US",
         "ipa": "/nu/",
         "verificationStatus": "verified",
-        "reviewConfidence": "high"
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The book is new.",
@@ -2630,7 +3150,12 @@
         "assetId": "ew-0105",
         "brief": "Pristine unused book contrasted with lightly worn reference"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0106",
@@ -2655,7 +3180,12 @@
         "assetId": "ew-0106",
         "brief": "Worn book contrasted with pristine reference"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0107",
@@ -2670,7 +3200,7 @@
         "locale": "en-US",
         "ipa": "/ɡʊd/",
         "verificationStatus": "verified",
-        "reviewConfidence": "high"
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "This is a good apple.",
@@ -2680,7 +3210,12 @@
         "assetId": "ew-0107",
         "brief": "Fresh sound apple contrasted with bruised reference"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0108",
@@ -2705,7 +3240,12 @@
         "assetId": "ew-0108",
         "brief": "Bruised spoiled apple contrasted with fresh reference"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0109",
@@ -2730,7 +3270,12 @@
         "assetId": "ew-0109",
         "brief": "Cup with prominent steam"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0110",
@@ -2755,7 +3300,12 @@
         "assetId": "ew-0110",
         "brief": "Glass with ice cubes and condensation"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0111",
@@ -2780,7 +3330,12 @@
         "assetId": "ew-0111",
         "brief": "Neutral character with joyful expression"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0112",
@@ -2793,7 +3348,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈsæd/",
+        "ipa": "/sæd/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -2805,7 +3360,12 @@
         "assetId": "ew-0112",
         "brief": "Neutral character with mild sad expression"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0113",
@@ -2830,7 +3390,12 @@
         "assetId": "ew-0113",
         "brief": "Spotless plate contrasted with a plate bearing crumbs"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0114",
@@ -2855,7 +3420,12 @@
         "assetId": "ew-0114",
         "brief": "Plate with food crumbs contrasted with clean reference"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0115",
@@ -2880,7 +3450,12 @@
         "assetId": "ew-0115",
         "brief": "Simple shape puzzle with one obvious matching piece"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0116",
@@ -2895,7 +3470,7 @@
         "locale": "en-US",
         "ipa": "/ˈdɪfəkəlt/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This task is difficult.",
@@ -2905,7 +3480,12 @@
         "assetId": "ew-0116",
         "brief": "More complex shape puzzle with several pieces"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0117",
@@ -2930,7 +3510,12 @@
         "assetId": "ew-0117",
         "brief": "Train with restrained motion lines"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0118",
@@ -2955,7 +3540,12 @@
         "assetId": "ew-0118",
         "brief": "Turtle walking slowly with short movement cue"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0119",
@@ -2980,7 +3570,12 @@
         "assetId": "ew-0119",
         "brief": "Glass filled to near rim with water"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0120",
@@ -2995,7 +3590,7 @@
         "locale": "en-US",
         "ipa": "/ˈɛmpti/",
         "verificationStatus": "verified",
-        "reviewConfidence": "high"
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The glass is empty.",
@@ -3005,7 +3600,12 @@
         "assetId": "ew-0120",
         "brief": "Identical glass without liquid"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0121",
@@ -3030,7 +3630,12 @@
         "assetId": "ew-0121",
         "brief": "Plain red sphere, neutral background"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0122",
@@ -3055,7 +3660,12 @@
         "assetId": "ew-0122",
         "brief": "Plain blue sphere, neutral background"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0123",
@@ -3080,7 +3690,12 @@
         "assetId": "ew-0123",
         "brief": "Plain green sphere, neutral background"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0124",
@@ -3105,7 +3720,12 @@
         "assetId": "ew-0124",
         "brief": "Plain yellow sphere, neutral background"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0125",
@@ -3130,7 +3750,12 @@
         "assetId": "ew-0125",
         "brief": "Plain black sphere, neutral background"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0126",
@@ -3143,7 +3768,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈwaɪt/",
+        "ipa": "/waɪt/",
         "verificationStatus": "verified",
         "reviewConfidence": "medium"
       },
@@ -3155,7 +3780,12 @@
         "assetId": "ew-0126",
         "brief": "Plain white sphere with clearly visible outline, neutral background"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0127",
@@ -3180,7 +3810,12 @@
         "assetId": "ew-0127",
         "brief": "Plain brown sphere, neutral background"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0128",
@@ -3193,7 +3828,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈpɪŋk/",
+        "ipa": "/pɪŋk/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -3205,7 +3840,12 @@
         "assetId": "ew-0128",
         "brief": "Plain pink sphere, neutral background"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0129",
@@ -3218,7 +3858,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈoɹənd͡ʒ/",
+        "ipa": "/ˈɔɹənd͡ʒ/",
         "verificationStatus": "verified",
         "reviewConfidence": "medium"
       },
@@ -3230,7 +3870,12 @@
         "assetId": "ew-0129",
         "brief": "Plain orange sphere, neutral background"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0130",
@@ -3243,7 +3888,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈpɝpl̩/",
+        "ipa": "/ˈpɝpəl/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -3255,7 +3900,12 @@
         "assetId": "ew-0130",
         "brief": "Plain purple sphere, neutral background"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0131",
@@ -3280,7 +3930,12 @@
         "assetId": "ew-0131",
         "brief": "Exactly one identical red apple"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0132",
@@ -3305,7 +3960,12 @@
         "assetId": "ew-0132",
         "brief": "Exactly two identical red apples"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0133",
@@ -3330,7 +3990,12 @@
         "assetId": "ew-0133",
         "brief": "Exactly three identical red apples"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0134",
@@ -3355,7 +4020,12 @@
         "assetId": "ew-0134",
         "brief": "Exactly four identical red apples"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0135",
@@ -3368,7 +4038,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈfaɪv/",
+        "ipa": "/faɪv/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -3380,7 +4050,12 @@
         "assetId": "ew-0135",
         "brief": "Exactly five identical red apples"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0136",
@@ -3405,7 +4080,12 @@
         "assetId": "ew-0136",
         "brief": "Exactly six identical red apples"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0137",
@@ -3430,7 +4110,12 @@
         "assetId": "ew-0137",
         "brief": "Exactly seven identical red apples"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0138",
@@ -3455,7 +4140,12 @@
         "assetId": "ew-0138",
         "brief": "Exactly eight identical red apples"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0139",
@@ -3480,7 +4170,12 @@
         "assetId": "ew-0139",
         "brief": "Exactly nine identical red apples"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0140",
@@ -3505,7 +4200,12 @@
         "assetId": "ew-0140",
         "brief": "Exactly ten identical red apples"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0141",
@@ -3530,7 +4230,12 @@
         "assetId": "ew-0141",
         "brief": "Red ball visibly inside an open blue box"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0142",
@@ -3555,7 +4260,12 @@
         "assetId": "ew-0142",
         "brief": "Red ball resting on top of a closed blue box"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0143",
@@ -3580,7 +4290,12 @@
         "assetId": "ew-0143",
         "brief": "Red ball below a small table"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0144",
@@ -3605,7 +4320,12 @@
         "assetId": "ew-0144",
         "brief": "Red ball a short visible distance from blue box"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0145",
@@ -3620,7 +4340,7 @@
         "locale": "en-US",
         "ipa": "/bɪˈhaɪnd/",
         "verificationStatus": "verified",
-        "reviewConfidence": "medium"
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is behind the box.",
@@ -3630,7 +4350,12 @@
         "assetId": "ew-0145",
         "brief": "Red ball partly occluded behind blue box"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0146",
@@ -3643,9 +4368,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null,
-        "verificationStatus": "pending",
-        "reviewConfidence": null
+        "ipa": "/ɪn ˈfɹʌnt əv/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The ball is in front of the box.",
@@ -3655,7 +4380,12 @@
         "assetId": "ew-0146",
         "brief": "Red ball clearly in foreground in front of blue box"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0147",
@@ -3668,7 +4398,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/bəˈtwin/",
+        "ipa": "/bɪˈtwin/",
         "verificationStatus": "verified",
         "reviewConfidence": "medium"
       },
@@ -3680,7 +4410,12 @@
         "assetId": "ew-0147",
         "brief": "Red ball centered between two blue boxes"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0148",
@@ -3693,7 +4428,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈnɛkst ˌtu/",
+        "ipa": "/ˈnɛkst tə/",
         "verificationStatus": "verified",
         "reviewConfidence": "medium"
       },
@@ -3705,7 +4440,12 @@
         "assetId": "ew-0148",
         "brief": "Red ball immediately beside blue box"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0149",
@@ -3730,7 +4470,12 @@
         "assetId": "ew-0149",
         "brief": "Red ball moving upward, simple upward arrow"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     },
     {
       "id": "ew-0150",
@@ -3755,7 +4500,12 @@
         "assetId": "ew-0150",
         "brief": "Red ball moving downward, simple downward arrow"
       },
-      "editorialStatus": "draft"
+      "editorialStatus": "reviewed",
+      "editorialReview": {
+        "reviewer": "Codex (AI-редакционная проверка)",
+        "reviewedAt": "2026-12-14T19:44:28Z",
+        "source": "codex/reports/002-content-audit.md; codex/reviews/002-stage-a-review.md; codex/reviews/002-stage-a-rereview.md; codex/reviews/002-cmudict-acceptance.md; закреплённый CMUdict-кандидат v1. Для всех 150 карточек повторно сверены значение, часть речи, английский пример, русский перевод, visual brief и выбранная IPA с контекстом; учтены 16 принятых ранее редакционных уточнений. AI-проверка не является проверкой носителем языка или сертифицированной фонетической экспертизой; визуальные файлы не утверждены."
+      }
     }
   ]
 }

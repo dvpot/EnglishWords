@@ -32,7 +32,7 @@ function contentReleaseGate(mode) {
         const result = await validateContent({
           catalog: readContent('starter-v1.json'),
           manifest: readContent('assets-v1.json'),
-          pronunciationEvidence: readContent('pronunciation-evidence-v1.json'),
+          pronunciationEvidence: readContent('pronunciation-evidence-v2.json'),
           rootDir,
           mode: mode === 'draft' ? 'draft' : 'release',
         });

@@ -14,6 +14,10 @@ const rootDir = mkdtempSync(join(tmpdir(), 'englishwords-browser-qa-'));
 prepareProjectSandbox(rootDir);
 
 const fixture = plannedContentFixture();
+const [appleEntry, bookEntry, runEntry] = fixture.catalog.entries;
+const appleId = appleEntry.id;
+const bookId = bookEntry.id;
+const runId = runEntry.id;
 const webps = await decodedWebpFixtures(2);
 approveFixtureEntries(fixture, [0, 2], webps);
 writeSandboxContent(rootDir, fixture);
@@ -67,7 +71,7 @@ try {
     contentType: 'text/javascript',
     body: 'window.__telegramApiMockLoaded = true;',
   }));
-  await page.route('**/assets/vocabulary/ew-9003.webp', (route) => route.fulfill({
+  await page.route(`**/assets/vocabulary/${runId}.webp`, (route) => route.fulfill({
     status: 404,
     contentType: 'text/plain',
     body: 'fixture image failure',
@@ -103,14 +107,12 @@ try {
   const attribution = page.locator('#pronunciationAttribution');
   assert.equal(await attribution.locator('summary').textContent(), 'Источники произношения и лицензии');
   await attribution.locator('summary').click();
-  assert.equal(await attribution.locator('a[href*="pronunciation-evidence-v1.json"]').count(), 1,
-    'source registry should be directly accessible from the Mini App');
-  assert.equal(await attribution.locator('a[href*="creativecommons.org/licenses/by-sa/4.0/"]').count(), 1,
-    'attribution should link to the applicable CC BY-SA terms');
+  assert.equal(await attribution.locator('a[href*="cmudict/tree/74790861f652b15e4ac49015a90074ad62a27690"]').count(), 1,
+    'attribution should identify the pinned CMUdict revision');
   assert.equal(await attribution.locator('a[href="./licenses/CMUDICT-LICENSE.txt"]').count(), 1,
     'attribution should provide the complete CMUdict license in the Mini App payload');
-  assert.equal(await attribution.locator('a[href*="cmudict-ipa-candidate-v1.json"]').count(), 1,
-    'attribution should link to the separate CMUdict candidate');
+  assert.equal(await attribution.locator('a[href*="wiktionary.org"], a[href*="dictionary.cambridge.org"], a[href*="cmudict-ipa-candidate-v1.json"]').count(), 0,
+    'attribution should not expose historical source sets or the pre-acceptance candidate');
   assert.equal(await page.locator('#wordText').textContent(), 'apple', 'seeded selection should start on the approved image fixture');
   await page.locator('#imageArea img').waitFor();
   assert.deepEqual(await page.locator('#imageArea img').evaluate((image) => ({
@@ -125,27 +127,27 @@ try {
   assert.equal(await page.locator('#wordField').getAttribute('aria-expanded'), 'true', 'Enter should reveal the card');
   assert.ok((await page.locator('#wordText').getAttribute('class')).includes('visible'));
   assert.ok((await page.locator('#exampleEn').getAttribute('class')).includes('visible'));
-  assert.equal(await page.locator('#transText').textContent(), '/ˈtɛst/', 'verified IPA should keep its source slashes exactly');
+  assert.equal(await page.locator('#transText').textContent(), appleEntry.pronunciation.ipa, 'verified IPA should match the accepted catalog value');
   await page.locator('#speakEN_small').click();
   await page.locator('#speakRU_small').click();
   assert.deepEqual(await page.evaluate(() => window.__speechCalls.map((call) => call.lang)), ['en-US', 'ru-RU']);
 
   await page.locator('#nextBtn').click();
-  assert.equal(await page.locator('#wordText').textContent(), 'ball');
+  assert.equal(await page.locator('#wordText').textContent(), 'book');
   assert.equal(await page.locator('#imageArea .image-placeholder').textContent(), 'Иллюстрация готовится');
   assert.equal(await page.locator('#imageArea img').count(), 0, 'planned asset should stay a placeholder');
-  assert.equal(imageRequests.some((url) => url.includes('ew-9002.webp')), false, 'planned image must not be requested');
+  assert.equal(imageRequests.some((url) => url.includes(`${bookId}.webp`)), false, 'planned image must not be requested');
   await page.locator('#wordField').focus();
   await page.keyboard.press('Space');
   assert.equal(await page.locator('#wordField').getAttribute('aria-expanded'), 'true', 'Space should reveal the card');
-  assert.equal(await page.locator('#transText').textContent(), 'Транскрипция проверяется', 'pending IPA should retain the review message');
+  assert.equal(await page.locator('#transText').textContent(), bookEntry.pronunciation.ipa, 'accepted cards should display their reviewed IPA');
 
   await page.locator('#nextBtn').click();
   assert.equal(await page.locator('#wordText').textContent(), 'run');
   await page.locator('#imageArea .image-placeholder').waitFor();
   assert.equal(await page.locator('#imageArea img').count(), 0, 'failed approved image should fall back to the placeholder');
-  assert.ok(imageRequests.some((url) => url.includes('ew-9003.webp')), 'approved image failure scenario should make one request');
-  assert.deepEqual(imageRequests.map((url) => url.match(/ew-[0-9]+\.webp/)?.[0]), ['ew-9001.webp', 'ew-9003.webp']);
+  assert.ok(imageRequests.some((url) => url.includes(`${runId}.webp`)), 'approved image failure scenario should make one request');
+  assert.deepEqual(imageRequests.map((url) => url.match(/ew-[0-9]+\.webp/)?.[0]), [`${appleId}.webp`, `${runId}.webp`]);
   await page.setViewportSize({ width: 390, height: 844 });
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'mobile layout should not overflow');
   assert.deepEqual(pageErrors, [], 'primary browser scenario should have no unexpected errors');
@@ -155,7 +157,7 @@ try {
   let notifyStaleRequest;
   const staleRequestSeen = new Promise((resolve) => { notifyStaleRequest = resolve; });
   const oldImageResponse = new Promise((resolve) => { releaseStaleRequest = resolve; });
-  await stalePage.route('**/assets/vocabulary/ew-9001.webp', async (route) => {
+  await stalePage.route(`**/assets/vocabulary/${appleId}.webp`, async (route) => {
     notifyStaleRequest();
     await oldImageResponse;
     await route.fulfill({ status: 404, body: 'stale fixture image failure' });
@@ -166,12 +168,12 @@ try {
   assert.equal(await stalePage.locator('#username').textContent(), 'Привет!', 'browser-only context should use the fallback greeting');
   await stalePage.locator('#imageArea img').evaluate((image) => { window.__staleImage = image; });
   await stalePage.locator('#nextBtn').click();
-  assert.equal(await stalePage.locator('#wordText').textContent(), 'ball');
+  assert.equal(await stalePage.locator('#wordText').textContent(), 'book');
   await stalePage.evaluate(() => window.__staleImage.dispatchEvent(new Event('error')));
   assert.equal(await stalePage.locator('#imageArea .image-placeholder').count(), 1, 'stale error callback must not replace the current card visual');
   releaseStaleRequest();
   await delay(200);
-  assert.equal(await stalePage.locator('#wordText').textContent(), 'ball');
+  assert.equal(await stalePage.locator('#wordText').textContent(), 'book');
   assert.equal(await stalePage.locator('#imageArea img').count(), 0);
   await stalePage.close();
 

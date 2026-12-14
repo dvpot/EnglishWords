@@ -3,14 +3,14 @@ import { createHash } from 'node:crypto';
 import { existsSync, lstatSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CMUDICT_LICENSE_SHA256 } from './cmudict-ipa.mjs';
+import { CMUDICT_LICENSE_SHA256, CMUDICT_REVISION, CMUDICT_SHA256, rebuildCandidateIPA } from './cmudict-ipa.mjs';
+import { assertEvidenceMatchesCandidate } from './cmudict-evidence.mjs';
 import { decodeWebpBuffers } from './webp-decoder.mjs';
-import { ipaNormalizationRules, normalizeIpa } from './ipa-normalization.mjs';
 
 const here = fileURLToPath(new URL('../', import.meta.url));
 const catalogSchema = JSON.parse(readFileSync(join(here, 'data/content/starter-v1.schema.json'), 'utf8'));
 const assetSchema = JSON.parse(readFileSync(join(here, 'data/content/assets-v1.schema.json'), 'utf8'));
-const pronunciationEvidenceSchema = JSON.parse(readFileSync(join(here, 'data/content/pronunciation-evidence-v1.schema.json'), 'utf8'));
+const pronunciationEvidenceSchema = JSON.parse(readFileSync(join(here, 'data/content/pronunciation-evidence-v2.schema.json'), 'utf8'));
 const ajv = new Ajv2020({ allErrors: true, strict: true, validateFormats: false });
 const validateCatalogSchema = ajv.compile(catalogSchema);
 const validateAssetSchema = ajv.compile(assetSchema);
@@ -132,7 +132,7 @@ export function inspectWebp(bytes) {
   return dimensions;
 }
 
-async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, rootDir, mode) {
+async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, rootDir, mode, acceptedSourceContext) {
   const errors = [];
   const entries = catalog.entries;
   const assets = manifest.assets;
@@ -144,6 +144,30 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
 
   if (mode === 'release' && pronunciationEvidence.redistributionStatus !== 'approved') {
     errors.push('pronunciation data redistribution and license compatibility review is not approved');
+  }
+  if (mode === 'release' && pronunciationEvidence.datasetId !== 'cmudict-en-us-ipa-v1') {
+    errors.push('release requires the accepted CMUdict IPA dataset');
+  }
+  if (pronunciationEvidence.datasetId === 'cmudict-en-us-ipa-v1') {
+    if (pronunciationEvidence.source.commit !== CMUDICT_REVISION
+      || pronunciationEvidence.source.dictionarySha256 !== CMUDICT_SHA256
+      || pronunciationEvidence.source.licenseSha256 !== CMUDICT_LICENSE_SHA256) {
+      errors.push('active CMUdict evidence does not match the pinned source and license');
+    }
+    if (!acceptedSourceContext) {
+      errors.push('pinned CMUdict candidate or acceptance decision is unavailable');
+    } else {
+      try {
+        assertEvidenceMatchesCandidate(
+          pronunciationEvidence,
+          acceptedSourceContext.candidate,
+          acceptedSourceContext.acceptance,
+          acceptedSourceContext.candidateBytes,
+        );
+      } catch (error) {
+        errors.push(error.message);
+      }
+    }
   }
 
   if (assets.length !== entries.length) errors.push(`manifest must contain one asset per entry; found ${assets.length} rows`);
@@ -170,44 +194,30 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
     meaningKeys.add(meaningKey);
     if (entry.visual.assetId !== entry.id) errors.push(`visual asset reference must match catalog ID at ${entry.id}`);
     const pronunciationEvidenceForEntry = pronunciationById.get(entry.id);
-    const sourceEvidence = pronunciationEvidenceForEntry?.source;
-    const transcription = pronunciationEvidenceForEntry?.transcription;
+    const sourceEvidence = pronunciationEvidenceForEntry?.selectedSource ?? pronunciationEvidenceForEntry?.sourceComponents;
     if (!pronunciationEvidenceForEntry) errors.push(`IPA source or documented source gap is missing at ${entry.id}`);
     else if (pronunciationEvidenceForEntry.verificationStatus !== entry.pronunciation.verificationStatus
       || pronunciationEvidenceForEntry.reviewConfidence !== entry.pronunciation.reviewConfidence) {
       errors.push(`pronunciation status/confidence do not match the evidence ledger at ${entry.id}`);
     }
-    if (sourceEvidence?.site === 'Wiktionary'
-      && !sourceEvidence.url.includes(`oldid=${sourceEvidence.revisionId}`)) {
-      errors.push(`Wiktionary IPA evidence at ${entry.id} must link to its recorded exact revision`);
+    if (pronunciationEvidenceForEntry
+      && (pronunciationEvidenceForEntry.lemma !== entry.lemma
+        || pronunciationEvidenceForEntry.partOfSpeech !== entry.partOfSpeech)) {
+      errors.push(`CMUdict evidence identity does not match catalog at ${entry.id}`);
     }
-    for (const corroboration of sourceEvidence?.corroboration ?? []) {
-      if (corroboration.site === 'Wiktionary'
-        && !corroboration.url.includes(`oldid=${corroboration.revisionId}`)) {
-        errors.push(`Wiktionary corroboration at ${entry.id} must link to its recorded exact revision`);
-      }
+    if (entry.editorialStatus === 'reviewed'
+      && pronunciationEvidence.datasetId === 'cmudict-en-us-ipa-v1'
+      && JSON.stringify(entry.editorialReview) !== JSON.stringify(pronunciationEvidence.editorialReview)) {
+      errors.push(`editorial review evidence does not match the accepted card review at ${entry.id}`);
     }
     if (entry.pronunciation.verificationStatus === 'verified') {
-      if (!transcription?.sourceIPA || !transcription.selectedSourceIPA || !transcription.normalizedIPA) {
-        errors.push(`verified IPA at ${entry.id} requires recorded source, selected, and normalized transcriptions`);
-      } else {
-        if (transcription.sourceIPA !== transcription.selectedSourceIPA) {
-          errors.push(`selected source IPA does not match the recorded source IPA at ${entry.id}`);
-        }
-        try {
-          if (normalizeIpa(transcription.selectedSourceIPA) !== transcription.normalizedIPA) {
-            errors.push(`normalized IPA does not match its source transcription at ${entry.id}`);
-          }
-        } catch (error) {
-          errors.push(`invalid source IPA at ${entry.id}: ${error.message}`);
-        }
-        if (JSON.stringify(ipaNormalizationRules(transcription.selectedSourceIPA))
-          !== JSON.stringify(transcription.normalization)) {
-          errors.push(`IPA normalization record does not match the selected source at ${entry.id}`);
-        }
-        if (transcription.normalizedIPA !== entry.pronunciation.ipa) {
-          errors.push(`catalog IPA does not match its recorded normalized source at ${entry.id}`);
-        }
+      if (!sourceEvidence || !pronunciationEvidenceForEntry?.phonemicIPA) {
+        errors.push(`verified IPA at ${entry.id} requires an ARPAbet source record and converted IPA`);
+      } else if (pronunciationEvidenceForEntry.phonemicIPA !== entry.pronunciation.ipa) {
+        errors.push(`catalog IPA does not match its CMUdict evidence at ${entry.id}`);
+      } else if (pronunciationEvidence.datasetId === 'cmudict-en-us-ipa-v1'
+        && rebuildCandidateIPA(pronunciationEvidenceForEntry) !== entry.pronunciation.ipa) {
+        errors.push(`converted IPA does not reproduce from the recorded ARPAbet at ${entry.id}`);
       }
     }
     if (entry.pronunciation.verificationStatus === 'verified'
@@ -221,10 +231,6 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
       && (entry.pronunciation.ipa !== null || entry.pronunciation.reviewConfidence !== null)) {
       errors.push(`pending IPA at ${entry.id} must remain null and must not claim linguistic confidence`);
     }
-    if (entry.pronunciation.verificationStatus === 'pending'
-      && (transcription?.selectedSourceIPA !== null || transcription?.normalizedIPA !== null)) {
-      errors.push(`pending IPA at ${entry.id} must not claim a selected or normalized transcription`);
-    }
     if (mode === 'release') {
       if (entry.editorialStatus !== 'reviewed') errors.push(`entry ${entry.id} is ${entry.editorialStatus}; release requires reviewed editorial content`);
       if (entry.pronunciation.ipa === null) errors.push(`entry ${entry.id} has no reviewed IPA; release requires pronunciation QA`);
@@ -232,15 +238,16 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
         || !entry.pronunciation.reviewConfidence) {
         errors.push(`entry ${entry.id} is missing independently recorded IPA verification, source, or linguistic confidence`);
       }
-      if (sourceEvidence?.reuseStatus === 'permission-review-required') {
-        errors.push(`entry ${entry.id} uses a pronunciation source that requires redistribution permission review`);
-      }
       if (!entry.editorialReview?.reviewer || !entry.editorialReview?.source || !entry.editorialReview?.reviewedAt) {
         errors.push(`entry ${entry.id} is missing editorial review evidence (reviewer, source, and date)`);
       } else if (Number.isNaN(Date.parse(entry.editorialReview.reviewedAt))) {
         errors.push(`entry ${entry.id} editorial review date is invalid`);
       }
     }
+  }
+
+  for (const id of evidenceIds) {
+    if (!entryIds.has(id)) errors.push(`pronunciation evidence ID ${id} has no catalog entry`);
   }
 
   const assetById = new Map();
@@ -259,6 +266,11 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
       const licenseHash = createHash('sha256').update(readFileSync(licensePath)).digest('hex');
       if (licenseHash !== CMUDICT_LICENSE_SHA256) errors.push('public CMUdict license notice does not match the pinned source license');
     }
+  }
+  const dataLicensePath = resolve(rootDir, 'data/content/CMUDICT-LICENSE.txt');
+  if (!existsSync(dataLicensePath)
+    || createHash('sha256').update(readFileSync(dataLicensePath)).digest('hex') !== CMUDICT_LICENSE_SHA256) {
+    errors.push('data CMUdict license notice does not match the pinned source license');
   }
   for (const asset of assets) {
     if (manifestIds.has(asset.id)) errors.push(`duplicate manifest ID ${asset.id}`);
@@ -368,7 +380,7 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
 export async function validateContent({ catalog, manifest, pronunciationEvidence, rootDir = here, mode = 'draft' }) {
   if (!['draft', 'release'].includes(mode)) throw new Error(`Unknown content validation mode: ${mode}`);
   const resolvedRoot = resolve(rootDir);
-  const evidence = pronunciationEvidence ?? loadJson(join(resolvedRoot, 'data/content/pronunciation-evidence-v1.json'));
+  const evidence = pronunciationEvidence ?? loadJson(join(resolvedRoot, 'data/content/pronunciation-evidence-v2.json'));
 
   const errors = [
     ...schemaErrors(validateCatalogSchema, catalog, 'catalog'),
@@ -377,7 +389,24 @@ export async function validateContent({ catalog, manifest, pronunciationEvidence
   ];
   if (errors.length) throw new ContentValidationError(errors);
 
-  const result = await validateDraftSemantics(catalog, manifest, evidence, resolvedRoot, mode);
+  let acceptedSourceContext = null;
+  if (evidence.datasetId === 'cmudict-en-us-ipa-v1') {
+    try {
+      const candidateRoot = existsSync(join(resolvedRoot, 'data/content/cmudict-ipa-candidate-v1.json'))
+        ? resolvedRoot
+        : here;
+      const candidateBytes = readFileSync(join(candidateRoot, 'data/content/cmudict-ipa-candidate-v1.json'));
+      acceptedSourceContext = {
+        candidateBytes,
+        candidate: JSON.parse(candidateBytes.toString('utf8')),
+        acceptance: loadJson(join(candidateRoot, 'data/content/cmudict-ipa-acceptance-v1.json')),
+      };
+    } catch (error) {
+      throw new ContentValidationError([`unable to load pinned CMUdict candidate and acceptance: ${error.message}`]);
+    }
+  }
+
+  const result = await validateDraftSemantics(catalog, manifest, evidence, resolvedRoot, mode, acceptedSourceContext);
   if (result.errors.length) throw new ContentValidationError(result.errors);
   return result.summary;
 }
@@ -393,7 +422,7 @@ async function runCli() {
     const summary = await validateContent({
       catalog: loadJson(join(here, 'data/content/starter-v1.json')),
       manifest: loadJson(join(here, 'data/content/assets-v1.json')),
-      pronunciationEvidence: loadJson(join(here, 'data/content/pronunciation-evidence-v1.json')),
+      pronunciationEvidence: loadJson(join(here, 'data/content/pronunciation-evidence-v2.json')),
       rootDir: here,
       mode,
     });

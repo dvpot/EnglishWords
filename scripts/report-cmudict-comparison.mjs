@@ -1,14 +1,20 @@
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const HISTORICAL_CATALOG_COMMIT = '0a14208ce3759c439526f54065d1b128df1ce942';
 const candidatePath = process.argv[2] ?? 'data/content/cmudict-ipa-candidate-v1.json';
 const reportPath = process.argv[3] ?? 'codex/reports/002-cmudict-ipa-comparison.md';
 const candidate = JSON.parse(readFileSync(resolve(root, candidatePath), 'utf8'));
 const candidateSha256 = createHash('sha256').update(readFileSync(resolve(root, candidatePath))).digest('hex');
-const catalog = JSON.parse(readFileSync(resolve(root, 'data/content/starter-v1.json'), 'utf8'));
+const historicalCatalog = execFileSync('git', ['show', `${HISTORICAL_CATALOG_COMMIT}:data/content/starter-v1.json`], {
+  cwd: root,
+  encoding: 'utf8',
+});
+const catalog = JSON.parse(historicalCatalog);
 const byId = new Map(catalog.entries.map((entry) => [entry.id, entry]));
 
 const EDITORIAL_DISPOSITIONS = Object.freeze({
@@ -90,12 +96,12 @@ const phraseAlternativeLines = rows.filter((row) => row.sourceComponents)
 const lines = [
   '# Сравнение IPA-кандидата CMUdict с историческим набором',
   '',
-  'Дата отчёта: 15.12.2026. Кандидат сначала построен только из лемм, частей речи, закреплённого `cmudict.dict` и правил преобразования; поле IPA прежнего каталога генератор не читает. Сравнение выполнено отдельным скриптом после генерации. Исторический каталог и прежний evidence сохранены без изменений.',
+  `Исторический сравнительный снимок от 15.12.2026. Сравнение всегда использует каталог до интеграции из commit \`${HISTORICAL_CATALOG_COMMIT}\`, а не текущий активный каталог. Кандидат был построен только из ID, лемм, частей речи, закреплённого \`cmudict.dict\` и правил преобразования; его генератор не читает старую IPA. Этот отчёт фиксирует состояние до независимой приёмки кандидата.`,
   '',
   `Источник: CMUdict, commit \`${candidate.source.commit}\`, SHA-256 словаря \`${candidate.source.dictionarySha256}\`, SHA-256 оригинального LICENSE \`${candidate.source.licenseSha256}\`. У кандидата ${direct} прямых словарных строк и ${phrases} редакционных композиций фраз; в ${variantRows} прямых леммах и ${phraseAlternativeLines} компонентных строках сохранены альтернативы CMUdict. Сравнение по точному совпадению строки: ${exactMatches} совпали, ${different} различаются, ${pending} историческая строка ранее оставалась pending. Различие строки само по себе не означает ошибку: CMUdict использует ARPAbet, а старые записи собраны из нескольких источников и правил нотации.`,
   `SHA-256 JSON независимого кандидата: \`${candidateSha256}\`.`,
   '',
-  'Кандидат не утверждён для приложения и не меняет основное поле `pronunciation.ipa`. Прямые строки и варианты источника приведены в [отдельном наборе](../../data/content/cmudict-ipa-candidate-v1.json); преобразование воспроизводится скриптом `scripts/build-cmudict-candidate.mjs`, сравнение — `scripts/report-cmudict-comparison.mjs`.',
+  'На момент этого снимка кандидат ещё не был утверждён и не менял активное поле `pronunciation.ipa`. Последующее решение хранится в [приёмке кандидата](https://github.com/dvpot/EnglishWords/blob/7f7b7d1c8dec5d58723b8ee5e49b5e74385630c1/codex/reviews/002-cmudict-acceptance.md). Прямые строки и варианты источника приведены в [отдельном наборе](../../data/content/cmudict-ipa-candidate-v1.json); преобразование воспроизводится скриптом `scripts/build-cmudict-candidate.mjs`, сравнение — `scripts/report-cmudict-comparison.mjs`.',
   '',
   'Контекстная редакционная проверка отметила выбор формы `read` /riːd/ для настоящего времени примера и звонкий вариант глагола `close` /kloʊz/. Для `in front of` и `next to` CMUdict не содержит целых фраз: кандидат явно собирается из словарных компонентов; у `of` применяется AH1 → AH0, а `to` выбирается по отдельной слабой записи T AH0. Эти две транскрипции требуют отдельного языкового утверждения и не заявляются как прямые записи словаря.',
   '',
@@ -107,7 +113,7 @@ const lines = [
   '|---|---|---|---|---|---|---|---|',
   ...rows.map((row) => `| ${row.id} | ${escapeCell(row.lemma)} | ${escapeCell(row.context)} | ${escapeCell(row.historicalIPA)} | ${escapeCell(row.phonemicIPA)} | ${row.comparison} | ${escapeCell(row.editorialDisposition)} | ${row.sourceLinks} |`),
   '',
-  'Полное исходное уведомление CMUdict и его условия сохранены в `data/content/CMUDICT-LICENSE.txt`; копия включена в статический payload и связана из атрибуции Mini App. Применимость лицензии к производным данным остаётся `review-required`; кандидат не интегрирован в каталог. Старый набор с Wiktionary/Cambridge остаётся историческим, его лицензирование не меняется и release gate не снимается.',
+  'Полное исходное уведомление CMUdict и его условия сохранены в `data/content/CMUDICT-LICENSE.txt`; копия включена в статический payload. Этот pre-acceptance отчёт — исторический артефакт и не входит в Mini App. Прежний набор Wiktionary/Cambridge остаётся только в Git history и не переносится в действующий каталог.',
   '',
 ];
 
