@@ -18,7 +18,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈmʌðɚ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "My mother is at home.",
@@ -41,7 +43,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈfɑ.ðɚ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "My father is here.",
@@ -64,7 +68,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/t͡ʃaɪld/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The child is playing.",
@@ -87,7 +93,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/fɹɛnd/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "She is my friend.",
@@ -110,7 +118,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈfæm(ə)li/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This is my family.",
@@ -133,7 +143,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈmæn/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The man is reading.",
@@ -156,7 +168,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈwʊmən/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The woman is walking.",
@@ -179,7 +193,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈti.t͡ʃɚ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The teacher is at school.",
@@ -202,7 +218,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈdɑktɚ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The doctor is here.",
@@ -225,7 +243,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈpɝ.sən/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "One person is waiting.",
@@ -248,7 +268,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/haʊ̯s/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This is our house.",
@@ -271,7 +293,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɹum/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This room is small.",
@@ -294,7 +318,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": null,
+        "verificationStatus": "pending",
+        "reviewConfidence": null
       },
       "example": {
         "en": "Open the door.",
@@ -317,7 +343,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈwɪndoʊ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Close the window.",
@@ -340,7 +368,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈteɪbl̩/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The book is on the table.",
@@ -363,7 +393,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/t͡ʃɛɚ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "Sit on the chair.",
@@ -386,7 +418,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/bɛd/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The bed is big.",
@@ -409,7 +443,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈkɪt͡ʃ(ə)n/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I am in the kitchen.",
@@ -432,7 +468,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈbæθˌɹum/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The bathroom is clean.",
@@ -455,7 +493,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈlæ̝mp/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Turn on the lamp.",
@@ -478,7 +518,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈwɔ.tɚ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "I drink water.",
@@ -501,7 +543,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/bɹɛd/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I eat bread.",
@@ -524,7 +568,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/mɪlk/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The milk is cold.",
@@ -547,7 +593,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɛɡ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I want an egg.",
@@ -570,7 +618,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈæpəl/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This apple is red.",
@@ -593,7 +643,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/bəˈnænə/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I eat a banana.",
@@ -616,7 +668,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɹaɪs/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "We eat rice.",
@@ -639,7 +693,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/mit/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "We buy meat.",
@@ -662,7 +718,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/fɪʃ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I eat fish.",
@@ -685,7 +743,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/sup/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The soup is hot.",
@@ -708,7 +768,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈfoʊ̯n/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "This is my phone.",
@@ -731,7 +793,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ki/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I have a key.",
@@ -754,7 +818,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/bʊk/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I read a book.",
@@ -777,7 +843,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/bæɡ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "My bag is on the chair.",
@@ -800,7 +868,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/pɛn/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "I write with a pen.",
@@ -823,7 +893,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈkʌp/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This cup is empty.",
@@ -846,7 +918,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ʃu/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This shoe is new.",
@@ -869,7 +943,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ʃɜɹt/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "His shirt is blue.",
@@ -892,7 +968,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈmʌn.i/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I need money.",
@@ -915,7 +993,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/klɑk/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Look at the clock.",
@@ -938,7 +1018,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/hɛd/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Touch your head.",
@@ -961,7 +1043,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈaɪ̯/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Close one eye.",
@@ -984,7 +1068,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɪɚ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "This is my ear.",
@@ -1007,7 +1093,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/noʊ̯z/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Touch your nose.",
@@ -1030,7 +1118,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/maʊθ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "Open your mouth.",
@@ -1053,7 +1143,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/hænd/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Raise your hand.",
@@ -1076,7 +1168,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɑɹm/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Raise your arm.",
@@ -1099,7 +1193,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/lɛɡ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Move your leg.",
@@ -1122,7 +1218,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/fʊt/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Move your foot.",
@@ -1145,7 +1243,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈhɛɚ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Her hair is short.",
@@ -1168,7 +1268,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/skul/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I go to school.",
@@ -1191,7 +1293,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ʃɑp/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "We go to the shop.",
@@ -1214,7 +1318,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈhɑs.pɪ.tl̩/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The doctor works at the hospital.",
@@ -1237,7 +1343,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/pɑɹk/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "We walk in the park.",
@@ -1260,7 +1368,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/stɹit/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The street is quiet.",
@@ -1283,7 +1393,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/kɑɹ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The car is red.",
@@ -1306,7 +1418,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/bɔs/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I take the bus.",
@@ -1329,7 +1443,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈtɹeɪn/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "We go by train.",
@@ -1352,7 +1468,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/baɪk/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "My bike is new.",
@@ -1375,7 +1493,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈsɪti/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This city is big.",
@@ -1398,7 +1518,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/sʌn/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The sun is bright.",
@@ -1421,7 +1543,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/mun/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Look at the moon.",
@@ -1444,7 +1568,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/tɹiː/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The tree is tall.",
@@ -1467,7 +1593,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈflaʊ̯.ɚ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "This flower is red.",
@@ -1490,7 +1618,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɹeɪn/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I can hear the rain.",
@@ -1513,7 +1643,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/snoʊ̯/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The snow is white.",
@@ -1536,7 +1668,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/dɔɡ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The dog is running.",
@@ -1559,7 +1693,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈkæt/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The cat is sleeping.",
@@ -1582,7 +1718,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈbɝd/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The bird is in the tree.",
@@ -1605,7 +1743,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/hoɹs/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The horse is big.",
@@ -1628,7 +1768,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɡoʊ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I go to school.",
@@ -1651,7 +1793,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/kʌm/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Come here, please.",
@@ -1674,7 +1818,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɡɛt/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I get a letter.",
@@ -1697,7 +1843,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈɡɪv/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Give me the book.",
@@ -1720,7 +1868,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈteɪ̯k/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Take the cup.",
@@ -1743,7 +1893,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/meɪk/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I make a sandwich.",
@@ -1766,7 +1918,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/doʊ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I do my homework.",
@@ -1789,7 +1943,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/si/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I see a bird.",
@@ -1812,7 +1968,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/lʊk/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Look at the tree.",
@@ -1835,7 +1993,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈhɪɚ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I hear a bird.",
@@ -1858,7 +2018,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈlɪsən/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Listen to the music.",
@@ -1881,7 +2043,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/seɪ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Say hello.",
@@ -1904,7 +2068,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/spik/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I speak English.",
@@ -1927,7 +2093,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɹid/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "I read a book.",
@@ -1950,7 +2118,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɹaɪt/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Write your name.",
@@ -1973,7 +2143,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/it/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I eat an apple.",
@@ -1996,7 +2168,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈdɹɪŋk/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I drink water.",
@@ -2019,7 +2193,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/sliːp/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I sleep at night.",
@@ -2042,7 +2218,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/wɔk/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "We walk to school.",
@@ -2065,7 +2243,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɹʌn/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I run in the park.",
@@ -2088,7 +2268,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/sɪt/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Sit here.",
@@ -2111,7 +2293,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/stænd/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Stand here.",
@@ -2134,7 +2318,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈoʊ.pən/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Open the box.",
@@ -2157,7 +2343,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈkloʊ̯z/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "Close the box.",
@@ -2180,7 +2368,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/baɪ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I buy bread.",
@@ -2203,7 +2393,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/hɛlp/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Help me, please.",
@@ -2226,7 +2418,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/wɝk/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I work at a desk.",
@@ -2249,7 +2443,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/pleɪ̯/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "We play with a ball.",
@@ -2272,7 +2468,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/wɑʃ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Wash your hands.",
@@ -2295,7 +2493,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/wɑnt/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "I want a banana.",
@@ -2318,7 +2518,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/bɪɡ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is big.",
@@ -2341,7 +2543,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/smɔl/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The ball is small.",
@@ -2364,7 +2568,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/lɑŋ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "This pencil is long.",
@@ -2387,7 +2593,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ʃoɹt/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This pencil is short.",
@@ -2410,7 +2618,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/nu/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The book is new.",
@@ -2433,7 +2643,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/oʊld/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The book is old.",
@@ -2456,7 +2668,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɡʊd/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This is a good apple.",
@@ -2479,7 +2693,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/bæd/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This is a bad apple.",
@@ -2502,7 +2718,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/hɑt/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The tea is hot.",
@@ -2525,7 +2743,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/koʊld/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The water is cold.",
@@ -2548,7 +2768,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈhæpi/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I am happy.",
@@ -2571,7 +2793,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈsæd/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I am sad.",
@@ -2594,7 +2818,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/kliːn/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The plate is clean.",
@@ -2617,7 +2843,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈdɝti/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The plate is dirty.",
@@ -2640,7 +2868,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈiːzi/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "This task is easy.",
@@ -2663,7 +2893,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": null,
+        "verificationStatus": "pending",
+        "reviewConfidence": null
       },
       "example": {
         "en": "This task is difficult.",
@@ -2686,7 +2918,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/fæst/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The train is fast.",
@@ -2709,7 +2943,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/sloʊ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The turtle is slow.",
@@ -2732,7 +2968,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/fʊl/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The glass is full.",
@@ -2755,7 +2993,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈɛm(p).ti/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The glass is empty.",
@@ -2778,7 +3018,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɹɛd/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is red.",
@@ -2801,7 +3043,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/blu/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is blue.",
@@ -2824,7 +3068,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɡɹin/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is green.",
@@ -2847,7 +3093,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈjɛloʊ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is yellow.",
@@ -2870,7 +3118,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/blæk/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is black.",
@@ -2893,7 +3143,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈwaɪt/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The ball is white.",
@@ -2916,7 +3168,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/bɹaʊ̯n/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is brown.",
@@ -2939,7 +3193,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈpɪŋk/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is pink.",
@@ -2962,7 +3218,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈoɹənd͡ʒ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The ball is orange.",
@@ -2985,7 +3243,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈpɝ.pl̩/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is purple.",
@@ -3008,7 +3268,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/wʌn/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I have one apple.",
@@ -3031,7 +3293,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/tu/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I have two apples.",
@@ -3054,7 +3318,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/θɹiː/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I have three apples.",
@@ -3077,7 +3343,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": null,
+        "verificationStatus": "pending",
+        "reviewConfidence": null
       },
       "example": {
         "en": "I have four apples.",
@@ -3100,7 +3368,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈfaɪ̯v/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I have five apples.",
@@ -3123,7 +3393,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/sɪks/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I have six apples.",
@@ -3146,7 +3418,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈsɛvən/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I have seven apples.",
@@ -3169,7 +3443,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/eɪt/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I have eight apples.",
@@ -3192,7 +3468,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/naɪn/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I have nine apples.",
@@ -3215,7 +3493,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/tɛn/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I have ten apples.",
@@ -3238,7 +3518,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɪn/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The ball is in the box.",
@@ -3261,7 +3543,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ɑn/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The ball is on the box.",
@@ -3284,7 +3568,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈʌndɚ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is under the table.",
@@ -3307,7 +3593,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/nɪɹ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "The ball is near the box.",
@@ -3330,7 +3618,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/bɪˈhaɪnd/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The ball is behind the box.",
@@ -3353,7 +3643,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": null,
+        "verificationStatus": "pending",
+        "reviewConfidence": null
       },
       "example": {
         "en": "The ball is in front of the box.",
@@ -3376,7 +3668,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/bəˈtwin/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The ball is between the boxes.",
@@ -3399,7 +3693,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ˈnɛkst ˌtu/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "The ball is next to the box.",
@@ -3422,7 +3718,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/ʌp/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Look up.",
@@ -3445,7 +3743,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null
+        "ipa": "/daʊ̯n/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "Look down.",

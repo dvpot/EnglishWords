@@ -111,7 +111,9 @@
             "additionalProperties": false,
             "required": [
               "locale",
-              "ipa"
+              "ipa",
+              "verificationStatus",
+              "reviewConfidence"
             ],
             "properties": {
               "locale": {
@@ -123,6 +125,20 @@
                   "null"
                 ],
                 "minLength": 1
+              },
+              "verificationStatus": {
+                "enum": [
+                  "pending",
+                  "verified"
+                ]
+              },
+              "reviewConfidence": {
+                "enum": [
+                  "high",
+                  "medium",
+                  "low",
+                  null
+                ]
               }
             }
           },

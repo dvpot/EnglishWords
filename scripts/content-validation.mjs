@@ -8,9 +8,11 @@ import { decodeWebpBuffers } from './webp-decoder.mjs';
 const here = fileURLToPath(new URL('../', import.meta.url));
 const catalogSchema = JSON.parse(readFileSync(join(here, 'data/content/starter-v1.schema.json'), 'utf8'));
 const assetSchema = JSON.parse(readFileSync(join(here, 'data/content/assets-v1.schema.json'), 'utf8'));
+const pronunciationEvidenceSchema = JSON.parse(readFileSync(join(here, 'data/content/pronunciation-evidence-v1.schema.json'), 'utf8'));
 const ajv = new Ajv2020({ allErrors: true, strict: true, validateFormats: false });
 const validateCatalogSchema = ajv.compile(catalogSchema);
 const validateAssetSchema = ajv.compile(assetSchema);
+const validatePronunciationEvidenceSchema = ajv.compile(pronunciationEvidenceSchema);
 
 const MAX_ASSET_BYTES = 100 * 1024;
 
@@ -128,16 +130,26 @@ export function inspectWebp(bytes) {
   return dimensions;
 }
 
-async function validateDraftSemantics(catalog, manifest, rootDir, mode) {
+async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, rootDir, mode) {
   const errors = [];
   const entries = catalog.entries;
   const assets = manifest.assets;
+  const evidenceRows = pronunciationEvidence.entries;
   const categoryCounts = countBy(Object.entries(Object.groupBy(entries, (entry) => entry.category))
     .map(([key, value]) => [key, value.length]));
   const partOfSpeechCounts = countBy(Object.entries(Object.groupBy(entries, (entry) => entry.partOfSpeech))
     .map(([key, value]) => [key, value.length]));
 
   if (assets.length !== entries.length) errors.push(`manifest must contain one asset per entry; found ${assets.length} rows`);
+  if (evidenceRows.length !== entries.length) errors.push(`pronunciation evidence must contain one row per entry; found ${evidenceRows.length} rows`);
+
+  const pronunciationById = new Map();
+  const evidenceIds = new Set();
+  for (const evidence of evidenceRows) {
+    if (evidenceIds.has(evidence.id)) errors.push(`duplicate pronunciation evidence ID ${evidence.id}`);
+    evidenceIds.add(evidence.id);
+    pronunciationById.set(evidence.id, evidence);
+  }
 
   const entryById = new Map();
   const meaningKeys = new Set();
@@ -151,9 +163,35 @@ async function validateDraftSemantics(catalog, manifest, rootDir, mode) {
     if (meaningKeys.has(meaningKey)) errors.push(`duplicate lemma, part of speech, and Russian meaning at ${entry.id}`);
     meaningKeys.add(meaningKey);
     if (entry.visual.assetId !== entry.id) errors.push(`visual asset reference must match catalog ID at ${entry.id}`);
+    const pronunciationEvidenceForEntry = pronunciationById.get(entry.id);
+    const sourceEvidence = pronunciationEvidenceForEntry?.source;
+    if (!pronunciationEvidenceForEntry) errors.push(`IPA source or documented source gap is missing at ${entry.id}`);
+    else if (pronunciationEvidenceForEntry.verificationStatus !== entry.pronunciation.verificationStatus
+      || pronunciationEvidenceForEntry.reviewConfidence !== entry.pronunciation.reviewConfidence) {
+      errors.push(`pronunciation status/confidence do not match the evidence ledger at ${entry.id}`);
+    }
+    if (sourceEvidence?.site === 'Wiktionary'
+      && !sourceEvidence.url.includes(`oldid=${sourceEvidence.revisionId}`)) {
+      errors.push(`Wiktionary IPA evidence at ${entry.id} must link to its recorded exact revision`);
+    }
+    if (entry.pronunciation.verificationStatus === 'verified'
+      && (!entry.pronunciation.ipa || !sourceEvidence || !entry.pronunciation.reviewConfidence)) {
+      errors.push(`verified IPA at ${entry.id} requires a transcription, source evidence, and separate linguistic confidence`);
+    }
+    if (entry.pronunciation.verificationStatus === 'verified' && entry.pronunciation.reviewConfidence === 'low') {
+      errors.push(`verified IPA at ${entry.id} cannot have low linguistic confidence`);
+    }
+    if (entry.pronunciation.verificationStatus === 'pending'
+      && (entry.pronunciation.ipa !== null || entry.pronunciation.reviewConfidence !== null)) {
+      errors.push(`pending IPA at ${entry.id} must remain null and must not claim linguistic confidence`);
+    }
     if (mode === 'release') {
       if (entry.editorialStatus !== 'reviewed') errors.push(`entry ${entry.id} is ${entry.editorialStatus}; release requires reviewed editorial content`);
       if (entry.pronunciation.ipa === null) errors.push(`entry ${entry.id} has no reviewed IPA; release requires pronunciation QA`);
+      if (entry.pronunciation.verificationStatus !== 'verified' || !sourceEvidence
+        || !entry.pronunciation.reviewConfidence) {
+        errors.push(`entry ${entry.id} is missing independently recorded IPA verification, source, or linguistic confidence`);
+      }
       if (!entry.editorialReview?.reviewer || !entry.editorialReview?.source || !entry.editorialReview?.reviewedAt) {
         errors.push(`entry ${entry.id} is missing editorial review evidence (reviewer, source, and date)`);
       } else if (Number.isNaN(Date.parse(entry.editorialReview.reviewedAt))) {
@@ -261,6 +299,8 @@ async function validateDraftSemantics(catalog, manifest, rootDir, mode) {
       assetCount: assets.length,
       draftEntryCount: entries.filter((entry) => entry.editorialStatus === 'draft').length,
       nullIpaCount: entries.filter((entry) => entry.pronunciation.ipa === null).length,
+      verifiedIpaCount: entries.filter((entry) => entry.pronunciation.verificationStatus === 'verified').length,
+      pendingIpaCount: entries.filter((entry) => entry.pronunciation.verificationStatus === 'pending').length,
       plannedAssetCount: assets.filter((asset) => asset.status === 'planned').length,
       approvedAssetCount: assets.filter((asset) => asset.status === 'approved').length,
       categoryCounts,
@@ -269,16 +309,19 @@ async function validateDraftSemantics(catalog, manifest, rootDir, mode) {
   };
 }
 
-export async function validateContent({ catalog, manifest, rootDir = here, mode = 'draft' }) {
+export async function validateContent({ catalog, manifest, pronunciationEvidence, rootDir = here, mode = 'draft' }) {
   if (!['draft', 'release'].includes(mode)) throw new Error(`Unknown content validation mode: ${mode}`);
+  const resolvedRoot = resolve(rootDir);
+  const evidence = pronunciationEvidence ?? loadJson(join(resolvedRoot, 'data/content/pronunciation-evidence-v1.json'));
 
   const errors = [
     ...schemaErrors(validateCatalogSchema, catalog, 'catalog'),
     ...schemaErrors(validateAssetSchema, manifest, 'asset manifest'),
+    ...schemaErrors(validatePronunciationEvidenceSchema, evidence, 'pronunciation evidence'),
   ];
   if (errors.length) throw new ContentValidationError(errors);
 
-  const result = await validateDraftSemantics(catalog, manifest, resolve(rootDir), mode);
+  const result = await validateDraftSemantics(catalog, manifest, evidence, resolvedRoot, mode);
   if (result.errors.length) throw new ContentValidationError(result.errors);
   return result.summary;
 }
@@ -294,12 +337,13 @@ async function runCli() {
     const summary = await validateContent({
       catalog: loadJson(join(here, 'data/content/starter-v1.json')),
       manifest: loadJson(join(here, 'data/content/assets-v1.json')),
+      pronunciationEvidence: loadJson(join(here, 'data/content/pronunciation-evidence-v1.json')),
       rootDir: here,
       mode,
     });
     console.log(`Content validation (${mode}) passed: ${summary.entryCount} entries, ${summary.assetCount} assets.`);
     if (mode === 'draft') {
-      console.log(`${summary.draftEntryCount} draft entries, ${summary.nullIpaCount} unreviewed IPA fields, ${summary.plannedAssetCount} planned assets.`);
+      console.log(`${summary.draftEntryCount} draft entries, ${summary.verifiedIpaCount} source-verified IPA, ${summary.pendingIpaCount} pending IPA, ${summary.plannedAssetCount} planned assets.`);
     }
   } catch (error) {
     if (error instanceof ContentValidationError) {

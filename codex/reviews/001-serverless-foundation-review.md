@@ -1,32 +1,43 @@
-# Task 001 independent review — changes required
+# Независимое review Task 001 — требуются изменения
 
-Date: 2026-12-14
-Reviewed PR: #1
-Reviewed head: 5b4b000c551b2b75a2c076d4d0a08d5c5fa198c2
-Reviewer: ChatGPT (GitHub source and CI metadata review; no independent local execution)
+Дата: 14.12.2026
+Проверен PR: #1
+Проверенный head: `5b4b000c551b2b75a2c076d4d0a08d5c5fa198c2`
+Рецензент: ChatGPT (проверка исходников GitHub и метаданных CI; без локального независимого выполнения)
 
-## Confirmed
-PR open, non-draft, mergeable. Main remains at cebb699bf9d2b645022f5f413a09e6e8bf9ac53b. Four CI runs completed successfully, including run 49284484048 on reviewed head; its checks job and npm ci / browser install / npm run check steps succeeded. Codex reports 14/14 tests, reproducible draft build, offline CLI checks, 82/82 legacy records and 44/44 legacy image blobs preserved in history. GitHub-side comparison confirms new catalog and manifest blob SHAs unchanged from e914d2c, and no files under app/public; only tgcloud/handlers/message.js is deployable runtime code. Handler signature matches saved SDK reference. The initial foundation, lockfile, separate build directories, draft placeholders and scope limits are sound.
+## Подтверждено
 
-## Blocking findings
+PR открыт, не draft, допускает merge. Main оставался на `cebb699bf9d2b645022f5f413a09e6e8bf9ac53b`. Четыре запуска CI завершились успешно, включая run `49284484048` на проверенном head; job checks и шаги `npm ci` / установки браузера / `npm run check` прошли. В отчёте Codex указаны 14/14 тестов, воспроизводимая draft-сборка, offline CLI checks, сохранение legacy baseline 82/82 и 44/44 blob изображений. Сравнение на GitHub подтверждает, что SHA blob нового каталога и manifest не изменились с `e914d2c`, а под `app/public` изменений нет; deployable runtime-код находится только в `tgcloud/handlers/message.js`. Сигнатура handler совпадает с сохранённой SDK reference. Основа, lockfile, разделение build-каталогов, заглушки и ограничения scope обоснованы.
 
-R001 — QA assumes the catalog never progresses (high).
-- tests/catalog.test.mjs: the first test requires 150 draft entries, 150 null IPA and 150 planned assets. Other tests use the actual evolving catalog/manifest as the immutable all-draft baseline, require specific first-entry null IPA and planned status, and assume 149 planned after one fixture approval.
-- scripts/browser-qa.mjs: random current card is assumed to have a planned image; zero image requests, placeholder, and no image element are asserted globally. Once Task 002 approves any asset, these checks fail deterministically or intermittently, even if the product is correct.
-- Fix: separate immutable test fixtures from live content validation; make live assertions derive state from the current catalog; run deterministic browser scenarios for planned and approved real images, image success/failure and stale callback, keyboard and no-Telegram contexts. Tests must pass on all-draft, mixed and fully reviewed content without weakening release checks. CI should not require later content to remain draft.
+## Блокирующие замечания
 
-R002 — header-only WebP validation accepts non-decodable files (high).
-- scripts/content-validation.mjs inspectWebp returns dimensions on first VP8X/VP8/VP8L header without decoding pixels; it does not establish a complete static image. tests/catalog.test.mjs minimalWebpFixture is 26 bytes, only a RIFF/VP8L header plus zeros and no complete image stream; it is explicitly accepted as an approved asset. Valid SHA-256 cannot establish decodability.
-- Fix: keep header checks if useful; verify actual image decoding with a pinned maintained decoder in development tooling (not runtime), enforce exactly one static frame and 512x512, reject truncated/fake headers, animated and corrupt files. Use a genuinely decodable fixture generated deterministically in test setup or checked in outside deployable public root, and a negative test for the existing 26-byte fixture. Add browser rendering verification for a genuine fixture. No production approvals or new production illustrations.
+### R001 — QA исходит из того, что каталог навсегда останется draft (высокий приоритет)
 
-R003 — release gate does not fail closed against stale output (high).
-- vite.config.js validation occurs in buildStart; previous dist/ may survive validation failure before Vite empties output. tgcloud.jsonc points directly to dist. Current QA tests validateContent and draft builds but do not run the release command in CI; Codex reports a manual failure from a clean state only.
-- Fix: add explicit release-build orchestration that invalidates prior dist before validation, builds into an isolated temporary sibling or equivalent safe mechanism, validates exact expected output and publishes dist only after success. On any validation/build/output failure, no deployable dist remains. Guard cleanup to project-owned directories; do not touch live state. Document that a successful current release build plus reviewed preflight is required before tgcloud push. Regression test the actual command with pre-existing sentinel dist and a rejected catalog; verify nonzero exit and no dist, plus a positive fully reviewed synthetic fixture path without altering real data. Run in CI; ensure draft commands never publish dist. Preserve existing separated draft output.
+- В `tests/catalog.test.mjs` первый тест требует 150 draft-записей, 150 `null` IPA и 150 плановых ресурсов. Другие тесты используют живые каталог и manifest как неизменную baseline all-draft, ожидают `null` IPA в первой записи, плановый статус и ровно 149 плановых ресурсов после approval одного fixture.
+- `scripts/browser-qa.mjs` предполагает, что у случайно выбранной карточки изображение плановое; глобально проверяет ноль запросов ресурсов, placeholder и отсутствие image element. После утверждения любого ресурса такие проверки будут падать стабильно или непредсказуемо, даже если продукт исправен.
+- Исправление: отделить неизменные тестовые fixtures от проверки живого контента; текущие assertions строить из текущего каталога. Сделать детерминированные browser-сценарии для планового и настоящего approved изображения, успешной/ошибочной загрузки и устаревшего callback, клавиатуры и среды без Telegram. Тесты должны проходить на all-draft, mixed и fully reviewed контенте, не ослабляя release checks. CI не должен требовать, чтобы будущие записи оставались draft.
 
-## Follow-up improvements
-R004 — stable ID contract: validator equates ID to array index and rejects any repeated Russian gloss within a part of speech. This is suitable as a frozen starter baseline check only, not a general sense-ID invariant. Distinct English senses can share a Russian gloss. Separate starter pack membership/count/order regression checks from universal uniqueness rules; preserve ID immutability without tying identity to order. Make the exact duplicate key include normalized lemma + POS + meaning (or explicit sense key). Test reordered and valid same-gloss/different-lemma records; document policy. No curriculum expansion in this task.
+### R002 — проверка только заголовка WebP принимает недекодируемый файл (высокий приоритет)
 
-R005 — content evidence: do not mark editable draft entries reviewed based solely on nonempty source strings; Task 002 must provide per-entry source/QA evidence and actual image review. No need to conduct editorial or pronunciation review in Task 001.
+- `inspectWebp` в `scripts/content-validation.mjs` берёт размеры из первого заголовка VP8X/VP8/VP8L, не декодируя пиксели; полнота статического изображения не подтверждается. Функция `minimalWebpFixture` в `tests/catalog.test.mjs` формирует 26 байт из заголовка RIFF/VP8L и нулей, без полного image stream; такой файл считается допустимым approved resource. Корректный SHA-256 не доказывает декодируемость.
+- Исправление: сохранить проверки заголовков, если полезно, но декодировать изображение настоящим закреплённым decoder из development tooling (не runtime); требовать ровно один статический кадр и 512 × 512, отклонять обрезанные/фальшивые заголовки, анимацию и повреждённые файлы. Использовать действительно декодируемый детерминированный fixture, генерируемый при тесте или хранимый вне deployable public root, и negative test на имеющийся 26-байтный fixture. Добавить browser rendering check настоящего fixture. Не утверждать production artwork и не менять production approvals.
 
-## Decision
-Changes requested. Task 001 is implemented but not accepted. Do not merge or deploy. Same branch and PR; remediate R001–R004 and retain R005 as Task 002 gate. Codex to record exact local commands, negative/positive test cases, CI run on final head, and remaining limitations. Task 002 not activated until this review passes. Live app ID/access and real-device checks remain deferred, not Task 001 blockers.
+### R003 — release gate не закрывает доступ при оставшемся старом output (высокий приоритет)
+
+- Валидация `vite.config.js` выполняется на `buildStart`; старый `dist/` может сохраниться, если проверка упадёт до очистки Vite. В `tgcloud.jsonc` прямо указан `dist`. Текущие QA-тесты запускают `validateContent` и draft build, но не release-команду в CI; в отчёте Codex отказ вручную проверен только из чистого состояния.
+- Исправление: добавить явный orchestrator релизной сборки, который инвалидирует прежний `dist` до валидации, собирает во временный изолированный соседний каталог или использует эквивалентный безопасный механизм, проверяет ожидаемый output и переносит его в `dist` только после успеха. При ошибке проверки/сборки/output deployable `dist` отсутствует. Защитить очистку путями, принадлежащими проекту; не трогать live state. Добавить regression test реальной команды с предварительно созданным sentinel в `dist` и отклонённым каталогом; проверить ненулевой код и отсутствие `dist`, а также позитивный путь на синтетическом fully reviewed fixture без изменения реальных данных. Запускать его в CI; draft команды не должны публиковать в `dist`. Сохранить раздельный draft output.
+
+### R004 — контракт стабильного ID (неблокирующее улучшение)
+
+- Валидатор приравнивает ID к индексу в массиве и отклоняет повторение русского gloss в пределах части речи. Это годится только для проверки замороженной baseline, но не как общее правило ID по значению. Разные английские значения могут иметь одинаковый русский gloss.
+- Исправление: разделить регрессионные membership/count/order checks стартового набора и универсальные uniqueness rules; сохранять неизменяемость ID без зависимости от порядка строк. Ключ точного дубликата должен включать нормализованную lemma + POS + meaning (или явный sense key). Проверить переставленные строки и разные леммы с одним переводом; документировать правило. Не расширять программу в рамках этого задания.
+
+## Дополнительное условие
+
+### R005 — доказательства по содержанию
+
+Нельзя считать редактируемые draft-записи проверенными только по непустым строкам source. Task 002 должен содержать доказательство по каждой записи для редакционной и произносительной проверки и фактический просмотр иллюстраций. В Task 001 не требуется проводить редакционную или фонетическую проверку.
+
+## Решение
+
+Требуются изменения. Task 001 реализован, но не принят. Не объединять PR и не публиковать. Исправить R001–R004 в той же ветке/PR; R005 оставить gate Task 002. Codex должен записать точные локальные команды, negative/positive тесты, CI run на итоговом head и ограничения. Task 002 не активировать до прохождения review. Проверка live App ID/доступа и реальных устройств перенесена и не блокирует Task 001.

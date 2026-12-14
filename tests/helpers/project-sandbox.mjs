@@ -14,6 +14,7 @@ export function prepareProjectSandbox(root) {
   cpSync(join(sourceRoot, 'scripts/webp-decoder.mjs'), join(root, 'scripts/webp-decoder.mjs'));
   cpSync(join(sourceRoot, 'data/content/starter-v1.schema.json'), join(root, 'data/content/starter-v1.schema.json'));
   cpSync(join(sourceRoot, 'data/content/assets-v1.schema.json'), join(root, 'data/content/assets-v1.schema.json'));
+  cpSync(join(sourceRoot, 'data/content/pronunciation-evidence-v1.schema.json'), join(root, 'data/content/pronunciation-evidence-v1.schema.json'));
   symlinkSync(join(sourceRoot, 'node_modules'), join(root, 'node_modules'), 'dir');
 }
 
@@ -22,4 +23,5 @@ export function writeSandboxContent(root, fixture) {
   mkdirSync(directory, { recursive: true });
   writeFileSync(join(directory, 'starter-v1.json'), `${JSON.stringify(fixture.catalog, null, 2)}\n`);
   writeFileSync(join(directory, 'assets-v1.json'), `${JSON.stringify(fixture.manifest, null, 2)}\n`);
+  writeFileSync(join(directory, 'pronunciation-evidence-v1.json'), `${JSON.stringify(fixture.pronunciationEvidence, null, 2)}\n`);
 }

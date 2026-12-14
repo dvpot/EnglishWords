@@ -1,0 +1,2735 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "ew-0001",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "mother",
+        "url": "https://en.wiktionary.org/w/index.php?title=mother&oldid=95941187",
+        "revisionId": 95941187,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0002",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "father",
+        "url": "https://en.wiktionary.org/w/index.php?title=father&oldid=95967437",
+        "revisionId": 95967437,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0003",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "child",
+        "url": "https://en.wiktionary.org/w/index.php?title=child&oldid=96383225",
+        "revisionId": 96383225,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0004",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "friend",
+        "url": "https://en.wiktionary.org/w/index.php?title=friend&oldid=96347231",
+        "revisionId": 96347231,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0005",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "family",
+        "url": "https://en.wiktionary.org/w/index.php?title=family&oldid=96161183",
+        "revisionId": 96161183,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0006",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "man",
+        "url": "https://en.wiktionary.org/w/index.php?title=man&oldid=96336557",
+        "revisionId": 96336557,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0007",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "woman",
+        "url": "https://en.wiktionary.org/w/index.php?title=woman&oldid=96200181",
+        "revisionId": 96200181,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Источник отдельно перечисляет общее GA и диалектное US; выбран общий GA.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0008",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "teacher",
+        "url": "https://en.wiktionary.org/w/index.php?title=teacher&oldid=96371891",
+        "revisionId": 96371891,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0009",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "doctor",
+        "url": "https://en.wiktionary.org/w/index.php?title=doctor&oldid=96346366",
+        "revisionId": 96346366,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0010",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "person",
+        "url": "https://en.wiktionary.org/w/index.php?title=person&oldid=96212282",
+        "revisionId": 96212282,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0011",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "house",
+        "url": "https://en.wiktionary.org/w/index.php?title=house&oldid=96321099",
+        "revisionId": 96321099,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0012",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "room",
+        "url": "https://en.wiktionary.org/w/index.php?title=room&oldid=96381787",
+        "revisionId": 96381787,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0013",
+      "verificationStatus": "pending",
+      "reviewConfidence": null,
+      "source": {
+        "site": "Wiktionary",
+        "title": "door",
+        "url": "https://en.wiktionary.org/w/index.php?title=door&oldid=96320594",
+        "revisionId": 96320594,
+        "accessedAt": "2026-12-14",
+        "variety": "IPA Wiktionary не маркирована; фонемный ряд расходится с CMUdict US",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Wiktionary приводит немаркированные /do(ː)ɹ/, тогда как CMUdict даёт AO; различие гласного не разрешено, поэтому IPA не выбрана.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0014",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "window",
+        "url": "https://en.wiktionary.org/w/index.php?title=window&oldid=96317370",
+        "revisionId": 96317370,
+        "accessedAt": "2026-12-14",
+        "variety": "United States English (US)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0015",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "table",
+        "url": "https://en.wiktionary.org/w/index.php?title=table&oldid=96360275",
+        "revisionId": 96360275,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, Wikitext US phone plus CMUdict agreement",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана словарная форма с syllabic l; американская phonetic transcription Wiktionary допускает schwa, а CMUdict подтверждает последовательность фонем.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — TABLE",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L119124",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "T EY1 B AH0 L"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0016",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "chair",
+        "url": "https://en.wiktionary.org/w/index.php?title=chair&oldid=96377237",
+        "revisionId": 96377237,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "В статье перечислены две близкие rhotic реализации; выбрана одна широкая GA транскрипция.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0017",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "bed",
+        "url": "https://en.wiktionary.org/w/index.php?title=bed&oldid=96320021",
+        "revisionId": 96320021,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0018",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "kitchen",
+        "url": "https://en.wiktionary.org/w/index.php?title=kitchen&oldid=96198671",
+        "revisionId": 96198671,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0019",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "bathroom",
+        "url": "https://en.wiktionary.org/w/index.php?title=bathroom&oldid=95854262",
+        "revisionId": 95854262,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана широкая GA транскрипция из нескольких американских реализаций.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0020",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "lamp",
+        "url": "https://en.wiktionary.org/w/index.php?title=lamp&oldid=96321322",
+        "revisionId": 96321322,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0021",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "water",
+        "url": "https://en.wiktionary.org/w/index.php?title=water&oldid=96379278",
+        "revisionId": 96379278,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, non-cot-caught variant corroborated",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбран немаркированный американский вариант /wɔtɚ/, подтверждённый CMUdict; источник также перечисляет cot-caught /wɑtɚ/.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — WATER",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L129840",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "W AO1 T ER0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0022",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "bread",
+        "url": "https://en.wiktionary.org/w/index.php?title=bread&oldid=96312910",
+        "revisionId": 96312910,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0023",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "milk",
+        "url": "https://en.wiktionary.org/w/index.php?title=milk&oldid=96193808",
+        "revisionId": 96193808,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная IPA Wiktionary /mɪlk/ совпадает с фонемами CMUdict; региональные варианты в статье не выбраны.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — MILK",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L79111",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "M IH1 L K"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0024",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "egg",
+        "url": "https://en.wiktionary.org/w/index.php?title=egg&oldid=96336588",
+        "revisionId": 96336588,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0025",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "apple",
+        "url": "https://en.wiktionary.org/w/index.php?title=apple&oldid=96344045",
+        "revisionId": 96344045,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0026",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "banana",
+        "url": "https://en.wiktionary.org/w/index.php?title=banana&oldid=96379563",
+        "revisionId": 96379563,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0027",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "rice",
+        "url": "https://en.wiktionary.org/w/index.php?title=rice&oldid=96201964",
+        "revisionId": 96201964,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA /ɹaɪs/ совпадает с фонемами CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — RICE",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L102351",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "R AY1 S"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0028",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "meat",
+        "url": "https://en.wiktionary.org/w/index.php?title=meat&oldid=96360598",
+        "revisionId": 96360598,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0029",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "fish",
+        "url": "https://en.wiktionary.org/w/index.php?title=fish&oldid=96320886",
+        "revisionId": 96320886,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0030",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "soup",
+        "url": "https://en.wiktionary.org/w/index.php?title=soup&oldid=96314913",
+        "revisionId": 96314913,
+        "accessedAt": "2026-12-14",
+        "variety": "United States English (US)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0031",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "phone",
+        "url": "https://en.wiktionary.org/w/index.php?title=phone&oldid=96333150",
+        "revisionId": 96333150,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана первая широкая GA реализация; статья также приводит вариант качества дифтонга.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0032",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "key",
+        "url": "https://en.wiktionary.org/w/index.php?title=key&oldid=96198658",
+        "revisionId": 96198658,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0033",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "book",
+        "url": "https://en.wiktionary.org/w/index.php?title=book&oldid=96344836",
+        "revisionId": 96344836,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0034",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "bag",
+        "url": "https://en.wiktionary.org/w/index.php?title=bag&oldid=96344467",
+        "revisionId": 96344467,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0035",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "pen",
+        "url": "https://en.wiktionary.org/w/index.php?title=pen&oldid=96383653",
+        "revisionId": 96383653,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана основная GA форма /pɛn/; /pɪn/ помечена как pin–pen вариант.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0036",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "cup",
+        "url": "https://en.wiktionary.org/w/index.php?title=cup&oldid=96346011",
+        "revisionId": 96346011,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0037",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "shoe",
+        "url": "https://en.wiktionary.org/w/index.php?title=shoe&oldid=96316867",
+        "revisionId": 96316867,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0038",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "shirt",
+        "url": "https://en.wiktionary.org/w/index.php?title=shirt&oldid=96165008",
+        "revisionId": 96165008,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0039",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "money",
+        "url": "https://en.wiktionary.org/w/index.php?title=money&oldid=96321538",
+        "revisionId": 96321538,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0040",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "clock",
+        "url": "https://en.wiktionary.org/w/index.php?title=clock&oldid=96313023",
+        "revisionId": 96313023,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0041",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "head",
+        "url": "https://en.wiktionary.org/w/index.php?title=head&oldid=96347598",
+        "revisionId": 96347598,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0042",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "eye",
+        "url": "https://en.wiktionary.org/w/index.php?title=eye&oldid=95986333",
+        "revisionId": 95986333,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная IPA Wiktionary совпадает с фонемой CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — EYE",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L40590",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "AY1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0043",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "ear",
+        "url": "https://en.wiktionary.org/w/index.php?title=ear&oldid=95981813",
+        "revisionId": 95981813,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана первая широкая GA форма из двух реализаций r-colored vowel.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0044",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "nose",
+        "url": "https://en.wiktionary.org/w/index.php?title=nose&oldid=96314318",
+        "revisionId": 96314318,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0045",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "mouth",
+        "url": "https://en.wiktionary.org/w/index.php?title=mouth&oldid=96318998",
+        "revisionId": 96318998,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбран вариант /maʊθ/, совпадающий с CMUdict; Wiktionary отдельно указывает вариант с voiced th.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — MOUTH",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L81694",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "M AW1 TH"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0046",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "hand",
+        "url": "https://en.wiktionary.org/w/index.php?title=hand&oldid=96313572",
+        "revisionId": 96313572,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0047",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "arm",
+        "url": "https://en.wiktionary.org/w/index.php?title=arm&oldid=95937482",
+        "revisionId": 95937482,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0048",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "leg",
+        "url": "https://en.wiktionary.org/w/index.php?title=leg&oldid=96336601",
+        "revisionId": 96336601,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0049",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "foot",
+        "url": "https://en.wiktionary.org/w/index.php?title=foot&oldid=96347169",
+        "revisionId": 96347169,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, GA phonetic detail corroborated",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Широкая немаркированная IPA совпадает с CMUdict; Wiktionary также даёт американскую реализацию конечного t.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — FOOT",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L43978",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "F UH1 T"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0050",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "hair",
+        "url": "https://en.wiktionary.org/w/index.php?title=hair&oldid=96381724",
+        "revisionId": 96381724,
+        "accessedAt": "2026-12-14",
+        "variety": "United States English (US)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0051",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "school",
+        "url": "https://en.wiktionary.org/w/index.php?title=school&oldid=96341863",
+        "revisionId": 96341863,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0052",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "shop",
+        "url": "https://en.wiktionary.org/w/index.php?title=shop&oldid=96174692",
+        "revisionId": 96174692,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0053",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "hospital",
+        "url": "https://en.wiktionary.org/w/index.php?title=hospital&oldid=96347680",
+        "revisionId": 96347680,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана широкая слоговая GA форма; вариант с flap приведён в том же источнике.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0054",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "park",
+        "url": "https://en.wiktionary.org/w/index.php?title=park&oldid=96321755",
+        "revisionId": 96321755,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, US phonetic detail corroborated",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная IPA совпадает с CMUdict; Wiktionary отдельно приводит US phonetic transcription.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — PARK",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L89745",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "P AA1 R K"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0055",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "street",
+        "url": "https://en.wiktionary.org/w/index.php?title=street&oldid=96333777",
+        "revisionId": 96333777,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0056",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "car",
+        "url": "https://en.wiktionary.org/w/index.php?title=car&oldid=96360572",
+        "revisionId": 96360572,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0057",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "bus",
+        "url": "https://en.wiktionary.org/w/index.php?title=bus&oldid=96382820",
+        "revisionId": 96382820,
+        "accessedAt": "2026-12-14",
+        "variety": "United States English (US)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0058",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "train",
+        "url": "https://en.wiktionary.org/w/index.php?title=train&oldid=96372146",
+        "revisionId": 96372146,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0059",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "bike",
+        "url": "https://en.wiktionary.org/w/index.php?title=bike&oldid=95866895",
+        "revisionId": 95866895,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA совпадает с фонемами CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — BIKE",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L11593",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "B AY1 K"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0060",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "city",
+        "url": "https://en.wiktionary.org/w/index.php?title=city&oldid=96212240",
+        "revisionId": 96212240,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA совпадает с фонемами CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — CITY",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L21900",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "S IH1 T IY0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0061",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "sun",
+        "url": "https://en.wiktionary.org/w/index.php?title=sun&oldid=96331094",
+        "revisionId": 96331094,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0062",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "moon",
+        "url": "https://en.wiktionary.org/w/index.php?title=moon&oldid=96381758",
+        "revisionId": 96381758,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0063",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "tree",
+        "url": "https://en.wiktionary.org/w/index.php?title=tree&oldid=96360529",
+        "revisionId": 96360529,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Словарная IPA с долгим [iː] соответствует последовательности фонем CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — TREE",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L123466",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "T R IY1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0064",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "flower",
+        "url": "https://en.wiktionary.org/w/index.php?title=flower&oldid=96172997",
+        "revisionId": 96172997,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана широкая GA форма; источник также указывает вариант US.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0065",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "rain",
+        "url": "https://en.wiktionary.org/w/index.php?title=rain&oldid=96210711",
+        "revisionId": 96210711,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0066",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "snow",
+        "url": "https://en.wiktionary.org/w/index.php?title=snow&oldid=96310925",
+        "revisionId": 96310925,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0067",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "dog",
+        "url": "https://en.wiktionary.org/w/index.php?title=dog&oldid=96287135",
+        "revisionId": 96287135,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict corroborates non-cot-caught Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбран вариант /dɔɡ/, совпадающий с CMUdict и non-cot-caught IPA Wiktionary; cot-caught вариант в источнике отличается.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — DOG",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L33742",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "D AO1 G"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0068",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "cat",
+        "url": "https://en.wiktionary.org/w/index.php?title=cat&oldid=96161853",
+        "revisionId": 96161853,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0069",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "bird",
+        "url": "https://en.wiktionary.org/w/index.php?title=bird&oldid=96191648",
+        "revisionId": 96191648,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана широкая GA форма из двух близких реализаций r-colored vowel.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0070",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "horse",
+        "url": "https://en.wiktionary.org/w/index.php?title=horse&oldid=96381730",
+        "revisionId": 96381730,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0071",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "go",
+        "url": "https://en.wiktionary.org/w/index.php?title=go&oldid=96370130",
+        "revisionId": 96370130,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0072",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "come",
+        "url": "https://en.wiktionary.org/w/index.php?title=come&oldid=96209065",
+        "revisionId": 96209065,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0073",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "get",
+        "url": "https://en.wiktionary.org/w/index.php?title=get&oldid=96358938",
+        "revisionId": 96358938,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0074",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "give",
+        "url": "https://en.wiktionary.org/w/index.php?title=give&oldid=96347396",
+        "revisionId": 96347396,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA совпадает с фонемами CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — GIVE",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L48358",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "G IH1 V"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0075",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "take",
+        "url": "https://en.wiktionary.org/w/index.php?title=take&oldid=96329689",
+        "revisionId": 96329689,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Широкая словарная IPA совпадает с фонемами CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — TAKE",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L119313",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "T EY1 K"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0076",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "make",
+        "url": "https://en.wiktionary.org/w/index.php?title=make&oldid=96330431",
+        "revisionId": 96330431,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA совпадает с фонемами CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — MAKE",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L73829",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "M EY1 K"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0077",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "do",
+        "url": "https://en.wiktionary.org/w/index.php?title=do&oldid=96341384",
+        "revisionId": 96341384,
+        "accessedAt": "2026-12-14",
+        "variety": "United States English (US)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0078",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "see",
+        "url": "https://en.wiktionary.org/w/index.php?title=see&oldid=95981691",
+        "revisionId": 95981691,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0079",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "look",
+        "url": "https://en.wiktionary.org/w/index.php?title=look&oldid=96200140",
+        "revisionId": 96200140,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA совпадает с фонемами CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — LOOK",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L71886",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "L UH1 K"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0080",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "hear",
+        "url": "https://en.wiktionary.org/w/index.php?title=hear&oldid=96382960",
+        "revisionId": 96382960,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0081",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "listen",
+        "url": "https://en.wiktionary.org/w/index.php?title=listen&oldid=96348518",
+        "revisionId": 96348518,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA совпадает с фонемами CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — LISTEN",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L71183",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "L IH1 S AH0 N"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0082",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "say",
+        "url": "https://en.wiktionary.org/w/index.php?title=say&oldid=96204143",
+        "revisionId": 96204143,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0083",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "speak",
+        "url": "https://en.wiktionary.org/w/index.php?title=speak&oldid=95937579",
+        "revisionId": 95937579,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0084",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "read",
+        "url": "https://en.wiktionary.org/w/index.php?title=read&oldid=96198141",
+        "revisionId": 96198141,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Для базового глагола со значением «читать» выбрано /ɹid/; /ɹɛd/ относится к прошедшей форме.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0085",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "write",
+        "url": "https://en.wiktionary.org/w/index.php?title=write&oldid=96336574",
+        "revisionId": 96336574,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, US allophone corroborated",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA совпадает с CMUdict; Wiktionary отдельно показывает US allophone.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — WRITE",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L133253",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "R AY1 T"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0086",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "eat",
+        "url": "https://en.wiktionary.org/w/index.php?title=eat&oldid=96191383",
+        "revisionId": 96191383,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0087",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "drink",
+        "url": "https://en.wiktionary.org/w/index.php?title=drink&oldid=96102572",
+        "revisionId": 96102572,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA совпадает с общей последовательностью фонем CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — DRINK",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L34860",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "D R IH1 NG K"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0088",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "sleep",
+        "url": "https://en.wiktionary.org/w/index.php?title=sleep&oldid=95937598",
+        "revisionId": 95937598,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Словарная IPA с долгим [iː] соответствует последовательности фонем CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — SLEEP",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L112170",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "S L IY1 P"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0089",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "walk",
+        "url": "https://en.wiktionary.org/w/index.php?title=walk&oldid=96315443",
+        "revisionId": 96315443,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, non-cot-caught variant",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбран первый CMUdict вариант /wɔk/; словарный источник также указывает cot-caught /wɑk/, поэтому уверенность средняя.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — WALK",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L129312",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "W AO1 K"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0090",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "run",
+        "url": "https://en.wiktionary.org/w/index.php?title=run&oldid=96366074",
+        "revisionId": 96366074,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0091",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "sit",
+        "url": "https://en.wiktionary.org/w/index.php?title=sit&oldid=96242166",
+        "revisionId": 96242166,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0092",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "stand",
+        "url": "https://en.wiktionary.org/w/index.php?title=stand&oldid=96311841",
+        "revisionId": 96311841,
+        "accessedAt": "2026-12-14",
+        "variety": "United States English (US)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0093",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "open",
+        "url": "https://en.wiktionary.org/w/index.php?title=open&oldid=96354068",
+        "revisionId": 96354068,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0094",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "close",
+        "url": "https://en.wiktionary.org/w/index.php?title=close&oldid=96188300",
+        "revisionId": 96188300,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Для глагола со значением «закрывать» выбрана форма с /z/; /s/ относится к иной части речи.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0095",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "buy",
+        "url": "https://en.wiktionary.org/w/index.php?title=buy&oldid=96160042",
+        "revisionId": 96160042,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA совпадает с фонемами CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — BUY",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L17125",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "B AY1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0096",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "help",
+        "url": "https://en.wiktionary.org/w/index.php?title=help&oldid=96347617",
+        "revisionId": 96347617,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0097",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "work",
+        "url": "https://en.wiktionary.org/w/index.php?title=work&oldid=96372779",
+        "revisionId": 96372779,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0098",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "play",
+        "url": "https://en.wiktionary.org/w/index.php?title=play&oldid=96212335",
+        "revisionId": 96212335,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая IPA Wiktionary с явной меткой GA; CMUdict не используется как источник этой транскрипции.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0099",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "wash",
+        "url": "https://en.wiktionary.org/w/index.php?title=wash&oldid=96125813",
+        "revisionId": 96125813,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0100",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "want",
+        "url": "https://en.wiktionary.org/w/index.php?title=want&oldid=96322821",
+        "revisionId": 96322821,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана первая широкая GA форма; источник отмечает несколько американских реализаций гласного.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0101",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "big",
+        "url": "https://en.wiktionary.org/w/index.php?title=big&oldid=96317963",
+        "revisionId": 96317963,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0102",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "small",
+        "url": "https://en.wiktionary.org/w/index.php?title=small&oldid=96198365",
+        "revisionId": 96198365,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, non-cot-caught variant",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбран /smɔl/, совпадающий с CMUdict и немаркированным вариантом Wiktionary; статья также описывает cot-caught /smɑl/.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — SMALL",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L112445",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "S M AO1 L"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0103",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "long",
+        "url": "https://en.wiktionary.org/w/index.php?title=long&oldid=96313968",
+        "revisionId": 96313968,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбран GA вариант, явно отмеченный в источнике как cot–caught.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0104",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "short",
+        "url": "https://en.wiktionary.org/w/index.php?title=short&oldid=96371325",
+        "revisionId": 96371325,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0105",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "new",
+        "url": "https://en.wiktionary.org/w/index.php?title=new&oldid=96381762",
+        "revisionId": 96381762,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0106",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "old",
+        "url": "https://en.wiktionary.org/w/index.php?title=old&oldid=96381767",
+        "revisionId": 96381767,
+        "accessedAt": "2026-12-14",
+        "variety": "United States English (US)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0107",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "good",
+        "url": "https://en.wiktionary.org/w/index.php?title=good&oldid=96336580",
+        "revisionId": 96336580,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0108",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "bad",
+        "url": "https://en.wiktionary.org/w/index.php?title=bad&oldid=96165928",
+        "revisionId": 96165928,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0109",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "hot",
+        "url": "https://en.wiktionary.org/w/index.php?title=hot&oldid=96321096",
+        "revisionId": 96321096,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0110",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "cold",
+        "url": "https://en.wiktionary.org/w/index.php?title=cold&oldid=96341195",
+        "revisionId": 96341195,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0111",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "happy",
+        "url": "https://en.wiktionary.org/w/index.php?title=happy&oldid=96328819",
+        "revisionId": 96328819,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0112",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "sad",
+        "url": "https://en.wiktionary.org/w/index.php?title=sad&oldid=96322289",
+        "revisionId": 96322289,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA совпадает с фонемами CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — SAD",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L105143",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "S AE1 D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0113",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "clean",
+        "url": "https://en.wiktionary.org/w/index.php?title=clean&oldid=96313014",
+        "revisionId": 96313014,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0114",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "dirty",
+        "url": "https://en.wiktionary.org/w/index.php?title=dirty&oldid=96315093",
+        "revisionId": 96315093,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0115",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "easy",
+        "url": "https://en.wiktionary.org/w/index.php?title=easy&oldid=96160524",
+        "revisionId": 96160524,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, happy-tensing variant",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Вариант Wiktionary /iː/ соответствует CMUdict IY; IPA взята из словарной статьи, не получена автоматической конвертацией.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — EASY",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L36074",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "IY1 Z IY0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0116",
+      "verificationStatus": "pending",
+      "reviewConfidence": null,
+      "source": {
+        "site": "Wiktionary",
+        "title": "difficult",
+        "url": "https://en.wiktionary.org/w/index.php?title=difficult&oldid=96336756",
+        "revisionId": 96336756,
+        "accessedAt": "2026-12-14",
+        "variety": "IPA Wiktionary не маркирована; гласный второго слога расходится с CMUdict",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Wiktionary даёт /ˈdɪfɪkəlt/, CMUdict содержит AH0 во втором слоге; подходящий американский вариант требует дополнительной словарной проверки.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0117",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "fast",
+        "url": "https://en.wiktionary.org/w/index.php?title=fast&oldid=96313358",
+        "revisionId": 96313358,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0118",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "slow",
+        "url": "https://en.wiktionary.org/w/index.php?title=slow&oldid=96314905",
+        "revisionId": 96314905,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0119",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "full",
+        "url": "https://en.wiktionary.org/w/index.php?title=full&oldid=96336630",
+        "revisionId": 96336630,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA совпадает с фонемами CMUdict.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — FULL",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L45622",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "F UH1 L"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0120",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "empty",
+        "url": "https://en.wiktionary.org/w/index.php?title=empty&oldid=96181165",
+        "revisionId": 96181165,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0121",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "red",
+        "url": "https://en.wiktionary.org/w/index.php?title=red&oldid=96381781",
+        "revisionId": 96381781,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0122",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "blue",
+        "url": "https://en.wiktionary.org/w/index.php?title=blue&oldid=96344795",
+        "revisionId": 96344795,
+        "accessedAt": "2026-12-14",
+        "variety": "United States English (US)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0123",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "green",
+        "url": "https://en.wiktionary.org/w/index.php?title=green&oldid=96219404",
+        "revisionId": 96219404,
+        "accessedAt": "2026-12-14",
+        "variety": "United States English (US)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0124",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "yellow",
+        "url": "https://en.wiktionary.org/w/index.php?title=yellow&oldid=96169053",
+        "revisionId": 96169053,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0125",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "black",
+        "url": "https://en.wiktionary.org/w/index.php?title=black&oldid=96316311",
+        "revisionId": 96316311,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0126",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "white",
+        "url": "https://en.wiktionary.org/w/index.php?title=white&oldid=96381873",
+        "revisionId": 96381873,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, wine-whine merger form",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбран вариант /waɪt/, основной CMUdict вариант; источники также фиксируют альтернативу /ʍaɪt/.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — WHITE",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L131280",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "W AY1 T"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0127",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "brown",
+        "url": "https://en.wiktionary.org/w/index.php?title=brown&oldid=96312889",
+        "revisionId": 96312889,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0128",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "pink",
+        "url": "https://en.wiktionary.org/w/index.php?title=pink&oldid=96212316",
+        "revisionId": 96212316,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0129",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "orange",
+        "url": "https://en.wiktionary.org/w/index.php?title=orange&oldid=96369229",
+        "revisionId": 96369229,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана полная широкая GA форма; источник также указывает редуцированную и региональную форму.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0130",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "purple",
+        "url": "https://en.wiktionary.org/w/index.php?title=purple&oldid=96322130",
+        "revisionId": 96322130,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0131",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "one",
+        "url": "https://en.wiktionary.org/w/index.php?title=one&oldid=96359653",
+        "revisionId": 96359653,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0132",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "two",
+        "url": "https://en.wiktionary.org/w/index.php?title=two&oldid=96360565",
+        "revisionId": 96360565,
+        "accessedAt": "2026-12-14",
+        "variety": "United States English (US)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0133",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "three",
+        "url": "https://en.wiktionary.org/w/index.php?title=three&oldid=96372021",
+        "revisionId": 96372021,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0134",
+      "verificationStatus": "pending",
+      "reviewConfidence": null,
+      "source": {
+        "site": "Wiktionary",
+        "title": "four",
+        "url": "https://en.wiktionary.org/w/index.php?title=four&oldid=96365072",
+        "revisionId": 96365072,
+        "accessedAt": "2026-12-14",
+        "variety": "IPA Wiktionary не маркирована и не совпадает с фонемой CMUdict AO",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Wiktionary даёт /foɹ/, CMUdict — AO R; различие гласного не разрешено, поэтому IPA не выбрана.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0135",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "five",
+        "url": "https://en.wiktionary.org/w/index.php?title=five&oldid=96365069",
+        "revisionId": 96365069,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, CMUdict-correlated Wiktionary IPA",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Немаркированная словарная IPA совпадает с CMUdict; отдельный Southern US вариант не выбран.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — FIVE",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L43053",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "F AY1 V"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0136",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "six",
+        "url": "https://en.wiktionary.org/w/index.php?title=six&oldid=96365130",
+        "revisionId": 96365130,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0137",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "seven",
+        "url": "https://en.wiktionary.org/w/index.php?title=seven&oldid=96322374",
+        "revisionId": 96322374,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0138",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "eight",
+        "url": "https://en.wiktionary.org/w/index.php?title=eight&oldid=95738822",
+        "revisionId": 95738822,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0139",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "nine",
+        "url": "https://en.wiktionary.org/w/index.php?title=nine&oldid=96368945",
+        "revisionId": 96368945,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0140",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "ten",
+        "url": "https://en.wiktionary.org/w/index.php?title=ten&oldid=96365144",
+        "revisionId": 96365144,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0141",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "in",
+        "url": "https://en.wiktionary.org/w/index.php?title=in&oldid=96364805",
+        "revisionId": 96364805,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, weak contextual form",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана форма /ɪn/, подходящая для предлога в примере; Wiktionary также указывает редуцированный /ən/.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — IN",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L58989",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "IH0 N"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0142",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "on",
+        "url": "https://en.wiktionary.org/w/index.php?title=on&oldid=96364367",
+        "revisionId": 96364367,
+        "accessedAt": "2026-12-14",
+        "variety": "en-US, cot-caught variant",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбран вариант /ɑn/, совпадающий с CMUdict AA и маркированный в Wiktionary для северного US/cot-caught; есть альтернативный /ɔn/.",
+        "corroboration": [
+          {
+            "site": "CMUdict",
+            "title": "CMUdict — ON",
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L87026",
+            "revisionId": "74790861f652b15e4ac49015a90074ad62a27690",
+            "accessedAt": "2026-12-14",
+            "variety": "North American English; US dictionary phoneme reference",
+            "license": "CMU: unrestricted use; attribution requested",
+            "evidence": "AA1 N"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0143",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "under",
+        "url": "https://en.wiktionary.org/w/index.php?title=under&oldid=96360617",
+        "revisionId": 96360617,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0144",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "near",
+        "url": "https://en.wiktionary.org/w/index.php?title=near&oldid=96204635",
+        "revisionId": 96204635,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0145",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "behind",
+        "url": "https://en.wiktionary.org/w/index.php?title=behind&oldid=96159411",
+        "revisionId": 96159411,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана стандартная реализация с ударением на втором слоге из нескольких GA вариантов.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0146",
+      "verificationStatus": "pending",
+      "reviewConfidence": null,
+      "source": {
+        "site": "Wiktionary",
+        "title": "in front of",
+        "url": "https://en.wiktionary.org/w/index.php?title=in_front_of&oldid=96090955",
+        "revisionId": 96090955,
+        "accessedAt": "2026-12-14",
+        "variety": "Phrase-level IPA не найдена",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Статья Wiktionary для выражения не содержит произносительной записи; не собирать транскрипцию по отдельным словам.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0147",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "between",
+        "url": "https://en.wiktionary.org/w/index.php?title=between&oldid=94547786",
+        "revisionId": 94547786,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Выбрана обычная редуцированная GA форма с безударным /bə/.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0148",
+      "verificationStatus": "verified",
+      "reviewConfidence": "medium",
+      "source": {
+        "site": "Wiktionary",
+        "title": "next to",
+        "url": "https://en.wiktionary.org/w/index.php?title=next_to&oldid=95587177",
+        "revisionId": 95587177,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Явная метка GenAm; выбран полный вариант phrase-level IPA, источник отдельно указывает редуцированное произношение to.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0149",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "up",
+        "url": "https://en.wiktionary.org/w/index.php?title=up&oldid=96372440",
+        "revisionId": 96372440,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    },
+    {
+      "id": "ew-0150",
+      "verificationStatus": "verified",
+      "reviewConfidence": "high",
+      "source": {
+        "site": "Wiktionary",
+        "title": "down",
+        "url": "https://en.wiktionary.org/w/index.php?title=down&oldid=96346424",
+        "revisionId": 96346424,
+        "accessedAt": "2026-12-14",
+        "variety": "General American (GA)",
+        "license": "CC BY-SA 4.0 / GFDL (dual-licensed)",
+        "method": "Прямая американская IPA в ревизии Wiktionary.",
+        "corroboration": []
+      }
+    }
+  ]
+}

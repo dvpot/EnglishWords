@@ -16,12 +16,36 @@ export function plannedContentFixture() {
     category,
     level: 'starter',
     meaning: { ru: meaning },
-    pronunciation: { locale: 'en-US', ipa: null },
+    pronunciation: {
+      locale: 'en-US',
+      ipa: null,
+      verificationStatus: 'pending',
+      reviewConfidence: null,
+    },
     example: { en: `This is ${lemma}.`, ru: `Это слово «${meaning}».` },
     visual: { assetId: id, brief: `Synthetic test fixture for ${lemma}; not production artwork.` },
     editorialStatus: 'draft',
     editorialReview: null,
   }));
+  const pronunciationEvidence = {
+    schemaVersion: 1,
+    entries: entries.map(({ id, lemma, pronunciation }) => ({
+      id,
+      verificationStatus: pronunciation.verificationStatus,
+      reviewConfidence: pronunciation.reviewConfidence,
+      source: {
+        site: 'Test fixture',
+        title: lemma,
+        url: 'https://example.invalid/test-fixture',
+        revisionId: 1,
+        accessedAt: '2026-12-14',
+        variety: 'not applicable',
+        license: 'synthetic test fixture',
+        method: 'Synthetic fixture only; not a pronunciation source.',
+        corroboration: [],
+      },
+    })),
+  };
   const assets = entries.map(({ id }) => ({
     id,
     path: `assets/vocabulary/${id}.webp`,
@@ -41,6 +65,7 @@ export function plannedContentFixture() {
       entries,
     },
     manifest: { schemaVersion: 1, styleVersion: 'test-fixture-v1', assets },
+    pronunciationEvidence,
     assetBytes: new Map(),
   };
 }
@@ -92,9 +117,14 @@ export function approveFixtureEntries(fixture, countOrIndexes, imageBytes) {
   for (const [imageIndex, index] of indexes.entries()) {
     const entry = fixture.catalog.entries[index];
     const asset = fixture.manifest.assets[index];
+    const pronunciationEvidence = fixture.pronunciationEvidence.entries.find(({ id }) => id === entry.id);
     const bytes = imageBytes[imageIndex];
     entry.editorialStatus = 'reviewed';
     entry.pronunciation.ipa = 'test-fixture-only';
+    entry.pronunciation.verificationStatus = 'verified';
+    entry.pronunciation.reviewConfidence = 'high';
+    pronunciationEvidence.verificationStatus = 'verified';
+    pronunciationEvidence.reviewConfidence = 'high';
     entry.editorialReview = {
       reviewer: 'synthetic test fixture',
       source: 'synthetic test fixture; not an editorial source',

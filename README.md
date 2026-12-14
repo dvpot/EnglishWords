@@ -21,6 +21,8 @@ GitHub — источник истины. Telegram Serverless — единств
 - [Стратегия контента](docs/content/CONTENT_STRATEGY.md)
 - [Стиль иллюстраций](docs/content/IMAGE_STYLE_GUIDE.md)
 - [Пайплайн контента](docs/content/CONTENT_PIPELINE.md)
+- [Пилотные промпты для 8 эталонов](docs/content/REFERENCE_PROMPTS.md)
+- [Атрибуция и источники IPA](data/content/PRONUNCIATION_ATTRIBUTION.md)
 
 Единственный исходный словарь приложения — `data/content/starter-v1.json` (150 оригинальных черновых единиц), манифест — `data/content/assets-v1.json`. `data/catalog.json` — исторический fixture, не импортируется приложением. 44 старых изображения доступны из Git history и исключены из нового payload. Идентификаторы учебных единиц постоянны. Не хранить секреты, данные пользователей и генерируемую сборку в Git.
 
