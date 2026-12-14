@@ -89,7 +89,7 @@
       "category": "people",
       "level": "starter",
       "meaning": {
-        "ru": "друг"
+        "ru": "друг, подруга"
       },
       "pronunciation": {
         "locale": "en-US",
@@ -1148,8 +1148,8 @@
         "reviewConfidence": "high"
       },
       "example": {
-        "en": "Raise your hand.",
-        "ru": "Подними руку."
+        "en": "Put your hand on the table.",
+        "ru": "Положи кисть руки на стол."
       },
       "visual": {
         "assetId": "ew-0046",
@@ -1164,7 +1164,7 @@
       "category": "body",
       "level": "starter",
       "meaning": {
-        "ru": "рука"
+        "ru": "рука (от плеча до кисти)"
       },
       "pronunciation": {
         "locale": "en-US",
@@ -1173,8 +1173,8 @@
         "reviewConfidence": "high"
       },
       "example": {
-        "en": "Raise your arm.",
-        "ru": "Подними руку."
+        "en": "Stretch your arm out.",
+        "ru": "Вытяни руку."
       },
       "visual": {
         "assetId": "ew-0047",
@@ -1374,7 +1374,7 @@
       },
       "example": {
         "en": "The street is quiet.",
-        "ru": "На улице тихо."
+        "ru": "На этой улице тихо."
       },
       "visual": {
         "assetId": "ew-0055",
@@ -1673,8 +1673,8 @@
         "reviewConfidence": "medium"
       },
       "example": {
-        "en": "The dog is running.",
-        "ru": "Собака бежит."
+        "en": "The dog is standing.",
+        "ru": "Собака стоит."
       },
       "visual": {
         "assetId": "ew-0067",
@@ -1764,7 +1764,7 @@
       "category": "actions",
       "level": "starter",
       "meaning": {
-        "ru": "идти, уходить"
+        "ru": "идти, направляться"
       },
       "pronunciation": {
         "locale": "en-US",
@@ -1889,7 +1889,7 @@
       "category": "actions",
       "level": "starter",
       "meaning": {
-        "ru": "создавать, готовить"
+        "ru": "готовить (еду)"
       },
       "pronunciation": {
         "locale": "en-US",
@@ -2053,7 +2053,7 @@
       },
       "visual": {
         "assetId": "ew-0082",
-        "brief": "Person greeting another with small empty speech bubble"
+        "brief": "Person briefly greeting another person with a raised hand and a small empty speech bubble"
       },
       "editorialStatus": "draft"
     },
@@ -2078,7 +2078,7 @@
       },
       "visual": {
         "assetId": "ew-0083",
-        "brief": "Two people conversing, empty speech bubbles"
+        "brief": "Two people in conversation, facing one another with natural speaking and listening gestures; no text or speech bubbles"
       },
       "editorialStatus": "draft"
     },
@@ -2123,8 +2123,8 @@
         "reviewConfidence": "high"
       },
       "example": {
-        "en": "Write your name.",
-        "ru": "Напиши своё имя."
+        "en": "Write on the paper.",
+        "ru": "Пиши на бумаге."
       },
       "visual": {
         "assetId": "ew-0085",
@@ -2203,7 +2203,7 @@
       },
       "visual": {
         "assetId": "ew-0088",
-        "brief": "Person asleep in bed under blanket"
+        "brief": "Person asleep in bed under a blanket, with a small moon visible through a window"
       },
       "editorialStatus": "draft"
     },
@@ -2698,8 +2698,8 @@
         "reviewConfidence": "high"
       },
       "example": {
-        "en": "This is a bad apple.",
-        "ru": "Это плохое яблоко."
+        "en": "This apple is bad.",
+        "ru": "Это яблоко испорчено."
       },
       "visual": {
         "assetId": "ew-0108",
@@ -2773,8 +2773,8 @@
         "reviewConfidence": "high"
       },
       "example": {
-        "en": "I am happy.",
-        "ru": "Я рад."
+        "en": "She is happy.",
+        "ru": "Она рада."
       },
       "visual": {
         "assetId": "ew-0111",
@@ -3589,7 +3589,7 @@
       "category": "position",
       "level": "starter",
       "meaning": {
-        "ru": "около, рядом с"
+        "ru": "недалеко от"
       },
       "pronunciation": {
         "locale": "en-US",
@@ -3723,8 +3723,8 @@
         "reviewConfidence": "high"
       },
       "example": {
-        "en": "Look up.",
-        "ru": "Посмотри вверх."
+        "en": "The ball goes up.",
+        "ru": "Мяч поднимается вверх."
       },
       "visual": {
         "assetId": "ew-0149",
@@ -3748,8 +3748,8 @@
         "reviewConfidence": "high"
       },
       "example": {
-        "en": "Look down.",
-        "ru": "Посмотри вниз."
+        "en": "The ball goes down.",
+        "ru": "Мяч опускается вниз."
       },
       "visual": {
         "assetId": "ew-0150",
