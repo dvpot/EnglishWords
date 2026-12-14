@@ -28,7 +28,8 @@ body{
 .app{
   max-width:600px;
   margin:0 auto;
-  height:100vh;
+  min-height:100vh;
+  min-height:100dvh;
   padding:12px;
   display:flex;
   align-items:stretch;
@@ -51,6 +52,15 @@ body{
 /* Хедер */
 .header{ display:flex; align-items:center; justify-content:space-between; }
 .username{ font-size:20px; font-weight:700; margin:0; }
+.content-status{
+  margin:8px 0 0;
+  padding:10px 12px;
+  border-radius:10px;
+  background:#fff7e6;
+  color:#7a4b00;
+  font-size:14px;
+  line-height:1.4;
+}
 
 /* === Блок изображения — фиксированная высота === */
 .image-area{
@@ -165,6 +175,13 @@ body{
   margin:0;
   color:#111;
 }
+.example-text{
+  margin:8px 0 0;
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.4;
+}
+.example-en{ opacity:0; transition:opacity .2s; }
 
 /* Кнопки озвучки — небольшие круги */
 .tts-btn {
@@ -184,6 +201,8 @@ body{
 }
 .tts-btn:hover{ transform:translateY(-2px); background:var(--accent-dark); }
 .tts-btn.small{ width:38px; height:38px; font-size:15px; }
+.tts-btn:disabled{ opacity:.55; cursor:default; }
+button[hidden]{ display:none; }
 
 /* EN button hidden until reveal */
 #speakEN_small{ opacity:0; pointer-events:none; transition:opacity .2s; }
@@ -208,4 +227,6 @@ body{
   .word-text{ font-size:20px; }
   .translation-text{ font-size:20px; }
   .image-placeholder{ font-size:22px; }
+  .app{ padding:8px; }
+  .card{ padding:14px; }
 }

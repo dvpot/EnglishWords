@@ -1,0 +1,70 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { speak } from '../app/src/speech.js';
+
+function restoreGlobal(name, descriptor) {
+  if (descriptor) Object.defineProperty(globalThis, name, descriptor);
+  else delete globalThis[name];
+}
+
+test('speech gracefully reports unsupported browser APIs', (t) => {
+  const descriptor = Object.getOwnPropertyDescriptor(globalThis, 'window');
+  globalThis.window = {};
+  t.after(() => restoreGlobal('window', descriptor));
+  assert.equal(speak('hello', 'en-US'), false);
+});
+
+test('browser speech uses the requested matching voice and cancels prior speech', (t) => {
+  const oldWindow = Object.getOwnPropertyDescriptor(globalThis, 'window');
+  const oldUtterance = Object.getOwnPropertyDescriptor(globalThis, 'SpeechSynthesisUtterance');
+  const state = { spoken: null, cancelled: 0 };
+  const voice = { lang: 'en-US', name: 'US English' };
+  const Utterance = class {
+    constructor(text) { this.text = text; }
+  };
+  globalThis.window = {
+    SpeechSynthesisUtterance: Utterance,
+    speechSynthesis: {
+      getVoices: () => [{ lang: 'ru-RU', name: 'Russian' }, voice],
+      cancel: () => { state.cancelled += 1; },
+      speak: (utterance) => { state.spoken = utterance; },
+    },
+  };
+  globalThis.SpeechSynthesisUtterance = Utterance;
+  t.after(() => {
+    restoreGlobal('window', oldWindow);
+    restoreGlobal('SpeechSynthesisUtterance', oldUtterance);
+  });
+
+  assert.equal(speak('book', 'en-US'), true);
+  assert.equal(state.spoken.text, 'book');
+  assert.equal(state.spoken.lang, 'en-US');
+  assert.equal(state.spoken.voice, voice);
+  assert.equal(state.cancelled, 1);
+});
+
+test('speech still uses the requested language when voice metadata is unavailable', (t) => {
+  const oldWindow = Object.getOwnPropertyDescriptor(globalThis, 'window');
+  const oldUtterance = Object.getOwnPropertyDescriptor(globalThis, 'SpeechSynthesisUtterance');
+  let spoken;
+  const Utterance = class {
+    constructor(text) { this.text = text; }
+  };
+  globalThis.window = {
+    SpeechSynthesisUtterance: Utterance,
+    speechSynthesis: {
+      getVoices: () => { throw new Error('voice list unavailable'); },
+      cancel() {},
+      speak(utterance) { spoken = utterance; },
+    },
+  };
+  globalThis.SpeechSynthesisUtterance = Utterance;
+  t.after(() => {
+    restoreGlobal('window', oldWindow);
+    restoreGlobal('SpeechSynthesisUtterance', oldUtterance);
+  });
+
+  assert.equal(speak('дом', 'ru-RU'), true);
+  assert.equal(spoken.lang, 'ru-RU');
+  assert.equal(spoken.voice, undefined);
+});

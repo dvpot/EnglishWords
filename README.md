@@ -6,9 +6,9 @@ English–Russian vocabulary learning as a Telegram Mini App.
 
 GitHub is the source of truth. Telegram Serverless is the sole intended production hosting and execution platform. The redesign is in review; no deployment has been performed.
 
-Proposed local toolchain: Node.js 26 LTS, npm, Vite 8.4, @tgcloud/cli 0.3.0. Exact registry versions and the lockfile must be verified in Task 001 before acceptance.
+Pinned local toolchain: Node.js 26.15.0 LTS, Vite 8.4.3, Ajv 8.20.0, `@tgcloud/cli` 0.3.0, and Playwright 1.66.0 for browser QA. The lockfile pins transitive dependencies. The official `@tgcloud/create-bot` 0.1.1 scaffold was checked in a temporary directory; its CLI 0.3.0 SDK reference is saved at [docs/tgcloud-sdk.md](docs/tgcloud-sdk.md).
 
-After Task 001 produces the lockfile: `npm ci`, `npm run check`, `npm run dev`. The build output is `dist/`.
+Run `npm ci`, `npx playwright install chromium`, `npm run check`, and `npm run dev`. The development catalog is intentionally marked as draft and shows a neutral placeholder for each planned illustration. `npm run build` writes a local QA build to `dist-draft/`, outside Telegram's configured deployment folder. Only `npm run build:release` writes `dist/`, and it fails closed until editorial review, IPA, and all 150 approved illustrations pass validation.
 
 - [Architecture](docs/ARCHITECTURE.md)
 - [Data migration](docs/DATA_MIGRATION.md)
@@ -17,4 +17,4 @@ After Task 001 produces the lockfile: `npm ci`, `npm run check`, `npm run dev`. 
 - [Task 001](codex/tasks/001-serverless-foundation.md)
 - [Deployment](docs/TELEGRAM_SERVERLESS.md)
 
-The target content source is `data/content/starter-v1.json` (150 original draft entries). The earlier `data/catalog.json` is a legacy migration fixture until Task 001 integrates the new catalog. See [content strategy](docs/content/CONTENT_STRATEGY.md), [illustration guide](docs/content/IMAGE_STYLE_GUIDE.md) and [content pipeline](docs/content/CONTENT_PIPELINE.md). Preserve stable sense IDs and validate all changes. No live credentials, account data or generated deployment artifacts belong in Git.
+The sole runtime content source is `data/content/starter-v1.json` (150 original draft entries) with `data/content/assets-v1.json`. The earlier `data/catalog.json` remains a historical migration fixture and is not imported by the app. The 44 legacy images remain recoverable from Git history and are removed from the new static payload. See [content strategy](docs/content/CONTENT_STRATEGY.md), [illustration guide](docs/content/IMAGE_STYLE_GUIDE.md) and [content pipeline](docs/content/CONTENT_PIPELINE.md). Preserve stable sense IDs and validate all changes. No live credentials, account data or generated deployment artifacts belong in Git.

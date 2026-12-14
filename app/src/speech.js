@@ -1,16 +1,35 @@
 export function stopSpeech() {
-  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+  try {
+    window.speechSynthesis.cancel();
+  } catch {
+    // Speech synthesis may be present in a WebView but not callable yet.
+  }
 }
 
 export function speak(text, lang) {
-  if (!text || !('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) return false;
-  const voices = window.speechSynthesis.getVoices();
-  const voice = voices.find(v => v.lang.toLowerCase() === lang.toLowerCase())
-    ?? voices.find(v => v.lang.toLowerCase().split('-')[0] === lang.toLowerCase().split('-')[0]);
-  const utterance = new SpeechSynthesisUtterance(text);
-  utterance.lang = lang;
-  if (voice) utterance.voice = voice;
+  if (!text || typeof window === 'undefined' || !('speechSynthesis' in window)) return false;
+  const Utterance = window.SpeechSynthesisUtterance;
+  if (typeof Utterance !== 'function') return false;
+
+  let voices = [];
   try {
+    voices = window.speechSynthesis.getVoices?.() ?? [];
+  } catch {
+    voices = [];
+  }
+
+  const requested = lang.toLowerCase();
+  const language = requested.split('-')[0];
+  const voice = voices.find((candidate) => typeof candidate.lang === 'string'
+      && candidate.lang.toLowerCase() === requested)
+    ?? voices.find((candidate) => typeof candidate.lang === 'string'
+      && candidate.lang.toLowerCase().split('-')[0] === language);
+
+  try {
+    const utterance = new Utterance(text);
+    utterance.lang = lang;
+    if (voice) utterance.voice = voice;
     stopSpeech();
     window.speechSynthesis.speak(utterance);
     return true;
