@@ -2,32 +2,61 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schemaVersion", "entries"],
+  "required": ["schemaVersion", "redistributionStatus", "entries"],
   "properties": {
     "schemaVersion": { "const": 1 },
+    "redistributionStatus": { "enum": ["review-required", "approved"] },
     "entries": {
       "type": "array",
       "minItems": 1,
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "verificationStatus", "reviewConfidence", "source"],
+        "required": ["id", "verificationStatus", "reviewConfidence", "source", "transcription"],
         "properties": {
           "id": { "type": "string", "pattern": "^ew-[0-9]{4,}$" },
           "verificationStatus": { "enum": ["pending", "verified"] },
           "reviewConfidence": { "enum": ["high", "medium", "low", null] },
+          "transcription": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["sourceIPA", "alternatives", "selectedSourceIPA", "normalizedIPA", "normalization"],
+            "properties": {
+              "sourceIPA": { "type": ["string", "null"], "pattern": "^/[^/]+/$" },
+              "alternatives": {
+                "type": "array",
+                "items": { "type": "string", "pattern": "^/[^/]+/$" }
+              },
+              "selectedSourceIPA": { "type": ["string", "null"], "pattern": "^/[^/]+/$" },
+              "normalizedIPA": { "type": ["string", "null"], "pattern": "^/[^/]+/$" },
+              "normalization": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "expand-optional-segments",
+                    "remove-syllable-boundaries",
+                    "remove-vowel-length",
+                    "remove-nonsyllabic-diacritic",
+                    "remove-vowel-raising-diacritic",
+                    "map-rhotic-approximant"
+                  ]
+                }
+              }
+            }
+          },
           "source": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["site", "title", "url", "revisionId", "accessedAt", "variety", "license", "method", "corroboration"],
+            "required": ["site", "title", "url", "revisionId", "accessedAt", "variety", "license", "reuseStatus", "method", "corroboration"],
             "properties": {
               "site": { "type": "string", "minLength": 1 },
               "title": { "type": "string", "minLength": 1 },
               "url": { "type": "string", "pattern": "^https://" },
-              "revisionId": { "type": "integer", "minimum": 1 },
+              "revisionId": { "type": ["integer", "null"], "minimum": 1 },
               "accessedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
               "variety": { "type": "string", "minLength": 1 },
               "license": { "type": "string", "minLength": 1 },
+              "reuseStatus": { "enum": ["attribution-required", "permission-review-required", "cleared"] },
               "method": { "type": "string", "minLength": 1 },
               "corroboration": {
                 "type": "array",
@@ -39,7 +68,7 @@
                     "site": { "type": "string", "minLength": 1 },
                     "title": { "type": "string", "minLength": 1 },
                     "url": { "type": "string", "pattern": "^https://" },
-                    "revisionId": { "type": "string", "minLength": 1 },
+                    "revisionId": { "type": ["string", "null"], "minLength": 1 },
                     "accessedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
                     "variety": { "type": "string", "minLength": 1 },
                     "license": { "type": "string", "minLength": 1 },

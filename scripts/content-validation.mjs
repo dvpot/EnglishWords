@@ -4,6 +4,7 @@ import { existsSync, lstatSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { decodeWebpBuffers } from './webp-decoder.mjs';
+import { ipaNormalizationRules, normalizeIpa } from './ipa-normalization.mjs';
 
 const here = fileURLToPath(new URL('../', import.meta.url));
 const catalogSchema = JSON.parse(readFileSync(join(here, 'data/content/starter-v1.schema.json'), 'utf8'));
@@ -140,6 +141,10 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
   const partOfSpeechCounts = countBy(Object.entries(Object.groupBy(entries, (entry) => entry.partOfSpeech))
     .map(([key, value]) => [key, value.length]));
 
+  if (mode === 'release' && pronunciationEvidence.redistributionStatus !== 'approved') {
+    errors.push('pronunciation data redistribution and license compatibility review is not approved');
+  }
+
   if (assets.length !== entries.length) errors.push(`manifest must contain one asset per entry; found ${assets.length} rows`);
   if (evidenceRows.length !== entries.length) errors.push(`pronunciation evidence must contain one row per entry; found ${evidenceRows.length} rows`);
 
@@ -165,6 +170,7 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
     if (entry.visual.assetId !== entry.id) errors.push(`visual asset reference must match catalog ID at ${entry.id}`);
     const pronunciationEvidenceForEntry = pronunciationById.get(entry.id);
     const sourceEvidence = pronunciationEvidenceForEntry?.source;
+    const transcription = pronunciationEvidenceForEntry?.transcription;
     if (!pronunciationEvidenceForEntry) errors.push(`IPA source or documented source gap is missing at ${entry.id}`);
     else if (pronunciationEvidenceForEntry.verificationStatus !== entry.pronunciation.verificationStatus
       || pronunciationEvidenceForEntry.reviewConfidence !== entry.pronunciation.reviewConfidence) {
@@ -173,6 +179,35 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
     if (sourceEvidence?.site === 'Wiktionary'
       && !sourceEvidence.url.includes(`oldid=${sourceEvidence.revisionId}`)) {
       errors.push(`Wiktionary IPA evidence at ${entry.id} must link to its recorded exact revision`);
+    }
+    for (const corroboration of sourceEvidence?.corroboration ?? []) {
+      if (corroboration.site === 'Wiktionary'
+        && !corroboration.url.includes(`oldid=${corroboration.revisionId}`)) {
+        errors.push(`Wiktionary corroboration at ${entry.id} must link to its recorded exact revision`);
+      }
+    }
+    if (entry.pronunciation.verificationStatus === 'verified') {
+      if (!transcription?.sourceIPA || !transcription.selectedSourceIPA || !transcription.normalizedIPA) {
+        errors.push(`verified IPA at ${entry.id} requires recorded source, selected, and normalized transcriptions`);
+      } else {
+        if (transcription.sourceIPA !== transcription.selectedSourceIPA) {
+          errors.push(`selected source IPA does not match the recorded source IPA at ${entry.id}`);
+        }
+        try {
+          if (normalizeIpa(transcription.selectedSourceIPA) !== transcription.normalizedIPA) {
+            errors.push(`normalized IPA does not match its source transcription at ${entry.id}`);
+          }
+        } catch (error) {
+          errors.push(`invalid source IPA at ${entry.id}: ${error.message}`);
+        }
+        if (JSON.stringify(ipaNormalizationRules(transcription.selectedSourceIPA))
+          !== JSON.stringify(transcription.normalization)) {
+          errors.push(`IPA normalization record does not match the selected source at ${entry.id}`);
+        }
+        if (transcription.normalizedIPA !== entry.pronunciation.ipa) {
+          errors.push(`catalog IPA does not match its recorded normalized source at ${entry.id}`);
+        }
+      }
     }
     if (entry.pronunciation.verificationStatus === 'verified'
       && (!entry.pronunciation.ipa || !sourceEvidence || !entry.pronunciation.reviewConfidence)) {
@@ -185,12 +220,19 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
       && (entry.pronunciation.ipa !== null || entry.pronunciation.reviewConfidence !== null)) {
       errors.push(`pending IPA at ${entry.id} must remain null and must not claim linguistic confidence`);
     }
+    if (entry.pronunciation.verificationStatus === 'pending'
+      && (transcription?.selectedSourceIPA !== null || transcription?.normalizedIPA !== null)) {
+      errors.push(`pending IPA at ${entry.id} must not claim a selected or normalized transcription`);
+    }
     if (mode === 'release') {
       if (entry.editorialStatus !== 'reviewed') errors.push(`entry ${entry.id} is ${entry.editorialStatus}; release requires reviewed editorial content`);
       if (entry.pronunciation.ipa === null) errors.push(`entry ${entry.id} has no reviewed IPA; release requires pronunciation QA`);
       if (entry.pronunciation.verificationStatus !== 'verified' || !sourceEvidence
         || !entry.pronunciation.reviewConfidence) {
         errors.push(`entry ${entry.id} is missing independently recorded IPA verification, source, or linguistic confidence`);
+      }
+      if (sourceEvidence?.reuseStatus === 'permission-review-required') {
+        errors.push(`entry ${entry.id} uses a pronunciation source that requires redistribution permission review`);
       }
       if (!entry.editorialReview?.reviewer || !entry.editorialReview?.source || !entry.editorialReview?.reviewedAt) {
         errors.push(`entry ${entry.id} is missing editorial review evidence (reviewer, source, and date)`);

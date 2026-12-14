@@ -43,7 +43,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈfɑ.ðɚ/",
+        "ipa": "/ˈfɑðɚ/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -118,7 +118,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈfæm(ə)li/",
+        "ipa": "/ˈfæməli/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -193,7 +193,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈti.t͡ʃɚ/",
+        "ipa": "/ˈtit͡ʃɚ/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -243,7 +243,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈpɝ.sən/",
+        "ipa": "/ˈpɝsən/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -268,7 +268,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/haʊ̯s/",
+        "ipa": "/haʊs/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -318,9 +318,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null,
-        "verificationStatus": "pending",
-        "reviewConfidence": null
+        "ipa": "/dɔɹ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "Open the door.",
@@ -443,7 +443,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈkɪt͡ʃ(ə)n/",
+        "ipa": "/ˈkɪt͡ʃən/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -493,7 +493,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈlæ̝mp/",
+        "ipa": "/ˈlæmp/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -518,7 +518,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈwɔ.tɚ/",
+        "ipa": "/ˈwɔtɚ/",
         "verificationStatus": "verified",
         "reviewConfidence": "medium"
       },
@@ -768,7 +768,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈfoʊ̯n/",
+        "ipa": "/ˈfoʊn/",
         "verificationStatus": "verified",
         "reviewConfidence": "medium"
       },
@@ -968,7 +968,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈmʌn.i/",
+        "ipa": "/ˈmʌni/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1043,7 +1043,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈaɪ̯/",
+        "ipa": "/ˈaɪ/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1093,7 +1093,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/noʊ̯z/",
+        "ipa": "/noʊz/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1318,7 +1318,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈhɑs.pɪ.tl̩/",
+        "ipa": "/ˈhɑspɪtl̩/",
         "verificationStatus": "verified",
         "reviewConfidence": "medium"
       },
@@ -1568,7 +1568,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/tɹiː/",
+        "ipa": "/tɹi/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1593,7 +1593,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈflaʊ̯.ɚ/",
+        "ipa": "/ˈflaʊɚ/",
         "verificationStatus": "verified",
         "reviewConfidence": "medium"
       },
@@ -1643,7 +1643,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/snoʊ̯/",
+        "ipa": "/snoʊ/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -1868,7 +1868,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈteɪ̯k/",
+        "ipa": "/ˈteɪk/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -2193,7 +2193,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/sliːp/",
+        "ipa": "/slip/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -2318,7 +2318,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈoʊ.pən/",
+        "ipa": "/ˈoʊpən/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -2343,7 +2343,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈkloʊ̯z/",
+        "ipa": "/ˈkloʊz/",
         "verificationStatus": "verified",
         "reviewConfidence": "medium"
       },
@@ -2443,7 +2443,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/pleɪ̯/",
+        "ipa": "/pleɪ/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -2818,7 +2818,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/kliːn/",
+        "ipa": "/klin/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -2868,7 +2868,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈiːzi/",
+        "ipa": "/ˈizi/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -2893,9 +2893,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null,
-        "verificationStatus": "pending",
-        "reviewConfidence": null
+        "ipa": "/ˈdɪfəkəlt/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "medium"
       },
       "example": {
         "en": "This task is difficult.",
@@ -2993,7 +2993,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈɛm(p).ti/",
+        "ipa": "/ˈɛmpti/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -3168,7 +3168,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/bɹaʊ̯n/",
+        "ipa": "/bɹaʊn/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -3243,7 +3243,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈpɝ.pl̩/",
+        "ipa": "/ˈpɝpl̩/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -3318,7 +3318,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/θɹiː/",
+        "ipa": "/θɹi/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -3343,9 +3343,9 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": null,
-        "verificationStatus": "pending",
-        "reviewConfidence": null
+        "ipa": "/fɔɹ/",
+        "verificationStatus": "verified",
+        "reviewConfidence": "high"
       },
       "example": {
         "en": "I have four apples.",
@@ -3368,7 +3368,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/ˈfaɪ̯v/",
+        "ipa": "/ˈfaɪv/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },
@@ -3599,7 +3599,7 @@
       },
       "example": {
         "en": "The ball is near the box.",
-        "ru": "Мяч около коробки."
+        "ru": "Мяч недалеко от коробки."
       },
       "visual": {
         "assetId": "ew-0144",
@@ -3743,7 +3743,7 @@
       },
       "pronunciation": {
         "locale": "en-US",
-        "ipa": "/daʊ̯n/",
+        "ipa": "/daʊn/",
         "verificationStatus": "verified",
         "reviewConfidence": "high"
       },

@@ -100,6 +100,13 @@ try {
   assert.equal(await page.locator('#username').textContent(), 'Привет, QA learner!');
   assert.equal(await page.evaluate(() => window.__telegramReady), true, 'Telegram ready mock should be called');
   assert.equal(await page.locator('#contentStatus').isVisible(), true, 'draft status should be visible');
+  const attribution = page.locator('#pronunciationAttribution');
+  assert.equal(await attribution.locator('summary').textContent(), 'Источники произношения и лицензии');
+  await attribution.locator('summary').click();
+  assert.equal(await attribution.locator('a[href*="pronunciation-evidence-v1.json"]').count(), 1,
+    'source registry should be directly accessible from the Mini App');
+  assert.equal(await attribution.locator('a[href*="creativecommons.org/licenses/by-sa/4.0/"]').count(), 1,
+    'attribution should link to the applicable CC BY-SA terms');
   assert.equal(await page.locator('#wordText').textContent(), 'apple', 'seeded selection should start on the approved image fixture');
   await page.locator('#imageArea img').waitFor();
   assert.deepEqual(await page.locator('#imageArea img').evaluate((image) => ({
@@ -114,6 +121,7 @@ try {
   assert.equal(await page.locator('#wordField').getAttribute('aria-expanded'), 'true', 'Enter should reveal the card');
   assert.ok((await page.locator('#wordText').getAttribute('class')).includes('visible'));
   assert.ok((await page.locator('#exampleEn').getAttribute('class')).includes('visible'));
+  assert.equal(await page.locator('#transText').textContent(), '/ˈtɛst/', 'verified IPA should keep its source slashes exactly');
   await page.locator('#speakEN_small').click();
   await page.locator('#speakRU_small').click();
   assert.deepEqual(await page.evaluate(() => window.__speechCalls.map((call) => call.lang)), ['en-US', 'ru-RU']);
@@ -126,6 +134,7 @@ try {
   await page.locator('#wordField').focus();
   await page.keyboard.press('Space');
   assert.equal(await page.locator('#wordField').getAttribute('aria-expanded'), 'true', 'Space should reveal the card');
+  assert.equal(await page.locator('#transText').textContent(), 'Транскрипция проверяется', 'pending IPA should retain the review message');
 
   await page.locator('#nextBtn').click();
   assert.equal(await page.locator('#wordText').textContent(), 'run');

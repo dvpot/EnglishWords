@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { approvedAssetPath, isCurrentImageRequest, pickEntry, toCard } from '../app/src/engine.js';
 import { initializeTelegram } from '../app/src/platform.js';
+import { ipaNormalizationRules, normalizeIpa } from '../scripts/ipa-normalization.mjs';
 import { inspectWebp, validateContent } from '../scripts/content-validation.mjs';
 import {
   approveFixtureEntries,
@@ -18,6 +19,7 @@ import {
 const rootDir = fileURLToPath(new URL('..', import.meta.url));
 const liveCatalog = JSON.parse(readFileSync(new URL('../data/content/starter-v1.json', import.meta.url), 'utf8'));
 const liveManifest = JSON.parse(readFileSync(new URL('../data/content/assets-v1.json', import.meta.url), 'utf8'));
+const livePronunciationEvidence = JSON.parse(readFileSync(new URL('../data/content/pronunciation-evidence-v1.json', import.meta.url), 'utf8'));
 
 test('validates live starter content and derives status counts from its current state', async () => {
   const summary = await validateContent({ catalog: liveCatalog, manifest: liveManifest, rootDir, mode: 'draft' });
@@ -27,6 +29,104 @@ test('validates live starter content and derives status counts from its current 
   assert.equal(summary.nullIpaCount, liveCatalog.entries.filter((entry) => entry.pronunciation.ipa === null).length);
   assert.equal(summary.plannedAssetCount, liveManifest.assets.filter((asset) => asset.status === 'planned').length);
   assert.equal(summary.approvedAssetCount, liveManifest.assets.filter((asset) => asset.status === 'approved').length);
+});
+
+test('binds each verified IPA to its source transcription and keeps unresolved IPA pending', async () => {
+  const evidenceById = new Map(livePronunciationEvidence.entries.map((row) => [row.id, row]));
+  const summary = await validateContent({
+    catalog: liveCatalog,
+    manifest: liveManifest,
+    pronunciationEvidence: livePronunciationEvidence,
+    rootDir,
+    mode: 'draft',
+  });
+
+  assert.equal(summary.verifiedIpaCount, 149);
+  assert.equal(summary.pendingIpaCount, 1);
+  for (const entry of liveCatalog.entries) {
+    const evidence = evidenceById.get(entry.id);
+    assert.ok(evidence, `missing evidence row for ${entry.id}`);
+    if (entry.pronunciation.verificationStatus === 'verified') {
+      assert.equal(evidence.transcription.selectedSourceIPA, evidence.transcription.sourceIPA, entry.id);
+      assert.equal(normalizeIpa(evidence.transcription.selectedSourceIPA), entry.pronunciation.ipa, entry.id);
+      assert.deepEqual(ipaNormalizationRules(evidence.transcription.sourceIPA), evidence.transcription.normalization, entry.id);
+      assert.equal(evidence.transcription.normalizedIPA, entry.pronunciation.ipa, entry.id);
+    } else {
+      assert.equal(entry.pronunciation.ipa, null, entry.id);
+      assert.equal(evidence.transcription.selectedSourceIPA, null, entry.id);
+      assert.equal(evidence.transcription.normalizedIPA, null, entry.id);
+    }
+  }
+  assert.equal(liveCatalog.entries.find(({ id }) => id === 'ew-0146').pronunciation.ipa, null);
+});
+
+test('rejects a catalog IPA that no longer matches its recorded source normalization', async () => {
+  const mismatchedEvidence = structuredClone(livePronunciationEvidence);
+  const row = mismatchedEvidence.entries.find(({ id }) => id === 'ew-0001');
+  row.transcription.normalizedIPA = '/incorrect/';
+  await assert.rejects(
+    validateContent({
+      catalog: liveCatalog,
+      manifest: liveManifest,
+      pronunciationEvidence: mismatchedEvidence,
+      rootDir,
+      mode: 'draft',
+    }),
+    (error) => error.name === 'ContentValidationError'
+      && error.errors.some((message) => message.includes('normalized IPA does not match its source transcription at ew-0001'))
+  );
+});
+
+test('rejects a Wiktionary comparison URL that no longer points to its recorded revision', async () => {
+  const mismatchedEvidence = structuredClone(livePronunciationEvidence);
+  const row = mismatchedEvidence.entries.find(({ id }) => id === 'ew-0013');
+  row.source.corroboration.find((source) => source.site === 'Wiktionary').url = 'https://en.wiktionary.org/wiki/door';
+  await assert.rejects(
+    validateContent({
+      catalog: liveCatalog,
+      manifest: liveManifest,
+      pronunciationEvidence: mismatchedEvidence,
+      rootDir,
+      mode: 'draft',
+    }),
+    (error) => error.name === 'ContentValidationError'
+      && error.errors.some((message) => message.includes('Wiktionary corroboration at ew-0013'))
+  );
+});
+
+test('normalizes source notation using the documented broad en-US rules', () => {
+  const examples = [
+    ['/ˈfɑ.ðɚ/', '/ˈfɑðɚ/'],
+    ['/ˈfæm(ə)li/', '/ˈfæməli/'],
+    ['/ˈkɪt͡ʃ(ə)n/', '/ˈkɪt͡ʃən/'],
+    ['/ˈɛm(p).ti/', '/ˈɛmpti/'],
+    ['/ˈtiːr/', '/ˈtiɹ/'],
+    ['/haʊ̯s/', '/haʊs/'],
+    ['/ˈlæ̝mp/', '/ˈlæmp/'],
+  ];
+  for (const [source, normalized] of examples) assert.equal(normalizeIpa(source), normalized);
+  assert.equal(normalizeIpa(null), null);
+});
+
+test('records the three Cambridge confirmations without inventing revision IDs', () => {
+  const byId = new Map(livePronunciationEvidence.entries.map((row) => [row.id, row]));
+  const expected = [
+    ['ew-0013', '/dɔr/', ['/doʊr/'], '/dɔɹ/'],
+    ['ew-0116', '/ˈdɪf.ə.kəlt/', ['/ˈdɪf·ɪ·kəlt, -ˌkʌlt/'], '/ˈdɪfəkəlt/'],
+    ['ew-0134', '/fɔːr/', ['/fɔr/', '/foʊr/'], '/fɔɹ/'],
+  ];
+  for (const [id, sourceIPA, alternatives, normalizedIPA] of expected) {
+    const row = byId.get(id);
+    assert.equal(row.source.site, 'Cambridge Dictionary', id);
+    assert.equal(row.source.revisionId, null, id);
+    assert.equal(row.source.reuseStatus, 'permission-review-required', id);
+    assert.equal(row.transcription.sourceIPA, sourceIPA, id);
+    assert.deepEqual(row.transcription.alternatives, alternatives, id);
+    assert.equal(row.transcription.normalizedIPA, normalizedIPA, id);
+  }
+  const fourSources = byId.get('ew-0134').source.corroboration;
+  assert.ok(fourSources.some((source) => source.site === 'Cambridge American Dictionary'
+    && source.revisionId === null && source.evidence === '/fɔr, foʊr/'));
 });
 
 test('draft mode accepts all-draft and mixed synthetic content; release rejects the mixed remainder', async (t) => {
@@ -50,6 +150,29 @@ test('draft mode accepts all-draft and mixed synthetic content; release rejects 
     (error) => error.name === 'ContentValidationError'
       && error.errors.some((message) => message.includes('ew-9002') && message.includes('draft'))
       && error.errors.some((message) => message.includes('ew-9002') && message.includes('planned'))
+  );
+});
+
+test('release remains blocked until pronunciation redistribution review is approved', async () => {
+  const fixture = plannedContentFixture();
+  fixture.pronunciationEvidence.redistributionStatus = 'review-required';
+  await assert.rejects(
+    validateContent({ ...fixture, rootDir, mode: 'release' }),
+    (error) => error.name === 'ContentValidationError'
+      && error.errors.some((message) => message.includes('redistribution and license compatibility review is not approved'))
+  );
+});
+
+test('release rejects a source with unresolved redistribution permission', async () => {
+  const fixture = plannedContentFixture();
+  fixture.pronunciationEvidence.redistributionStatus = 'approved';
+  fixture.pronunciationEvidence.entries[0].source.site = 'Cambridge Dictionary';
+  fixture.pronunciationEvidence.entries[0].source.reuseStatus = 'permission-review-required';
+  await assert.rejects(
+    validateContent({ ...fixture, rootDir, mode: 'release' }),
+    (error) => error.name === 'ContentValidationError'
+      && error.errors.some((message) => message.includes('ew-9001')
+        && message.includes('requires redistribution permission review'))
   );
 });
 
@@ -151,6 +274,8 @@ test('maps catalog fields to the card without assuming production IPA state', ()
     exampleRu: 'Это слово «яблоко».',
     assetId: 'ew-9001',
   });
+  assert.equal(toCard(liveCatalog.entries.find(({ id }) => id === 'ew-0005')).ipa, '/ˈfæməli/');
+  assert.equal(toCard(liveCatalog.entries.find(({ id }) => id === 'ew-0146')).ipa, null);
 });
 
 test('only exposes an approved illustration path and ignores stale image callbacks', () => {

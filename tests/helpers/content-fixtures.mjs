@@ -29,10 +29,18 @@ export function plannedContentFixture() {
   }));
   const pronunciationEvidence = {
     schemaVersion: 1,
+    redistributionStatus: 'approved',
     entries: entries.map(({ id, lemma, pronunciation }) => ({
       id,
       verificationStatus: pronunciation.verificationStatus,
       reviewConfidence: pronunciation.reviewConfidence,
+      transcription: {
+        sourceIPA: null,
+        alternatives: [],
+        selectedSourceIPA: null,
+        normalizedIPA: null,
+        normalization: [],
+      },
       source: {
         site: 'Test fixture',
         title: lemma,
@@ -41,6 +49,7 @@ export function plannedContentFixture() {
         accessedAt: '2026-12-14',
         variety: 'not applicable',
         license: 'synthetic test fixture',
+        reuseStatus: 'cleared',
         method: 'Synthetic fixture only; not a pronunciation source.',
         corroboration: [],
       },
@@ -120,11 +129,18 @@ export function approveFixtureEntries(fixture, countOrIndexes, imageBytes) {
     const pronunciationEvidence = fixture.pronunciationEvidence.entries.find(({ id }) => id === entry.id);
     const bytes = imageBytes[imageIndex];
     entry.editorialStatus = 'reviewed';
-    entry.pronunciation.ipa = 'test-fixture-only';
+    entry.pronunciation.ipa = '/ˈtɛst/';
     entry.pronunciation.verificationStatus = 'verified';
     entry.pronunciation.reviewConfidence = 'high';
     pronunciationEvidence.verificationStatus = 'verified';
     pronunciationEvidence.reviewConfidence = 'high';
+    pronunciationEvidence.transcription = {
+      sourceIPA: '/ˈtɛst/',
+      alternatives: [],
+      selectedSourceIPA: '/ˈtɛst/',
+      normalizedIPA: '/ˈtɛst/',
+      normalization: [],
+    };
     entry.editorialReview = {
       reviewer: 'synthetic test fixture',
       source: 'synthetic test fixture; not an editorial source',

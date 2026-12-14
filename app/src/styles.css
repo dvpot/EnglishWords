@@ -222,6 +222,25 @@ button[hidden]{ display:none; }
 }
 .btn:hover{ background:var(--accent-dark); }
 
+.pronunciation-attribution{
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.5;
+}
+.pronunciation-attribution summary{
+  cursor:pointer;
+  text-align:center;
+}
+.pronunciation-attribution__body{
+  max-height:42vh;
+  overflow:auto;
+  padding:8px 4px 0;
+}
+.pronunciation-attribution__body p{ margin:8px 0; }
+.pronunciation-attribution__body ul{ padding-left:20px; }
+.pronunciation-attribution__body li{ margin:6px 0; }
+.pronunciation-attribution__body a{ color:var(--accent-dark); }
+
 /* адаптив: чуть уменьшаем шрифты на очень маленьких экранах */
 @media (max-width:420px){
   .word-text{ font-size:20px; }

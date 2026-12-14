@@ -11,6 +11,7 @@ export function prepareProjectSandbox(root) {
   cpSync(join(sourceRoot, 'vite.config.js'), join(root, 'vite.config.js'));
   cpSync(join(sourceRoot, 'package.json'), join(root, 'package.json'));
   cpSync(join(sourceRoot, 'scripts/content-validation.mjs'), join(root, 'scripts/content-validation.mjs'));
+  cpSync(join(sourceRoot, 'scripts/ipa-normalization.mjs'), join(root, 'scripts/ipa-normalization.mjs'));
   cpSync(join(sourceRoot, 'scripts/webp-decoder.mjs'), join(root, 'scripts/webp-decoder.mjs'));
   cpSync(join(sourceRoot, 'data/content/starter-v1.schema.json'), join(root, 'data/content/starter-v1.schema.json'));
   cpSync(join(sourceRoot, 'data/content/assets-v1.schema.json'), join(root, 'data/content/assets-v1.schema.json'));
