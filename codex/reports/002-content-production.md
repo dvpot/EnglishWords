@@ -28,7 +28,7 @@ Telegram static hosting настроен в `tgcloud.jsonc` на локальн�
 - Browser QA прошла для WebP decode, нейтральной placeholder без сетевого запроса, image error fallback, устаревшего callback, seeded no-repeat selection, keyboard reveal, Telegram/browser-only контекстов, речи EN/RU и ширины 390 px.
 - `npm run validate:release` завершилась ожидаемым отказом: 758 блокирующих ошибок, поскольку 150 карточек остаются draft, 4 IPA не подтверждены, а 150 иллюстраций плановые и отсутствуют. Это подтверждает, что материал этапа A нельзя выпустить как готовый релиз.
 - `git diff --check` — успешно.
-- Статус GitHub Actions: ожидает push проверенного коммита; после запуска CI сюда будут добавлены run URL, результат и SHA проверенного коммита.
+- GitHub Actions прошёл для push: [49317199815](https://github.com/dvpot/EnglishWords/actions/runs/49317199815) и для события PR: [49317213742](https://github.com/dvpot/EnglishWords/actions/runs/49317213742). Оба запуска завершились `success` на head `5c90c855a531cbc6bfb9479e253320039f5225e7`.
 
 ## Ограничения и следующая точка
 
