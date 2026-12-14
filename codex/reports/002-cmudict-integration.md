@@ -178,7 +178,7 @@
 
 - Независимая пересборка кандидата из закреплённого словаря дала побайтно идентичный JSON с SHA-256 `3446f3b9e3ab31be00bdddb1ee70aa735cd1c60bc0cad803bc908c55cddf1b4a`.
 - `npm run check` — успешно: 39/39 тестов; draft content validation — 150 карточек, 150 assets, 0 draft карточек, 150 подтверждённых IPA, 0 pending, 150 planned assets; baseline — 82/82 записей, 44/44 прежних image blobs сохранены в истории. Оба draft build совпали; статический payload включает HTML, JS/CSS и полный CMUdict LICENSE, SHA-256 `700e5f8451742c8023bd77f236ea44979fc171d00967cce42a402fbad41ae4ff`. Browser QA прошла.
-- Локальная проверка выполнена на Node.js `24.24.0`; проект и GitHub CI закреплены на Node.js `26.15.0`. CI итогового commit в PR #2 будет указан после завершения GitHub Actions.
+- Локальная проверка выполнена на Node.js `24.24.0`; проект и GitHub CI закреплены на Node.js `26.15.0`. GitHub Actions на implementation head `a778ba47785717d59e178899bed12728697c7544` в PR #2 завершился успешно: [run #34](https://github.com/dvpot/EnglishWords/actions/runs/49378474514). Push-run #33 на момент записи ещё выполняется; успешный PR-run прошёл все шаги с `npm ci`, установкой Chromium и полным `npm run check`.
 - `npm run validate:release` — ожидаемо завершилась с отказом: 450 блокирующих ошибок отсутствующих файлов для 150 assets со статусом `planned`. Ошибок IPA, редакционного review или attribution gate нет.
 - `git diff --check` — успешно.
 - Массовая генерация изображений, merge, release build и публикация в Telegram не выполнялись.
