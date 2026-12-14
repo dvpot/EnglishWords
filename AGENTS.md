@@ -1,0 +1,3 @@
+# EnglishWords agent instructions
+
+Read README.md, docs/ARCHITECTURE.md, docs/DATA_MIGRATION.md, docs/WORKFLOW.md, docs/ROADMAP.md and the active Codex task. Keep the existing review branch in scope. No production deployment, credentials, force-push or destructive migration in Task 001. Preserve all baseline IDs, fields and asset blobs. Do not import private reference code into this public repo. Confirm versions from official registry; commit a reproducible lockfile and CI. Tests must live outside tgcloud/ deployable modules. Never claim tests ran unless they did. Use English in code/docs/tasks. 
