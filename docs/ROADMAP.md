@@ -1,9 +1,9 @@
-# Roadmap
+# План развития
 
-1. Task 001 — Serverless-ready foundation, new 150-entry draft catalog integration, asset pipeline, test/build/CI and runtime-safe layout. R001–R004 remediated on `redesign/serverless-foundation`; awaiting ChatGPT re-review. No deployment or merge.
-2. Task 002 — editorial and asset production: style pilot with 8 new illustrations, owner approval, verify IPA and examples, generate and review 150 new assets. May be coordinated alongside subsequent software work, but not bypass release gate.
-3. Task 003 — minimal Telegram bot /start and platform adapter, verified endpoints, SQLite and concurrency-safe account progress, reset/deletion.
-4. Task 004 — learning modes, mixed/topic sessions, review and progress; SRS design, optional reminders after explicit product decision.
-5. Task 005 — staging, device QA, verified app identity, reproducible deploy and rollback. No release until all content and runtime gates pass and owner authorizes.
+1. **Task 001 — завершён.** Фундамент Telegram Serverless, интеграция 150 черновых записей, пайплайн ресурсов, сборка, тесты, CI. R001–R004 приняты, PR #1 объединён в main (4d507c6bce5b8cd93a6b0cce0f3d032ea6381602). Публикация не выполнялась.
+2. **Task 002 — активен.** Редакционная проверка 150 записей, проверка IPA и примеров; эталонная серия из 8 новых иллюстраций; согласование стиля владельцем; подготовка и контроль всех 150 изображений. Первый этап — редакционная работа, подготовка эталонов и перевод документации. Массовая генерация только после согласования. Без публикации.
+3. **Task 003 — ожидает.** Telegram bot /start, адаптер платформы, проверенные endpoints, SQLite, согласованность прогресса, сброс и удаление данных.
+4. **Task 004 — ожидает.** Режимы обучения, тематические и смешанные занятия, повторение и прогресс, проектирование SRS. Напоминания только по отдельному продуктовому решению.
+5. **Task 005 — ожидает.** Staging, QA на устройствах, проверка App ID, воспроизводимое развёртывание и откат. Публикация только после выполнения всех критериев и разрешения владельца.
 
-Sequence and later features are proposals, subject to owner decisions. Do not implement later scope during Task 001.
+Порядок и объём будущих задач уточняются с владельцем. Не реализовывать последующие задачи в Task 002.

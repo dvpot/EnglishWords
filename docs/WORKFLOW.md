@@ -1,5 +1,12 @@
-# Workflow
+# Порядок работы
 
-Owner sets product scope and authorizes production releases. ChatGPT researches, designs, prepares tasks, reviews and coordinates. Codex implements, runs local checks and performs separately authorized Telegram operations. Source of truth: dvpot/EnglishWords main. Work on feature branches and open PRs. Do not overwrite existing work or force-push. No merge before acceptance and review; do not assume authorization from other projects.
+Владелец определяет продуктовые требования и отдельно разрешает публикацию в Telegram. ChatGPT исследует, проектирует, формирует задания, проводит Review и координирует. Codex реализует, выполняет локальные проверки и отдельно разрешённые операции Telegram. Источник истины — GitHub dvpot/EnglishWords, main. Изменения через рабочие ветки и PR. Не перезаписывать чужую работу; не применять force-push. Merge только после приёмки и Review; не переносить полномочия из других проектов.
 
-Read AGENTS.md, roadmap, architecture, active task, and deployment rules. Use English in repository technical docs/tasks/reports, Russian in owner chat. One scoped task at a time. Report commit SHA, exact commands/results, test coverage, known issues, deployment state, and next action in codex/reports/. Do not claim local/live verification from a GitHub edit. Never expose tokens or private reference code. Task 001 remediation R001–R004 is complete on redesign/serverless-foundation; PR #1 is open and unmerged, awaiting ChatGPT re-review. Task 002 is not activated until acceptance.
+## Язык
+Общение обоих агентов с владельцем, авторская проектная документация, задания, отчёты, Review, Issue, PR и новые сообщения коммитов — на русском. Код, имена API, команды, идентификаторы, оригинальные внешние справочники и логи, английские учебные примеры и промпты сохраняются на исходном языке. Старые документы переводятся без потери требований или истории.
+
+## Цикл задания
+Прочитать AGENTS.md, Roadmap, архитектуру, активное задание и правила публикации. Одно ограниченное по объёму задание за раз. В codex/reports/ фиксировать SHA, команды, фактические результаты, тесты, ограничения, состояние публикации и следующий шаг. Не выдавать редактирование GitHub за локальную проверку. Не публиковать секреты. После работы Codex запросить Review ChatGPT. После принятия — Merge и переход к следующему заданию по Roadmap.
+
+## Текущее состояние
+Task 001 принят после исправления R001–R004; PR #1 объединён в main, merge commit 4d507c6bce5b8cd93a6b0cce0f3d032ea6381602. Проверенный head 05198f6bc6b108c2ab735108c2711ad201563554, CI 49294235976. Telegram не менялся. Активен Task 002, task/002-content-production. Первая контрольная точка — редакционная проверка и эталонный комплект, утверждение владельцем до массовой генерации.

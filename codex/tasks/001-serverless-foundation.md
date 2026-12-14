@@ -1,5 +1,5 @@
 # Task 001 — Serverless foundation and migration verification
-Status: R001–R004 remediated; awaiting ChatGPT re-review. Assignee: Codex. Base: cebb699bf9d2b645022f5f413a09e6e8bf9ac53b. Implemented on redesign/serverless-foundation; see [execution report](../reports/001-serverless-foundation.md) and PR #1.
+Status: accepted and merged; see [приёмка](../reviews/001-acceptance.md). Merge commit 4d507c6bce5b8cd93a6b0cce0f3d032ea6381602. Historical task; no further work required.
 
 ## Goal
 Complete the structural redesign and integrate the superseding 150-entry draft catalog staged by ChatGPT. Read docs/content/CONTENT_STRATEGY.md, IMAGE_STYLE_GUIDE.md and CONTENT_PIPELINE.md. Legacy 82/44 parity is historical only. No live deployment or database migration.
