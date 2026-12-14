@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, lstatSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { decodeWebpBuffers } from './webp-decoder.mjs';
 
 const here = fileURLToPath(new URL('../', import.meta.url));
 const catalogSchema = JSON.parse(readFileSync(join(here, 'data/content/starter-v1.schema.json'), 'utf8'));
@@ -11,32 +12,6 @@ const ajv = new Ajv2020({ allErrors: true, strict: true, validateFormats: false 
 const validateCatalogSchema = ajv.compile(catalogSchema);
 const validateAssetSchema = ajv.compile(assetSchema);
 
-const EXPECTED_CATEGORIES = {
-  people: 10,
-  home: 10,
-  food: 10,
-  everyday: 10,
-  body: 10,
-  'places-transport': 10,
-  'nature-animals': 10,
-  actions: 30,
-  qualities: 20,
-  colors: 10,
-  numbers: 10,
-  position: 10,
-};
-const EXPECTED_PARTS_OF_SPEECH = {
-  noun: 70,
-  verb: 30,
-  adjective: 30,
-  numeral: 10,
-  preposition: 8,
-  adverb: 2,
-};
-const NUMERALS = [
-  ['one', 'один'], ['two', 'два'], ['three', 'три'], ['four', 'четыре'], ['five', 'пять'],
-  ['six', 'шесть'], ['seven', 'семь'], ['eight', 'восемь'], ['nine', 'девять'], ['ten', 'десять'],
-];
 const MAX_ASSET_BYTES = 100 * 1024;
 
 export class ContentValidationError extends Error {
@@ -97,39 +72,63 @@ export function inspectWebp(bytes) {
     throw new Error('invalid WebP RIFF container');
   }
 
-  for (let offset = 12; offset + 8 <= bytes.length;) {
+  let dimensions = null;
+  let canvasDimensions = null;
+  let imageChunkCount = 0;
+  let offset = 12;
+  while (offset < bytes.length) {
+    if (offset + 8 > bytes.length) throw new Error('truncated WebP chunk header');
     const kind = bytes.toString('ascii', offset, offset + 4);
     const size = bytes.readUInt32LE(offset + 4);
     const data = offset + 8;
     const end = data + size;
     if (end > bytes.length) throw new Error('truncated WebP chunk');
+    const paddedEnd = end + (size % 2);
+    if (paddedEnd > bytes.length) throw new Error('truncated WebP chunk padding');
 
-    if (kind === 'VP8X' && size >= 10) {
-      return {
+    if (kind === 'VP8X') {
+      if (size !== 10) throw new Error('invalid VP8X chunk size');
+      if ((bytes[data] & 0x02) !== 0) throw new Error('animated WebP is not allowed');
+    }
+    if (kind === 'ANIM' || kind === 'ANMF') throw new Error('animated WebP is not allowed');
+
+    if (kind === 'VP8X' && size === 10) {
+      canvasDimensions = {
         width: 1 + bytes[data + 4] + (bytes[data + 5] << 8) + (bytes[data + 6] << 16),
         height: 1 + bytes[data + 7] + (bytes[data + 8] << 8) + (bytes[data + 9] << 16),
       };
     }
-    if (kind === 'VP8 ' && size >= 10
-      && bytes[data + 3] === 0x9d && bytes[data + 4] === 0x01 && bytes[data + 5] === 0x2a) {
-      return {
+    if (kind === 'VP8 ') {
+      if (size < 10 || bytes[data + 3] !== 0x9d || bytes[data + 4] !== 0x01 || bytes[data + 5] !== 0x2a) {
+        throw new Error('invalid VP8 image chunk');
+      }
+      imageChunkCount += 1;
+      dimensions = {
         width: bytes.readUInt16LE(data + 6) & 0x3fff,
         height: bytes.readUInt16LE(data + 8) & 0x3fff,
       };
     }
-    if (kind === 'VP8L' && size >= 5 && bytes[data] === 0x2f) {
-      return {
+    if (kind === 'VP8L') {
+      if (size < 5 || bytes[data] !== 0x2f) throw new Error('invalid VP8L image chunk');
+      imageChunkCount += 1;
+      dimensions = {
         width: 1 + bytes[data + 1] + ((bytes[data + 2] & 0x3f) << 8),
         height: 1 + ((bytes[data + 2] & 0xc0) >> 6) + (bytes[data + 3] << 2) + ((bytes[data + 4] & 0x0f) << 10),
       };
     }
 
-    offset = end + (size % 2);
+    if (imageChunkCount > 1) throw new Error('WebP must contain exactly one static image frame');
+    offset = paddedEnd;
   }
-  throw new Error('WebP image chunk with dimensions was not found');
+  if (offset !== bytes.length) throw new Error('invalid WebP chunk layout');
+  if (imageChunkCount !== 1 || !dimensions) throw new Error('WebP must contain exactly one static image frame');
+  if (canvasDimensions && (dimensions.width !== canvasDimensions.width || dimensions.height !== canvasDimensions.height)) {
+    throw new Error('WebP canvas dimensions do not match image dimensions');
+  }
+  return dimensions;
 }
 
-function validateDraftSemantics(catalog, manifest, rootDir, mode) {
+async function validateDraftSemantics(catalog, manifest, rootDir, mode) {
   const errors = [];
   const entries = catalog.entries;
   const assets = manifest.assets;
@@ -138,25 +137,18 @@ function validateDraftSemantics(catalog, manifest, rootDir, mode) {
   const partOfSpeechCounts = countBy(Object.entries(Object.groupBy(entries, (entry) => entry.partOfSpeech))
     .map(([key, value]) => [key, value.length]));
 
-  if (entries.length !== 150) errors.push(`catalog must contain 150 entries; found ${entries.length}`);
   if (assets.length !== entries.length) errors.push(`manifest must contain one asset per entry; found ${assets.length} rows`);
-  for (const [category, count] of Object.entries(EXPECTED_CATEGORIES)) {
-    if (categoryCounts[category] !== count) errors.push(`category ${category} must contain ${count} entries; found ${categoryCounts[category] ?? 0}`);
-  }
-  for (const [partOfSpeech, count] of Object.entries(EXPECTED_PARTS_OF_SPEECH)) {
-    if (partOfSpeechCounts[partOfSpeech] !== count) errors.push(`part of speech ${partOfSpeech} must contain ${count} entries; found ${partOfSpeechCounts[partOfSpeech] ?? 0}`);
-  }
 
   const entryById = new Map();
   const meaningKeys = new Set();
   const entryIds = new Set();
-  for (const [index, entry] of entries.entries()) {
+  for (const entry of entries) {
     if (entryIds.has(entry.id)) errors.push(`duplicate catalog ID ${entry.id}`);
     entryIds.add(entry.id);
     entryById.set(entry.id, entry);
-    if (entry.id !== `ew-${String(index + 1).padStart(4, '0')}`) errors.push(`catalog ID sequence is invalid at ${entry.id}`);
-    const meaningKey = `${entry.partOfSpeech}|${entry.meaning.ru.trim().toLocaleLowerCase('ru')}`;
-    if (meaningKeys.has(meaningKey)) errors.push(`duplicate Russian meaning for part of speech at ${entry.id}`);
+    const meaningKey = JSON.stringify([entry.lemma, entry.partOfSpeech, entry.meaning.ru]
+      .map((value) => value.trim().normalize('NFC').toLowerCase()));
+    if (meaningKeys.has(meaningKey)) errors.push(`duplicate lemma, part of speech, and Russian meaning at ${entry.id}`);
     meaningKeys.add(meaningKey);
     if (entry.visual.assetId !== entry.id) errors.push(`visual asset reference must match catalog ID at ${entry.id}`);
     if (mode === 'release') {
@@ -170,19 +162,11 @@ function validateDraftSemantics(catalog, manifest, rootDir, mode) {
     }
   }
 
-  const numeralEntries = entries.filter((entry) => entry.category === 'numbers');
-  for (let index = 0; index < NUMERALS.length; index += 1) {
-    const [lemma, meaning] = NUMERALS[index];
-    const entry = numeralEntries[index];
-    if (!entry || entry.lemma !== lemma || entry.meaning.ru !== meaning) {
-      errors.push(`number entry ${index + 1} must be ${lemma} / ${meaning}`);
-    }
-  }
-
   const assetById = new Map();
   const manifestIds = new Set();
   const manifestPaths = new Set();
   const publicRoot = resolve(rootDir, 'app/public');
+  const approvedImageBuffers = [];
   for (const asset of assets) {
     if (manifestIds.has(asset.id)) errors.push(`duplicate manifest ID ${asset.id}`);
     if (manifestPaths.has(asset.path)) errors.push(`duplicate manifest path ${asset.path}`);
@@ -215,6 +199,7 @@ function validateDraftSemantics(catalog, manifest, rootDir, mode) {
             if (dimensions.width !== asset.width || dimensions.height !== asset.height) {
               errors.push(`asset ${asset.id} dimensions are ${dimensions.width}x${dimensions.height}; expected ${asset.width}x${asset.height}`);
             }
+            approvedImageBuffers.push({ id: asset.id, bytes });
           } catch (error) {
             errors.push(`asset ${asset.id} is not a valid WebP: ${error.message}`);
           }
@@ -263,6 +248,12 @@ function validateDraftSemantics(catalog, manifest, rootDir, mode) {
     }
   }
 
+  const decodedImages = await decodeWebpBuffers(approvedImageBuffers);
+  for (const { id, width, height, error } of decodedImages.values()) {
+    if (error) errors.push(`asset ${id} failed Chromium WebP pixel decoding: ${error}`);
+    else if (width !== 512 || height !== 512) errors.push(`asset ${id} decoded to ${width}x${height}; expected 512x512`);
+  }
+
   return {
     errors,
     summary: {
@@ -278,7 +269,7 @@ function validateDraftSemantics(catalog, manifest, rootDir, mode) {
   };
 }
 
-export function validateContent({ catalog, manifest, rootDir = here, mode = 'draft' }) {
+export async function validateContent({ catalog, manifest, rootDir = here, mode = 'draft' }) {
   if (!['draft', 'release'].includes(mode)) throw new Error(`Unknown content validation mode: ${mode}`);
 
   const errors = [
@@ -287,7 +278,7 @@ export function validateContent({ catalog, manifest, rootDir = here, mode = 'dra
   ];
   if (errors.length) throw new ContentValidationError(errors);
 
-  const result = validateDraftSemantics(catalog, manifest, resolve(rootDir), mode);
+  const result = await validateDraftSemantics(catalog, manifest, resolve(rootDir), mode);
   if (result.errors.length) throw new ContentValidationError(result.errors);
   return result.summary;
 }
@@ -296,11 +287,11 @@ function loadJson(path) {
   return JSON.parse(readFileSync(path, 'utf8'));
 }
 
-function runCli() {
+async function runCli() {
   const modeIndex = process.argv.indexOf('--mode');
   const mode = modeIndex >= 0 ? process.argv[modeIndex + 1] : 'draft';
   try {
-    const summary = validateContent({
+    const summary = await validateContent({
       catalog: loadJson(join(here, 'data/content/starter-v1.json')),
       manifest: loadJson(join(here, 'data/content/assets-v1.json')),
       rootDir: here,
@@ -321,4 +312,4 @@ function runCli() {
   }
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) runCli();
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await runCli();

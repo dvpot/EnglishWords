@@ -1,5 +1,4 @@
-import catalog from '../../data/content/starter-v1.json';
-import manifest from '../../data/content/assets-v1.json';
+import { catalog, manifest } from './content.js';
 import { approvedAssetPath, isCurrentImageRequest, pickEntry, toCard } from './engine.js';
 import { initializeTelegram } from './platform.js';
 import { speak, stopSpeech } from './speech.js';

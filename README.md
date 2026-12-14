@@ -8,7 +8,7 @@ GitHub is the source of truth. Telegram Serverless is the sole intended producti
 
 Pinned local toolchain: Node.js 26.15.0 LTS, Vite 8.4.3, Ajv 8.20.0, `@tgcloud/cli` 0.3.0, and Playwright 1.66.0 for browser QA. The lockfile pins transitive dependencies. The official `@tgcloud/create-bot` 0.1.1 scaffold was checked in a temporary directory; its CLI 0.3.0 SDK reference is saved at [docs/tgcloud-sdk.md](docs/tgcloud-sdk.md).
 
-Run `npm ci`, `npx playwright install chromium`, `npm run check`, and `npm run dev`. The development catalog is intentionally marked as draft and shows a neutral placeholder for each planned illustration. `npm run build` writes a local QA build to `dist-draft/`, outside Telegram's configured deployment folder. Only `npm run build:release` writes `dist/`, and it fails closed until editorial review, IPA, and all 150 approved illustrations pass validation.
+Run `npm ci`, `npx playwright install chromium`, `npm run check`, and `npm run dev`. The development catalog is intentionally marked as draft and shows a neutral placeholder for each planned illustration. `npm run build` writes a local QA build to `dist-draft/`, outside Telegram's configured deployment folder. `npm run build:release` clears stale `dist/`, validates into `.release-staging/`, checks the exact payload and publishes `dist/` only on success. It fails closed until editorial review, verified IPA, and all approved illustrations pass validation.
 
 - [Architecture](docs/ARCHITECTURE.md)
 - [Data migration](docs/DATA_MIGRATION.md)
