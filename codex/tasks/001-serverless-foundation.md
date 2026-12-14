@@ -1,5 +1,5 @@
 # Task 001 — Serverless foundation and migration verification
-Status: active; assignee: Codex. Base: cebb699bf9d2b645022f5f413a09e6e8bf9ac53b. Work on redesign/serverless-foundation and update its draft PR.
+Status: complete; assignee: Codex. Base: cebb699bf9d2b645022f5f413a09e6e8bf9ac53b. Implemented on redesign/serverless-foundation; see [execution report](../reports/001-serverless-foundation.md) and PR #1.
 
 ## Goal
 Complete the structural redesign and integrate the superseding 150-entry draft catalog staged by ChatGPT. Read docs/content/CONTENT_STRATEGY.md, IMAGE_STYLE_GUIDE.md and CONTENT_PIPELINE.md. Legacy 82/44 parity is historical only. No live deployment or database migration.
