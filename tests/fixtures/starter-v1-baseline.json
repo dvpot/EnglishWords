@@ -1,0 +1,820 @@
+{
+  "order": [
+    "ew-0001",
+    "ew-0002",
+    "ew-0003",
+    "ew-0004",
+    "ew-0005",
+    "ew-0006",
+    "ew-0007",
+    "ew-0008",
+    "ew-0009",
+    "ew-0010",
+    "ew-0011",
+    "ew-0012",
+    "ew-0013",
+    "ew-0014",
+    "ew-0015",
+    "ew-0016",
+    "ew-0017",
+    "ew-0018",
+    "ew-0019",
+    "ew-0020",
+    "ew-0021",
+    "ew-0022",
+    "ew-0023",
+    "ew-0024",
+    "ew-0025",
+    "ew-0026",
+    "ew-0027",
+    "ew-0028",
+    "ew-0029",
+    "ew-0030",
+    "ew-0031",
+    "ew-0032",
+    "ew-0033",
+    "ew-0034",
+    "ew-0035",
+    "ew-0036",
+    "ew-0037",
+    "ew-0038",
+    "ew-0039",
+    "ew-0040",
+    "ew-0041",
+    "ew-0042",
+    "ew-0043",
+    "ew-0044",
+    "ew-0045",
+    "ew-0046",
+    "ew-0047",
+    "ew-0048",
+    "ew-0049",
+    "ew-0050",
+    "ew-0051",
+    "ew-0052",
+    "ew-0053",
+    "ew-0054",
+    "ew-0055",
+    "ew-0056",
+    "ew-0057",
+    "ew-0058",
+    "ew-0059",
+    "ew-0060",
+    "ew-0061",
+    "ew-0062",
+    "ew-0063",
+    "ew-0064",
+    "ew-0065",
+    "ew-0066",
+    "ew-0067",
+    "ew-0068",
+    "ew-0069",
+    "ew-0070",
+    "ew-0071",
+    "ew-0072",
+    "ew-0073",
+    "ew-0074",
+    "ew-0075",
+    "ew-0076",
+    "ew-0077",
+    "ew-0078",
+    "ew-0079",
+    "ew-0080",
+    "ew-0081",
+    "ew-0082",
+    "ew-0083",
+    "ew-0084",
+    "ew-0085",
+    "ew-0086",
+    "ew-0087",
+    "ew-0088",
+    "ew-0089",
+    "ew-0090",
+    "ew-0091",
+    "ew-0092",
+    "ew-0093",
+    "ew-0094",
+    "ew-0095",
+    "ew-0096",
+    "ew-0097",
+    "ew-0098",
+    "ew-0099",
+    "ew-0100",
+    "ew-0101",
+    "ew-0102",
+    "ew-0103",
+    "ew-0104",
+    "ew-0105",
+    "ew-0106",
+    "ew-0107",
+    "ew-0108",
+    "ew-0109",
+    "ew-0110",
+    "ew-0111",
+    "ew-0112",
+    "ew-0113",
+    "ew-0114",
+    "ew-0115",
+    "ew-0116",
+    "ew-0117",
+    "ew-0118",
+    "ew-0119",
+    "ew-0120",
+    "ew-0121",
+    "ew-0122",
+    "ew-0123",
+    "ew-0124",
+    "ew-0125",
+    "ew-0126",
+    "ew-0127",
+    "ew-0128",
+    "ew-0129",
+    "ew-0130",
+    "ew-0131",
+    "ew-0132",
+    "ew-0133",
+    "ew-0134",
+    "ew-0135",
+    "ew-0136",
+    "ew-0137",
+    "ew-0138",
+    "ew-0139",
+    "ew-0140",
+    "ew-0141",
+    "ew-0142",
+    "ew-0143",
+    "ew-0144",
+    "ew-0145",
+    "ew-0146",
+    "ew-0147",
+    "ew-0148",
+    "ew-0149",
+    "ew-0150"
+  ],
+  "identities": {
+    "ew-0001": {
+      "lemma": "mother",
+      "partOfSpeech": "noun"
+    },
+    "ew-0002": {
+      "lemma": "father",
+      "partOfSpeech": "noun"
+    },
+    "ew-0003": {
+      "lemma": "child",
+      "partOfSpeech": "noun"
+    },
+    "ew-0004": {
+      "lemma": "friend",
+      "partOfSpeech": "noun"
+    },
+    "ew-0005": {
+      "lemma": "family",
+      "partOfSpeech": "noun"
+    },
+    "ew-0006": {
+      "lemma": "man",
+      "partOfSpeech": "noun"
+    },
+    "ew-0007": {
+      "lemma": "woman",
+      "partOfSpeech": "noun"
+    },
+    "ew-0008": {
+      "lemma": "teacher",
+      "partOfSpeech": "noun"
+    },
+    "ew-0009": {
+      "lemma": "doctor",
+      "partOfSpeech": "noun"
+    },
+    "ew-0010": {
+      "lemma": "person",
+      "partOfSpeech": "noun"
+    },
+    "ew-0011": {
+      "lemma": "house",
+      "partOfSpeech": "noun"
+    },
+    "ew-0012": {
+      "lemma": "room",
+      "partOfSpeech": "noun"
+    },
+    "ew-0013": {
+      "lemma": "door",
+      "partOfSpeech": "noun"
+    },
+    "ew-0014": {
+      "lemma": "window",
+      "partOfSpeech": "noun"
+    },
+    "ew-0015": {
+      "lemma": "table",
+      "partOfSpeech": "noun"
+    },
+    "ew-0016": {
+      "lemma": "chair",
+      "partOfSpeech": "noun"
+    },
+    "ew-0017": {
+      "lemma": "bed",
+      "partOfSpeech": "noun"
+    },
+    "ew-0018": {
+      "lemma": "kitchen",
+      "partOfSpeech": "noun"
+    },
+    "ew-0019": {
+      "lemma": "bathroom",
+      "partOfSpeech": "noun"
+    },
+    "ew-0020": {
+      "lemma": "lamp",
+      "partOfSpeech": "noun"
+    },
+    "ew-0021": {
+      "lemma": "water",
+      "partOfSpeech": "noun"
+    },
+    "ew-0022": {
+      "lemma": "bread",
+      "partOfSpeech": "noun"
+    },
+    "ew-0023": {
+      "lemma": "milk",
+      "partOfSpeech": "noun"
+    },
+    "ew-0024": {
+      "lemma": "egg",
+      "partOfSpeech": "noun"
+    },
+    "ew-0025": {
+      "lemma": "apple",
+      "partOfSpeech": "noun"
+    },
+    "ew-0026": {
+      "lemma": "banana",
+      "partOfSpeech": "noun"
+    },
+    "ew-0027": {
+      "lemma": "rice",
+      "partOfSpeech": "noun"
+    },
+    "ew-0028": {
+      "lemma": "meat",
+      "partOfSpeech": "noun"
+    },
+    "ew-0029": {
+      "lemma": "fish",
+      "partOfSpeech": "noun"
+    },
+    "ew-0030": {
+      "lemma": "soup",
+      "partOfSpeech": "noun"
+    },
+    "ew-0031": {
+      "lemma": "phone",
+      "partOfSpeech": "noun"
+    },
+    "ew-0032": {
+      "lemma": "key",
+      "partOfSpeech": "noun"
+    },
+    "ew-0033": {
+      "lemma": "book",
+      "partOfSpeech": "noun"
+    },
+    "ew-0034": {
+      "lemma": "bag",
+      "partOfSpeech": "noun"
+    },
+    "ew-0035": {
+      "lemma": "pen",
+      "partOfSpeech": "noun"
+    },
+    "ew-0036": {
+      "lemma": "cup",
+      "partOfSpeech": "noun"
+    },
+    "ew-0037": {
+      "lemma": "shoe",
+      "partOfSpeech": "noun"
+    },
+    "ew-0038": {
+      "lemma": "shirt",
+      "partOfSpeech": "noun"
+    },
+    "ew-0039": {
+      "lemma": "money",
+      "partOfSpeech": "noun"
+    },
+    "ew-0040": {
+      "lemma": "clock",
+      "partOfSpeech": "noun"
+    },
+    "ew-0041": {
+      "lemma": "head",
+      "partOfSpeech": "noun"
+    },
+    "ew-0042": {
+      "lemma": "eye",
+      "partOfSpeech": "noun"
+    },
+    "ew-0043": {
+      "lemma": "ear",
+      "partOfSpeech": "noun"
+    },
+    "ew-0044": {
+      "lemma": "nose",
+      "partOfSpeech": "noun"
+    },
+    "ew-0045": {
+      "lemma": "mouth",
+      "partOfSpeech": "noun"
+    },
+    "ew-0046": {
+      "lemma": "hand",
+      "partOfSpeech": "noun"
+    },
+    "ew-0047": {
+      "lemma": "arm",
+      "partOfSpeech": "noun"
+    },
+    "ew-0048": {
+      "lemma": "leg",
+      "partOfSpeech": "noun"
+    },
+    "ew-0049": {
+      "lemma": "foot",
+      "partOfSpeech": "noun"
+    },
+    "ew-0050": {
+      "lemma": "hair",
+      "partOfSpeech": "noun"
+    },
+    "ew-0051": {
+      "lemma": "school",
+      "partOfSpeech": "noun"
+    },
+    "ew-0052": {
+      "lemma": "shop",
+      "partOfSpeech": "noun"
+    },
+    "ew-0053": {
+      "lemma": "hospital",
+      "partOfSpeech": "noun"
+    },
+    "ew-0054": {
+      "lemma": "park",
+      "partOfSpeech": "noun"
+    },
+    "ew-0055": {
+      "lemma": "street",
+      "partOfSpeech": "noun"
+    },
+    "ew-0056": {
+      "lemma": "car",
+      "partOfSpeech": "noun"
+    },
+    "ew-0057": {
+      "lemma": "bus",
+      "partOfSpeech": "noun"
+    },
+    "ew-0058": {
+      "lemma": "train",
+      "partOfSpeech": "noun"
+    },
+    "ew-0059": {
+      "lemma": "bike",
+      "partOfSpeech": "noun"
+    },
+    "ew-0060": {
+      "lemma": "city",
+      "partOfSpeech": "noun"
+    },
+    "ew-0061": {
+      "lemma": "sun",
+      "partOfSpeech": "noun"
+    },
+    "ew-0062": {
+      "lemma": "moon",
+      "partOfSpeech": "noun"
+    },
+    "ew-0063": {
+      "lemma": "tree",
+      "partOfSpeech": "noun"
+    },
+    "ew-0064": {
+      "lemma": "flower",
+      "partOfSpeech": "noun"
+    },
+    "ew-0065": {
+      "lemma": "rain",
+      "partOfSpeech": "noun"
+    },
+    "ew-0066": {
+      "lemma": "snow",
+      "partOfSpeech": "noun"
+    },
+    "ew-0067": {
+      "lemma": "dog",
+      "partOfSpeech": "noun"
+    },
+    "ew-0068": {
+      "lemma": "cat",
+      "partOfSpeech": "noun"
+    },
+    "ew-0069": {
+      "lemma": "bird",
+      "partOfSpeech": "noun"
+    },
+    "ew-0070": {
+      "lemma": "horse",
+      "partOfSpeech": "noun"
+    },
+    "ew-0071": {
+      "lemma": "go",
+      "partOfSpeech": "verb"
+    },
+    "ew-0072": {
+      "lemma": "come",
+      "partOfSpeech": "verb"
+    },
+    "ew-0073": {
+      "lemma": "get",
+      "partOfSpeech": "verb"
+    },
+    "ew-0074": {
+      "lemma": "give",
+      "partOfSpeech": "verb"
+    },
+    "ew-0075": {
+      "lemma": "take",
+      "partOfSpeech": "verb"
+    },
+    "ew-0076": {
+      "lemma": "make",
+      "partOfSpeech": "verb"
+    },
+    "ew-0077": {
+      "lemma": "do",
+      "partOfSpeech": "verb"
+    },
+    "ew-0078": {
+      "lemma": "see",
+      "partOfSpeech": "verb"
+    },
+    "ew-0079": {
+      "lemma": "look",
+      "partOfSpeech": "verb"
+    },
+    "ew-0080": {
+      "lemma": "hear",
+      "partOfSpeech": "verb"
+    },
+    "ew-0081": {
+      "lemma": "listen",
+      "partOfSpeech": "verb"
+    },
+    "ew-0082": {
+      "lemma": "say",
+      "partOfSpeech": "verb"
+    },
+    "ew-0083": {
+      "lemma": "speak",
+      "partOfSpeech": "verb"
+    },
+    "ew-0084": {
+      "lemma": "read",
+      "partOfSpeech": "verb"
+    },
+    "ew-0085": {
+      "lemma": "write",
+      "partOfSpeech": "verb"
+    },
+    "ew-0086": {
+      "lemma": "eat",
+      "partOfSpeech": "verb"
+    },
+    "ew-0087": {
+      "lemma": "drink",
+      "partOfSpeech": "verb"
+    },
+    "ew-0088": {
+      "lemma": "sleep",
+      "partOfSpeech": "verb"
+    },
+    "ew-0089": {
+      "lemma": "walk",
+      "partOfSpeech": "verb"
+    },
+    "ew-0090": {
+      "lemma": "run",
+      "partOfSpeech": "verb"
+    },
+    "ew-0091": {
+      "lemma": "sit",
+      "partOfSpeech": "verb"
+    },
+    "ew-0092": {
+      "lemma": "stand",
+      "partOfSpeech": "verb"
+    },
+    "ew-0093": {
+      "lemma": "open",
+      "partOfSpeech": "verb"
+    },
+    "ew-0094": {
+      "lemma": "close",
+      "partOfSpeech": "verb"
+    },
+    "ew-0095": {
+      "lemma": "buy",
+      "partOfSpeech": "verb"
+    },
+    "ew-0096": {
+      "lemma": "help",
+      "partOfSpeech": "verb"
+    },
+    "ew-0097": {
+      "lemma": "work",
+      "partOfSpeech": "verb"
+    },
+    "ew-0098": {
+      "lemma": "play",
+      "partOfSpeech": "verb"
+    },
+    "ew-0099": {
+      "lemma": "wash",
+      "partOfSpeech": "verb"
+    },
+    "ew-0100": {
+      "lemma": "want",
+      "partOfSpeech": "verb"
+    },
+    "ew-0101": {
+      "lemma": "big",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0102": {
+      "lemma": "small",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0103": {
+      "lemma": "long",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0104": {
+      "lemma": "short",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0105": {
+      "lemma": "new",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0106": {
+      "lemma": "old",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0107": {
+      "lemma": "good",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0108": {
+      "lemma": "bad",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0109": {
+      "lemma": "hot",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0110": {
+      "lemma": "cold",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0111": {
+      "lemma": "happy",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0112": {
+      "lemma": "sad",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0113": {
+      "lemma": "clean",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0114": {
+      "lemma": "dirty",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0115": {
+      "lemma": "easy",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0116": {
+      "lemma": "difficult",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0117": {
+      "lemma": "fast",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0118": {
+      "lemma": "slow",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0119": {
+      "lemma": "full",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0120": {
+      "lemma": "empty",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0121": {
+      "lemma": "red",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0122": {
+      "lemma": "blue",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0123": {
+      "lemma": "green",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0124": {
+      "lemma": "yellow",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0125": {
+      "lemma": "black",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0126": {
+      "lemma": "white",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0127": {
+      "lemma": "brown",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0128": {
+      "lemma": "pink",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0129": {
+      "lemma": "orange",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0130": {
+      "lemma": "purple",
+      "partOfSpeech": "adjective"
+    },
+    "ew-0131": {
+      "lemma": "one",
+      "partOfSpeech": "numeral"
+    },
+    "ew-0132": {
+      "lemma": "two",
+      "partOfSpeech": "numeral"
+    },
+    "ew-0133": {
+      "lemma": "three",
+      "partOfSpeech": "numeral"
+    },
+    "ew-0134": {
+      "lemma": "four",
+      "partOfSpeech": "numeral"
+    },
+    "ew-0135": {
+      "lemma": "five",
+      "partOfSpeech": "numeral"
+    },
+    "ew-0136": {
+      "lemma": "six",
+      "partOfSpeech": "numeral"
+    },
+    "ew-0137": {
+      "lemma": "seven",
+      "partOfSpeech": "numeral"
+    },
+    "ew-0138": {
+      "lemma": "eight",
+      "partOfSpeech": "numeral"
+    },
+    "ew-0139": {
+      "lemma": "nine",
+      "partOfSpeech": "numeral"
+    },
+    "ew-0140": {
+      "lemma": "ten",
+      "partOfSpeech": "numeral"
+    },
+    "ew-0141": {
+      "lemma": "in",
+      "partOfSpeech": "preposition"
+    },
+    "ew-0142": {
+      "lemma": "on",
+      "partOfSpeech": "preposition"
+    },
+    "ew-0143": {
+      "lemma": "under",
+      "partOfSpeech": "preposition"
+    },
+    "ew-0144": {
+      "lemma": "near",
+      "partOfSpeech": "preposition"
+    },
+    "ew-0145": {
+      "lemma": "behind",
+      "partOfSpeech": "preposition"
+    },
+    "ew-0146": {
+      "lemma": "in front of",
+      "partOfSpeech": "preposition"
+    },
+    "ew-0147": {
+      "lemma": "between",
+      "partOfSpeech": "preposition"
+    },
+    "ew-0148": {
+      "lemma": "next to",
+      "partOfSpeech": "preposition"
+    },
+    "ew-0149": {
+      "lemma": "up",
+      "partOfSpeech": "adverb"
+    },
+    "ew-0150": {
+      "lemma": "down",
+      "partOfSpeech": "adverb"
+    }
+  },
+  "categories": {
+    "actions": 30,
+    "body": 10,
+    "colors": 10,
+    "everyday": 10,
+    "food": 10,
+    "home": 10,
+    "nature-animals": 10,
+    "numbers": 10,
+    "people": 10,
+    "places-transport": 10,
+    "position": 10,
+    "qualities": 20
+  },
+  "partsOfSpeech": {
+    "adjective": 30,
+    "adverb": 2,
+    "noun": 70,
+    "numeral": 10,
+    "preposition": 8,
+    "verb": 30
+  },
+  "numbers": [
+    {
+      "lemma": "one",
+      "meaningRu": "один"
+    },
+    {
+      "lemma": "two",
+      "meaningRu": "два"
+    },
+    {
+      "lemma": "three",
+      "meaningRu": "три"
+    },
+    {
+      "lemma": "four",
+      "meaningRu": "четыре"
+    },
+    {
+      "lemma": "five",
+      "meaningRu": "пять"
+    },
+    {
+      "lemma": "six",
+      "meaningRu": "шесть"
+    },
+    {
+      "lemma": "seven",
+      "meaningRu": "семь"
+    },
+    {
+      "lemma": "eight",
+      "meaningRu": "восемь"
+    },
+    {
+      "lemma": "nine",
+      "meaningRu": "девять"
+    },
+    {
+      "lemma": "ten",
+      "meaningRu": "десять"
+    }
+  ]
+}

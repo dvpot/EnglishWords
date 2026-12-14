@@ -1,0 +1,25 @@
+import { cpSync, mkdirSync, symlinkSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export const sourceRoot = fileURLToPath(new URL('../../', import.meta.url));
+
+export function prepareProjectSandbox(root) {
+  mkdirSync(join(root, 'scripts'), { recursive: true });
+  mkdirSync(join(root, 'data/content'), { recursive: true });
+  cpSync(join(sourceRoot, 'app'), join(root, 'app'), { recursive: true });
+  cpSync(join(sourceRoot, 'vite.config.js'), join(root, 'vite.config.js'));
+  cpSync(join(sourceRoot, 'package.json'), join(root, 'package.json'));
+  cpSync(join(sourceRoot, 'scripts/content-validation.mjs'), join(root, 'scripts/content-validation.mjs'));
+  cpSync(join(sourceRoot, 'scripts/webp-decoder.mjs'), join(root, 'scripts/webp-decoder.mjs'));
+  cpSync(join(sourceRoot, 'data/content/starter-v1.schema.json'), join(root, 'data/content/starter-v1.schema.json'));
+  cpSync(join(sourceRoot, 'data/content/assets-v1.schema.json'), join(root, 'data/content/assets-v1.schema.json'));
+  symlinkSync(join(sourceRoot, 'node_modules'), join(root, 'node_modules'), 'dir');
+}
+
+export function writeSandboxContent(root, fixture) {
+  const directory = join(root, 'data/content');
+  mkdirSync(directory, { recursive: true });
+  writeFileSync(join(directory, 'starter-v1.json'), `${JSON.stringify(fixture.catalog, null, 2)}\n`);
+  writeFileSync(join(directory, 'assets-v1.json'), `${JSON.stringify(fixture.manifest, null, 2)}\n`);
+}

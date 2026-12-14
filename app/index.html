@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>English Words</title>
+
+  <link rel="stylesheet" href="./src/styles.css">
+
+  <!-- Telegram WebApp -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+</head>
+<body>
+  <div class="app">
+    <div class="card">
+
+      <div class="content">
+
+        <div class="header">
+          <div id="username" class="username">Привет!</div>
+        </div>
+
+        <p id="contentStatus" class="content-status" role="status" hidden></p>
+
+        <div id="imageArea" class="image-area" aria-live="polite">
+          <div class="image-placeholder">Иллюстрация готовится</div>
+        </div>
+
+        <div class="center">
+
+          <div id="wordField" class="field" role="button" tabindex="0" aria-expanded="false">
+            <div class="field-row">
+              <div class="word-col">
+                <p id="wordText" class="word-text">---</p>
+                <p id="transText" class="trans-text">---</p>
+                <p id="exampleEn" class="example-text example-en" aria-hidden="true"></p>
+              </div>
+
+              <button id="speakEN_small" class="tts-btn small" aria-label="Произнести английское слово" disabled>🔊</button>
+            </div>
+          </div>
+
+          <div class="translation-field">
+            <div>
+              <p id="translationText" class="translation-text">---</p>
+              <p id="exampleRu" class="example-text"></p>
+            </div>
+            <button id="speakRU_small" class="tts-btn small" aria-label="Произнести русский перевод">🔊</button>
+          </div>
+
+        </div>
+      </div>
+
+      <button id="nextBtn" class="btn">Следующее слово</button>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+
+</body>
+</html>
+
+

@@ -1,0 +1,894 @@
+{
+  "schemaVersion": 1,
+  "languagePair": {
+    "source": "en",
+    "target": "ru"
+  },
+  "entries": [
+    {
+      "id": 1,
+      "word": "pen",
+      "transcription": "pen",
+      "translation": "ручка",
+      "category": "school",
+      "visual": {
+        "kind": "image",
+        "src": "images/pen.jpg"
+      }
+    },
+    {
+      "id": 2,
+      "word": "pencil",
+      "transcription": "ˈpens(ə)l",
+      "translation": "карандаш",
+      "category": "school",
+      "visual": {
+        "kind": "image",
+        "src": "images/pencil.jpg"
+      }
+    },
+    {
+      "id": 3,
+      "word": "rubber",
+      "transcription": "ˈrʌbə",
+      "translation": "ластик",
+      "category": "school",
+      "visual": {
+        "kind": "image",
+        "src": "images/rubber.jpg"
+      }
+    },
+    {
+      "id": 4,
+      "word": "ruler",
+      "transcription": "ˈruːlə",
+      "translation": "линейка",
+      "category": "school",
+      "visual": {
+        "kind": "image",
+        "src": "images/ruler.jpg"
+      }
+    },
+    {
+      "id": 5,
+      "word": "book",
+      "transcription": "bʊk",
+      "translation": "книга",
+      "category": "school",
+      "visual": {
+        "kind": "image",
+        "src": "images/book.jpg"
+      }
+    },
+    {
+      "id": 6,
+      "word": "orange",
+      "transcription": "ˈɒrɪndʒ",
+      "translation": "апельсин",
+      "category": "food",
+      "visual": {
+        "kind": "image",
+        "src": "images/orange.jpg"
+      }
+    },
+    {
+      "id": 7,
+      "word": "train",
+      "transcription": "treɪn",
+      "translation": "поезд",
+      "category": "transport",
+      "visual": {
+        "kind": "image",
+        "src": "images/train.jpg"
+      }
+    },
+    {
+      "id": 8,
+      "word": "plane",
+      "transcription": "pleɪn",
+      "translation": "самолёт",
+      "category": "transport",
+      "visual": {
+        "kind": "image",
+        "src": "images/plane.jpg"
+      }
+    },
+    {
+      "id": 9,
+      "word": "ball",
+      "transcription": "bɔːl",
+      "translation": "мяч",
+      "category": "toys",
+      "visual": {
+        "kind": "image",
+        "src": "images/ball.jpg"
+      }
+    },
+    {
+      "id": 10,
+      "word": "umbrella",
+      "transcription": "ʌmˈbrelə",
+      "translation": "зонт",
+      "category": "everyday",
+      "visual": {
+        "kind": "image",
+        "src": "images/umbrella.jpg"
+      }
+    },
+    {
+      "id": 11,
+      "word": "cat",
+      "transcription": "kæt",
+      "translation": "кот / кошка",
+      "category": "animals",
+      "visual": {
+        "kind": "image",
+        "src": "images/cat.jpg"
+      }
+    },
+    {
+      "id": 12,
+      "word": "elephant",
+      "transcription": "ˈelɪfənt",
+      "translation": "слон",
+      "category": "animals",
+      "visual": {
+        "kind": "image",
+        "src": "images/elephant.jpg"
+      }
+    },
+    {
+      "id": 13,
+      "word": "red",
+      "transcription": "red",
+      "translation": "красный",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "red"
+      }
+    },
+    {
+      "id": 14,
+      "word": "yellow",
+      "transcription": "ˈjɛləʊ",
+      "translation": "жёлтый",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "yellow"
+      }
+    },
+    {
+      "id": 15,
+      "word": "pink",
+      "transcription": "pɪŋk",
+      "translation": "розовый",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "pink"
+      }
+    },
+    {
+      "id": 16,
+      "word": "green",
+      "transcription": "ɡriːn",
+      "translation": "зелёный",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "green"
+      }
+    },
+    {
+      "id": 17,
+      "word": "purple",
+      "transcription": "ˈpɜːpl",
+      "translation": "фиолетовый",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "purple"
+      }
+    },
+    {
+      "id": 18,
+      "word": "black",
+      "transcription": "blæk",
+      "translation": "чёрный",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "black"
+      }
+    },
+    {
+      "id": 19,
+      "word": "white",
+      "transcription": "waɪt",
+      "translation": "белый",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "white"
+      }
+    },
+    {
+      "id": 20,
+      "word": "brown",
+      "transcription": "braʊn",
+      "translation": "коричневый",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "brown"
+      }
+    },
+    {
+      "id": 21,
+      "word": "grey",
+      "transcription": "ɡreɪ",
+      "translation": "серый",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "grey"
+      }
+    },
+    {
+      "id": 22,
+      "word": "blue",
+      "transcription": "bluː",
+      "translation": "синий",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "blue"
+      }
+    },
+    {
+      "id": 23,
+      "word": "sky blue",
+      "transcription": "skaɪ bluː",
+      "translation": "голубой",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "skyblue"
+      }
+    },
+    {
+      "id": 24,
+      "word": "orange",
+      "transcription": "ˈɒrɪndʒ",
+      "translation": "оранжевый",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "orange"
+      }
+    },
+    {
+      "id": 25,
+      "word": "golden",
+      "transcription": "ˈɡəʊld(ə)n",
+      "translation": "золотой",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "gold"
+      }
+    },
+    {
+      "id": 26,
+      "word": "silver",
+      "transcription": "ˈsɪlvə",
+      "translation": "серебряный",
+      "category": "colors",
+      "visual": {
+        "kind": "color",
+        "value": "silver"
+      }
+    },
+    {
+      "id": 27,
+      "word": "dark",
+      "transcription": "dɑːk",
+      "translation": "тёмный",
+      "category": "descriptors",
+      "visual": {
+        "kind": "color",
+        "value": "#111"
+      }
+    },
+    {
+      "id": 28,
+      "word": "light",
+      "transcription": "laɪt",
+      "translation": "светлый",
+      "category": "descriptors",
+      "visual": {
+        "kind": "color",
+        "value": "#eee"
+      }
+    },
+    {
+      "id": 29,
+      "word": "bright",
+      "transcription": "braɪt",
+      "translation": "яркий",
+      "category": "descriptors",
+      "visual": {
+        "kind": "image",
+        "src": "images/bright.jpg"
+      }
+    },
+    {
+      "id": 30,
+      "word": "dull",
+      "transcription": "dʌl",
+      "translation": "тусклый",
+      "category": "descriptors",
+      "visual": {
+        "kind": "image",
+        "src": "images/dull.jpg"
+      }
+    },
+    {
+      "id": 31,
+      "word": "bag",
+      "transcription": "bæɡ",
+      "translation": "сумка",
+      "category": "school",
+      "visual": {
+        "kind": "image",
+        "src": "images/bag.jpg"
+      }
+    },
+    {
+      "id": 32,
+      "word": "folder",
+      "transcription": "ˈfəʊldə",
+      "translation": "папка",
+      "category": "school",
+      "visual": {
+        "kind": "image",
+        "src": "images/folder.jpg"
+      }
+    },
+    {
+      "id": 33,
+      "word": "door",
+      "transcription": "dɔː",
+      "translation": "дверь",
+      "category": "everyday",
+      "visual": {
+        "kind": "image",
+        "src": "images/door.jpg"
+      }
+    },
+    {
+      "id": 34,
+      "word": "window",
+      "transcription": "ˈwɪndəʊ",
+      "translation": "окно",
+      "category": "everyday",
+      "visual": {
+        "kind": "image",
+        "src": "images/window.jpg"
+      }
+    },
+    {
+      "id": 35,
+      "word": "bookcase",
+      "transcription": "ˈbʊkkeɪs",
+      "translation": "книжный шкаф",
+      "category": "everyday",
+      "visual": {
+        "kind": "image",
+        "src": "images/bookcase.jpg"
+      }
+    },
+    {
+      "id": 36,
+      "word": "schoolbag",
+      "transcription": "ˈskuːlbæɡ",
+      "translation": "школьный рюкзак",
+      "category": "school",
+      "visual": {
+        "kind": "image",
+        "src": "images/schoolbag.jpg"
+      }
+    },
+    {
+      "id": 37,
+      "word": "apple",
+      "transcription": "ˈæpl",
+      "translation": "яблоко",
+      "category": "food",
+      "visual": {
+        "kind": "image",
+        "src": "images/apple.jpg"
+      }
+    },
+    {
+      "id": 38,
+      "word": "bird",
+      "transcription": "bɜːd",
+      "translation": "птица",
+      "category": "animals",
+      "visual": {
+        "kind": "image",
+        "src": "images/bird.jpg"
+      }
+    },
+    {
+      "id": 39,
+      "word": "dog",
+      "transcription": "dɒɡ",
+      "translation": "собака",
+      "category": "animals",
+      "visual": {
+        "kind": "image",
+        "src": "images/dog.jpg"
+      }
+    },
+    {
+      "id": 40,
+      "word": "doll",
+      "transcription": "dɒl",
+      "translation": "кукла",
+      "category": "toys",
+      "visual": {
+        "kind": "image",
+        "src": "images/doll.jpg"
+      }
+    },
+    {
+      "id": 41,
+      "word": "teddy",
+      "transcription": "ˈtɛdi",
+      "translation": "плюшевый мишка",
+      "category": "toys",
+      "visual": {
+        "kind": "image",
+        "src": "images/teddy.jpg"
+      }
+    },
+    {
+      "id": 42,
+      "word": "puzzle",
+      "transcription": "ˈpʌzl",
+      "translation": "пазл",
+      "category": "toys",
+      "visual": {
+        "kind": "image",
+        "src": "images/puzzle.jpg"
+      }
+    },
+    {
+      "id": 43,
+      "word": "car",
+      "transcription": "kɑː(r)",
+      "translation": "машина",
+      "category": "transport",
+      "visual": {
+        "kind": "image",
+        "src": "images/car.jpg"
+      }
+    },
+    {
+      "id": 44,
+      "word": "kite",
+      "transcription": "kaɪt",
+      "translation": "воздушный змей",
+      "category": "toys",
+      "visual": {
+        "kind": "image",
+        "src": "images/kite.jpg"
+      }
+    },
+    {
+      "id": 45,
+      "word": "bike",
+      "transcription": "baɪk",
+      "translation": "велосипед",
+      "category": "transport",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 46,
+      "word": "game",
+      "transcription": "ɡeɪm",
+      "translation": "игра",
+      "category": "toys",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 47,
+      "word": "scooter",
+      "transcription": "ˈskuːtə",
+      "translation": "самокат",
+      "category": "transport",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 48,
+      "word": "egg",
+      "transcription": "eɡ",
+      "translation": "яйцо",
+      "category": "food",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 49,
+      "word": "fig",
+      "transcription": "fɪɡ",
+      "translation": "инжир",
+      "category": "food",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 50,
+      "word": "goat",
+      "transcription": "ɡəʊt",
+      "translation": "коза",
+      "category": "animals",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 51,
+      "word": "hat",
+      "transcription": "hæt",
+      "translation": "шляпа",
+      "category": "everyday",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 52,
+      "word": "arm",
+      "transcription": "ɑːm",
+      "translation": "рука",
+      "category": "body",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 53,
+      "word": "ear",
+      "transcription": "ɪə(r)",
+      "translation": "ухо",
+      "category": "body",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 54,
+      "word": "face",
+      "transcription": "feɪs",
+      "translation": "лицо",
+      "category": "body",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 55,
+      "word": "leg",
+      "transcription": "leɡ",
+      "translation": "нога",
+      "category": "body",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 56,
+      "word": "nose",
+      "transcription": "nəʊz",
+      "translation": "нос",
+      "category": "body",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 57,
+      "word": "finger",
+      "transcription": "ˈfɪŋɡə(r)",
+      "translation": "палец",
+      "category": "body",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 58,
+      "word": "hand",
+      "transcription": "hænd",
+      "translation": "кисть",
+      "category": "body",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 59,
+      "word": "eyes",
+      "transcription": "aɪz",
+      "translation": "глаза",
+      "category": "body",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 60,
+      "word": "eyebrows",
+      "transcription": "ˈaɪbraʊz",
+      "translation": "брови",
+      "category": "body",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 61,
+      "word": "shoulders",
+      "transcription": "ˈʃəʊldəz",
+      "translation": "плечи",
+      "category": "body",
+      "visual": {
+        "kind": "text"
+      }
+    },
+    {
+      "id": 62,
+      "word": "zero",
+      "transcription": "ˈzɪəroʊ",
+      "translation": "0",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 0
+      }
+    },
+    {
+      "id": 63,
+      "word": "one",
+      "transcription": "wʌn",
+      "translation": "1",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 1
+      }
+    },
+    {
+      "id": 64,
+      "word": "two",
+      "transcription": "tuː",
+      "translation": "2",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 2
+      }
+    },
+    {
+      "id": 65,
+      "word": "three",
+      "transcription": "θriː",
+      "translation": "3",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 3
+      }
+    },
+    {
+      "id": 66,
+      "word": "four",
+      "transcription": "fɔːr",
+      "translation": "4",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 4
+      }
+    },
+    {
+      "id": 67,
+      "word": "five",
+      "transcription": "faɪv",
+      "translation": "5",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 5
+      }
+    },
+    {
+      "id": 68,
+      "word": "six",
+      "transcription": "sɪks",
+      "translation": "6",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 6
+      }
+    },
+    {
+      "id": 69,
+      "word": "seven",
+      "transcription": "ˈsevən",
+      "translation": "7",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 7
+      }
+    },
+    {
+      "id": 70,
+      "word": "eight",
+      "transcription": "eɪt",
+      "translation": "8",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 8
+      }
+    },
+    {
+      "id": 71,
+      "word": "nine",
+      "transcription": "naɪn",
+      "translation": "9",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 9
+      }
+    },
+    {
+      "id": 72,
+      "word": "ten",
+      "transcription": "ten",
+      "translation": "10",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 10
+      }
+    },
+    {
+      "id": 73,
+      "word": "eleven",
+      "transcription": "ɪˈlevən",
+      "translation": "11",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 11
+      }
+    },
+    {
+      "id": 74,
+      "word": "twelve",
+      "transcription": "twelv",
+      "translation": "12",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 12
+      }
+    },
+    {
+      "id": 75,
+      "word": "thirteen",
+      "transcription": "ˌθɜːrˈtiːn",
+      "translation": "13",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 13
+      }
+    },
+    {
+      "id": 76,
+      "word": "fourteen",
+      "transcription": "ˌfɔːrˈtiːn",
+      "translation": "14",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 14
+      }
+    },
+    {
+      "id": 77,
+      "word": "fifteen",
+      "transcription": "ˌfɪfˈtiːn",
+      "translation": "15",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 15
+      }
+    },
+    {
+      "id": 78,
+      "word": "sixteen",
+      "transcription": "ˌsɪksˈtiːn",
+      "translation": "16",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 16
+      }
+    },
+    {
+      "id": 79,
+      "word": "seventeen",
+      "transcription": "ˌsevənˈtiːn",
+      "translation": "17",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 17
+      }
+    },
+    {
+      "id": 80,
+      "word": "eighteen",
+      "transcription": "ˌeɪˈtiːn",
+      "translation": "18",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 18
+      }
+    },
+    {
+      "id": 81,
+      "word": "nineteen",
+      "transcription": "ˌnaɪnˈtiːn",
+      "translation": "19",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 19
+      }
+    },
+    {
+      "id": 82,
+      "word": "twenty",
+      "transcription": "ˈtwenti",
+      "translation": "20",
+      "category": "numbers",
+      "visual": {
+        "kind": "number",
+        "value": 20
+      }
+    }
+  ]
+}

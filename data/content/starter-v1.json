@@ -1,0 +1,3461 @@
+{
+  "schemaVersion": 2,
+  "catalogVersion": "1.0.0-draft",
+  "languagePair": {
+    "source": "en",
+    "target": "ru"
+  },
+  "selection": "independently authored editorial starter selection; no verified frequency ranks or individual CEFR levels",
+  "entries": [
+    {
+      "id": "ew-0001",
+      "lemma": "mother",
+      "partOfSpeech": "noun",
+      "category": "people",
+      "level": "starter",
+      "meaning": {
+        "ru": "мама"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "My mother is at home.",
+        "ru": "Моя мама дома."
+      },
+      "visual": {
+        "assetId": "ew-0001",
+        "brief": "An adult mother smiling at her child"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0002",
+      "lemma": "father",
+      "partOfSpeech": "noun",
+      "category": "people",
+      "level": "starter",
+      "meaning": {
+        "ru": "папа"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "My father is here.",
+        "ru": "Мой папа здесь."
+      },
+      "visual": {
+        "assetId": "ew-0002",
+        "brief": "A father greeting his child"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0003",
+      "lemma": "child",
+      "partOfSpeech": "noun",
+      "category": "people",
+      "level": "starter",
+      "meaning": {
+        "ru": "ребёнок"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The child is playing.",
+        "ru": "Ребёнок играет."
+      },
+      "visual": {
+        "assetId": "ew-0003",
+        "brief": "One school-age child with a toy"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0004",
+      "lemma": "friend",
+      "partOfSpeech": "noun",
+      "category": "people",
+      "level": "starter",
+      "meaning": {
+        "ru": "друг"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "She is my friend.",
+        "ru": "Она моя подруга."
+      },
+      "visual": {
+        "assetId": "ew-0004",
+        "brief": "Two friends waving to each other"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0005",
+      "lemma": "family",
+      "partOfSpeech": "noun",
+      "category": "people",
+      "level": "starter",
+      "meaning": {
+        "ru": "семья"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This is my family.",
+        "ru": "Это моя семья."
+      },
+      "visual": {
+        "assetId": "ew-0005",
+        "brief": "A family group of adults and children together"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0006",
+      "lemma": "man",
+      "partOfSpeech": "noun",
+      "category": "people",
+      "level": "starter",
+      "meaning": {
+        "ru": "мужчина"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The man is reading.",
+        "ru": "Мужчина читает."
+      },
+      "visual": {
+        "assetId": "ew-0006",
+        "brief": "One adult man standing neutrally"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0007",
+      "lemma": "woman",
+      "partOfSpeech": "noun",
+      "category": "people",
+      "level": "starter",
+      "meaning": {
+        "ru": "женщина"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The woman is walking.",
+        "ru": "Женщина идёт."
+      },
+      "visual": {
+        "assetId": "ew-0007",
+        "brief": "One adult woman standing neutrally"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0008",
+      "lemma": "teacher",
+      "partOfSpeech": "noun",
+      "category": "people",
+      "level": "starter",
+      "meaning": {
+        "ru": "учитель"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The teacher is at school.",
+        "ru": "Учитель в школе."
+      },
+      "visual": {
+        "assetId": "ew-0008",
+        "brief": "Teacher beside a classroom board with no writing"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0009",
+      "lemma": "doctor",
+      "partOfSpeech": "noun",
+      "category": "people",
+      "level": "starter",
+      "meaning": {
+        "ru": "врач"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The doctor is here.",
+        "ru": "Врач здесь."
+      },
+      "visual": {
+        "assetId": "ew-0009",
+        "brief": "Doctor wearing a stethoscope in a simple clinic"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0010",
+      "lemma": "person",
+      "partOfSpeech": "noun",
+      "category": "people",
+      "level": "starter",
+      "meaning": {
+        "ru": "человек"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "One person is waiting.",
+        "ru": "Один человек ждёт."
+      },
+      "visual": {
+        "assetId": "ew-0010",
+        "brief": "One neutral adult figure standing alone"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0011",
+      "lemma": "house",
+      "partOfSpeech": "noun",
+      "category": "home",
+      "level": "starter",
+      "meaning": {
+        "ru": "дом"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This is our house.",
+        "ru": "Это наш дом."
+      },
+      "visual": {
+        "assetId": "ew-0011",
+        "brief": "A small detached house"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0012",
+      "lemma": "room",
+      "partOfSpeech": "noun",
+      "category": "home",
+      "level": "starter",
+      "meaning": {
+        "ru": "комната"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This room is small.",
+        "ru": "Эта комната маленькая."
+      },
+      "visual": {
+        "assetId": "ew-0012",
+        "brief": "Cutaway of one simple furnished room"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0013",
+      "lemma": "door",
+      "partOfSpeech": "noun",
+      "category": "home",
+      "level": "starter",
+      "meaning": {
+        "ru": "дверь"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Open the door.",
+        "ru": "Открой дверь."
+      },
+      "visual": {
+        "assetId": "ew-0013",
+        "brief": "A single closed wooden door"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0014",
+      "lemma": "window",
+      "partOfSpeech": "noun",
+      "category": "home",
+      "level": "starter",
+      "meaning": {
+        "ru": "окно"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Close the window.",
+        "ru": "Закрой окно."
+      },
+      "visual": {
+        "assetId": "ew-0014",
+        "brief": "A simple four-pane window"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0015",
+      "lemma": "table",
+      "partOfSpeech": "noun",
+      "category": "home",
+      "level": "starter",
+      "meaning": {
+        "ru": "стол"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The book is on the table.",
+        "ru": "Книга на столе."
+      },
+      "visual": {
+        "assetId": "ew-0015",
+        "brief": "One dining table"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0016",
+      "lemma": "chair",
+      "partOfSpeech": "noun",
+      "category": "home",
+      "level": "starter",
+      "meaning": {
+        "ru": "стул"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Sit on the chair.",
+        "ru": "Сядь на стул."
+      },
+      "visual": {
+        "assetId": "ew-0016",
+        "brief": "One wooden chair"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0017",
+      "lemma": "bed",
+      "partOfSpeech": "noun",
+      "category": "home",
+      "level": "starter",
+      "meaning": {
+        "ru": "кровать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The bed is big.",
+        "ru": "Кровать большая."
+      },
+      "visual": {
+        "assetId": "ew-0017",
+        "brief": "A single made bed"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0018",
+      "lemma": "kitchen",
+      "partOfSpeech": "noun",
+      "category": "home",
+      "level": "starter",
+      "meaning": {
+        "ru": "кухня"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I am in the kitchen.",
+        "ru": "Я на кухне."
+      },
+      "visual": {
+        "assetId": "ew-0018",
+        "brief": "Simple kitchen with sink and cabinets"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0019",
+      "lemma": "bathroom",
+      "partOfSpeech": "noun",
+      "category": "home",
+      "level": "starter",
+      "meaning": {
+        "ru": "ванная комната"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The bathroom is clean.",
+        "ru": "Ванная комната чистая."
+      },
+      "visual": {
+        "assetId": "ew-0019",
+        "brief": "Bathroom with sink and bathtub"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0020",
+      "lemma": "lamp",
+      "partOfSpeech": "noun",
+      "category": "home",
+      "level": "starter",
+      "meaning": {
+        "ru": "лампа"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Turn on the lamp.",
+        "ru": "Включи лампу."
+      },
+      "visual": {
+        "assetId": "ew-0020",
+        "brief": "One illuminated table lamp"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0021",
+      "lemma": "water",
+      "partOfSpeech": "noun",
+      "category": "food",
+      "level": "starter",
+      "meaning": {
+        "ru": "вода"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I drink water.",
+        "ru": "Я пью воду."
+      },
+      "visual": {
+        "assetId": "ew-0021",
+        "brief": "Clear glass of water"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0022",
+      "lemma": "bread",
+      "partOfSpeech": "noun",
+      "category": "food",
+      "level": "starter",
+      "meaning": {
+        "ru": "хлеб"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I eat bread.",
+        "ru": "Я ем хлеб."
+      },
+      "visual": {
+        "assetId": "ew-0022",
+        "brief": "Loaf of bread with one slice"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0023",
+      "lemma": "milk",
+      "partOfSpeech": "noun",
+      "category": "food",
+      "level": "starter",
+      "meaning": {
+        "ru": "молоко"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The milk is cold.",
+        "ru": "Молоко холодное."
+      },
+      "visual": {
+        "assetId": "ew-0023",
+        "brief": "Glass and plain jug of white milk"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0024",
+      "lemma": "egg",
+      "partOfSpeech": "noun",
+      "category": "food",
+      "level": "starter",
+      "meaning": {
+        "ru": "яйцо"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I want an egg.",
+        "ru": "Я хочу яйцо."
+      },
+      "visual": {
+        "assetId": "ew-0024",
+        "brief": "One whole egg and one boiled half"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0025",
+      "lemma": "apple",
+      "partOfSpeech": "noun",
+      "category": "food",
+      "level": "starter",
+      "meaning": {
+        "ru": "яблоко"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This apple is red.",
+        "ru": "Это яблоко красное."
+      },
+      "visual": {
+        "assetId": "ew-0025",
+        "brief": "One red apple with leaf"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0026",
+      "lemma": "banana",
+      "partOfSpeech": "noun",
+      "category": "food",
+      "level": "starter",
+      "meaning": {
+        "ru": "банан"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I eat a banana.",
+        "ru": "Я ем банан."
+      },
+      "visual": {
+        "assetId": "ew-0026",
+        "brief": "One yellow banana"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0027",
+      "lemma": "rice",
+      "partOfSpeech": "noun",
+      "category": "food",
+      "level": "starter",
+      "meaning": {
+        "ru": "рис"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "We eat rice.",
+        "ru": "Мы едим рис."
+      },
+      "visual": {
+        "assetId": "ew-0027",
+        "brief": "Bowl of cooked white rice"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0028",
+      "lemma": "meat",
+      "partOfSpeech": "noun",
+      "category": "food",
+      "level": "starter",
+      "meaning": {
+        "ru": "мясо"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "We buy meat.",
+        "ru": "Мы покупаем мясо."
+      },
+      "visual": {
+        "assetId": "ew-0028",
+        "brief": "Simple cooked meat portion on a plate, non-graphic"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0029",
+      "lemma": "fish",
+      "partOfSpeech": "noun",
+      "category": "food",
+      "level": "starter",
+      "meaning": {
+        "ru": "рыба"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I eat fish.",
+        "ru": "Я ем рыбу."
+      },
+      "visual": {
+        "assetId": "ew-0029",
+        "brief": "Cooked fish fillet on plate, clearly food"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0030",
+      "lemma": "soup",
+      "partOfSpeech": "noun",
+      "category": "food",
+      "level": "starter",
+      "meaning": {
+        "ru": "суп"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The soup is hot.",
+        "ru": "Суп горячий."
+      },
+      "visual": {
+        "assetId": "ew-0030",
+        "brief": "Bowl of vegetable soup with steam"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0031",
+      "lemma": "phone",
+      "partOfSpeech": "noun",
+      "category": "everyday",
+      "level": "starter",
+      "meaning": {
+        "ru": "телефон"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This is my phone.",
+        "ru": "Это мой телефон."
+      },
+      "visual": {
+        "assetId": "ew-0031",
+        "brief": "One smartphone with blank screen"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0032",
+      "lemma": "key",
+      "partOfSpeech": "noun",
+      "category": "everyday",
+      "level": "starter",
+      "meaning": {
+        "ru": "ключ"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I have a key.",
+        "ru": "У меня есть ключ."
+      },
+      "visual": {
+        "assetId": "ew-0032",
+        "brief": "One ordinary house key"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0033",
+      "lemma": "book",
+      "partOfSpeech": "noun",
+      "category": "everyday",
+      "level": "starter",
+      "meaning": {
+        "ru": "книга"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I read a book.",
+        "ru": "Я читаю книгу."
+      },
+      "visual": {
+        "assetId": "ew-0033",
+        "brief": "One closed book with blank cover"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0034",
+      "lemma": "bag",
+      "partOfSpeech": "noun",
+      "category": "everyday",
+      "level": "starter",
+      "meaning": {
+        "ru": "сумка"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "My bag is on the chair.",
+        "ru": "Моя сумка на стуле."
+      },
+      "visual": {
+        "assetId": "ew-0034",
+        "brief": "One everyday shoulder bag"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0035",
+      "lemma": "pen",
+      "partOfSpeech": "noun",
+      "category": "everyday",
+      "level": "starter",
+      "meaning": {
+        "ru": "ручка"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I write with a pen.",
+        "ru": "Я пишу ручкой."
+      },
+      "visual": {
+        "assetId": "ew-0035",
+        "brief": "One ballpoint pen"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0036",
+      "lemma": "cup",
+      "partOfSpeech": "noun",
+      "category": "everyday",
+      "level": "starter",
+      "meaning": {
+        "ru": "чашка"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This cup is empty.",
+        "ru": "Эта чашка пустая."
+      },
+      "visual": {
+        "assetId": "ew-0036",
+        "brief": "One ceramic cup with handle"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0037",
+      "lemma": "shoe",
+      "partOfSpeech": "noun",
+      "category": "everyday",
+      "level": "starter",
+      "meaning": {
+        "ru": "туфля"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This shoe is new.",
+        "ru": "Эта туфля новая."
+      },
+      "visual": {
+        "assetId": "ew-0037",
+        "brief": "One simple everyday shoe"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0038",
+      "lemma": "shirt",
+      "partOfSpeech": "noun",
+      "category": "everyday",
+      "level": "starter",
+      "meaning": {
+        "ru": "рубашка"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "His shirt is blue.",
+        "ru": "Его рубашка синяя."
+      },
+      "visual": {
+        "assetId": "ew-0038",
+        "brief": "One button-up shirt"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0039",
+      "lemma": "money",
+      "partOfSpeech": "noun",
+      "category": "everyday",
+      "level": "starter",
+      "meaning": {
+        "ru": "деньги"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I need money.",
+        "ru": "Мне нужны деньги."
+      },
+      "visual": {
+        "assetId": "ew-0039",
+        "brief": "Generic coins and banknotes without markings"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0040",
+      "lemma": "clock",
+      "partOfSpeech": "noun",
+      "category": "everyday",
+      "level": "starter",
+      "meaning": {
+        "ru": "часы"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Look at the clock.",
+        "ru": "Посмотри на часы."
+      },
+      "visual": {
+        "assetId": "ew-0040",
+        "brief": "Analog wall clock with tick marks and hands, no numerals"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0041",
+      "lemma": "head",
+      "partOfSpeech": "noun",
+      "category": "body",
+      "level": "starter",
+      "meaning": {
+        "ru": "голова"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Touch your head.",
+        "ru": "Дотронься до головы."
+      },
+      "visual": {
+        "assetId": "ew-0041",
+        "brief": "Neutral fully clothed character pointing to head"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0042",
+      "lemma": "eye",
+      "partOfSpeech": "noun",
+      "category": "body",
+      "level": "starter",
+      "meaning": {
+        "ru": "глаз"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Close one eye.",
+        "ru": "Закрой один глаз."
+      },
+      "visual": {
+        "assetId": "ew-0042",
+        "brief": "Neutral face with one eye gently highlighted"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0043",
+      "lemma": "ear",
+      "partOfSpeech": "noun",
+      "category": "body",
+      "level": "starter",
+      "meaning": {
+        "ru": "ухо"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This is my ear.",
+        "ru": "Это моё ухо."
+      },
+      "visual": {
+        "assetId": "ew-0043",
+        "brief": "Side view of neutral head with ear highlighted"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0044",
+      "lemma": "nose",
+      "partOfSpeech": "noun",
+      "category": "body",
+      "level": "starter",
+      "meaning": {
+        "ru": "нос"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Touch your nose.",
+        "ru": "Дотронься до носа."
+      },
+      "visual": {
+        "assetId": "ew-0044",
+        "brief": "Neutral face with nose highlighted"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0045",
+      "lemma": "mouth",
+      "partOfSpeech": "noun",
+      "category": "body",
+      "level": "starter",
+      "meaning": {
+        "ru": "рот"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Open your mouth.",
+        "ru": "Открой рот."
+      },
+      "visual": {
+        "assetId": "ew-0045",
+        "brief": "Neutral face with mouth highlighted"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0046",
+      "lemma": "hand",
+      "partOfSpeech": "noun",
+      "category": "body",
+      "level": "starter",
+      "meaning": {
+        "ru": "кисть руки"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Raise your hand.",
+        "ru": "Подними руку."
+      },
+      "visual": {
+        "assetId": "ew-0046",
+        "brief": "One open hand with wrist visible"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0047",
+      "lemma": "arm",
+      "partOfSpeech": "noun",
+      "category": "body",
+      "level": "starter",
+      "meaning": {
+        "ru": "рука"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Raise your arm.",
+        "ru": "Подними руку."
+      },
+      "visual": {
+        "assetId": "ew-0047",
+        "brief": "Fully clothed character with entire arm highlighted"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0048",
+      "lemma": "leg",
+      "partOfSpeech": "noun",
+      "category": "body",
+      "level": "starter",
+      "meaning": {
+        "ru": "нога"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Move your leg.",
+        "ru": "Подвигай ногой."
+      },
+      "visual": {
+        "assetId": "ew-0048",
+        "brief": "Fully clothed character with one leg highlighted"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0049",
+      "lemma": "foot",
+      "partOfSpeech": "noun",
+      "category": "body",
+      "level": "starter",
+      "meaning": {
+        "ru": "ступня"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Move your foot.",
+        "ru": "Подвигай ступнёй."
+      },
+      "visual": {
+        "assetId": "ew-0049",
+        "brief": "Neutral foot in a plain sock, ankle visible"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0050",
+      "lemma": "hair",
+      "partOfSpeech": "noun",
+      "category": "body",
+      "level": "starter",
+      "meaning": {
+        "ru": "волосы"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Her hair is short.",
+        "ru": "У неё короткие волосы."
+      },
+      "visual": {
+        "assetId": "ew-0050",
+        "brief": "Neutral head with hair highlighted"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0051",
+      "lemma": "school",
+      "partOfSpeech": "noun",
+      "category": "places-transport",
+      "level": "starter",
+      "meaning": {
+        "ru": "школа"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I go to school.",
+        "ru": "Я хожу в школу."
+      },
+      "visual": {
+        "assetId": "ew-0051",
+        "brief": "Recognizable school building without signage"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0052",
+      "lemma": "shop",
+      "partOfSpeech": "noun",
+      "category": "places-transport",
+      "level": "starter",
+      "meaning": {
+        "ru": "магазин"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "We go to the shop.",
+        "ru": "Мы идём в магазин."
+      },
+      "visual": {
+        "assetId": "ew-0052",
+        "brief": "Small shop with display window and unlettered awning"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0053",
+      "lemma": "hospital",
+      "partOfSpeech": "noun",
+      "category": "places-transport",
+      "level": "starter",
+      "meaning": {
+        "ru": "больница"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The doctor works at the hospital.",
+        "ru": "Врач работает в больнице."
+      },
+      "visual": {
+        "assetId": "ew-0053",
+        "brief": "Hospital building with neutral medical cross symbol"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0054",
+      "lemma": "park",
+      "partOfSpeech": "noun",
+      "category": "places-transport",
+      "level": "starter",
+      "meaning": {
+        "ru": "парк"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "We walk in the park.",
+        "ru": "Мы гуляем в парке."
+      },
+      "visual": {
+        "assetId": "ew-0054",
+        "brief": "Park with path, grass, tree and bench"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0055",
+      "lemma": "street",
+      "partOfSpeech": "noun",
+      "category": "places-transport",
+      "level": "starter",
+      "meaning": {
+        "ru": "улица"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The street is quiet.",
+        "ru": "На улице тихо."
+      },
+      "visual": {
+        "assetId": "ew-0055",
+        "brief": "Simple city street with pavement and buildings"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0056",
+      "lemma": "car",
+      "partOfSpeech": "noun",
+      "category": "places-transport",
+      "level": "starter",
+      "meaning": {
+        "ru": "машина"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The car is red.",
+        "ru": "Машина красная."
+      },
+      "visual": {
+        "assetId": "ew-0056",
+        "brief": "One ordinary car"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0057",
+      "lemma": "bus",
+      "partOfSpeech": "noun",
+      "category": "places-transport",
+      "level": "starter",
+      "meaning": {
+        "ru": "автобус"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I take the bus.",
+        "ru": "Я езжу на автобусе."
+      },
+      "visual": {
+        "assetId": "ew-0057",
+        "brief": "One city bus with no route text"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0058",
+      "lemma": "train",
+      "partOfSpeech": "noun",
+      "category": "places-transport",
+      "level": "starter",
+      "meaning": {
+        "ru": "поезд"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "We go by train.",
+        "ru": "Мы едем на поезде."
+      },
+      "visual": {
+        "assetId": "ew-0058",
+        "brief": "One passenger train"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0059",
+      "lemma": "bike",
+      "partOfSpeech": "noun",
+      "category": "places-transport",
+      "level": "starter",
+      "meaning": {
+        "ru": "велосипед"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "My bike is new.",
+        "ru": "Мой велосипед новый."
+      },
+      "visual": {
+        "assetId": "ew-0059",
+        "brief": "One bicycle"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0060",
+      "lemma": "city",
+      "partOfSpeech": "noun",
+      "category": "places-transport",
+      "level": "starter",
+      "meaning": {
+        "ru": "город"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This city is big.",
+        "ru": "Этот город большой."
+      },
+      "visual": {
+        "assetId": "ew-0060",
+        "brief": "Simple skyline with several buildings"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0061",
+      "lemma": "sun",
+      "partOfSpeech": "noun",
+      "category": "nature-animals",
+      "level": "starter",
+      "meaning": {
+        "ru": "солнце"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The sun is bright.",
+        "ru": "Солнце яркое."
+      },
+      "visual": {
+        "assetId": "ew-0061",
+        "brief": "Yellow sun in a pale sky"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0062",
+      "lemma": "moon",
+      "partOfSpeech": "noun",
+      "category": "nature-animals",
+      "level": "starter",
+      "meaning": {
+        "ru": "луна"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Look at the moon.",
+        "ru": "Посмотри на луну."
+      },
+      "visual": {
+        "assetId": "ew-0062",
+        "brief": "One crescent moon on neutral pale sky"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0063",
+      "lemma": "tree",
+      "partOfSpeech": "noun",
+      "category": "nature-animals",
+      "level": "starter",
+      "meaning": {
+        "ru": "дерево"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The tree is tall.",
+        "ru": "Дерево высокое."
+      },
+      "visual": {
+        "assetId": "ew-0063",
+        "brief": "One leafy tree"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0064",
+      "lemma": "flower",
+      "partOfSpeech": "noun",
+      "category": "nature-animals",
+      "level": "starter",
+      "meaning": {
+        "ru": "цветок"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This flower is red.",
+        "ru": "Этот цветок красный."
+      },
+      "visual": {
+        "assetId": "ew-0064",
+        "brief": "One flower with stem and leaves"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0065",
+      "lemma": "rain",
+      "partOfSpeech": "noun",
+      "category": "nature-animals",
+      "level": "starter",
+      "meaning": {
+        "ru": "дождь"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I can hear the rain.",
+        "ru": "Я слышу дождь."
+      },
+      "visual": {
+        "assetId": "ew-0065",
+        "brief": "Cloud with falling raindrops"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0066",
+      "lemma": "snow",
+      "partOfSpeech": "noun",
+      "category": "nature-animals",
+      "level": "starter",
+      "meaning": {
+        "ru": "снег"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The snow is white.",
+        "ru": "Снег белый."
+      },
+      "visual": {
+        "assetId": "ew-0066",
+        "brief": "Falling snowflakes over a small snowy patch"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0067",
+      "lemma": "dog",
+      "partOfSpeech": "noun",
+      "category": "nature-animals",
+      "level": "starter",
+      "meaning": {
+        "ru": "собака"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The dog is running.",
+        "ru": "Собака бежит."
+      },
+      "visual": {
+        "assetId": "ew-0067",
+        "brief": "One friendly dog standing"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0068",
+      "lemma": "cat",
+      "partOfSpeech": "noun",
+      "category": "nature-animals",
+      "level": "starter",
+      "meaning": {
+        "ru": "кошка"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The cat is sleeping.",
+        "ru": "Кошка спит."
+      },
+      "visual": {
+        "assetId": "ew-0068",
+        "brief": "One cat sitting"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0069",
+      "lemma": "bird",
+      "partOfSpeech": "noun",
+      "category": "nature-animals",
+      "level": "starter",
+      "meaning": {
+        "ru": "птица"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The bird is in the tree.",
+        "ru": "Птица на дереве."
+      },
+      "visual": {
+        "assetId": "ew-0069",
+        "brief": "One small bird perched on a twig"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0070",
+      "lemma": "horse",
+      "partOfSpeech": "noun",
+      "category": "nature-animals",
+      "level": "starter",
+      "meaning": {
+        "ru": "лошадь"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The horse is big.",
+        "ru": "Лошадь большая."
+      },
+      "visual": {
+        "assetId": "ew-0070",
+        "brief": "One horse standing"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0071",
+      "lemma": "go",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "идти, уходить"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I go to school.",
+        "ru": "Я иду в школу."
+      },
+      "visual": {
+        "assetId": "ew-0071",
+        "brief": "Person walking away from a house toward a school, directional cue"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0072",
+      "lemma": "come",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "приходить"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Come here, please.",
+        "ru": "Подойди сюда, пожалуйста."
+      },
+      "visual": {
+        "assetId": "ew-0072",
+        "brief": "Person approaching a waiting person, directional cue"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0073",
+      "lemma": "get",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "получать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I get a letter.",
+        "ru": "Я получаю письмо."
+      },
+      "visual": {
+        "assetId": "ew-0073",
+        "brief": "Recipient taking a letter from a delivery person"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0074",
+      "lemma": "give",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "давать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Give me the book.",
+        "ru": "Дай мне книгу."
+      },
+      "visual": {
+        "assetId": "ew-0074",
+        "brief": "Giver extending a book toward another person"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0075",
+      "lemma": "take",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "брать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Take the cup.",
+        "ru": "Возьми чашку."
+      },
+      "visual": {
+        "assetId": "ew-0075",
+        "brief": "Hand picking up a cup from a table"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0076",
+      "lemma": "make",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "создавать, готовить"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I make a sandwich.",
+        "ru": "Я готовлю бутерброд."
+      },
+      "visual": {
+        "assetId": "ew-0076",
+        "brief": "Person assembling a sandwich"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0077",
+      "lemma": "do",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "делать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I do my homework.",
+        "ru": "Я делаю домашнее задание."
+      },
+      "visual": {
+        "assetId": "ew-0077",
+        "brief": "Person completing homework at a desk, paper without legible text"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0078",
+      "lemma": "see",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "видеть"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I see a bird.",
+        "ru": "Я вижу птицу."
+      },
+      "visual": {
+        "assetId": "ew-0078",
+        "brief": "Person noticing a bird within line of sight"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0079",
+      "lemma": "look",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "смотреть"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Look at the tree.",
+        "ru": "Посмотри на дерево."
+      },
+      "visual": {
+        "assetId": "ew-0079",
+        "brief": "Person intentionally looking toward a tree"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0080",
+      "lemma": "hear",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "слышать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I hear a bird.",
+        "ru": "Я слышу птицу."
+      },
+      "visual": {
+        "assetId": "ew-0080",
+        "brief": "Person noticing a bird sound, simple sound arcs"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0081",
+      "lemma": "listen",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "слушать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Listen to the music.",
+        "ru": "Послушай музыку."
+      },
+      "visual": {
+        "assetId": "ew-0081",
+        "brief": "Person attentively listening to headphones"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0082",
+      "lemma": "say",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "говорить, произносить"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Say hello.",
+        "ru": "Скажи «привет»."
+      },
+      "visual": {
+        "assetId": "ew-0082",
+        "brief": "Person greeting another with small empty speech bubble"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0083",
+      "lemma": "speak",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "говорить, разговаривать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I speak English.",
+        "ru": "Я говорю по-английски."
+      },
+      "visual": {
+        "assetId": "ew-0083",
+        "brief": "Two people conversing, empty speech bubbles"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0084",
+      "lemma": "read",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "читать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I read a book.",
+        "ru": "Я читаю книгу."
+      },
+      "visual": {
+        "assetId": "ew-0084",
+        "brief": "Person reading an open book"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0085",
+      "lemma": "write",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "писать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Write your name.",
+        "ru": "Напиши своё имя."
+      },
+      "visual": {
+        "assetId": "ew-0085",
+        "brief": "Hand writing on blank paper with non-letter strokes"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0086",
+      "lemma": "eat",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "есть"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I eat an apple.",
+        "ru": "Я ем яблоко."
+      },
+      "visual": {
+        "assetId": "ew-0086",
+        "brief": "Person eating an apple"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0087",
+      "lemma": "drink",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "пить"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I drink water.",
+        "ru": "Я пью воду."
+      },
+      "visual": {
+        "assetId": "ew-0087",
+        "brief": "Person drinking from a glass"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0088",
+      "lemma": "sleep",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "спать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I sleep at night.",
+        "ru": "Я сплю ночью."
+      },
+      "visual": {
+        "assetId": "ew-0088",
+        "brief": "Person asleep in bed under blanket"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0089",
+      "lemma": "walk",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "ходить пешком"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "We walk to school.",
+        "ru": "Мы идём в школу пешком."
+      },
+      "visual": {
+        "assetId": "ew-0089",
+        "brief": "Person walking at an ordinary pace"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0090",
+      "lemma": "run",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "бежать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I run in the park.",
+        "ru": "Я бегаю в парке."
+      },
+      "visual": {
+        "assetId": "ew-0090",
+        "brief": "Person running in a park"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0091",
+      "lemma": "sit",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "сидеть"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Sit here.",
+        "ru": "Сядь здесь."
+      },
+      "visual": {
+        "assetId": "ew-0091",
+        "brief": "Person seated on a chair"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0092",
+      "lemma": "stand",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "стоять"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Stand here.",
+        "ru": "Встань здесь."
+      },
+      "visual": {
+        "assetId": "ew-0092",
+        "brief": "Person standing upright next to a chair"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0093",
+      "lemma": "open",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "открывать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Open the box.",
+        "ru": "Открой коробку."
+      },
+      "visual": {
+        "assetId": "ew-0093",
+        "brief": "Hands lifting lid of a box"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0094",
+      "lemma": "close",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "закрывать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Close the box.",
+        "ru": "Закрой коробку."
+      },
+      "visual": {
+        "assetId": "ew-0094",
+        "brief": "Hands lowering lid of a box"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0095",
+      "lemma": "buy",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "покупать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I buy bread.",
+        "ru": "Я покупаю хлеб."
+      },
+      "visual": {
+        "assetId": "ew-0095",
+        "brief": "Customer exchanging money for bread at counter"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0096",
+      "lemma": "help",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "помогать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Help me, please.",
+        "ru": "Помоги мне, пожалуйста."
+      },
+      "visual": {
+        "assetId": "ew-0096",
+        "brief": "Person assisting another in carrying a small box"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0097",
+      "lemma": "work",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "работать"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I work at a desk.",
+        "ru": "Я работаю за столом."
+      },
+      "visual": {
+        "assetId": "ew-0097",
+        "brief": "Adult working at a desk with laptop"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0098",
+      "lemma": "play",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "играть"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "We play with a ball.",
+        "ru": "Мы играем с мячом."
+      },
+      "visual": {
+        "assetId": "ew-0098",
+        "brief": "Two people playing with a ball"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0099",
+      "lemma": "wash",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "мыть"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Wash your hands.",
+        "ru": "Вымой руки."
+      },
+      "visual": {
+        "assetId": "ew-0099",
+        "brief": "Hands under running tap with soap bubbles"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0100",
+      "lemma": "want",
+      "partOfSpeech": "verb",
+      "category": "actions",
+      "level": "starter",
+      "meaning": {
+        "ru": "хотеть"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I want a banana.",
+        "ru": "Я хочу банан."
+      },
+      "visual": {
+        "assetId": "ew-0100",
+        "brief": "Person looking at a banana depicted in a small thought bubble"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0101",
+      "lemma": "big",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "большой"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is big.",
+        "ru": "Мяч большой."
+      },
+      "visual": {
+        "assetId": "ew-0101",
+        "brief": "Two same-shape balls, large target foreground and smaller reference"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0102",
+      "lemma": "small",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "маленький"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is small.",
+        "ru": "Мяч маленький."
+      },
+      "visual": {
+        "assetId": "ew-0102",
+        "brief": "Same balls, small target foreground and larger reference"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0103",
+      "lemma": "long",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "длинный"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This pencil is long.",
+        "ru": "Этот карандаш длинный."
+      },
+      "visual": {
+        "assetId": "ew-0103",
+        "brief": "Long pencil and shorter reference, same orientation"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0104",
+      "lemma": "short",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "короткий"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This pencil is short.",
+        "ru": "Этот карандаш короткий."
+      },
+      "visual": {
+        "assetId": "ew-0104",
+        "brief": "Short pencil and longer reference, same orientation"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0105",
+      "lemma": "new",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "новый"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The book is new.",
+        "ru": "Книга новая."
+      },
+      "visual": {
+        "assetId": "ew-0105",
+        "brief": "Pristine unused book contrasted with lightly worn reference"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0106",
+      "lemma": "old",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "старый"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The book is old.",
+        "ru": "Книга старая."
+      },
+      "visual": {
+        "assetId": "ew-0106",
+        "brief": "Worn book contrasted with pristine reference"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0107",
+      "lemma": "good",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "хороший"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This is a good apple.",
+        "ru": "Это хорошее яблоко."
+      },
+      "visual": {
+        "assetId": "ew-0107",
+        "brief": "Fresh sound apple contrasted with bruised reference"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0108",
+      "lemma": "bad",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "плохой"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This is a bad apple.",
+        "ru": "Это плохое яблоко."
+      },
+      "visual": {
+        "assetId": "ew-0108",
+        "brief": "Bruised spoiled apple contrasted with fresh reference"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0109",
+      "lemma": "hot",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "горячий"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The tea is hot.",
+        "ru": "Чай горячий."
+      },
+      "visual": {
+        "assetId": "ew-0109",
+        "brief": "Cup with prominent steam"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0110",
+      "lemma": "cold",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "холодный"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The water is cold.",
+        "ru": "Вода холодная."
+      },
+      "visual": {
+        "assetId": "ew-0110",
+        "brief": "Glass with ice cubes and condensation"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0111",
+      "lemma": "happy",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "радостный"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I am happy.",
+        "ru": "Я рад."
+      },
+      "visual": {
+        "assetId": "ew-0111",
+        "brief": "Neutral character with joyful expression"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0112",
+      "lemma": "sad",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "грустный"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I am sad.",
+        "ru": "Мне грустно."
+      },
+      "visual": {
+        "assetId": "ew-0112",
+        "brief": "Neutral character with mild sad expression"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0113",
+      "lemma": "clean",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "чистый"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The plate is clean.",
+        "ru": "Тарелка чистая."
+      },
+      "visual": {
+        "assetId": "ew-0113",
+        "brief": "Spotless plate contrasted with a plate bearing crumbs"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0114",
+      "lemma": "dirty",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "грязный"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The plate is dirty.",
+        "ru": "Тарелка грязная."
+      },
+      "visual": {
+        "assetId": "ew-0114",
+        "brief": "Plate with food crumbs contrasted with clean reference"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0115",
+      "lemma": "easy",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "лёгкий, простой"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This task is easy.",
+        "ru": "Это задание простое."
+      },
+      "visual": {
+        "assetId": "ew-0115",
+        "brief": "Simple shape puzzle with one obvious matching piece"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0116",
+      "lemma": "difficult",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "трудный, сложный"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "This task is difficult.",
+        "ru": "Это задание сложное."
+      },
+      "visual": {
+        "assetId": "ew-0116",
+        "brief": "More complex shape puzzle with several pieces"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0117",
+      "lemma": "fast",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "быстрый"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The train is fast.",
+        "ru": "Поезд быстрый."
+      },
+      "visual": {
+        "assetId": "ew-0117",
+        "brief": "Train with restrained motion lines"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0118",
+      "lemma": "slow",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "медленный"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The turtle is slow.",
+        "ru": "Черепаха медленная."
+      },
+      "visual": {
+        "assetId": "ew-0118",
+        "brief": "Turtle walking slowly with short movement cue"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0119",
+      "lemma": "full",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "полный"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The glass is full.",
+        "ru": "Стакан полный."
+      },
+      "visual": {
+        "assetId": "ew-0119",
+        "brief": "Glass filled to near rim with water"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0120",
+      "lemma": "empty",
+      "partOfSpeech": "adjective",
+      "category": "qualities",
+      "level": "starter",
+      "meaning": {
+        "ru": "пустой"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The glass is empty.",
+        "ru": "Стакан пустой."
+      },
+      "visual": {
+        "assetId": "ew-0120",
+        "brief": "Identical glass without liquid"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0121",
+      "lemma": "red",
+      "partOfSpeech": "adjective",
+      "category": "colors",
+      "level": "starter",
+      "meaning": {
+        "ru": "красный"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is red.",
+        "ru": "Мяч красный."
+      },
+      "visual": {
+        "assetId": "ew-0121",
+        "brief": "Plain red sphere, neutral background"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0122",
+      "lemma": "blue",
+      "partOfSpeech": "adjective",
+      "category": "colors",
+      "level": "starter",
+      "meaning": {
+        "ru": "синий"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is blue.",
+        "ru": "Мяч синий."
+      },
+      "visual": {
+        "assetId": "ew-0122",
+        "brief": "Plain blue sphere, neutral background"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0123",
+      "lemma": "green",
+      "partOfSpeech": "adjective",
+      "category": "colors",
+      "level": "starter",
+      "meaning": {
+        "ru": "зелёный"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is green.",
+        "ru": "Мяч зелёный."
+      },
+      "visual": {
+        "assetId": "ew-0123",
+        "brief": "Plain green sphere, neutral background"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0124",
+      "lemma": "yellow",
+      "partOfSpeech": "adjective",
+      "category": "colors",
+      "level": "starter",
+      "meaning": {
+        "ru": "жёлтый"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is yellow.",
+        "ru": "Мяч жёлтый."
+      },
+      "visual": {
+        "assetId": "ew-0124",
+        "brief": "Plain yellow sphere, neutral background"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0125",
+      "lemma": "black",
+      "partOfSpeech": "adjective",
+      "category": "colors",
+      "level": "starter",
+      "meaning": {
+        "ru": "чёрный"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is black.",
+        "ru": "Мяч чёрный."
+      },
+      "visual": {
+        "assetId": "ew-0125",
+        "brief": "Plain black sphere, neutral background"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0126",
+      "lemma": "white",
+      "partOfSpeech": "adjective",
+      "category": "colors",
+      "level": "starter",
+      "meaning": {
+        "ru": "белый"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is white.",
+        "ru": "Мяч белый."
+      },
+      "visual": {
+        "assetId": "ew-0126",
+        "brief": "Plain white sphere with clearly visible outline, neutral background"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0127",
+      "lemma": "brown",
+      "partOfSpeech": "adjective",
+      "category": "colors",
+      "level": "starter",
+      "meaning": {
+        "ru": "коричневый"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is brown.",
+        "ru": "Мяч коричневый."
+      },
+      "visual": {
+        "assetId": "ew-0127",
+        "brief": "Plain brown sphere, neutral background"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0128",
+      "lemma": "pink",
+      "partOfSpeech": "adjective",
+      "category": "colors",
+      "level": "starter",
+      "meaning": {
+        "ru": "розовый"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is pink.",
+        "ru": "Мяч розовый."
+      },
+      "visual": {
+        "assetId": "ew-0128",
+        "brief": "Plain pink sphere, neutral background"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0129",
+      "lemma": "orange",
+      "partOfSpeech": "adjective",
+      "category": "colors",
+      "level": "starter",
+      "meaning": {
+        "ru": "оранжевый"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is orange.",
+        "ru": "Мяч оранжевый."
+      },
+      "visual": {
+        "assetId": "ew-0129",
+        "brief": "Plain orange sphere, neutral background"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0130",
+      "lemma": "purple",
+      "partOfSpeech": "adjective",
+      "category": "colors",
+      "level": "starter",
+      "meaning": {
+        "ru": "фиолетовый"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is purple.",
+        "ru": "Мяч фиолетовый."
+      },
+      "visual": {
+        "assetId": "ew-0130",
+        "brief": "Plain purple sphere, neutral background"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0131",
+      "lemma": "one",
+      "partOfSpeech": "numeral",
+      "category": "numbers",
+      "level": "starter",
+      "meaning": {
+        "ru": "один"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I have one apple.",
+        "ru": "У меня одно яблоко."
+      },
+      "visual": {
+        "assetId": "ew-0131",
+        "brief": "Exactly one identical red apple"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0132",
+      "lemma": "two",
+      "partOfSpeech": "numeral",
+      "category": "numbers",
+      "level": "starter",
+      "meaning": {
+        "ru": "два"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I have two apples.",
+        "ru": "У меня два яблока."
+      },
+      "visual": {
+        "assetId": "ew-0132",
+        "brief": "Exactly two identical red apples"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0133",
+      "lemma": "three",
+      "partOfSpeech": "numeral",
+      "category": "numbers",
+      "level": "starter",
+      "meaning": {
+        "ru": "три"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I have three apples.",
+        "ru": "У меня три яблока."
+      },
+      "visual": {
+        "assetId": "ew-0133",
+        "brief": "Exactly three identical red apples"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0134",
+      "lemma": "four",
+      "partOfSpeech": "numeral",
+      "category": "numbers",
+      "level": "starter",
+      "meaning": {
+        "ru": "четыре"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I have four apples.",
+        "ru": "У меня четыре яблока."
+      },
+      "visual": {
+        "assetId": "ew-0134",
+        "brief": "Exactly four identical red apples"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0135",
+      "lemma": "five",
+      "partOfSpeech": "numeral",
+      "category": "numbers",
+      "level": "starter",
+      "meaning": {
+        "ru": "пять"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I have five apples.",
+        "ru": "У меня пять яблок."
+      },
+      "visual": {
+        "assetId": "ew-0135",
+        "brief": "Exactly five identical red apples"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0136",
+      "lemma": "six",
+      "partOfSpeech": "numeral",
+      "category": "numbers",
+      "level": "starter",
+      "meaning": {
+        "ru": "шесть"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I have six apples.",
+        "ru": "У меня шесть яблок."
+      },
+      "visual": {
+        "assetId": "ew-0136",
+        "brief": "Exactly six identical red apples"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0137",
+      "lemma": "seven",
+      "partOfSpeech": "numeral",
+      "category": "numbers",
+      "level": "starter",
+      "meaning": {
+        "ru": "семь"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I have seven apples.",
+        "ru": "У меня семь яблок."
+      },
+      "visual": {
+        "assetId": "ew-0137",
+        "brief": "Exactly seven identical red apples"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0138",
+      "lemma": "eight",
+      "partOfSpeech": "numeral",
+      "category": "numbers",
+      "level": "starter",
+      "meaning": {
+        "ru": "восемь"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I have eight apples.",
+        "ru": "У меня восемь яблок."
+      },
+      "visual": {
+        "assetId": "ew-0138",
+        "brief": "Exactly eight identical red apples"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0139",
+      "lemma": "nine",
+      "partOfSpeech": "numeral",
+      "category": "numbers",
+      "level": "starter",
+      "meaning": {
+        "ru": "девять"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I have nine apples.",
+        "ru": "У меня девять яблок."
+      },
+      "visual": {
+        "assetId": "ew-0139",
+        "brief": "Exactly nine identical red apples"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0140",
+      "lemma": "ten",
+      "partOfSpeech": "numeral",
+      "category": "numbers",
+      "level": "starter",
+      "meaning": {
+        "ru": "десять"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "I have ten apples.",
+        "ru": "У меня десять яблок."
+      },
+      "visual": {
+        "assetId": "ew-0140",
+        "brief": "Exactly ten identical red apples"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0141",
+      "lemma": "in",
+      "partOfSpeech": "preposition",
+      "category": "position",
+      "level": "starter",
+      "meaning": {
+        "ru": "в, внутри"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is in the box.",
+        "ru": "Мяч в коробке."
+      },
+      "visual": {
+        "assetId": "ew-0141",
+        "brief": "Red ball visibly inside an open blue box"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0142",
+      "lemma": "on",
+      "partOfSpeech": "preposition",
+      "category": "position",
+      "level": "starter",
+      "meaning": {
+        "ru": "на"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is on the box.",
+        "ru": "Мяч на коробке."
+      },
+      "visual": {
+        "assetId": "ew-0142",
+        "brief": "Red ball resting on top of a closed blue box"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0143",
+      "lemma": "under",
+      "partOfSpeech": "preposition",
+      "category": "position",
+      "level": "starter",
+      "meaning": {
+        "ru": "под"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is under the table.",
+        "ru": "Мяч под столом."
+      },
+      "visual": {
+        "assetId": "ew-0143",
+        "brief": "Red ball below a small table"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0144",
+      "lemma": "near",
+      "partOfSpeech": "preposition",
+      "category": "position",
+      "level": "starter",
+      "meaning": {
+        "ru": "около, рядом с"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is near the box.",
+        "ru": "Мяч около коробки."
+      },
+      "visual": {
+        "assetId": "ew-0144",
+        "brief": "Red ball a short visible distance from blue box"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0145",
+      "lemma": "behind",
+      "partOfSpeech": "preposition",
+      "category": "position",
+      "level": "starter",
+      "meaning": {
+        "ru": "за, позади"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is behind the box.",
+        "ru": "Мяч за коробкой."
+      },
+      "visual": {
+        "assetId": "ew-0145",
+        "brief": "Red ball partly occluded behind blue box"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0146",
+      "lemma": "in front of",
+      "partOfSpeech": "preposition",
+      "category": "position",
+      "level": "starter",
+      "meaning": {
+        "ru": "перед"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is in front of the box.",
+        "ru": "Мяч перед коробкой."
+      },
+      "visual": {
+        "assetId": "ew-0146",
+        "brief": "Red ball clearly in foreground in front of blue box"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0147",
+      "lemma": "between",
+      "partOfSpeech": "preposition",
+      "category": "position",
+      "level": "starter",
+      "meaning": {
+        "ru": "между"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is between the boxes.",
+        "ru": "Мяч между коробками."
+      },
+      "visual": {
+        "assetId": "ew-0147",
+        "brief": "Red ball centered between two blue boxes"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0148",
+      "lemma": "next to",
+      "partOfSpeech": "preposition",
+      "category": "position",
+      "level": "starter",
+      "meaning": {
+        "ru": "непосредственно рядом с"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "The ball is next to the box.",
+        "ru": "Мяч рядом с коробкой."
+      },
+      "visual": {
+        "assetId": "ew-0148",
+        "brief": "Red ball immediately beside blue box"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0149",
+      "lemma": "up",
+      "partOfSpeech": "adverb",
+      "category": "position",
+      "level": "starter",
+      "meaning": {
+        "ru": "вверх"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Look up.",
+        "ru": "Посмотри вверх."
+      },
+      "visual": {
+        "assetId": "ew-0149",
+        "brief": "Red ball moving upward, simple upward arrow"
+      },
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ew-0150",
+      "lemma": "down",
+      "partOfSpeech": "adverb",
+      "category": "position",
+      "level": "starter",
+      "meaning": {
+        "ru": "вниз"
+      },
+      "pronunciation": {
+        "locale": "en-US",
+        "ipa": null
+      },
+      "example": {
+        "en": "Look down.",
+        "ru": "Посмотри вниз."
+      },
+      "visual": {
+        "assetId": "ew-0150",
+        "brief": "Red ball moving downward, simple downward arrow"
+      },
+      "editorialStatus": "draft"
+    }
+  ]
+}
