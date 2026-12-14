@@ -107,6 +107,10 @@ try {
     'source registry should be directly accessible from the Mini App');
   assert.equal(await attribution.locator('a[href*="creativecommons.org/licenses/by-sa/4.0/"]').count(), 1,
     'attribution should link to the applicable CC BY-SA terms');
+  assert.equal(await attribution.locator('a[href="./licenses/CMUDICT-LICENSE.txt"]').count(), 1,
+    'attribution should provide the complete CMUdict license in the Mini App payload');
+  assert.equal(await attribution.locator('a[href*="cmudict-ipa-candidate-v1.json"]').count(), 1,
+    'attribution should link to the separate CMUdict candidate');
   assert.equal(await page.locator('#wordText').textContent(), 'apple', 'seeded selection should start on the approved image fixture');
   await page.locator('#imageArea img').waitFor();
   assert.deepEqual(await page.locator('#imageArea img').evaluate((image) => ({

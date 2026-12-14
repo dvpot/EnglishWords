@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, lstatSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { CMUDICT_LICENSE_SHA256 } from './cmudict-ipa.mjs';
 import { decodeWebpBuffers } from './webp-decoder.mjs';
 import { ipaNormalizationRules, normalizeIpa } from './ipa-normalization.mjs';
 
@@ -247,6 +248,18 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
   const manifestPaths = new Set();
   const publicRoot = resolve(rootDir, 'app/public');
   const approvedImageBuffers = [];
+  const licensePath = resolve(publicRoot, 'licenses/CMUDICT-LICENSE.txt');
+  if (!isWithin(publicRoot, licensePath) || !existsSync(licensePath)) {
+    errors.push('missing public CMUdict license notice');
+  } else {
+    const licenseStat = lstatSync(licensePath);
+    if (!licenseStat.isFile() || licenseStat.isSymbolicLink()) {
+      errors.push('public CMUdict license notice is not a regular file');
+    } else {
+      const licenseHash = createHash('sha256').update(readFileSync(licensePath)).digest('hex');
+      if (licenseHash !== CMUDICT_LICENSE_SHA256) errors.push('public CMUdict license notice does not match the pinned source license');
+    }
+  }
   for (const asset of assets) {
     if (manifestIds.has(asset.id)) errors.push(`duplicate manifest ID ${asset.id}`);
     if (manifestPaths.has(asset.path)) errors.push(`duplicate manifest path ${asset.path}`);
@@ -309,6 +322,7 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
       continue;
     }
     const path = relative(publicRoot, file.path).split(sep).join('/');
+    if (path === 'licenses/CMUDICT-LICENSE.txt') continue;
     const asset = assets.find((candidate) => candidate.path === path);
     if (!asset) errors.push(`unexpected public file ${path}; only approved catalog assets may be deployed`);
     else if (asset.status !== 'approved') errors.push(`public file ${path} is not approved in the manifest`);

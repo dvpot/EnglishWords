@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { chromium } from 'playwright';
 
@@ -163,6 +163,9 @@ export function approveFixtureEntries(fixture, countOrIndexes, imageBytes) {
 }
 
 export function writeFixtureAssets(rootDir, assetBytes) {
+  const licensePath = join(rootDir, 'app/public/licenses/CMUDICT-LICENSE.txt');
+  mkdirSync(dirname(licensePath), { recursive: true });
+  copyFileSync(new URL('../../app/public/licenses/CMUDICT-LICENSE.txt', import.meta.url), licensePath);
   for (const [path, bytes] of assetBytes) {
     const fullPath = join(rootDir, 'app/public', path);
     mkdirSync(dirname(fullPath), { recursive: true });
