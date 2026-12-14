@@ -73,6 +73,6 @@ Telegram static hosting настроен в `tgcloud.jsonc` на локальн�
 - Draft payload воспроизводим: `index.html`, JS и CSS; SHA-256 `cb44f60708cad9a4fa3a4154861b31497c8f979d24ecaf4b76ac01103ae7c166`. Проверка подтвердила, что evidence registry отсутствует в клиентском JS bundle.
 - `npm run validate:release` — ожидаемый отказ, 756 ошибок: все карточки `draft`, нет утверждённых иллюстраций, одна IPA остаётся pending, не утверждена совместимость распространения IPA-набора, Cambridge reuse требует разрешения.
 - `git diff --check` — успешно.
-- GitHub Actions для обновлённого head будет зафиксирован после отправки изменений в существующую ветку; ниже будут добавлены фактический head, run и результат CI.
+- GitHub Actions на коммите `de37f178da98c4f17a89df1c7f4e986bd7a74ddf` прошёл на Node.js 26.15.0: [push CI, run #19](https://github.com/dvpot/EnglishWords/actions/runs/49342193960) и [CI PR #2, run #20](https://github.com/dvpot/EnglishWords/actions/runs/49342211410) завершились с `success`. Оба workflow выполнили `npm run check`.
 
 **Следующий шаг:** сохранить результаты в PR #2 и получить независимый Review. Массовая генерация, утверждение иллюстраций, release build, merge и публикация в Telegram не выполнялись.
