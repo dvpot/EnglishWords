@@ -1,5 +1,5 @@
 # Task 001 — Serverless foundation and migration verification
-Status: complete; assignee: Codex. Base: cebb699bf9d2b645022f5f413a09e6e8bf9ac53b. Implemented on redesign/serverless-foundation; see [execution report](../reports/001-serverless-foundation.md) and PR #1.
+Status: changes requested; assignee: Codex. Base: cebb699bf9d2b645022f5f413a09e6e8bf9ac53b. Implemented on redesign/serverless-foundation; see [execution report](../reports/001-serverless-foundation.md) and PR #1. Independent review requires remediation before acceptance.
 
 ## Goal
 Complete the structural redesign and integrate the superseding 150-entry draft catalog staged by ChatGPT. Read docs/content/CONTENT_STRATEGY.md, IMAGE_STYLE_GUIDE.md and CONTENT_PIPELINE.md. Legacy 82/44 parity is historical only. No live deployment or database migration.
@@ -18,3 +18,6 @@ Complete the structural redesign and integrate the superseding 150-entry draft c
 - Static build is served locally and browser QA recorded. Source/build/runtime layout conforms to Telegram docs.
 - No production changes; missing credentials or unavailable live Telegram checks are explicit blockers for live release, not concealed.
 - Report links to commit and PR; no secrets. No extra feature scope.
+
+## Review remediation — active
+Read [independent review](../reviews/001-serverless-foundation-review.md). Address R001–R004 in this existing PR; R005 remains a Task 002 gate. Do not generate artwork, mark draft content reviewed, merge, deploy or change live state. Demonstrate real decoded WebP fixtures, invalid-header rejection, deterministic mixed-state QA, release-command stale-output failure and synthetic positive path, and stable-ID semantics. Run full checks and CI; append a clearly dated remediation section to the existing report with new commit, exact commands, test results and CI link. Request ChatGPT re-review.
