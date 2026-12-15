@@ -127,9 +127,10 @@
       },
       "ownerReview": {
         "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
         "reviewer": null,
         "reviewedAt": null,
-        "decision": null,
         "notes": null
       }
     },
@@ -251,9 +252,10 @@
       },
       "ownerReview": {
         "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
         "reviewer": null,
         "reviewedAt": null,
-        "decision": null,
         "notes": null
       }
     },
@@ -375,9 +377,10 @@
       },
       "ownerReview": {
         "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
         "reviewer": null,
         "reviewedAt": null,
-        "decision": null,
         "notes": null
       }
     },
@@ -499,9 +502,10 @@
       },
       "ownerReview": {
         "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
         "reviewer": null,
         "reviewedAt": null,
-        "decision": null,
         "notes": null
       }
     },
@@ -623,9 +627,10 @@
       },
       "ownerReview": {
         "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
         "reviewer": null,
         "reviewedAt": null,
-        "decision": null,
         "notes": null
       }
     },
@@ -747,9 +752,10 @@
       },
       "ownerReview": {
         "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
         "reviewer": null,
         "reviewedAt": null,
-        "decision": null,
         "notes": null
       }
     },
@@ -871,9 +877,10 @@
       },
       "ownerReview": {
         "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
         "reviewer": null,
         "reviewedAt": null,
-        "decision": null,
         "notes": null
       }
     },
@@ -995,9 +1002,10 @@
       },
       "ownerReview": {
         "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
         "reviewer": null,
         "reviewedAt": null,
-        "decision": null,
         "notes": null
       }
     }
