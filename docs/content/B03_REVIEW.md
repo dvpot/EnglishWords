@@ -40,6 +40,7 @@
 - Отдельная проверка B03 подтвердила совпадение размеров и SHA всех 27 графических файлов с manifest, уникальность 27 SHA и отсутствие новых файлов в app/public.
 - **git diff --check** — успешно.
 - **npm run validate:release** ожидаемо завершилась кодом 1 с 366 ошибками для 122 оставшихся плановых ресурсов. Release gate остаётся закрытым.
+- На коммите 6bcc215 успешны [push CI #91](https://github.com/dvpot/EnglishWords/actions/runs/49596089514) и [PR CI #92](https://github.com/dvpot/EnglishWords/actions/runs/49596108254), Node.js 26.15.0. [Запрос независимого ChatGPT Review](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7742913593) размещён в PR #2; его результат ожидается.
 
 ## Решение и следующий шаг
 
