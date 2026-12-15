@@ -97,3 +97,6 @@ P01 принят на head ddb26c055c0ab7c999ab7d9ed33356cad429bdad. См. [не
 
 ## Активный шаг — B03 (15.12.2026)
 Импорт B02 принят ([Review](../reviews/002-b02-import-acceptance.md)). Выполнить [B03 — еда и напитки](../../docs/content/B03_FOOD.md): 9 реальных кандидатов, существующий pipeline, тесты, CI и отчёт. 28 approved / 122 planned неизменны до приёмки новых файлов. B04 после приёмки B03. Не merge/release/deploy. Предыдущие состояния исторические.
+
+## B03 подготовлена; ожидается независимый Review и решение владельца (16.12.2026)
+Созданы 9/9 реальных кандидатов по [спецификации B03](../../docs/content/B03_FOOD.md), с отдельными source PNG, master PNG и review WebP вне `app/public`. Полные prompts, output IDs, использованные референсы, SHA-256 и технические QA находятся в [manifest B03](../../assets/batches/B03/v1/manifest.json), визуальные превью и критерии Review — в [пакете B03](../../docs/content/B03_REVIEW.md). Локальные проверки пройдены; текущий шаг — CI и запрос независимого ChatGPT Review, затем решение владельца по конкретным WebP SHA. Production manifest не менялся: 28 approved / 122 planned. Не импортировать B03 и не начинать B04 до приёмки; без merge/release/deploy.

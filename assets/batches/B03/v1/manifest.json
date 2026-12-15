@@ -1,0 +1,836 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B03",
+  "batchName": "food-and-drinks",
+  "revision": "1",
+  "status": "candidate-review-pending",
+  "generatedOn": "2026-12-16",
+  "styleVersion": "Visual Style v1",
+  "generator": {
+    "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+    "version": "Версия сервиса не предоставляется инструментом",
+    "mode": "generate",
+    "model": null
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0025",
+      "path": "app/public/assets/vocabulary/ew-0025.webp",
+      "sha256": "008cf889c41ed7f7d1ccf6cefdb4568b2d0ad97d75a2de4fd602702ea1d2c33f",
+      "use": "Утверждённый стиль карточки; не копировать яблоко",
+      "usedBy": [
+        "ew-0021",
+        "ew-0022",
+        "ew-0023",
+        "ew-0024",
+        "ew-0026",
+        "ew-0027",
+        "ew-0028",
+        "ew-0029",
+        "ew-0030"
+      ]
+    },
+    {
+      "id": "ew-0087",
+      "path": "app/public/assets/vocabulary/ew-0087.webp",
+      "sha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+      "use": "Только форма прозрачного стакана; не включать человека",
+      "usedBy": [
+        "ew-0021",
+        "ew-0023"
+      ]
+    }
+  ],
+  "processing": {
+    "source": "Отдельный PNG 1254x1254 на каждый ID, созданный встроенным генератором.",
+    "master": "PNG 1024x1024; Chromium canvas, sRGB, high-quality resize.",
+    "backgroundNormalization": "Краевой flood fill заменяет только соединённые с границей пиксели в пределах ±12 по каждому sRGB-каналу на #F7F8FA.",
+    "webp": "512x512; Playwright 1.66.0 / Chromium 160.0.8195.19; quality 0.82; метаданные ICC/EXIF/XMP удалены и проверены.",
+    "outputDirectory": "Вне app/public; B03 не включена в production manifest."
+  },
+  "independentReview": {
+    "status": "pending",
+    "reviewer": "ChatGPT",
+    "reviewedHead": null,
+    "reviewPackage": "docs/content/B03_REVIEW.md",
+    "candidates": []
+  },
+  "candidates": [
+    {
+      "id": "ew-0021",
+      "lemma": "water",
+      "translation": "вода",
+      "visualBrief": "Clear glass of water",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-123b529d-4846-4361-b3a3-a6dda08d5bc7.png",
+        "referenceIds": [
+          "ew-0025",
+          "ew-0087"
+        ],
+        "promptSource": "docs/content/B03_FOOD.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one isolated illustration for an English vocabulary flashcard\nInput images: Image 1 is the approved ew-0025 apple, use only as an artistic style reference. Image 2 is the approved ew-0087 drink, use only for the transparent glass shape; do not include the person.\nScene/backdrop: pale neutral solid background #F7F8FA.\nSubject: one clear transparent drinking glass filled with colorless water, with a subtle pale blue reflection and a clearly visible waterline.\nStyle/medium: clean semi-flat editorial illustration, restrained dark slate #344054 outline, rounded forms, soft upper-left light, subtle shadow, natural readable colors, consistent with the supplied approved illustration reference.\nComposition/framing: centered three-quarter view, single subject, about 65–75% of the square frame, with 10–15% safe margins.\nLighting/mood: soft upper-left studio light; keep the water reflection gentle and the glass contour distinct.\nConstraints: one separate square source image for a small educational card, no pitcher, straw, ice, lemon, person or lettering. Distinguish transparent water from opaque white milk. No logos, watermark, border, frame, collage, photorealism or decorative clutter.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B03/v1/source/ew-0021.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 908834,
+          "sha256": "d006c1799087b0f18c71bd992c828abdde6798db42b95fadd8a0b4d00ab7cbed"
+        },
+        "master": {
+          "path": "assets/batches/B03/v1/master/ew-0021.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 511420,
+          "sha256": "476025f16f8431a4f89b8f144079a805a71d0d9a402da4a4e434815387b2f7c2"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B03/v1/review-webp/ew-0021.webp",
+          "bytes": 9964,
+          "sha256": "71a0b64b1282bda7588f6d1bf57c86668223a06a30fb3d8ceab794dfa87c625a",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Прозрачный стакан воды с видимым уровнем; прозрачность отличает воду от непрозрачного молока.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0021.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0022",
+      "lemma": "bread",
+      "translation": "хлеб",
+      "visualBrief": "Loaf of bread with one slice",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-76af43db-eff2-419a-9ce9-0ee49cd6c87b.png",
+        "referenceIds": [
+          "ew-0025"
+        ],
+        "promptSource": "docs/content/B03_FOOD.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one isolated illustration for an English vocabulary flashcard\nInput images: Image 1 is the approved ew-0025 apple; use only its artistic style, not its fruit or leaf.\nScene/backdrop: pale neutral solid background #F7F8FA.\nSubject: one golden-brown loaf of bread with a single cut slice beside it; show simple readable crumb texture.\nStyle/medium: clean semi-flat editorial illustration matching the supplied reference, restrained dark slate #344054 outlines, rounded forms, soft upper-left light, subtle shadow, natural colors.\nComposition/framing: centered three-quarter view, loaf and one slice fully visible, about 65–75% of the square frame, 10–15% safe margins.\nLighting/mood: soft upper-left studio light, gentle shading.\nConstraints: exactly one loaf and one slice; no packaging, lettering, plate, knife, other food, logos, watermark, border, frame, collage, photorealism or decorative clutter.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B03/v1/source/ew-0022.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1136075,
+          "sha256": "b23003c26983bfd97bb49546d6530d5678e1e8e412519246e809248593bb3412"
+        },
+        "master": {
+          "path": "assets/batches/B03/v1/master/ew-0022.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 698550,
+          "sha256": "c9409be6fc8b36378b41b8cd5dafc4df11343cbd71ab1da4617acdf41f8bb915"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B03/v1/review-webp/ew-0022.webp",
+          "bytes": 14288,
+          "sha256": "69078f89cea9a44e3eaf2626e0578c05398893fd769ddf920f10a98844b8180b",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Один золотистый батон и один отдельный ломтик; без упаковки и другой еды.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0022.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0023",
+      "lemma": "milk",
+      "translation": "молоко",
+      "visualBrief": "Glass and plain jug of white milk",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-5d5a7012-50df-44b2-969b-05a39ff503fd.png",
+        "referenceIds": [
+          "ew-0025",
+          "ew-0087"
+        ],
+        "promptSource": "docs/content/B03_FOOD.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one isolated illustration for an English vocabulary flashcard\nInput images: Image 1 is the approved ew-0025 apple, use only for artistic style. Image 2 is the approved ew-0087 drink, use only as a reference for a clear glass shape; do not include the person.\nScene/backdrop: pale neutral solid background #F7F8FA.\nSubject: one transparent glass and one plain small jug containing opaque white milk; show the milk clearly as white liquid.\nStyle/medium: clean semi-flat editorial illustration matching Image 1, restrained dark slate #344054 outlines, rounded forms, soft upper-left light, subtle shadow.\nComposition/framing: center both objects with clear spacing, three-quarter view, both fully visible, about 65–75% of the square frame, 10–15% safe margins.\nLighting/mood: soft upper-left light; use clear dark contours so the white jug, glass and milk remain distinct from the pale background.\nConstraints: no label, lettering, cap text, person, straw, ice, other beverage, logos, watermark, border, frame, collage, photorealism or decorative clutter.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B03/v1/source/ew-0023.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 902362,
+          "sha256": "91c164715802ea2120abd0a9ac710a9251516ac2ff4225b4571615efad18d8bc"
+        },
+        "master": {
+          "path": "assets/batches/B03/v1/master/ew-0023.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 499151,
+          "sha256": "ef7d626f5ef10415444c7e9ccdd70a4bb577a09bae0c05d5c30aa5702031978f"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B03/v1/review-webp/ew-0023.webp",
+          "bytes": 10708,
+          "sha256": "a93f0e302fd53fd5d978626a521372b63a5823f8b8423dd563f2900ef4aae504",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Непрозрачное белое молоко в стакане и кувшине; тёмные контуры сохраняют читаемость на светлом фоне.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0023.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0024",
+      "lemma": "egg",
+      "translation": "яйцо",
+      "visualBrief": "One whole egg and one boiled half",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-796e5776-120c-40bc-8197-a1bfd376b181.png",
+        "referenceIds": [
+          "ew-0025"
+        ],
+        "promptSource": "docs/content/B03_FOOD.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one isolated illustration for an English vocabulary flashcard\nInput images: Image 1 is the approved ew-0025 apple; use only its artistic style.\nScene/backdrop: pale neutral solid background #F7F8FA.\nSubject: one whole egg beside one boiled egg half, with the half clearly showing white and yellow yolk.\nStyle/medium: clean semi-flat editorial illustration matching the supplied reference, restrained dark slate #344054 outlines, rounded forms, soft upper-left light, subtle shadow, natural eggshell and yolk colors.\nComposition/framing: centered three-quarter view, whole egg and half fully visible, about 60–70% of the square frame, 10–15% safe margins.\nLighting/mood: soft upper-left light with restrained shading.\nConstraints: exactly one whole egg and one half; no shell fragments, plate, garnish, other food, lettering, logos, watermark, border, frame, collage, photorealism or decorative clutter.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B03/v1/source/ew-0024.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1041755,
+          "sha256": "0f387efc2b8859d1b324f160ad9b682dc511b209da13f44868f98ec60068a7c1"
+        },
+        "master": {
+          "path": "assets/batches/B03/v1/master/ew-0024.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 605735,
+          "sha256": "d10a486bb73f6c11de9cf616f696e7889281a4783a3be8aff57996cf8cdf056a"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B03/v1/review-webp/ew-0024.webp",
+          "bytes": 11000,
+          "sha256": "d310fd380dfd2b504576e215fe3386f1e0570f46042633ea94d26217c551da4a",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Одно целое яйцо и половина варёного яйца с видимыми белком и желтком.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0024.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0026",
+      "lemma": "banana",
+      "translation": "банан",
+      "visualBrief": "One yellow banana",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-2d1a18a2-cf0e-4b81-b088-cb729d15c345.png",
+        "referenceIds": [
+          "ew-0025"
+        ],
+        "promptSource": "docs/content/B03_FOOD.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one isolated illustration for an English vocabulary flashcard\nInput images: Image 1 is the approved ew-0025 apple; use only its artistic style, not its fruit or leaf.\nScene/backdrop: pale neutral solid background #F7F8FA.\nSubject: one yellow banana with a natural curved shape.\nStyle/medium: clean semi-flat editorial illustration matching the supplied reference, restrained dark slate #344054 outlines, rounded form, soft upper-left light, subtle shadow, natural recognizable yellow.\nComposition/framing: centered three-quarter view, one complete banana, about 65–75% of the square frame, 10–15% safe margins.\nLighting/mood: soft upper-left light, gentle shading.\nConstraints: one banana only; no bunch, sticker, peeled portion, other fruit, lettering, logos, watermark, border, frame, collage, photorealism or decorative clutter.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B03/v1/source/ew-0026.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 860757,
+          "sha256": "82bdaf8fb57561fc737f30152d85102061ac00139e36b5281229250a10742c9a"
+        },
+        "master": {
+          "path": "assets/batches/B03/v1/master/ew-0026.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 388197,
+          "sha256": "dc2cb1bbe99b5ecf733385d16e67135f68bb39e811ea76614b9ddb47d4cb28b2"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B03/v1/review-webp/ew-0026.webp",
+          "bytes": 8938,
+          "sha256": "ced9c619fac31a3220dc1c6d1c8413b638f7ffec5182c9958d7b020aef72ed0e",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Один цельный жёлтый изогнутый банан без связки и других фруктов.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0026.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0027",
+      "lemma": "rice",
+      "translation": "рис",
+      "visualBrief": "Bowl of cooked white rice",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-3d7b5ea4-619f-4b55-8ab5-0ef0cd3fe815.png",
+        "referenceIds": [
+          "ew-0025"
+        ],
+        "promptSource": "docs/content/B03_FOOD.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one isolated illustration for an English vocabulary flashcard\nInput images: Image 1 is the approved ew-0025 apple; use only its artistic style, not its fruit or leaf.\nScene/backdrop: pale neutral solid background #F7F8FA.\nSubject: one plain, simple bowl filled with cooked white rice; individual simplified grains should be distinguishable.\nStyle/medium: clean semi-flat editorial illustration matching the supplied reference, restrained dark slate #344054 outlines, rounded forms, soft upper-left light, subtle shadow. Use a lightly warm neutral bowl with a clear outline so white rice stays visible against the background.\nComposition/framing: centered three-quarter view, bowl and rice fully visible, about 65–75% of the square frame, 10–15% safe margins.\nLighting/mood: soft upper-left studio light, gentle shading.\nConstraints: cooked rice, not soup; no utensils, toppings, garnish, other food, lettering, logos, watermark, border, frame, collage, photorealism or decorative clutter.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B03/v1/source/ew-0027.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 952098,
+          "sha256": "c6d975995c515e20e5476f2abfa476cc9ae9d4d4253b21d33f770fcdca8d4885"
+        },
+        "master": {
+          "path": "assets/batches/B03/v1/master/ew-0027.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 579793,
+          "sha256": "b6f540ff6e236efc5a19fac90af7dfccbd68fdd9172a7f4b8bd03ee77c1a82d4"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B03/v1/review-webp/ew-0027.webp",
+          "bytes": 12110,
+          "sha256": "8cb6b6d2c47abec820f771265c64b71f5bf0bdcd234678bb3f794e7f0b7b234a",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Различимы отдельные зёрна белого риса; тёплая контурная миска отделяется от фона.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0027.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0028",
+      "lemma": "meat",
+      "translation": "мясо",
+      "visualBrief": "Simple cooked meat portion on a plate, non-graphic",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-cdd7d663-d7b5-4f81-8173-705e8f5c02fb.png",
+        "referenceIds": [
+          "ew-0025"
+        ],
+        "promptSource": "docs/content/B03_FOOD.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one isolated illustration for an English vocabulary flashcard\nInput images: Image 1 is the approved ew-0025 apple; use only its artistic style, not its fruit or leaf.\nScene/backdrop: pale neutral solid background #F7F8FA.\nSubject: one recognizable cooked boneless steak portion on one plain simple plate; ordinary prepared food, non-graphic.\nStyle/medium: clean semi-flat editorial illustration matching the supplied reference, restrained dark slate #344054 outlines, rounded forms, soft upper-left light, subtle shadow, natural cooked brown tones.\nComposition/framing: centered three-quarter view, steak and plate fully visible, about 65–75% of the square frame, 10–15% safe margins.\nLighting/mood: soft upper-left studio light, appetizing but simple.\nConstraints: no blood, raw tissue, bones, sauces, garnish, fish, other food, lettering, logos, watermark, border, frame, collage, photorealism or decorative clutter.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B03/v1/source/ew-0028.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1441837,
+          "sha256": "66bd09e26392937667937f7ddf0aee5c9a61ca05d8ef7fd6aed9031a7f91dd43"
+        },
+        "master": {
+          "path": "assets/batches/B03/v1/master/ew-0028.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 723686,
+          "sha256": "df9c30524a027cc1270f680460f54d8f458a5f5da692facbb8dc1985a45fd945"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B03/v1/review-webp/ew-0028.webp",
+          "bytes": 15130,
+          "sha256": "e8aaaafb4287f0c8d81122dd840112b24dab15ca5919b9ee651308ab37c07635",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Коричневый приготовленный стейк на простой тарелке; нет крови, костей и сырых тканей.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0028.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0029",
+      "lemma": "fish",
+      "translation": "рыба",
+      "visualBrief": "Cooked fish fillet on plate, clearly food",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-97202f50-a89d-49b4-965b-75caa3a925b7.png",
+        "referenceIds": [
+          "ew-0025"
+        ],
+        "promptSource": "docs/content/B03_FOOD.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one isolated illustration for an English vocabulary flashcard\nInput images: Image 1 is the approved ew-0025 apple; use only its artistic style, not its fruit or leaf.\nScene/backdrop: pale neutral solid background #F7F8FA.\nSubject: one cooked fish fillet on one plain simple plate, with a recognizable fillet shape and subtle cooked flake texture.\nStyle/medium: clean semi-flat editorial illustration matching the supplied reference, restrained dark slate #344054 outlines, rounded forms, soft upper-left light, subtle shadow; use opaque warm coral-pink cooked fish with lightly seared edges, visually distinct from brown steak.\nComposition/framing: centered three-quarter view, fillet and plate fully visible, about 65–75% of the square frame, 10–15% safe margins.\nLighting/mood: soft upper-left studio light, ordinary prepared-food presentation.\nConstraints: clearly cooked fish fillet, not a whole animal; no blood, bones, garnish, sauce, other food, lettering, logos, watermark, border, frame, collage, photorealism or decorative clutter.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B03/v1/source/ew-0029.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1363581,
+          "sha256": "cd746c1f2dca915918ded608651c64932491e1455b307d9a856d753c91907f97"
+        },
+        "master": {
+          "path": "assets/batches/B03/v1/master/ew-0029.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 643940,
+          "sha256": "a3c07a0b3a178609f5012a9dc6b6b42baf0f91dd75522fe1ee7c74fc13623ee7"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B03/v1/review-webp/ew-0029.webp",
+          "bytes": 14852,
+          "sha256": "e88f93aa69115bd85c78f97bd60b07dfb76b6fc96560144227632b6114bbca55",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Приготовленное кораллово-розовое филе на тарелке; отличается формой и цветом от стейка.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0029.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0030",
+      "lemma": "soup",
+      "translation": "суп",
+      "visualBrief": "Bowl of vegetable soup with steam",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-b4299f47-ccfc-4684-94ff-1d94eaf1364c.png",
+        "referenceIds": [
+          "ew-0025"
+        ],
+        "promptSource": "docs/content/B03_FOOD.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one isolated illustration for an English vocabulary flashcard\nInput images: Image 1 is the approved ew-0025 apple; use only its artistic style, not its fruit or leaf.\nScene/backdrop: pale neutral solid background #F7F8FA.\nSubject: one bowl of vegetable soup with visible broth and a few simple vegetable pieces; show subtle rising steam to suggest it is hot.\nStyle/medium: clean semi-flat editorial illustration matching the supplied reference, restrained dark slate #344054 outlines, rounded forms, soft upper-left light, subtle shadow. Use a softly colored broth and a simple lightly warm neutral bowl with a clear outline.\nComposition/framing: centered three-quarter view, bowl and soup fully visible, about 65–75% of the square frame, 10–15% safe margins.\nLighting/mood: soft upper-left studio light, restrained steam close to the bowl.\nConstraints: liquid broth with only a few simple vegetable pieces, clearly soup and not solid rice; no utensils, bread, labels, person, other food, logos, watermark, border, frame, collage, photorealism or decorative clutter.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B03/v1/source/ew-0030.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 936939,
+          "sha256": "35b836a887d3ebc7743682771c61c06d9b5d27d426cc572bb67a3f1b0cd3ae63"
+        },
+        "master": {
+          "path": "assets/batches/B03/v1/master/ew-0030.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 540348,
+          "sha256": "f40fb57ac115ac430ec2860317cd08ed163c0d753844d0cdb08b5e46fe053c9c"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B03/v1/review-webp/ew-0030.webp",
+          "bytes": 10364,
+          "sha256": "123270cbc768500ff722ef80e0f349acc761ccb1743664c2450364fd9be70d44",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Жидкий бульон с несколькими овощами и заметным паром; отличается от миски с твёрдым рисом.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0030.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    }
+  ]
+}
