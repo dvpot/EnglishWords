@@ -48,3 +48,6 @@
 Автоматически проверены форматы, размеры и SHA-256. Угловые фоновые образцы близки к `#F7F8FA`, но выходят за машинный допуск ±3; каждая карточка ожидает ручного решения владельца по фону и visual brief. Все pilot assets находятся вне `app/public`; 150 строк production manifest остаются `planned` без SHA/provenance. Release gate намеренно закрыт. Не создавать остальные 142 изображения, пока владелец не примет все восемь эталонов и отдельно не разрешит продолжение. PR #2 оставить draft; не merge и не публиковать в Telegram.
 
 Для commit `394013bdcde474d8e5b4a1ffa625e724995e6622` GitHub Actions CI на Node.js 26.15.0 завершился успешно: [push run #39](https://github.com/dvpot/EnglishWords/actions/runs/49397825400), [PR #2 run #40](https://github.com/dvpot/EnglishWords/actions/runs/49397841187). Отчёт с локальными тестами сохранён в `codex/reports/002-content-production.md`.
+
+## Review production pilot и подготовка приёмки
+Общий стиль утверждён (docs/content/VISUAL_STYLE_DECISION.md); 8 отдельных кандидатов просмотрены ChatGPT и рекомендованы к утверждению. [Независимый Review](../reviews/002-pilot-review.md) содержит P01: подготовить безопасный переход состояния и тесты, не менять реальные production assets до явного решения владельца. Не выполнять массовую генерацию, merge или deploy. Все остальные требования действуют.
