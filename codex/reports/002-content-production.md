@@ -237,4 +237,6 @@ Dry-run сверил и принял все 10 ID без записи. Перв�
 - `npm run validate:release` — ожидаемо завершилась кодом 1 с 366 блокирующими ошибками для 122 оставшихся плановых ресурсов; release gate закрыт. Release build не запускалась.
 - `git diff --check` — успешно.
 
-Следующий шаг — GitHub Actions CI и независимый ChatGPT Review импорта B02. B03 не начинать до приёмки импорта. PR #2 оставить draft; не выполнять merge, release или публикацию в Telegram.
+Следующий шаг — независимый ChatGPT Review импорта B02. B03 не начинать до приёмки импорта. PR #2 оставить draft; не выполнять merge, release или публикацию в Telegram.
+
+GitHub Actions для commit `48d58c8a38ae2b9e72d3a9e5ce92dc7070305101` завершились успешно на закреплённом Node.js 26.15.0: [push CI #85](https://github.com/dvpot/EnglishWords/actions/runs/49581592574) и [PR #2 CI #86](https://github.com/dvpot/EnglishWords/actions/runs/49581610791), оба `success`. [Запрос независимого ChatGPT Review импорта](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7740957927) размещён в PR #2; Review ожидается. Приёмка импорта не зафиксирована, B03 не начата.

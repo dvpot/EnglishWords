@@ -1,6 +1,6 @@
 # B02 — материалы для независимого Review
 
-Статус на 15.12.2026: 10/10 отдельных кандидатов созданы и подготовлены. Независимый [ChatGPT Review](../../codex/reviews/002-b02-review.md) принят; все 10 рекомендованы и утверждены владельцем ([решение](B02_OWNER_DECISION.md)). Импорт завершён существующим batch importer; production manifest содержит 28 `approved` / 122 `planned`. Локальные проверки прошли; текущая контрольная точка — GitHub Actions CI и независимый Review импорта.
+Статус на 15.12.2026: 10/10 отдельных кандидатов созданы и подготовлены. Независимый [ChatGPT Review](../../codex/reviews/002-b02-review.md) принят; все 10 рекомендованы и утверждены владельцем ([решение](B02_OWNER_DECISION.md)). Импорт завершён существующим batch importer; production manifest содержит 28 `approved` / 122 `planned`. Локальные проверки и GitHub Actions CI прошли; запрос независимого Review импорта размещён [в PR #2](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7740957927), результат ожидается.
 
 Полные prompts, provenance, output ID, source PNG 1254 × 1254, masters 1024 × 1024, WebP 512 × 512, SHA-256 и результаты QA записаны в [manifest B02](../../assets/batches/B02/v1/manifest.json). Ниже показаны WebP-кандидаты; все исходники и мастера находятся вне `app/public`.
 
