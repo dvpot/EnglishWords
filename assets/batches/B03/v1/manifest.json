@@ -3,7 +3,7 @@
   "batchId": "B03",
   "batchName": "food",
   "revision": "1",
-  "status": "candidate-set-ready-for-owner-review",
+  "status": "approved-by-owner-pending-import",
   "generatedOn": "2026-12-16",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -99,7 +99,7 @@
       "lemma": "water",
       "translation": "вода",
       "visualBrief": "Clear glass of water",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-123b529d-4846-4361-b3a3-a6dda08d5bc7.png",
         "referenceIds": [
@@ -175,12 +175,13 @@
       },
       "visualQa": "Прозрачный стакан воды с видимым уровнем; прозрачность отличает воду от непрозрачного молока.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0021.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "71a0b64b1282bda7588f6d1bf57c86668223a06a30fb3d8ceab794dfa87c625a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z",
+        "decisionDocument": "docs/content/B03_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B03. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -188,7 +189,7 @@
       "lemma": "bread",
       "translation": "хлеб",
       "visualBrief": "Loaf of bread with one slice",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-76af43db-eff2-419a-9ce9-0ee49cd6c87b.png",
         "referenceIds": [
@@ -263,12 +264,13 @@
       },
       "visualQa": "Один золотистый батон и один отдельный ломтик; без упаковки и другой еды.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0022.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "69078f89cea9a44e3eaf2626e0578c05398893fd769ddf920f10a98844b8180b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z",
+        "decisionDocument": "docs/content/B03_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B03. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -276,7 +278,7 @@
       "lemma": "milk",
       "translation": "молоко",
       "visualBrief": "Glass and plain jug of white milk",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-5d5a7012-50df-44b2-969b-05a39ff503fd.png",
         "referenceIds": [
@@ -352,12 +354,13 @@
       },
       "visualQa": "Непрозрачное белое молоко в стакане и кувшине; тёмные контуры сохраняют читаемость на светлом фоне.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0023.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "a93f0e302fd53fd5d978626a521372b63a5823f8b8423dd563f2900ef4aae504",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z",
+        "decisionDocument": "docs/content/B03_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B03. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -365,7 +368,7 @@
       "lemma": "egg",
       "translation": "яйцо",
       "visualBrief": "One whole egg and one boiled half",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-796e5776-120c-40bc-8197-a1bfd376b181.png",
         "referenceIds": [
@@ -440,12 +443,13 @@
       },
       "visualQa": "Одно целое яйцо и половина варёного яйца с видимыми белком и желтком.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0024.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "d310fd380dfd2b504576e215fe3386f1e0570f46042633ea94d26217c551da4a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z",
+        "decisionDocument": "docs/content/B03_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B03. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -453,7 +457,7 @@
       "lemma": "banana",
       "translation": "банан",
       "visualBrief": "One yellow banana",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-2d1a18a2-cf0e-4b81-b088-cb729d15c345.png",
         "referenceIds": [
@@ -528,12 +532,13 @@
       },
       "visualQa": "Один цельный жёлтый изогнутый банан без связки и других фруктов.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0026.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "ced9c619fac31a3220dc1c6d1c8413b638f7ffec5182c9958d7b020aef72ed0e",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z",
+        "decisionDocument": "docs/content/B03_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B03. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -541,7 +546,7 @@
       "lemma": "rice",
       "translation": "рис",
       "visualBrief": "Bowl of cooked white rice",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-3d7b5ea4-619f-4b55-8ab5-0ef0cd3fe815.png",
         "referenceIds": [
@@ -616,12 +621,13 @@
       },
       "visualQa": "Различимы отдельные зёрна белого риса; тёплая контурная миска отделяется от фона.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0027.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "8cb6b6d2c47abec820f771265c64b71f5bf0bdcd234678bb3f794e7f0b7b234a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z",
+        "decisionDocument": "docs/content/B03_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B03. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -629,7 +635,7 @@
       "lemma": "meat",
       "translation": "мясо",
       "visualBrief": "Simple cooked meat portion on a plate, non-graphic",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-cdd7d663-d7b5-4f81-8173-705e8f5c02fb.png",
         "referenceIds": [
@@ -704,12 +710,13 @@
       },
       "visualQa": "Коричневый приготовленный стейк на простой тарелке; нет крови, костей и сырых тканей.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0028.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "e8aaaafb4287f0c8d81122dd840112b24dab15ca5919b9ee651308ab37c07635",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z",
+        "decisionDocument": "docs/content/B03_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B03. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -717,7 +724,7 @@
       "lemma": "fish",
       "translation": "рыба",
       "visualBrief": "Cooked fish fillet on plate, clearly food",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-97202f50-a89d-49b4-965b-75caa3a925b7.png",
         "referenceIds": [
@@ -792,12 +799,13 @@
       },
       "visualQa": "Приготовленное кораллово-розовое филе на тарелке; отличается формой и цветом от стейка.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0029.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "e88f93aa69115bd85c78f97bd60b07dfb76b6fc96560144227632b6114bbca55",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z",
+        "decisionDocument": "docs/content/B03_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B03. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -805,7 +813,7 @@
       "lemma": "soup",
       "translation": "суп",
       "visualBrief": "Bowl of vegetable soup with steam",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-b4299f47-ccfc-4684-94ff-1d94eaf1364c.png",
         "referenceIds": [
@@ -880,12 +888,13 @@
       },
       "visualQa": "Жидкий бульон с несколькими овощами и заметным паром; отличается от миски с твёрдым рисом.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B03/v1/review-webp/ew-0030.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "123270cbc768500ff722ef80e0f349acc761ccb1743664c2450364fd9be70d44",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z",
+        "decisionDocument": "docs/content/B03_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B03. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     }
   ]
