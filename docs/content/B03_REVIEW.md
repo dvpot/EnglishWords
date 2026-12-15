@@ -1,6 +1,6 @@
 # B03 — еда и напитки: пакет независимого Review
 
-Статус на 16.12.2026: подготовлены 9/9 отдельных кандидатов по [спецификации](B03_FOOD.md). Все файлы являются кандидатами и ожидают независимый ChatGPT Review и отдельное решение владельца по конкретным WebP SHA. Импорт запрещён до этих решений. `ew-0025 apple` повторно не создавалась.
+Статус на 16.12.2026: подготовлены 9/9 отдельных кандидатов по [спецификации](B03_FOOD.md). Независимый [ChatGPT Review](../../codex/reviews/002-b03-review.md) принят; все 9 рекомендованы и ожидают решения владельца по конкретным SHA. Импорт запрещён до утверждения. `ew-0025 apple` повторно не создавалась.
 
 Полные фактические prompts, output IDs, референсы, исходники, мастера, WebP, размеры, SHA-256 и технические QA записаны в [manifest B03](../../assets/batches/B03/v1/manifest.json). Source PNG, master PNG и review WebP находятся вне `app/public`.
 
@@ -40,8 +40,8 @@
 - Отдельная проверка B03 подтвердила совпадение размеров и SHA всех 27 графических файлов с manifest, уникальность 27 SHA и отсутствие новых файлов в app/public.
 - **git diff --check** — успешно.
 - **npm run validate:release** ожидаемо завершилась кодом 1 с 366 ошибками для 122 оставшихся плановых ресурсов. Release gate остаётся закрытым.
-- На коммите 6bcc215 успешны [push CI #91](https://github.com/dvpot/EnglishWords/actions/runs/49596089514) и [PR CI #92](https://github.com/dvpot/EnglishWords/actions/runs/49596108254), Node.js 26.15.0. [Запрос независимого ChatGPT Review](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7742913593) размещён в PR #2; его результат ожидается.
+- На коммите 6bcc215 успешны [push CI #91](https://github.com/dvpot/EnglishWords/actions/runs/49596089514) и [PR CI #92](https://github.com/dvpot/EnglishWords/actions/runs/49596108254), Node.js 26.15.0. [Запрос независимого ChatGPT Review](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7742913593) размещён в PR #2; результат принят.
 
 ## Решение и следующий шаг
 
-Production manifest остаётся на 28 approved / 122 planned. Все девять SHA ожидают отдельного решения владельца; до него общий batch importer не запускать. B04 — после приёмки B03. PR #2 остаётся draft; merge, release и публикация в Telegram не выполняются.
+Production manifest остаётся на 28 approved / 122 planned. Независимый Review принят; исправлены batchName и отсутствующие размеры WebP в manifest без изменения файлов. Все девять SHA ожидают решения владельца; после него — импорт и регрессионная проверка P03. B04 — после приёмки B03. PR #2 остаётся draft; merge, release и публикация в Telegram не выполняются.
