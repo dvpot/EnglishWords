@@ -110,3 +110,6 @@ P01 принят на head ddb26c055c0ab7c999ab7d9ed33356cad429bdad. См. [не
 ## Импорт B03 и P03 — 16.12.2026
 
 По решению владельца выполнены dry-run, импорт девяти точных SHA и повторный запуск; повтор подтвердил идемпотентность. Production manifest содержит 37 `approved` / 113 `planned`, в `app/public/assets/vocabulary/` — ровно 37 WebP. Прежние 28 отслеживаемых изображений не изменялись. Обновлённые проверки P03 и полный локальный `npm run check` прошли; GitHub Actions CI #99/#100 прошли. [Запрос независимого ChatGPT Review импорта/P03](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7746031829) зафиксирован в PR #2 и ожидает результата. B04 — только после приёмки импорта и P03. PR #2 остаётся draft; merge, release и публикация в Telegram не выполняются.
+
+## Активный шаг — B04 (15.12.2026 UTC)
+Импорт B03 и P03 приняты ([Review](../reviews/002-b03-import-acceptance.md)). Выполнить [B04 — повседневные предметы](../../docs/content/B04_EVERYDAY.md): 9 реальных кандидатов, существующий pipeline и preflight, тесты, CI и отчёт. 37 approved / 113 planned неизменны до утверждения новых файлов. B05 после приёмки B04. Не merge/release/deploy. Предыдущие состояния исторические.

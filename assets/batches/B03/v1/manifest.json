@@ -3,7 +3,7 @@
   "batchId": "B03",
   "batchName": "food",
   "revision": "1",
-  "status": "approved-by-owner-pending-import",
+  "status": "imported-to-production",
   "generatedOn": "2026-12-16",
   "styleVersion": "Visual Style v1",
   "generator": {
