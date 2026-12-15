@@ -277,3 +277,23 @@ Production manifest не менялся: 28 approved / 122 planned; B03 не и�
 Review B03 зарегистрировал единичное локальное несовпадение имени `QA learner`; исходный полный stack trace в репозитории и GitHub Actions не сохранён. Логи проверенных [push Actions #91](https://github.com/dvpot/EnglishWords/actions/runs/49596089514) и [PR Actions #92](https://github.com/dvpot/EnglishWords/actions/runs/49596108254) показывают Browser QA passed; текущий полный `npm run check` также прошёл точную проверку текста приветствия. Код Browser QA и assertion не ослаблялись, безусловные retry не добавлялись; причина единичного сбоя по имеющимся логам не доказана.
 
 Код реализации зафиксирован на head `64fae1e9c8c92fbc6df36e68f7fd98179543c31f`. GitHub Actions на закреплённом Node.js `26.15.0` завершились успешно: [push CI #99](https://github.com/dvpot/EnglishWords/actions/runs/49618673873) и [PR CI #100](https://github.com/dvpot/EnglishWords/actions/runs/49618688078); каждый прогнал 88/88 тестов и Browser QA. Независимый [ChatGPT Review импорта B03 и P03 запрошен в PR #2](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7746031829); ожидается результат. PR #2 остаётся draft. Release build, merge и публикация в Telegram не выполнялись. Следующий шаг — приёмка ChatGPT Review; B04 только после приёмки импорта B03 и P03.
+
+## B04 — подготовка партии everyday — 16.12.2026
+
+По [спецификации B04](../../docs/content/B04_EVERYDAY.md) подготовлены девять отдельных кандидатов: phone, key, bag, pen, cup, shoe, shirt, money и clock. Пилотный ew-0033 book и утверждённые B02 ew-0020 lamp и ew-0016 chair использовались только как стилевые референсы. Для каждого итогового кандидата в manifest записаны точный prompt, output ID встроенного ImageGen, референсы, provenance, размеры и SHA-256. API и CLI не использовались.
+
+Первая генерация pen оказалась карандашом и была отброшена после визуальной проверки; выполнена отдельная повторная генерация шариковой ручки. В пакет включён только повторный кандидат. Ни каталог, ни производственный manifest не менялись.
+
+Для каждого ID сохранены source PNG 1254 × 1254, master PNG 1024 × 1024 и review WebP 512 × 512 в assets/batches/B04/v1/. Использован существующий scripts/prepare-batch-image.mjs: Chromium canvas sRGB, качественное масштабирование и edge-connected flood fill фона в пределах ±12 RGB к #F7F8FA; WebP подготовлен Playwright 1.66.0 / Chromium 160.0.8195.19, quality 0.82. Все 27 SHA-256 файлов уникальны и записаны в manifest.
+
+WebP декодируются, непрозрачны, без ICC/EXIF/XMP. Размеры составляют 7 062–14 062 байта (6,9–13,7 KiB): ниже лимита 100 KiB и ниже ориентира 25–70 KiB; размер не увеличивался искусственно. Угловые пробы совпадают с #F7F8FA с максимальным отклонением 2 RGB. Визуально после обработки проверены все девять WebP при 512 × 512. Особые критерии cup/water glass, shirt/другая одежда, pen/pencil отражены в [пакете B04 Review](../../docs/content/B04_REVIEW.md).
+
+Существующий P03 preflight проверил реальный B04 manifest с pending independentReview и ownerReview: принадлежность партии, ID/леммы, provenance, пути, размеры, SHA и Chromium WebP decoding. Полный npm run check успешно завершился на локальных Node.js 24.24.0 / npm 11.21.3:
+
+- 88/88 тестов прошли, включая динамический preflight кандидатов B04 и регрессии P03.
+- Draft validation: 150/150 карточек и 150/150 строк активов.
+- Legacy baseline: 82/82 записи и 44/44 файла в Git history.
+- Две draft-сборки воспроизводимы; payload SHA-256 — 44d107c61bd5486666b7207b3794768a632e868d8e4586925fb322a237142ad0.
+- Browser QA прошла.
+
+Production manifest остаётся 37 approved / 113 planned; девять B04 файлов находятся вне app/public. Независимый ChatGPT Review и CI запрашиваются после фиксации полного пакета на ветке task/002-content-production. Кандидаты остаются pending; импорт, release, merge и Telegram deployment не выполнялись.

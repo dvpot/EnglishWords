@@ -1,0 +1,905 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B04",
+  "batchName": "everyday",
+  "revision": "1",
+  "status": "candidate-review-pending",
+  "generatedOn": "2026-12-16",
+  "styleVersion": "Visual Style v1",
+  "generator": {
+    "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+    "version": "Версия сервиса не предоставляется инструментом",
+    "mode": "generate",
+    "model": null
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0033",
+      "path": "assets/pilot/v1/master/ew-0033.png",
+      "use": "Утверждённый образец Visual Style v1; предмет не переносить в кандидаты.",
+      "usedBy": [
+        "ew-0031",
+        "ew-0032",
+        "ew-0034",
+        "ew-0035",
+        "ew-0036",
+        "ew-0037",
+        "ew-0038",
+        "ew-0039",
+        "ew-0040"
+      ],
+      "sha256": "33dbc9b65c483ab0bdc7188156fa40001f30c94b60a4dfe5531bc75ac8d6701d"
+    },
+    {
+      "id": "ew-0020",
+      "path": "assets/batches/B02/v1/review-webp/ew-0020.webp",
+      "use": "Утверждённый образец Visual Style v1; лампу не включать в кандидаты.",
+      "usedBy": [
+        "ew-0031",
+        "ew-0032",
+        "ew-0034",
+        "ew-0035",
+        "ew-0036",
+        "ew-0037",
+        "ew-0038",
+        "ew-0039",
+        "ew-0040"
+      ],
+      "sha256": "5bbfcc279ff1193bdaef69230c259845dbf7d00d9199ffba8436b3122c3d16db"
+    },
+    {
+      "id": "ew-0016",
+      "path": "assets/batches/B02/v1/review-webp/ew-0016.webp",
+      "use": "Утверждённый образец Visual Style v1; стул не включать в кандидаты.",
+      "usedBy": [
+        "ew-0031",
+        "ew-0032",
+        "ew-0034",
+        "ew-0035",
+        "ew-0036",
+        "ew-0037",
+        "ew-0038",
+        "ew-0039",
+        "ew-0040"
+      ],
+      "sha256": "a056ab5515e6758a29e7cfb4a2d501569d825fbbec44553382867dd5d10be8bc"
+    }
+  ],
+  "processing": {
+    "source": "Отдельный PNG 1254x1254 на каждый ID, созданный встроенным генератором изображений.",
+    "master": "PNG 1024x1024; Chromium canvas, sRGB, high-quality resize.",
+    "backgroundNormalization": "Краевой flood fill заменяет только соединённые с границей пиксели в пределах ±12 по каждому sRGB-каналу на #F7F8FA.",
+    "webp": "512x512; Playwright 1.66.0 / Chromium 160.0.8195.19; quality 0.82; метаданные ICC/EXIF/XMP удалены и проверены.",
+    "outputDirectory": "Все исходники, мастера и WebP находятся в assets/batches/B04/v1/ вне app/public; production manifest не менялся."
+  },
+  "independentReview": {
+    "status": "pending",
+    "reviewer": "ChatGPT",
+    "reviewedHead": null,
+    "reviewPackage": "docs/content/B04_REVIEW.md",
+    "candidates": []
+  },
+  "summary": null,
+  "supersededCandidates": [],
+  "candidates": [
+    {
+      "id": "ew-0031",
+      "lemma": "phone",
+      "translation": "телефон",
+      "visualBrief": "One smartphone with blank screen",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-9827de9a-676e-450f-a0e1-7843c814c63f.png",
+        "referenceIds": [
+          "ew-0033",
+          "ew-0020",
+          "ew-0016"
+        ],
+        "promptSource": "docs/content/B04_EVERYDAY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: one original EnglishWords educational flashcard source illustration for ew-0031, phone\nInput images: Image 1 is the approved ew-0033 book and is an artistic style reference only; Image 2 is the approved B02 lamp and Image 3 is the approved B02 chair, both artistic style references only. Do not depict any of the objects from the references.\nPrimary request: Show exactly one modern smartphone viewed slightly from above and front. It has a simple rounded rectangular body and one blank dark blue screen, with no icons. Its silhouette must clearly read as a phone.\nScene/backdrop: A clean, flat pale neutral background #F7F8FA with only a subtle soft contact shadow under the object.\nSubject: One smartphone only, centered, occupying about 65–75% of the square frame.\nStyle/medium: Match the approved references' clean semi-flat editorial illustration, rounded forms, restrained dark slate outline #344054, simple coherent natural palette, delicate highlights, subtle upper-left light, and soft shadow. Keep the light crisp, quiet, and clearly illustrated, not photorealistic.\nComposition/framing: Square 1:1, single isolated subject, front-and-slightly-above three-quarter view, 10–15% safe margins, clear at small size.\nLighting/mood: Soft light from upper left, calm and neutral.\nText (verbatim): none.\nConstraints: No icons, app UI, camera details resembling a face, text, letters, numbers, brand marks, person, other objects, card frame, watermark, clutter, photorealism, or pseudo-writing. Preserve the blank dark blue screen and unmistakable phone proportions. One separate square image, no collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B04/v1/source/ew-0031.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1258857,
+          "sha256": "68cad6fed2d23268aba14feedc1731358feced2a0a3960d922a101cc3c9be8b3"
+        },
+        "master": {
+          "path": "assets/batches/B04/v1/master/ew-0031.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 500537,
+          "sha256": "920550993b93ec764ffa5e1a033594ec0d65801d40b4d324870048de0af0ca14",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B04/v1/review-webp/ew-0031.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7936,
+          "sha256": "aff8296f5fc9c2dfab668ecfdc5700ec46fca5f95be3bd176fdfd736114c21d6",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Один смартфон с пустым тёмно-синим экраном; при 512×512 читается форма телефона, текста и значков нет.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0031.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0032",
+      "lemma": "key",
+      "translation": "ключ",
+      "visualBrief": "One ordinary house key",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-79ae3626-cc80-4d62-bee1-a41b8f2ac17f.png",
+        "referenceIds": [
+          "ew-0033",
+          "ew-0020",
+          "ew-0016"
+        ],
+        "promptSource": "docs/content/B04_EVERYDAY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: educational flashcard source image for ew-0032, key\nOne original square EnglishWords educational flashcard illustration, one separate source image for a single ID. Input images: Image 1 is approved ew-0033 book, Image 2 is approved B02 lamp, and Image 3 is approved B02 chair; use all only as artistic style references, never include or copy their unrelated subjects. Match Visual Style v1: clean semi-flat editorial illustration, rounded simple forms, restrained dark slate outline #344054, muted natural palette, subtle upper-left light, restrained soft shadow, flat pale neutral background #F7F8FA, 10–15% safe margins, centered recognizable subject occupying about 65–75% of frame. Keep shading minimal and clearly illustrative, not photorealistic or glossy 3D. No lettering, words, pseudo-writing, numbers, logos, watermark, card frame, collage, unrelated props, or decorative clutter.\nPrimary request: Show exactly one ordinary silver metal house key, with a clearly visible round head containing one small circular hole and one straight toothed shaft. Isolate it diagonally at a clear angle so both the hole and teeth are easy to recognize. No keyring, lock, second key, text, brand, or other object.\nComposition: one square image of one isolated subject, no cropping from a contact sheet.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B04/v1/source/ew-0032.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1207403,
+          "sha256": "e9a3a9437533c410ed2105ca8f3b49029000734cf4de7c6fd2d5d7a35b4792b6"
+        },
+        "master": {
+          "path": "assets/batches/B04/v1/master/ew-0032.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 356386,
+          "sha256": "687a44116908d88fabca66ae6a569b8f9df6f2ff9fab6276f6ee88a1848b5d73",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B04/v1/review-webp/ew-0032.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7164,
+          "sha256": "cd3683e1d2a46010eb2fd1d06413600d3fd0852ef3e95c466925e41d4751ebc2",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            252
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Один металлический ключ; круглое отверстие и зубчатый стержень различимы, брелока и посторонних предметов нет.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0032.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0034",
+      "lemma": "bag",
+      "translation": "сумка",
+      "visualBrief": "One everyday shoulder bag",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-6e37656c-2da4-41f4-8f99-373d7894b242.png",
+        "referenceIds": [
+          "ew-0033",
+          "ew-0020",
+          "ew-0016"
+        ],
+        "promptSource": "docs/content/B04_EVERYDAY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: educational flashcard source image for ew-0034, bag\nOne original square EnglishWords educational flashcard illustration, one separate source image for a single ID. Input images: Image 1 is approved ew-0033 book, Image 2 is approved B02 lamp, and Image 3 is approved B02 chair; use all only as artistic style references, never include or copy their unrelated subjects. Match Visual Style v1: clean semi-flat editorial illustration, rounded simple forms, restrained dark slate outline #344054, muted natural palette, subtle upper-left light, restrained soft shadow, flat pale neutral background #F7F8FA, 10–15% safe margins, centered recognizable subject occupying about 65–75% of frame. Keep shading minimal and clearly illustrative, not photorealistic or glossy 3D. No lettering, words, pseudo-writing, numbers, logos, watermark, card frame, collage, unrelated props, or decorative clutter.\nPrimary request: Show exactly one everyday shoulder bag with a simple recognizable soft bag body, closed flap, and one clearly visible shoulder strap arranged in a readable loop. Use a calm muted teal or warm tan fabric/leather tone. No person, brand, lettering, second bag, purse contents, or extra objects.\nComposition: one square image of one isolated subject, no cropping from a contact sheet.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B04/v1/source/ew-0034.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1354358,
+          "sha256": "2e4fd984ed4d9201114ed5f623087f8ca58f8c61f49f984e44e83afa058fbf49"
+        },
+        "master": {
+          "path": "assets/batches/B04/v1/master/ew-0034.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 579262,
+          "sha256": "4f8dd7937db65faa82956ad606f1710007ec2c4a8823afe32c827a1212553c5a",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B04/v1/review-webp/ew-0034.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 11194,
+          "sha256": "7a7fdfe7a7f790eb8968bedafd274dfa42c16a5ea7ee92f306ec7058179597b8",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Одна повседневная сумка с закрытым клапаном и отчётливо видимым плечевым ремнём.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0034.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0035",
+      "lemma": "pen",
+      "translation": "ручка",
+      "visualBrief": "One ballpoint pen",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-0e57c66a-3e52-4cb1-abeb-a66d67906695.png",
+        "referenceIds": [
+          "ew-0033",
+          "ew-0020",
+          "ew-0016"
+        ],
+        "promptSource": "docs/content/B04_EVERYDAY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: one original EnglishWords educational flashcard source image for ew-0035, pen\nInput images: Image 1 approved book, Image 2 approved B02 lamp, Image 3 approved B02 chair. All are artistic style references only; do not include those subjects.\nPrimary request: Show exactly one blue retractable ballpoint pen angled diagonally. It must be unmistakably a ballpoint pen. Use one smooth cylindrical plastic barrel, a clearly visible metal clip attached near the back, a small push button at the opposite end, and a short blunt silver metal cone ending in a tiny round ballpoint. The writing tip is small and rounded, never long or sharp.\nScene/backdrop: flat pale neutral background #F7F8FA, with only a soft contact shadow.\nStyle/medium: Match Visual Style v1 and the supplied refs: clean semi-flat editorial illustration, rounded simple forms, restrained dark slate outlines #344054, muted natural colors, subtle upper-left light, gentle shading, no gloss or photorealism.\nComposition/framing: single centered object in a square 1:1 frame, diagonal from lower left to upper right, 65–75% frame occupancy, 10–15% safe margins.\nConstraints: This is a ballpoint pen, not any kind of pencil. No wood, graphite, eraser, sharpened lead, writing, paper, brand, logo, text, extra pens, card frame, watermark, collage, or decorative clutter. One separate square image.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B04/v1/source/ew-0035.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1189968,
+          "sha256": "fad1e408caf46b7954cab974ee0e10f1a49e69dc061af2febf5360cea438c593"
+        },
+        "master": {
+          "path": "assets/batches/B04/v1/master/ew-0035.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 258526,
+          "sha256": "63f87d914af67d8d786537264cf99dc7a05adbf69072b85376a3fa38e705448c",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B04/v1/review-webp/ew-0035.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7420,
+          "sha256": "6e5a1945dbb99c69c116ef8c4c64f8aa08405ab78a6d740d880a3ef5194243b3",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Одна синяя шариковая ручка: пластиковый корпус, короткий металлический наконечник, клип и кнопка; дерево и графит отсутствуют, образ не спутан с карандашом.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0035.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0036",
+      "lemma": "cup",
+      "translation": "чашка",
+      "visualBrief": "One ceramic cup with handle",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-7ebea6c8-fc2c-46a7-858f-32b5f024e17a.png",
+        "referenceIds": [
+          "ew-0033",
+          "ew-0020",
+          "ew-0016"
+        ],
+        "promptSource": "docs/content/B04_EVERYDAY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: educational flashcard source image for ew-0036, cup\nOne original square EnglishWords educational flashcard illustration, one separate source image for a single ID. Input images: Image 1 is approved ew-0033 book, Image 2 is approved B02 lamp, and Image 3 is approved B02 chair; use all only as artistic style references, never include or copy their unrelated subjects. Match Visual Style v1: clean semi-flat editorial illustration, rounded simple forms, restrained dark slate outline #344054, muted natural palette, subtle upper-left light, restrained soft shadow, flat pale neutral background #F7F8FA, 10–15% safe margins, centered recognizable subject occupying about 65–75% of frame. Keep shading minimal and clearly illustrative, not photorealistic or glossy 3D. No lettering, words, pseudo-writing, numbers, logos, watermark, card frame, collage, unrelated props, or decorative clutter.\nPrimary request: Show exactly one empty opaque ceramic cup in a simple three-quarter view. Use a muted blue-green glaze so it is clearly distinct from a transparent water glass. The cup must have a clearly visible curved handle and open elliptical rim, with a recognizable ceramic side wall. No saucer, drink, spoon, steam, pattern, writing, or other object.\nComposition: one square image of one isolated subject, no cropping from a contact sheet.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B04/v1/source/ew-0036.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1265939,
+          "sha256": "e3c1d7af2961d47a97efb60fe95a5ef6f7347d77c5e2095aa58f038f3e1e1f06"
+        },
+        "master": {
+          "path": "assets/batches/B04/v1/master/ew-0036.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 469787,
+          "sha256": "3802c055811b08d5e70b26210379b9258d407c200c1ea0e6188609245ddf9f06",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B04/v1/review-webp/ew-0036.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7062,
+          "sha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            252
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Одна пустая непрозрачная керамическая чашка: видны стенка, открытый ободок и ручка; визуально отличается от прозрачного стакана воды.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0036.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0037",
+      "lemma": "shoe",
+      "translation": "туфля",
+      "visualBrief": "One simple everyday shoe",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-d6868968-56d7-4c8f-bd43-a318dff5b5f5.png",
+        "referenceIds": [
+          "ew-0033",
+          "ew-0020",
+          "ew-0016"
+        ],
+        "promptSource": "docs/content/B04_EVERYDAY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: educational flashcard source image for ew-0037, shoe\nOne original square EnglishWords educational flashcard illustration, one separate source image for a single ID. Input images: Image 1 is approved ew-0033 book, Image 2 is approved B02 lamp, and Image 3 is approved B02 chair; use all only as artistic style references, never include or copy their unrelated subjects. Match Visual Style v1: clean semi-flat editorial illustration, rounded simple forms, restrained dark slate outline #344054, muted natural palette, subtle upper-left light, restrained soft shadow, flat pale neutral background #F7F8FA, 10–15% safe margins, centered recognizable subject occupying about 65–75% of frame. Keep shading minimal and clearly illustrative, not photorealistic or glossy 3D. No lettering, words, pseudo-writing, numbers, logos, watermark, card frame, collage, unrelated props, or decorative clutter.\nPrimary request: Show exactly one ordinary closed-toe everyday low shoe, a simple casual leather lace-up shoe in a muted warm brown color. Use a clear side-three-quarter view with the toe and sole visible. It must read as one shoe, not a pair. No person, foot, second shoe, high heel, brand, logo, or exaggerated decoration.\nComposition: one square image of one isolated subject, no cropping from a contact sheet.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B04/v1/source/ew-0037.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1246033,
+          "sha256": "f0f6ad6f2f1c4c9c179e23b88eda488531bcc9dcc26efb6e3e60d8b6a8c3dae7"
+        },
+        "master": {
+          "path": "assets/batches/B04/v1/master/ew-0037.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 468263,
+          "sha256": "a3d3dd95242a34163967a5ce45cd234732d71f87020eb39a7f11f3c8b4163623",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B04/v1/review-webp/ew-0037.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 11414,
+          "sha256": "8e2630852321806bad9a68dd7a306304fa0fcb9eb6581ef41456d82b66367cca",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Одна закрытая повседневная туфля с носком и подошвой; пары, человека и высокого каблука нет.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0037.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0038",
+      "lemma": "shirt",
+      "translation": "рубашка",
+      "visualBrief": "One button-up shirt",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-7f58b241-150d-4f97-b5f4-40012777d9ac.png",
+        "referenceIds": [
+          "ew-0033",
+          "ew-0020",
+          "ew-0016"
+        ],
+        "promptSource": "docs/content/B04_EVERYDAY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: educational flashcard source image for ew-0038, shirt\nOne original square EnglishWords educational flashcard illustration, one separate source image for a single ID. Input images: Image 1 is approved ew-0033 book, Image 2 is approved B02 lamp, and Image 3 is approved B02 chair; use all only as artistic style references, never include or copy their unrelated subjects. Match Visual Style v1: clean semi-flat editorial illustration, rounded simple forms, restrained dark slate outline #344054, muted natural palette, subtle upper-left light, restrained soft shadow, flat pale neutral background #F7F8FA, 10–15% safe margins, centered recognizable subject occupying about 65–75% of frame. Keep shading minimal and clearly illustrative, not photorealistic or glossy 3D. No lettering, words, pseudo-writing, numbers, logos, watermark, card frame, collage, unrelated props, or decorative clutter.\nPrimary request: Show exactly one blue button-up shirt neatly arranged by itself with the collar, front placket, a few buttons, and both sleeves clearly visible. Make it unmistakably a collared button-up shirt, not a T-shirt, sweater, jacket, or uniform. No wearer, mannequin, hanger, text, logo, pattern, or other clothing.\nComposition: one square image of one isolated subject, no cropping from a contact sheet.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B04/v1/source/ew-0038.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1410142,
+          "sha256": "60824b33d99d31446e71d39d5a687581151caf96772db7232f76acec68ee12c4"
+        },
+        "master": {
+          "path": "assets/batches/B04/v1/master/ew-0038.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 668263,
+          "sha256": "025c0f3f124847836dfd7b398644aa14d9aefaaf9847d528286adbbe2fc5b448",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B04/v1/review-webp/ew-0038.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 11244,
+          "sha256": "6c7bc59068535a4d86657d06bf30aaf5b578b54e53b8a0686af0e4de625a3222",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Одна синяя рубашка с воротником, планкой пуговиц и рукавами; легко отличается от футболки и другой одежды.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0038.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0039",
+      "lemma": "money",
+      "translation": "деньги",
+      "visualBrief": "Generic coins and banknotes without markings",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-01ced8ae-a7fd-4716-a5e1-5efac071c671.png",
+        "referenceIds": [
+          "ew-0033",
+          "ew-0020",
+          "ew-0016"
+        ],
+        "promptSource": "docs/content/B04_EVERYDAY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: educational flashcard source image for ew-0039, money\nOne original square EnglishWords educational flashcard illustration, one separate source image for a single ID. Input images: Image 1 is approved ew-0033 book, Image 2 is approved B02 lamp, and Image 3 is approved B02 chair; use all only as artistic style references, never include or copy their unrelated subjects. Match Visual Style v1: clean semi-flat editorial illustration, rounded simple forms, restrained dark slate outline #344054, muted natural palette, subtle upper-left light, restrained soft shadow, flat pale neutral background #F7F8FA, 10–15% safe margins, centered recognizable subject occupying about 65–75% of frame. Keep shading minimal and clearly illustrative, not photorealistic or glossy 3D. No lettering, words, pseudo-writing, numbers, logos, watermark, card frame, collage, unrelated props, or decorative clutter.\nPrimary request: Show one small tidy arrangement of generic paper banknotes and a few round metal coins, clearly recognizable together as money. The rectangular notes are blank except for simple non-symbolic geometric border motifs; coins are plain with no inscriptions. Use muted green, cream, and bronze tones. Do not reproduce any real currency: no currency symbols, numbers, denomination, letters, portraits, seals, flags, or national symbols. No wallet or extra objects.\nComposition: one square image of one isolated subject, no cropping from a contact sheet.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B04/v1/source/ew-0039.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1286850,
+          "sha256": "550df352713de19aeffbe9bfbdb85fbf503d8951156954afcd7d97a3f20cdff1"
+        },
+        "master": {
+          "path": "assets/batches/B04/v1/master/ew-0039.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 581944,
+          "sha256": "d8817103981cd3df9cf86f96173b6123119478cdefb065ab20ec2160c66b01cd",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B04/v1/review-webp/ew-0039.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 14062,
+          "sha256": "6a534c85c7812250a6930709554ffe5a313de22c467d4120c326fe66caae8ed3",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Две условные пустые банкноты и три монеты; нет текста, цифр, портретов, знаков или обозначений реальной валюты.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0039.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    },
+    {
+      "id": "ew-0040",
+      "lemma": "clock",
+      "translation": "часы",
+      "visualBrief": "Analog wall clock with tick marks and hands, no numerals",
+      "status": "candidate-pending-review",
+      "provenance": {
+        "outputId": "exec-a9bb2386-f417-4c02-b1c7-2ecaea133938.png",
+        "referenceIds": [
+          "ew-0033",
+          "ew-0020",
+          "ew-0016"
+        ],
+        "promptSource": "docs/content/B04_EVERYDAY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: educational flashcard source image for ew-0040, clock\nOne original square EnglishWords educational flashcard illustration, one separate source image for a single ID. Input images: Image 1 is approved ew-0033 book, Image 2 is approved B02 lamp, and Image 3 is approved B02 chair; use all only as artistic style references, never include or copy their unrelated subjects. Match Visual Style v1: clean semi-flat editorial illustration, rounded simple forms, restrained dark slate outline #344054, muted natural palette, subtle upper-left light, restrained soft shadow, flat pale neutral background #F7F8FA, 10–15% safe margins, centered recognizable subject occupying about 65–75% of frame. Keep shading minimal and clearly illustrative, not photorealistic or glossy 3D. No lettering, words, pseudo-writing, numbers, logos, watermark, card frame, collage, unrelated props, or decorative clutter.\nPrimary request: Show exactly one simple round analog wall clock viewed straight-on, isolated against the background. It has a clean pale face, exactly twelve evenly spaced plain tick marks, and two clear dark hands, with no numerals of any kind. Keep its outer rim simple and muted blue-gray. No text, brand, wall scene, decor, or other object.\nComposition: one square image of one isolated subject, no cropping from a contact sheet.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B04/v1/source/ew-0040.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1313168,
+          "sha256": "f775491e6f7384de9ea49a7a9cb3de33d846e3aa5a10a754b6e038d45c4a7652"
+        },
+        "master": {
+          "path": "assets/batches/B04/v1/master/ew-0040.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 607167,
+          "sha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B04/v1/review-webp/ew-0040.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 10964,
+          "sha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            252
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Один круглый аналоговый циферблат с 12 делениями и двумя стрелками, без цифр и окружения.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0040.webp",
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null
+      }
+    }
+  ]
+}
