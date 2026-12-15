@@ -86,7 +86,8 @@ async function createImportFixture() {
   for (const directory of directories) mkdirSync(join(rootDir, directory), { recursive: true });
 
   for (const path of [
-    'data/content/assets-v1.json', 'data/content/starter-v1.json',
+    'data/content/assets-v1.json', 'data/content/starter-v1.json', 'data/content/production-batches-v1.json',
+    'data/content/pilot-assets-v1.json', 'docs/content/PRODUCTION_PLAN.md',
     'docs/content/B01_OWNER_DECISION.md', 'docs/content/B01_PEOPLE.md', 'codex/reviews/002-b01-review.md',
     batchPath,
   ]) copyFileSync(join(repositoryRoot, path), join(rootDir, path));
@@ -212,6 +213,20 @@ test('batch importer binds approval, review, catalog membership, and exact file 
   await t.test('candidate not in requested batch', async () => withFixture(async ({ rootDir }) => {
     await assert.rejects(importApprovedBatchAssets({ rootDir, batchId: 'B02', revision: 1, ids: [ids[0]] }), /batch manifest|asset file is missing/u);
     await assert.rejects(importApprovedBatchAssets({ rootDir, batchId: 'B01', revision: 1, ids: ['ew-0143'] }), /does not belong to batch/u);
+    assertNoNewPublicFiles(rootDir);
+  }));
+
+  await t.test('batch manifest cannot claim a member from another planned batch', async () => withFixture(async ({ rootDir }) => {
+    const batch = readJson(rootDir, batchPath);
+    batch.candidates[0].id = 'ew-0011';
+    batch.independentReview.candidates[0].id = 'ew-0011';
+    writeJson(rootDir, batchPath, batch);
+    await assert.rejects(importApprovedBatchAssets({ rootDir, batchId: 'B01', revision: 1, ids: [ids[0]] }), /not a planned member of batch B01/u);
+    assertNoNewPublicFiles(rootDir);
+  }));
+
+  await t.test('unknown production batch is rejected from the plan before filesystem lookup', async () => withFixture(async ({ rootDir }) => {
+    await assert.rejects(importApprovedBatchAssets({ rootDir, batchId: 'B99', revision: 1, ids: [ids[0]] }), /unknown production batch B99/u);
     assertNoNewPublicFiles(rootDir);
   }));
 

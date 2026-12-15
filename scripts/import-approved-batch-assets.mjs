@@ -6,6 +6,7 @@ import { isDeepStrictEqual } from 'node:util';
 import { decodeWebpBuffers } from './webp-decoder.mjs';
 import { assertSafeDirectory, isWithin, resolveRegularFile, sha256 } from './pilot-assets.mjs';
 import { inspectWebp } from './content-validation.mjs';
+import { validateBatchManifestAgainstPlan, validateProductionBatchPlan } from './production-batch-plan.mjs';
 
 const projectRoot = resolve(fileURLToPath(new URL('../', import.meta.url)));
 const HASH_PATTERN = /^[a-f0-9]{64}$/u;
@@ -223,14 +224,25 @@ export async function importApprovedBatchAssets({ rootDir = projectRoot, batchId
   if (ids.some((id) => typeof id !== 'string' || !/^ew-[0-9]{4,}$/u.test(id))) throw new Error('import request contains an invalid asset ID');
 
   const batchRoot = `assets/batches/${batchId}/v${normalizedRevision}`;
+  const productionManifestPath = 'data/content/assets-v1.json';
+  const productionManifest = readJson(rootDir, productionManifestPath, 'data/content');
+  const catalog = readJson(rootDir, 'data/content/starter-v1.json', 'data/content');
+  const projection = readJson(rootDir, 'data/content/production-batches-v1.json', 'data/content');
+  const pilotManifest = readJson(rootDir, 'data/content/pilot-assets-v1.json', 'data/content');
+  const planDocumentPath = resolveRegularFile(rootDir, 'docs/content/PRODUCTION_PLAN.md', 'docs/content');
+  const plannedBatches = validateProductionBatchPlan({
+    projection,
+    catalog,
+    productionPlanText: readFileSync(planDocumentPath, 'utf8'),
+    pilotManifest,
+  });
+  if (!plannedBatches.has(batchId)) throw new Error(`unknown production batch ${batchId}`);
   const batchManifestPath = `${batchRoot}/manifest.json`;
   assertSafeDirectory(rootDir, batchRoot);
   const batchManifest = readJson(rootDir, batchManifestPath, batchRoot);
   validateBatchIdentity(batchManifest, batchId, normalizedRevision);
+  validateBatchManifestAgainstPlan(batchManifest, batchId, plannedBatches, catalog);
   const { candidateById, reviewedById } = validateReviewAndCandidateIndex(rootDir, batchManifest, batchRoot);
-  const productionManifestPath = 'data/content/assets-v1.json';
-  const productionManifest = readJson(rootDir, productionManifestPath, 'data/content');
-  const catalog = readJson(rootDir, 'data/content/starter-v1.json', 'data/content');
   const { catalogById, productionById } = validateCatalogAndManifest(catalog, productionManifest);
 
   const selected = ids.map((id) => {
