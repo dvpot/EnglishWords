@@ -314,11 +314,14 @@ test('batch importer rejects missing, invalid, symlinked, and conflicting destin
 test('partial imports are atomic, idempotent, and preserve prior approved assets', async () => {
   await withFixture(async ({ rootDir, preservedBytes }) => {
     approve(rootDir);
+    const baselineManifest = readJson(rootDir, productionPath);
+    const baselineApproved = baselineManifest.assets.filter(({ status }) => status === 'approved').length;
+    const baselinePlanned = baselineManifest.assets.filter(({ status }) => status === 'planned').length;
     const first = await importApprovedBatchAssets({ rootDir, batchId: 'B01', revision: 1, ids: ids.slice(0, 2) });
     assert.deepEqual(first, { imported: ids.slice(0, 2), alreadyImported: [] });
     const firstManifest = readJson(rootDir, productionPath);
-    assert.equal(firstManifest.assets.filter(({ status }) => status === 'approved').length, 10);
-    assert.equal(firstManifest.assets.filter(({ status }) => status === 'planned').length, 140);
+    assert.equal(firstManifest.assets.filter(({ status }) => status === 'approved').length, baselineApproved + 2);
+    assert.equal(firstManifest.assets.filter(({ status }) => status === 'planned').length, baselinePlanned - 2);
     assert.deepEqual(await importApprovedBatchAssets({ rootDir, batchId: 'B01', revision: 1, ids: ids.slice(0, 2) }), {
       imported: [], alreadyImported: ids.slice(0, 2),
     });
@@ -326,8 +329,8 @@ test('partial imports are atomic, idempotent, and preserve prior approved assets
     const full = await importApprovedBatchAssets({ rootDir, batchId: 'B01', revision: 1, ids });
     assert.deepEqual(full, { imported: [ids[2]], alreadyImported: ids.slice(0, 2) });
     const production = readJson(rootDir, productionPath);
-    assert.equal(production.assets.filter(({ status }) => status === 'approved').length, 11);
-    assert.equal(production.assets.filter(({ status }) => status === 'planned').length, 139);
+    assert.equal(production.assets.filter(({ status }) => status === 'approved').length, baselineApproved + 3);
+    assert.equal(production.assets.filter(({ status }) => status === 'planned').length, baselinePlanned - 3);
     assert.deepEqual(readFileSync(join(rootDir, 'app/public/assets/vocabulary/ew-0025.webp')), preservedBytes);
     for (const candidate of readJson(rootDir, batchPath).candidates) {
       const asset = production.assets.find(({ id }) => id === candidate.id);

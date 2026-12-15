@@ -214,3 +214,27 @@ GitHub Actions CI для реализации на commit `227eb392315b2ae3d0aea
 Локально на Node.js `24.24.0` / npm `11.21.3` (проект фиксирует Node.js `26.15.0`): `npm run check` завершился успешно — 84/84 теста, draft validation 150/150, legacy baseline 82/82 и 44/44 сохранённых image blobs, два совпадающих draft build с SHA-256 payload `80412ca29c5b6c1c9c694cc56a0d5d4551e132a303030e6a72fd7c6ed0054947`, Browser QA passed. `git diff --check` прошёл. `npm run validate:release` ожидаемо отказал с 396 ошибками отсутствующих файлов для 132 плановых записей; release gate закрыт.
 
 GitHub Actions для коммита `c58f1bc329dfb1c82f4405514b506a85403695da` завершились успешно на Node.js 26.15.0: [push CI #77](https://github.com/dvpot/EnglishWords/actions/runs/49568494725) и [PR #2 CI #78](https://github.com/dvpot/EnglishWords/actions/runs/49568510849). В PR #2 размещён [запрос независимого ChatGPT Review B02](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7739123490), зафиксированный на этом head. Импортировать партию только после отдельного утверждения владельцем конкретного WebP/SHA. B03 не начинать; PR #2 оставить draft, не выполнять merge, release или публикацию в Telegram.
+
+## B02 — импорт утверждённых иллюстраций — 15.12.2026
+
+Основание — [решение владельца B02](../../docs/content/B02_OWNER_DECISION.md), привязанное к десяти конкретным путям и SHA-256 WebP, и принятый [независимый Review](../reviews/002-b02-review.md). Использован существующий `assets:batch:import`; состав партии и план не менялись.
+
+Последовательно выполнены команды:
+
+```text
+npm run assets:batch:import -- --batch B02 --revision 1 --ids ew-0011,ew-0012,ew-0013,ew-0014,ew-0015,ew-0016,ew-0017,ew-0018,ew-0019,ew-0020 --dry-run
+npm run assets:batch:import -- --batch B02 --revision 1 --ids ew-0011,ew-0012,ew-0013,ew-0014,ew-0015,ew-0016,ew-0017,ew-0018,ew-0019,ew-0020
+npm run assets:batch:import -- --batch B02 --revision 1 --ids ew-0011,ew-0012,ew-0013,ew-0014,ew-0015,ew-0016,ew-0017,ew-0018,ew-0019,ew-0020
+```
+
+Dry-run сверил и принял все 10 ID без записи. Первый импорт добавил `ew-0011`–`ew-0020`; повторный запуск возвратил те же 10 ID в `alreadyImported`, не добавив новых файлов. Production manifest и каталог согласованы: 28 `approved` / 122 `planned`; добавлено ровно 10 WebP в `app/public/assets/vocabulary/`. Файлы 18 ранее утверждённых иллюстраций не изменены. Состав производственного плана и batch manifest не менялся.
+
+Первый запуск `npm run check` выявил устаревшие фиксированные ожидания в `tests/batch-import.test.mjs`: тест предполагал baseline до B02, хотя фикстура копирует текущий production manifest. Ожидания изменены на относительные к фактическому baseline фикстуры, сохраняя проверки атомарного частичного импорта, полного импорта, идемпотентности и сохранности существующих approved файлов.
+
+Локальные проверки на Node.js `24.24.0` / npm `11.21.3` (проект закрепляет Node.js `26.15.0`):
+
+- `npm run check` — успешно: 84/84 теста, draft validation 150/150 записей и 150 проверенных IPA, baseline 82/82 и 44/44 image blobs в истории Git, воспроизводимый draft payload SHA-256 `300740a047a48283487997af53ea008c9abb3b59ebce83ae3a65d3fb1d33750e`, Browser QA passed.
+- `npm run validate:release` — ожидаемо завершилась кодом 1 с 366 блокирующими ошибками для 122 оставшихся плановых ресурсов; release gate закрыт. Release build не запускалась.
+- `git diff --check` — успешно.
+
+Следующий шаг — GitHub Actions CI и независимый ChatGPT Review импорта B02. B03 не начинать до приёмки импорта. PR #2 оставить draft; не выполнять merge, release или публикацию в Telegram.

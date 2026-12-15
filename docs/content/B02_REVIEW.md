@@ -1,6 +1,6 @@
 # B02 — материалы для независимого Review
 
-Статус на 15.12.2026: 10/10 отдельных кандидатов созданы и подготовлены. Независимый [ChatGPT Review](../../codex/reviews/002-b02-review.md) принят; все 10 рекомендованы. Все десять изображений утверждены владельцем ([решение](B02_OWNER_DECISION.md)); импорт ещё не выполнен. В production manifest остаётся 18 `approved` / 132 `planned`.
+Статус на 15.12.2026: 10/10 отдельных кандидатов созданы и подготовлены. Независимый [ChatGPT Review](../../codex/reviews/002-b02-review.md) принят; все 10 рекомендованы и утверждены владельцем ([решение](B02_OWNER_DECISION.md)). Импорт завершён существующим batch importer; production manifest содержит 28 `approved` / 122 `planned`. Локальные проверки прошли; текущая контрольная точка — GitHub Actions CI и независимый Review импорта.
 
 Полные prompts, provenance, output ID, source PNG 1254 × 1254, masters 1024 × 1024, WebP 512 × 512, SHA-256 и результаты QA записаны в [manifest B02](../../assets/batches/B02/v1/manifest.json). Ниже показаны WebP-кандидаты; все исходники и мастера находятся вне `app/public`.
 
@@ -33,4 +33,4 @@
 
 ## Решение и следующий шаг
 
-Независимый Review принят на 75caff417dc88aa153b8626732b594ab339457a2. Все 10 ownerReview `approved` по конкретным WebP/SHA. Текущий шаг — импорт, проверки, CI и Review импорта. B03 только после приёмки B02.
+Независимый Review принят на 75caff417dc88aa153b8626732b594ab339457a2. Все 10 ownerReview `approved` по конкретным WebP/SHA. В dry-run подтверждены все 10 ID; импорт добавил 10 public WebP, а повторный запуск подтвердил идемпотентность для всех 10. Production manifest теперь содержит 28 `approved` / 122 `planned`. Текущий шаг — завершить GitHub Actions CI и запросить независимый Review импорта. B03 только после приёмки B02.
