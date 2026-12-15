@@ -56,6 +56,14 @@ async function createImportFixture() {
   copyFileSync(join(repositoryRoot, 'app/public/licenses/CMUDICT-LICENSE.txt'), join(rootDir, 'app/public/licenses/CMUDICT-LICENSE.txt'));
 
   const pilot = readJson(join(rootDir, 'data/content/pilot-assets-v1.json'));
+  const production = readJson(join(rootDir, 'data/content/assets-v1.json'));
+  for (const { id } of PILOT_ASSETS) {
+    const row = production.assets.find((asset) => asset.id === id);
+    row.status = 'planned';
+    row.sha256 = null;
+    row.provenance = null;
+  }
+  writeJson(join(rootDir, 'data/content/assets-v1.json'), production);
   const webps = await syntheticWebps();
   pilot.assets.forEach((asset, index) => {
     const paths = pilotAssetPaths(asset.id);

@@ -245,12 +245,20 @@
     {
       "id": "ew-0025",
       "path": "assets/vocabulary/ew-0025.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "008cf889c41ed7f7d1ccf6cefdb4568b2d0ad97d75a2de4fd602702ea1d2c33f",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-0eb6de91-3881-4eb6-9e9d-c33bd7e7ce04.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0025; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0026",
@@ -325,12 +333,20 @@
     {
       "id": "ew-0033",
       "path": "assets/vocabulary/ew-0033.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "7c11a075ec2c0ecc5bef1122383aa4c74c9c4dce703849113e5a96fc7fab1088",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-501ec304-38fa-4e8d-b5f0-7fd7ce415120.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0033; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0034",
@@ -665,12 +681,20 @@
     {
       "id": "ew-0067",
       "path": "assets/vocabulary/ew-0067.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "33dab4cb0ebe413abc92556bbd21166039a2c9dcc20c2c6b29571b495d5e43ae",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-251c0edb-9a2c-4e84-a393-7c47b854da73.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0067; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0068",
@@ -865,12 +889,20 @@
     {
       "id": "ew-0087",
       "path": "assets/vocabulary/ew-0087.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-58ae22f6-a63e-4189-bab9-b434fbea59ef.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0087; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0088",
@@ -1005,12 +1037,20 @@
     {
       "id": "ew-0101",
       "path": "assets/vocabulary/ew-0101.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "ce3270d6f6a86dcf0f738b3e7d85eb80eee0f5a847070a40aa617752495fd674",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-dc9e71c6-44d6-49b6-9187-79bb09215a65.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0101; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0102",
@@ -1205,12 +1245,20 @@
     {
       "id": "ew-0121",
       "path": "assets/vocabulary/ew-0121.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-1014afb1-a80f-4480-a25f-2911012c4397.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0121; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0122",
@@ -1325,12 +1373,20 @@
     {
       "id": "ew-0133",
       "path": "assets/vocabulary/ew-0133.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-00ad0713-c8d2-49fe-875c-5356e0715428.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0133; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0134",
@@ -1425,12 +1481,20 @@
     {
       "id": "ew-0143",
       "path": "assets/vocabulary/ew-0143.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "7b0a53069999929f5af9c59f5c4847fcf4d51e13d5d829ba0f3cacaf99361d50",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-6d4246cc-77d2-4d49-92ee-2b04521961bc.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0143; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0144",

@@ -131,4 +131,25 @@ Production manifest обновлён до `styleVersion: 1.0`, но все 150 �
 
 Локально на Node.js `24.24.0` / npm `11.21.3`: `npm run check` завершился успешно — 50/50 тестов, content validation 150/150, 150 verified IPA и 150 planned assets, baseline 82/82, два одинаковых draft build, Browser QA passed. Draft payload SHA-256: `9b9cc4287a25ba9a6096e5bfca3c5128900a76f02f01f0712b5e72c1f10ca76b`. `git diff --check` и `node --check` для новых/изменённых JS-файлов прошли. GitHub Actions CI для implementation head `f83d93e4c7fc9a7a0ad21af7ccaa6946547032d6` завершился успешно на Node.js 26.15.0: [push run #45](https://github.com/dvpot/EnglishWords/actions/runs/49476505393) и [PR #2 run #46](https://github.com/dvpot/EnglishWords/actions/runs/49476511963), оба `success`.
 
-В реальный production-каталог этот importer не запускался: все восемь реальных owner decisions остаются `pending`, все 150 строк production manifest остаются `planned`, и `app/public/assets/vocabulary/` не изменён. Массовая генерация, release build, merge и публикация в Telegram не выполнялись. Следующий шаг — независимый Review P01; изображения можно интегрировать только после явного решения владельца по их SHA-256.
+На реализации P01 реальные production-файлы не импортировались: решения владельца ещё ожидались. Это исторический результат той итерации; последующее решение владельца и импорт приведены ниже.
+
+## Импорт восьми утверждённых пилотных изображений — 15.12.2026
+
+Выполнено текущее действие Task 002 после зарегистрированного решения владельца. Импорт запущен явно для allowlist из восьми эталонов:
+
+```sh
+npm run assets:pilot:import -- --ids ew-0025,ew-0033,ew-0067,ew-0087,ew-0101,ew-0121,ew-0133,ew-0143
+```
+
+Первый запуск импортировал все восемь; повторный запуск вернул восемь `alreadyImported` и ничего не перезаписал. Для каждого ID сверены одобрение владельца, SHA-256 привязанного WebP, provenance, размер и успешное декодирование; пути и production manifest согласованы. В production manifest теперь 8 `approved` и 142 `planned`. В `app/public/assets/vocabulary/` присутствуют ровно восемь импортированных WebP; иных новых production assets нет. Исходники, мастера и контрольные previews остались в `assets/pilot/v1/`.
+
+После появления production assets тесты первоначально выявили зависимость старых draft fixtures от фактического содержимого `app/public`. Исправлена изоляция тестов: проектные sandbox-копии не захватывают production assets, а фикстуры каталога и импорта создают собственные временные файлы и сбрасывают синтетические pilot rows в planned. Это позволяет проверять пустое, частичное и полное состояния независимо от реального approved набора, не ослабляя live-проверки.
+
+Проверки на Node.js `24.24.0` / npm `11.21.3`:
+
+- Целевые тесты каталога, release build, CMUdict IPA и пилотного импорта: 40/40.
+- `npm run check`: успешно; 50/50 тестов, content validation 150/150, 150 source-verified IPA, baseline 82/82 и 44/44 исходных legacy image blobs сохранены. Две draft-сборки воспроизводимы; SHA-256 payload `7b647e195b4dbad29ea870c04ddf1c7149ad00b04c340fe4ba96d23a21f7ac3e`. Browser QA подтвердила декодирование восьми approved изображений и основные сценарии Mini App.
+- `npm run validate:release`: ожидаемо завершилась кодом 1 с 426 блокирующими ошибками из-за отсутствующих production-файлов оставшихся 142 плановых записей; release gate остаётся закрыт.
+- `git diff --check`: успешно.
+
+CI для этого implementation commit и PR #2 будет записан после завершения GitHub Actions. PR #2 остаётся draft. Следующий шаг — независимый ChatGPT Review импортированного состояния; до принятия Review не начинать B01 и не создавать остальные 142 изображения. Release build, merge и публикация в Telegram не выполнялись.

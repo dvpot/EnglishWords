@@ -22,6 +22,13 @@ const liveCatalog = JSON.parse(readFileSync(new URL('../data/content/starter-v1.
 const liveManifest = JSON.parse(readFileSync(new URL('../data/content/assets-v1.json', import.meta.url), 'utf8'));
 const livePronunciationEvidence = JSON.parse(readFileSync(new URL('../data/content/pronunciation-evidence-v2.json', import.meta.url), 'utf8'));
 
+function createIsolatedFixtureRoot(t, fixture, suffix) {
+  const fixtureRoot = mkdtempSync(join(tmpdir(), `englishwords-catalog-${suffix}-`));
+  t.after(() => rmSync(fixtureRoot, { recursive: true, force: true }));
+  writeFixtureAssets(fixtureRoot, fixture.assetBytes);
+  return fixtureRoot;
+}
+
 test('validates live starter content and derives status counts from its current state', async () => {
   const summary = await validateContent({ catalog: liveCatalog, manifest: liveManifest, rootDir, mode: 'draft' });
   assert.equal(summary.entryCount, liveCatalog.entries.length);
@@ -127,7 +134,8 @@ test('active pronunciation registry contains only accepted CMUdict evidence', ()
 
 test('draft mode accepts incomplete editorial and artwork state; release rejects the remainder', async (t) => {
   const allDraft = plannedContentFixture();
-  const draftSummary = await validateContent({ ...allDraft, rootDir, mode: 'draft' });
+  const allDraftRoot = createIsolatedFixtureRoot(t, allDraft, 'all-draft');
+  const draftSummary = await validateContent({ ...allDraft, rootDir: allDraftRoot, mode: 'draft' });
   assert.equal(draftSummary.draftEntryCount, allDraft.catalog.entries.length);
 
   const mixed = plannedContentFixture();
@@ -150,21 +158,23 @@ test('draft mode accepts incomplete editorial and artwork state; release rejects
   );
 });
 
-test('release remains blocked until pronunciation redistribution review is approved', async () => {
+test('release remains blocked until pronunciation redistribution review is approved', async (t) => {
   const fixture = plannedContentFixture();
   fixture.pronunciationEvidence.redistributionStatus = 'review-required';
+  const fixtureRoot = createIsolatedFixtureRoot(t, fixture, 'license-gate');
   await assert.rejects(
-    validateContent({ ...fixture, rootDir, mode: 'release' }),
+    validateContent({ ...fixture, rootDir: fixtureRoot, mode: 'release' }),
     (error) => error.name === 'ContentValidationError'
       && error.errors.some((message) => message.includes('redistribution and license compatibility review is not approved'))
   );
 });
 
-test('release rejects altered active CMUdict evidence before evaluating artwork', async () => {
+test('release rejects altered active CMUdict evidence before evaluating artwork', async (t) => {
   const fixture = plannedContentFixture();
   fixture.pronunciationEvidence.entries[0].phonemicIPA = '/incorrect/';
+  const fixtureRoot = createIsolatedFixtureRoot(t, fixture, 'bad-evidence');
   await assert.rejects(
-    validateContent({ ...fixture, rootDir, mode: 'release' }),
+    validateContent({ ...fixture, rootDir: fixtureRoot, mode: 'release' }),
     (error) => error.name === 'ContentValidationError'
       && error.errors.some((message) => message.includes('Active pronunciation evidence is not the exact accepted projection'))
   );
@@ -187,15 +197,16 @@ test('release accepts CMUdict evidence for reviewed fixture entries with real si
   assert.equal(summary.plannedAssetCount, 0);
 });
 
-test('rejects catalog schema errors and broken catalog-to-manifest references', async () => {
+test('rejects catalog schema errors and broken catalog-to-manifest references', async (t) => {
   const fixture = plannedContentFixture();
+  const fixtureRoot = createIsolatedFixtureRoot(t, fixture, 'invalid-content');
   const invalidCatalog = structuredClone(fixture.catalog);
   invalidCatalog.entries[0].meaning.ru = '';
-  await assert.rejects(validateContent({ ...fixture, catalog: invalidCatalog, rootDir, mode: 'draft' }));
+  await assert.rejects(validateContent({ ...fixture, catalog: invalidCatalog, rootDir: fixtureRoot, mode: 'draft' }));
 
   const invalidManifest = structuredClone(fixture.manifest);
   invalidManifest.assets[0].path = '../images/apple.jpg';
-  await assert.rejects(validateContent({ ...fixture, manifest: invalidManifest, rootDir, mode: 'draft' }));
+  await assert.rejects(validateContent({ ...fixture, manifest: invalidManifest, rootDir: fixtureRoot, mode: 'draft' }));
 });
 
 test('rejects truncated and animated WebP containers before accepting asset metadata', async () => {

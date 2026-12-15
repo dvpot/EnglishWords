@@ -1,5 +1,5 @@
 import { cpSync, mkdirSync, symlinkSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const sourceRoot = fileURLToPath(new URL('../../', import.meta.url));
@@ -7,7 +7,14 @@ export const sourceRoot = fileURLToPath(new URL('../../', import.meta.url));
 export function prepareProjectSandbox(root) {
   mkdirSync(join(root, 'scripts'), { recursive: true });
   mkdirSync(join(root, 'data/content'), { recursive: true });
-  cpSync(join(sourceRoot, 'app'), join(root, 'app'), { recursive: true });
+  const sourceApp = join(sourceRoot, 'app');
+  cpSync(sourceApp, join(root, 'app'), {
+    recursive: true,
+    filter(path) {
+      const relativePath = relative(sourceApp, path).split(sep).join('/');
+      return relativePath !== 'public/assets' && !relativePath.startsWith('public/assets/');
+    },
+  });
   cpSync(join(sourceRoot, 'vite.config.js'), join(root, 'vite.config.js'));
   cpSync(join(sourceRoot, 'package.json'), join(root, 'package.json'));
   cpSync(join(sourceRoot, 'scripts/content-validation.mjs'), join(root, 'scripts/content-validation.mjs'));
