@@ -297,3 +297,5 @@ WebP декодируются, непрозрачны, без ICC/EXIF/XMP. Ра
 - Browser QA прошла.
 
 Production manifest остаётся 37 approved / 113 planned; девять B04 файлов находятся вне app/public. Независимый ChatGPT Review и CI запрашиваются после фиксации полного пакета на ветке task/002-content-production. Кандидаты остаются pending; импорт, release, merge и Telegram deployment не выполнялись.
+
+GitHub Actions для пакета B04 на коммите f9d551ddde4ed3527448ab56c402592d59019f93 успешно завершились: [push CI #105](https://github.com/dvpot/EnglishWords/actions/runs/49650007091) и [PR CI #106](https://github.com/dvpot/EnglishWords/actions/runs/49650021251). Кандидаты всё ещё ожидают независимого Review и отдельного решения владельца по точным WebP SHA. Запрос Review будет привязан к актуальному head после фиксации этого отчёта.
