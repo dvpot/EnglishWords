@@ -19,6 +19,7 @@
     "assets:process": "node scripts/process-image.mjs",
     "assets:pilot:prepare": "node scripts/prepare-pilot-assets.mjs",
     "assets:pilot:import": "node scripts/import-approved-pilot-assets.mjs",
+    "assets:batch:import": "node scripts/import-approved-batch-assets.mjs",
     "validate:content": "node scripts/content-validation.mjs --mode draft",
     "validate:release": "node scripts/content-validation.mjs --mode release",
     "check": "npm run test && npm run validate:content && node scripts/verify-legacy-baseline.mjs && node scripts/check-build-output.mjs && node scripts/browser-qa.mjs",

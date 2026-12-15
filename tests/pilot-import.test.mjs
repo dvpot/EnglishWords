@@ -47,6 +47,7 @@ async function createImportFixture() {
   for (const directory of [
     'data/content',
     'app/public/licenses',
+    'app/public/assets/vocabulary',
     'assets/pilot/v1/source',
     'assets/pilot/v1/master',
     'assets/pilot/v1/review-webp',
@@ -63,6 +64,11 @@ async function createImportFixture() {
     row.sha256 = null;
     row.provenance = null;
   }
+  for (const asset of production.assets.filter(({ status }) => status === 'approved')) {
+    copyFileSync(join(repositoryRoot, 'app/public', asset.path), join(rootDir, 'app/public', asset.path));
+  }
+  const baselineApproved = production.assets.filter(({ status }) => status === 'approved').length;
+  const baselinePlanned = production.assets.filter(({ status }) => status === 'planned').length;
   writeJson(join(rootDir, 'data/content/assets-v1.json'), production);
   const webps = await syntheticWebps();
   pilot.assets.forEach((asset, index) => {
@@ -85,7 +91,7 @@ async function createImportFixture() {
     asset.status = 'candidate-pending-owner-review';
   });
   writeJson(join(rootDir, 'data/content/pilot-assets-v1.json'), pilot);
-  return { rootDir, webps };
+  return { rootDir, webps, baselineApproved, baselinePlanned };
 }
 
 function setOwnerDecision(asset, status) {
@@ -214,7 +220,7 @@ test('a symlinked candidate path is rejected', async () => {
 });
 
 test('partial import, idempotent retry, and full pilot import preserve hashes and provenance', async () => {
-  await withImportFixture(async ({ rootDir }) => {
+  await withImportFixture(async ({ rootDir, baselineApproved, baselinePlanned }) => {
     const pilotPath = join(rootDir, 'data/content/pilot-assets-v1.json');
     const pilot = readJson(pilotPath);
     for (const asset of pilot.assets) setOwnerDecision(asset, 'approved');
@@ -224,8 +230,8 @@ test('partial import, idempotent retry, and full pilot import preserve hashes an
     const firstImport = await importApprovedPilotAssets({ rootDir, ids: firstIds });
     assert.deepEqual(firstImport, { imported: firstIds, alreadyImported: [] });
     let production = readJson(join(rootDir, 'data/content/assets-v1.json'));
-    assert.equal(production.assets.filter(({ status }) => status === 'approved').length, 2);
-    assert.equal(production.assets.filter(({ status }) => status === 'planned').length, 148);
+    assert.equal(production.assets.filter(({ status }) => status === 'approved').length, baselineApproved + 2);
+    assert.equal(production.assets.filter(({ status }) => status === 'planned').length, baselinePlanned - 2);
     for (const id of firstIds) {
       const row = production.assets.find((asset) => asset.id === id);
       const pilotAsset = pilot.assets.find((asset) => asset.id === id);
@@ -240,8 +246,8 @@ test('partial import, idempotent retry, and full pilot import preserve hashes an
     const fullImport = await importApprovedPilotAssets({ rootDir, ids: allIds });
     assert.deepEqual(fullImport, { imported: allIds.slice(2), alreadyImported: firstIds });
     production = readJson(join(rootDir, 'data/content/assets-v1.json'));
-    assert.equal(production.assets.filter(({ status }) => status === 'approved').length, 8);
-    assert.equal(production.assets.filter(({ status }) => status === 'planned').length, 142);
+    assert.equal(production.assets.filter(({ status }) => status === 'approved').length, baselineApproved + 8);
+    assert.equal(production.assets.filter(({ status }) => status === 'planned').length, baselinePlanned - 8);
     for (const asset of pilot.assets) {
       const row = production.assets.find(({ id }) => id === asset.id);
       const bytes = readFileSync(join(rootDir, 'app/public', row.path));
@@ -260,8 +266,8 @@ test('partial import, idempotent retry, and full pilot import preserve hashes an
       rootDir,
       mode: 'draft',
     });
-    assert.equal(validationSummary.approvedAssetCount, 8);
-    assert.equal(validationSummary.plannedAssetCount, 142);
+    assert.equal(validationSummary.approvedAssetCount, baselineApproved + 8);
+    assert.equal(validationSummary.plannedAssetCount, baselinePlanned - 8);
   });
 });
 

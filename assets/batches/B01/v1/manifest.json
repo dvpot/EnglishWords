@@ -3,7 +3,7 @@
   "batchId": "B01",
   "batchName": "people",
   "revision": "1",
-  "status": "candidate-pending-independent-review",
+  "status": "imported-to-production",
   "generatedOn": "2026-12-15",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -33,7 +33,7 @@
       "id": "ew-0001",
       "lemma": "mother",
       "translation": "мама",
-      "status": "candidate-pending-independent-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-e8ffe14b-2a10-4a7c-995c-f598161674a8.png",
         "referenceId": "ew-0087",
@@ -42,160 +42,833 @@
       },
       "prompt": "Use case: illustration-story\nAsset type: one square EnglishWords Visual Style v1 flashcard source for ID ew-0001, “mother” (мама).\nInput image: Image 1 is the approved ew-0087 drink master, used only to match its semi-flat human-character illustration style, outline weight, rounded shapes, and palette restraint. Do not copy its action.\nScene/backdrop: Minimal home indicated only by a plain pale neutral wall #F7F8FA and a soft ground shadow. No furniture or decor.\nSubject: An adult mother smiling warmly at her school-age child, at the child's eye level. Mother is clearly the main subject; child is secondary. Both fully clothed.\nStyle/medium: Clean semi-flat editorial illustration, restrained dark slate outlines #344054, rounded forms, subtle upper-left light, minimal shadows, approachable natural faces, neutral age-appropriate depiction.\nComposition/framing: Square image; mother and child centered with 10–15% safe margins; simple, uncluttered composition.\nConstraints: Natural affectionate family interaction without exaggeration. No extra people or objects. No plants, lamps, furniture, toys, text, letters, digits, logos, frames, watermarks, photorealism, or decorative clutter. One separate square source image, not a contact sheet or crop.",
       "assets": {
-        "source": { "path": "assets/batches/B01/v1/source/ew-0001.png", "width": 1254, "height": 1254, "bytes": 1306127, "sha256": "7acdfefdcace212078adc59169b0d949e053e3009263fb8f1de20ece9b2828b3" },
-        "master": { "path": "assets/batches/B01/v1/master-v2/ew-0001.png", "width": 1024, "height": 1024, "bytes": 829361, "sha256": "82b92f14b00f85f9b60e1aa6e0b0fcfaaa5932c84a938fd4e6e37109e185f72e" },
-        "reviewWebp": { "path": "assets/batches/B01/v1/review-webp-v2/ew-0001.webp", "width": 512, "height": 512, "bytes": 19790, "sha256": "f07b66a7d5fba9d394270bdefb7d97515f412c27d11c9c55990835d9386447ff", "budget": "below-target; within 100 KiB hard limit" }
+        "source": {
+          "path": "assets/batches/B01/v1/source/ew-0001.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1306127,
+          "sha256": "7acdfefdcace212078adc59169b0d949e053e3009263fb8f1de20ece9b2828b3"
+        },
+        "master": {
+          "path": "assets/batches/B01/v1/master-v2/ew-0001.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 829361,
+          "sha256": "82b92f14b00f85f9b60e1aa6e0b0fcfaaa5932c84a938fd4e6e37109e185f72e"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B01/v1/review-webp-v2/ew-0001.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 19790,
+          "sha256": "f07b66a7d5fba9d394270bdefb7d97515f412c27d11c9c55990835d9386447ff",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
       },
-      "checks": { "pngDecoded": true, "webpDecoded": true, "opaque": true, "metadataStripped": true, "backgroundRgbCorners": [ [246,248,250], [246,248,250], [246,248,250], [246,248,250] ], "backgroundMaxDelta": 1, "allHashesUnique": true },
-      "visualQa": "Мама — центральный субъект; ребёнок вторичен. Родство по иллюстрации окончательно не определяется, использовать текстовый контекст."
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "allHashesUnique": true
+      },
+      "visualQa": "Мама — центральный субъект; ребёнок вторичен. Родство по иллюстрации окончательно не определяется, использовать текстовый контекст.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B01/v1/review-webp-v2/ew-0001.webp",
+        "reviewedFileSha256": "f07b66a7d5fba9d394270bdefb7d97515f412c27d11c9c55990835d9386447ff",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z",
+        "decisionDocument": "docs/content/B01_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по docs/content/B01_OWNER_DECISION.md и SHA-256 из независимого Review B01."
+      }
     },
     {
       "id": "ew-0002",
       "lemma": "father",
       "translation": "папа",
-      "status": "candidate-pending-independent-review",
-      "provenance": { "outputId": "exec-3d835591-a7fc-49e2-b287-1f56634859f4.png", "referenceId": "ew-0087", "promptSource": "docs/content/B01_PEOPLE.md", "modelVersion": "не предоставлена" },
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-3d835591-a7fc-49e2-b287-1f56634859f4.png",
+        "referenceId": "ew-0087",
+        "promptSource": "docs/content/B01_PEOPLE.md",
+        "modelVersion": "не предоставлена"
+      },
       "prompt": "Use case: illustration-story\nAsset type: one square EnglishWords Visual Style v1 flashcard source for ID ew-0002, “father” (папа).\nInput image: Image 1 is the approved ew-0087 drink master, used only for illustration style.\nScene/backdrop: Minimal home indicated by a plain pale neutral background #F7F8FA and a soft ground shadow.\nSubject: An adult father greeting his school-age child with a friendly wave. Father is the clear main subject; child is secondary. Both fully clothed.\nStyle/medium: Clean semi-flat editorial illustration; restrained dark slate outlines #344054, rounded forms, subtle upper-left light, minimal shadows, natural faces and proportions.\nComposition/framing: Square, centered pair, 10–15% safe margins. Match the mother illustration's scale and detail level.\nConstraints: No stereotypical clothing or props. No extra people or objects, furniture, text, letters, digits, logos, frames, watermarks, photorealism, or clutter. One separate image, not a collage or crop.",
       "assets": {
-        "source": { "path": "assets/batches/B01/v1/source/ew-0002.png", "width": 1254, "height": 1254, "bytes": 1066451, "sha256": "f343d1ee959ce0dce24c119b9f331233128b57ffd0a149ad1392570af79e3c1d" },
-        "master": { "path": "assets/batches/B01/v1/master-v2/ew-0002.png", "width": 1024, "height": 1024, "bytes": 572594, "sha256": "94f18165dd05762a73f5ed9f5a8d8fe5c1a9db2eb846d41515d20644b06365dc" },
-        "reviewWebp": { "path": "assets/batches/B01/v1/review-webp-v2/ew-0002.webp", "width": 512, "height": 512, "bytes": 16250, "sha256": "4c8d23d5382cfb27a09395048596b93acdc0abad735650d0af76fe2e5af083a4", "budget": "below-target; within 100 KiB hard limit" }
+        "source": {
+          "path": "assets/batches/B01/v1/source/ew-0002.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1066451,
+          "sha256": "f343d1ee959ce0dce24c119b9f331233128b57ffd0a149ad1392570af79e3c1d"
+        },
+        "master": {
+          "path": "assets/batches/B01/v1/master-v2/ew-0002.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 572594,
+          "sha256": "94f18165dd05762a73f5ed9f5a8d8fe5c1a9db2eb846d41515d20644b06365dc"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B01/v1/review-webp-v2/ew-0002.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 16250,
+          "sha256": "4c8d23d5382cfb27a09395048596b93acdc0abad735650d0af76fe2e5af083a4",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
       },
-      "checks": { "pngDecoded": true, "webpDecoded": true, "opaque": true, "metadataStripped": true, "backgroundRgbCorners": [ [246,248,250], [246,248,250], [246,248,250], [246,248,250] ], "backgroundMaxDelta": 1, "allHashesUnique": true },
-      "visualQa": "Отец — центральный субъект; ребёнок вторичен. Родство требует текстового контекста; композиция согласуется с mother."
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "allHashesUnique": true
+      },
+      "visualQa": "Отец — центральный субъект; ребёнок вторичен. Родство требует текстового контекста; композиция согласуется с mother.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B01/v1/review-webp-v2/ew-0002.webp",
+        "reviewedFileSha256": "4c8d23d5382cfb27a09395048596b93acdc0abad735650d0af76fe2e5af083a4",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z",
+        "decisionDocument": "docs/content/B01_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по docs/content/B01_OWNER_DECISION.md и SHA-256 из независимого Review B01."
+      }
     },
     {
       "id": "ew-0003",
       "lemma": "child",
       "translation": "ребёнок",
-      "status": "candidate-pending-independent-review",
-      "provenance": { "outputId": "exec-c351133a-512a-4a7f-b6cb-6e6e0349e229.png", "referenceId": "ew-0087", "promptSource": "docs/content/B01_PEOPLE.md", "modelVersion": "не предоставлена" },
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-c351133a-512a-4a7f-b6cb-6e6e0349e229.png",
+        "referenceId": "ew-0087",
+        "promptSource": "docs/content/B01_PEOPLE.md",
+        "modelVersion": "не предоставлена"
+      },
       "prompt": "Use case: illustration-story\nAsset type: one square EnglishWords Visual Style v1 flashcard source for ID ew-0003, “child” (ребёнок).\nInput image: Image 1 is the approved ew-0087 drink master, used only for illustration style.\nScene/backdrop: Minimal pale neutral background #F7F8FA with a soft ground shadow.\nSubject: One school-age child playing with a single simple toy on the floor. The child is clearly the subject; the toy is small and secondary. Age-appropriate neutral everyday clothes. No adults or other people.\nStyle/medium: Clean semi-flat editorial illustration; restrained dark slate outlines #344054, rounded forms, subtle upper-left light, minimal shadows, natural age-appropriate depiction.\nComposition/framing: Square, full child centered and clearly visible, 10–15% safe margins, uncluttered.\nConstraints: Exactly one child and one simple toy. No furniture, other objects, text, letters, digits, logos, frames, watermarks, photorealism, or clutter. One separate image, not a collage or crop.",
       "assets": {
-        "source": { "path": "assets/batches/B01/v1/source/ew-0003.png", "width": 1254, "height": 1254, "bytes": 1313735, "sha256": "b79d6677f7a3b5f18aa8d0739a794446d7433160e4d2e4e70a8f24733bd84e99" },
-        "master": { "path": "assets/batches/B01/v1/master-v2/ew-0003.png", "width": 1024, "height": 1024, "bytes": 590162, "sha256": "114cab857e948ba7deac7ff90bced01e9095c80dd6eb4abdf8f37ea28d718b7e" },
-        "reviewWebp": { "path": "assets/batches/B01/v1/review-webp-v2/ew-0003.webp", "width": 512, "height": 512, "bytes": 15412, "sha256": "716be0d267b55ba2bab55ce42e903383c81deea618775c3d496b83d350b0c820", "budget": "below-target; within 100 KiB hard limit" }
+        "source": {
+          "path": "assets/batches/B01/v1/source/ew-0003.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1313735,
+          "sha256": "b79d6677f7a3b5f18aa8d0739a794446d7433160e4d2e4e70a8f24733bd84e99"
+        },
+        "master": {
+          "path": "assets/batches/B01/v1/master-v2/ew-0003.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 590162,
+          "sha256": "114cab857e948ba7deac7ff90bced01e9095c80dd6eb4abdf8f37ea28d718b7e"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B01/v1/review-webp-v2/ew-0003.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 15412,
+          "sha256": "716be0d267b55ba2bab55ce42e903383c81deea618775c3d496b83d350b0c820",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
       },
-      "checks": { "pngDecoded": true, "webpDecoded": true, "opaque": true, "metadataStripped": true, "backgroundRgbCorners": [ [246,248,250], [246,248,250], [246,248,250], [246,248,250] ], "backgroundMaxDelta": 1, "allHashesUnique": true },
-      "visualQa": "Один школьник и одна небольшая игрушка; игрушка не перетягивает внимание."
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "allHashesUnique": true
+      },
+      "visualQa": "Один школьник и одна небольшая игрушка; игрушка не перетягивает внимание.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B01/v1/review-webp-v2/ew-0003.webp",
+        "reviewedFileSha256": "716be0d267b55ba2bab55ce42e903383c81deea618775c3d496b83d350b0c820",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z",
+        "decisionDocument": "docs/content/B01_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по docs/content/B01_OWNER_DECISION.md и SHA-256 из независимого Review B01."
+      }
     },
     {
       "id": "ew-0004",
       "lemma": "friend",
       "translation": "друг, подруга",
-      "status": "candidate-pending-independent-review",
-      "provenance": { "outputId": "exec-39686e4a-86fc-42df-9017-a430ae1120ab.png", "referenceId": "ew-0087", "promptSource": "docs/content/B01_PEOPLE.md", "modelVersion": "не предоставлена" },
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-39686e4a-86fc-42df-9017-a430ae1120ab.png",
+        "referenceId": "ew-0087",
+        "promptSource": "docs/content/B01_PEOPLE.md",
+        "modelVersion": "не предоставлена"
+      },
       "prompt": "Use case: illustration-story\nAsset type: one square EnglishWords Visual Style v1 flashcard source for ID ew-0004, “friend” (друг, подруга).\nInput image: Image 1 is the approved ew-0087 drink master, used only for illustration style.\nScene/backdrop: Minimal pale neutral background #F7F8FA with a soft ground shadow.\nSubject: Two school-age or young adult friends of similar age greeting each other with relaxed waves. Both are fully clothed and have equal visual importance.\nStyle/medium: Clean semi-flat editorial illustration; restrained dark slate outlines #344054, rounded forms, subtle upper-left light, minimal shadows, varied appearance without stereotypes.\nComposition/framing: Square, centered pair, both fully visible, 10–15% safe margins.\nConstraints: Friendly non-romantic interaction. No family, school, medical props, or other objects. No text, letters, digits, logos, frames, watermarks, photorealism, or clutter. One separate image, not a collage or crop.",
       "assets": {
-        "source": { "path": "assets/batches/B01/v1/source/ew-0004.png", "width": 1254, "height": 1254, "bytes": 1216078, "sha256": "0c89c4c4d635ced3b5790bb5ae7de3ac0ba8d05209e978aff96ea74af42217fe" },
-        "master": { "path": "assets/batches/B01/v1/master-v2/ew-0004.png", "width": 1024, "height": 1024, "bytes": 703586, "sha256": "1c8b2b07959295c6ce0cf203436f05e058696ebf06ac6f1e8c4b0ac84acdf227" },
-        "reviewWebp": { "path": "assets/batches/B01/v1/review-webp-v2/ew-0004.webp", "width": 512, "height": 512, "bytes": 19714, "sha256": "064520ba6809c8ce21f94d55bd6dcd7e1df3d63b6fb841fe4468ff0b49846aa3", "budget": "below-target; within 100 KiB hard limit" }
+        "source": {
+          "path": "assets/batches/B01/v1/source/ew-0004.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1216078,
+          "sha256": "0c89c4c4d635ced3b5790bb5ae7de3ac0ba8d05209e978aff96ea74af42217fe"
+        },
+        "master": {
+          "path": "assets/batches/B01/v1/master-v2/ew-0004.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 703586,
+          "sha256": "1c8b2b07959295c6ce0cf203436f05e058696ebf06ac6f1e8c4b0ac84acdf227"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B01/v1/review-webp-v2/ew-0004.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 19714,
+          "sha256": "064520ba6809c8ce21f94d55bd6dcd7e1df3d63b6fb841fe4468ff0b49846aa3",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
       },
-      "checks": { "pngDecoded": true, "webpDecoded": true, "opaque": true, "metadataStripped": true, "backgroundRgbCorners": [ [246,248,250], [246,248,250], [246,248,250], [246,248,250] ], "backgroundMaxDelta": 1, "allHashesUnique": true },
-      "visualQa": "Два человека равного возраста и визуального веса, дружелюбное приветствие. Дружбу нельзя достоверно отличить от родства по изображению; нужен контекст."
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "allHashesUnique": true
+      },
+      "visualQa": "Два человека равного возраста и визуального веса, дружелюбное приветствие. Дружбу нельзя достоверно отличить от родства по изображению; нужен контекст.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B01/v1/review-webp-v2/ew-0004.webp",
+        "reviewedFileSha256": "064520ba6809c8ce21f94d55bd6dcd7e1df3d63b6fb841fe4468ff0b49846aa3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z",
+        "decisionDocument": "docs/content/B01_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по docs/content/B01_OWNER_DECISION.md и SHA-256 из независимого Review B01."
+      }
     },
     {
       "id": "ew-0005",
       "lemma": "family",
       "translation": "семья",
-      "status": "candidate-pending-independent-review",
-      "provenance": { "outputId": "exec-c8c4a4f7-27c6-4917-9a51-648584cc59d2.png", "referenceId": "ew-0087", "promptSource": "docs/content/B01_PEOPLE.md", "modelVersion": "не предоставлена" },
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-c8c4a4f7-27c6-4917-9a51-648584cc59d2.png",
+        "referenceId": "ew-0087",
+        "promptSource": "docs/content/B01_PEOPLE.md",
+        "modelVersion": "не предоставлена"
+      },
       "prompt": "Use case: illustration-story\nAsset type: one square EnglishWords Visual Style v1 flashcard source for ID ew-0005, “family” (семья).\nInput image: Image 1 is the approved ew-0087 drink master, used only for illustration style.\nScene/backdrop: Minimal pale neutral background #F7F8FA with a soft ground shadow.\nSubject: One family group of exactly two adults and two children standing together comfortably. Different ages are apparent; all are fully clothed, with natural expressions and varied appearances.\nStyle/medium: Clean semi-flat editorial illustration; restrained dark slate outlines #344054, rounded forms, subtle upper-left light, minimal shadows, neutral age-appropriate depiction without stereotypes.\nComposition/framing: Square, clear balanced group composition, everyone fully visible with 10–15% safe margins.\nConstraints: Show one cohesive family group, without implying this is the only possible family structure. No other people, props, furniture, text, labels, letters, digits, logos, frames, watermarks, photorealism, or clutter. One separate image, not a collage or crop.",
       "assets": {
-        "source": { "path": "assets/batches/B01/v1/source/ew-0005.png", "width": 1254, "height": 1254, "bytes": 1578454, "sha256": "e71e339ec7b662e7a9cb5185b65acf04126a1c152532780f9d29f30d98817e38" },
-        "master": { "path": "assets/batches/B01/v1/master-v2/ew-0005.png", "width": 1024, "height": 1024, "bytes": 791080, "sha256": "f344bd41e73deaf68cdff034d924d874c7ffc5be286e6a86ba95e5ddf339f9e6" },
-        "reviewWebp": { "path": "assets/batches/B01/v1/review-webp-v2/ew-0005.webp", "width": 512, "height": 512, "bytes": 23634, "sha256": "068c365b603ae18d6196248c9d6298945c87d68b81caa348e2ae3635e0b9a6f8", "budget": "below-target; within 100 KiB hard limit" }
+        "source": {
+          "path": "assets/batches/B01/v1/source/ew-0005.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1578454,
+          "sha256": "e71e339ec7b662e7a9cb5185b65acf04126a1c152532780f9d29f30d98817e38"
+        },
+        "master": {
+          "path": "assets/batches/B01/v1/master-v2/ew-0005.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 791080,
+          "sha256": "f344bd41e73deaf68cdff034d924d874c7ffc5be286e6a86ba95e5ddf339f9e6"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B01/v1/review-webp-v2/ew-0005.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 23634,
+          "sha256": "068c365b603ae18d6196248c9d6298945c87d68b81caa348e2ae3635e0b9a6f8",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
       },
-      "checks": { "pngDecoded": true, "webpDecoded": true, "opaque": true, "metadataStripped": true, "backgroundRgbCorners": [ [246,248,250], [246,248,250], [246,248,250], [246,248,250] ], "backgroundMaxDelta": 1, "allHashesUnique": true },
-      "visualQa": "Одна согласованная группа из двух взрослых и двух детей. Это один пример семьи, а не единственная допустимая модель семьи."
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "allHashesUnique": true
+      },
+      "visualQa": "Одна согласованная группа из двух взрослых и двух детей. Это один пример семьи, а не единственная допустимая модель семьи.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B01/v1/review-webp-v2/ew-0005.webp",
+        "reviewedFileSha256": "068c365b603ae18d6196248c9d6298945c87d68b81caa348e2ae3635e0b9a6f8",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z",
+        "decisionDocument": "docs/content/B01_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по docs/content/B01_OWNER_DECISION.md и SHA-256 из независимого Review B01."
+      }
     },
     {
       "id": "ew-0006",
       "lemma": "man",
       "translation": "мужчина",
-      "status": "candidate-pending-independent-review",
-      "provenance": { "outputId": "exec-464ff066-5e70-4f37-aa00-a5902bfdb6a6.png", "referenceId": "ew-0087", "promptSource": "docs/content/B01_PEOPLE.md", "modelVersion": "не предоставлена" },
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-464ff066-5e70-4f37-aa00-a5902bfdb6a6.png",
+        "referenceId": "ew-0087",
+        "promptSource": "docs/content/B01_PEOPLE.md",
+        "modelVersion": "не предоставлена"
+      },
       "prompt": "Use case: illustration-story\nAsset type: one square EnglishWords Visual Style v1 flashcard source for ID ew-0006, “man” (мужчина).\nInput image: Image 1 is the approved ew-0087 drink master, used only for illustration style.\nScene/backdrop: Minimal pale neutral background #F7F8FA with a soft ground shadow.\nSubject: One adult man standing alone neutrally, relaxed posture, ordinary casual clothes, no props or job uniform.\nStyle/medium: Clean semi-flat editorial illustration; restrained dark slate outlines #344054, rounded forms, subtle upper-left light, minimal shadows, natural everyday appearance without exaggerated gender cues.\nComposition/framing: Square full-figure view, centered and fully visible, 10–15% safe margins.\nConstraints: No other people, props, text, letters, digits, logos, frames, watermarks, photorealism, or clutter. One separate image, not a collage or crop.",
       "assets": {
-        "source": { "path": "assets/batches/B01/v1/source/ew-0006.png", "width": 1254, "height": 1254, "bytes": 1178812, "sha256": "b26b20f8e2fd1d64abaa5d44dcf25578fe8d388b371552f3649898e0cf8a782b" },
-        "master": { "path": "assets/batches/B01/v1/master-v2/ew-0006.png", "width": 1024, "height": 1024, "bytes": 322093, "sha256": "a4976c182483bf0ec2db54d078ba8efd9361a613161f48d8835466c804317f26" },
-        "reviewWebp": { "path": "assets/batches/B01/v1/review-webp-v2/ew-0006.webp", "width": 512, "height": 512, "bytes": 8698, "sha256": "996ffbd07f09f1bcb2c41acf79c104d0559f7e01939a35e222e239f9d92be358", "budget": "below-target; within 100 KiB hard limit" }
+        "source": {
+          "path": "assets/batches/B01/v1/source/ew-0006.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1178812,
+          "sha256": "b26b20f8e2fd1d64abaa5d44dcf25578fe8d388b371552f3649898e0cf8a782b"
+        },
+        "master": {
+          "path": "assets/batches/B01/v1/master-v2/ew-0006.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 322093,
+          "sha256": "a4976c182483bf0ec2db54d078ba8efd9361a613161f48d8835466c804317f26"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B01/v1/review-webp-v2/ew-0006.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8698,
+          "sha256": "996ffbd07f09f1bcb2c41acf79c104d0559f7e01939a35e222e239f9d92be358",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
       },
-      "checks": { "pngDecoded": true, "webpDecoded": true, "opaque": true, "metadataStripped": true, "backgroundRgbCorners": [ [246,248,250], [246,248,250], [246,248,250], [246,248,250] ], "backgroundMaxDelta": 1, "allHashesUnique": true },
-      "visualQa": "Один взрослый мужчина без реквизита или карикатурных половых признаков; центральная фигура хорошо различима."
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "allHashesUnique": true
+      },
+      "visualQa": "Один взрослый мужчина без реквизита или карикатурных половых признаков; центральная фигура хорошо различима.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B01/v1/review-webp-v2/ew-0006.webp",
+        "reviewedFileSha256": "996ffbd07f09f1bcb2c41acf79c104d0559f7e01939a35e222e239f9d92be358",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z",
+        "decisionDocument": "docs/content/B01_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по docs/content/B01_OWNER_DECISION.md и SHA-256 из независимого Review B01."
+      }
     },
     {
       "id": "ew-0007",
       "lemma": "woman",
       "translation": "женщина",
-      "status": "candidate-pending-independent-review",
-      "provenance": { "outputId": "exec-734f7251-ac7a-4899-ab93-6293438c44cf.png", "referenceId": "ew-0087", "promptSource": "docs/content/B01_PEOPLE.md", "modelVersion": "не предоставлена" },
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-734f7251-ac7a-4899-ab93-6293438c44cf.png",
+        "referenceId": "ew-0087",
+        "promptSource": "docs/content/B01_PEOPLE.md",
+        "modelVersion": "не предоставлена"
+      },
       "prompt": "Use case: illustration-story\nAsset type: one square EnglishWords Visual Style v1 flashcard source for ID ew-0007, “woman” (женщина).\nInput image: Image 1 is the approved ew-0087 drink master, used only for illustration style.\nScene/backdrop: Minimal pale neutral background #F7F8FA with a soft ground shadow.\nSubject: One adult woman standing alone neutrally, relaxed posture, ordinary casual clothes, no props or job uniform.\nStyle/medium: Clean semi-flat editorial illustration; restrained dark slate outlines #344054, rounded forms, subtle upper-left light, minimal shadows, natural everyday appearance without exaggerated gender cues.\nComposition/framing: Square full-figure view, centered and fully visible, 10–15% safe margins. Match the man illustration’s scale and composition.\nConstraints: No other people, props, text, letters, digits, logos, frames, watermarks, photorealism, or clutter. One separate image, not a collage or crop.",
       "assets": {
-        "source": { "path": "assets/batches/B01/v1/source/ew-0007.png", "width": 1254, "height": 1254, "bytes": 844809, "sha256": "9c3e8f369212e249950696499b62617eeabd9aec9456d38597320d1f64c9f75c" },
-        "master": { "path": "assets/batches/B01/v1/master-v2/ew-0007.png", "width": 1024, "height": 1024, "bytes": 301351, "sha256": "1e2d5fc6a0de34420ce5c220c21addf2fb096b0a868035d0aca556aacc9236c6" },
-        "reviewWebp": { "path": "assets/batches/B01/v1/review-webp-v2/ew-0007.webp", "width": 512, "height": 512, "bytes": 7588, "sha256": "845720e8754a16ebc062e743262c41e29b8fd1f204c86ab3940949940aad0839", "budget": "below-target; within 100 KiB hard limit" }
+        "source": {
+          "path": "assets/batches/B01/v1/source/ew-0007.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 844809,
+          "sha256": "9c3e8f369212e249950696499b62617eeabd9aec9456d38597320d1f64c9f75c"
+        },
+        "master": {
+          "path": "assets/batches/B01/v1/master-v2/ew-0007.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 301351,
+          "sha256": "1e2d5fc6a0de34420ce5c220c21addf2fb096b0a868035d0aca556aacc9236c6"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B01/v1/review-webp-v2/ew-0007.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7588,
+          "sha256": "845720e8754a16ebc062e743262c41e29b8fd1f204c86ab3940949940aad0839",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
       },
-      "checks": { "pngDecoded": true, "webpDecoded": true, "opaque": true, "metadataStripped": true, "backgroundRgbCorners": [ [246,248,250], [246,248,250], [246,248,250], [246,248,250] ], "backgroundMaxDelta": 1, "allHashesUnique": true },
-      "visualQa": "Одна взрослая женщина; композиция и масштаб близки к man. Иллюстрации man/woman/person не следует использовать как взаимоисключающие ответы без контекста."
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "allHashesUnique": true
+      },
+      "visualQa": "Одна взрослая женщина; композиция и масштаб близки к man. Иллюстрации man/woman/person не следует использовать как взаимоисключающие ответы без контекста.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B01/v1/review-webp-v2/ew-0007.webp",
+        "reviewedFileSha256": "845720e8754a16ebc062e743262c41e29b8fd1f204c86ab3940949940aad0839",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z",
+        "decisionDocument": "docs/content/B01_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по docs/content/B01_OWNER_DECISION.md и SHA-256 из независимого Review B01."
+      }
     },
     {
       "id": "ew-0008",
       "lemma": "teacher",
       "translation": "учитель",
-      "status": "candidate-pending-independent-review",
-      "provenance": { "outputId": "exec-c2fa3d9a-bde1-40ee-8ef3-da23dbac2430.png", "referenceId": "ew-0087", "promptSource": "docs/content/B01_PEOPLE.md", "modelVersion": "не предоставлена" },
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-c2fa3d9a-bde1-40ee-8ef3-da23dbac2430.png",
+        "referenceId": "ew-0087",
+        "promptSource": "docs/content/B01_PEOPLE.md",
+        "modelVersion": "не предоставлена"
+      },
       "prompt": "Use case: illustration-story\nAsset type: one square EnglishWords Visual Style v1 flashcard source for ID ew-0008, “teacher” (учитель).\nInput image: Image 1 is the approved ew-0087 drink master, used only for illustration style.\nScene/backdrop: Minimal classroom indicated by a simple blank board against pale neutral background #F7F8FA. Soft ground shadow.\nSubject: One teacher standing beside a simple classroom board, making a neutral teaching gesture toward the completely blank board. Fully clothed in modest ordinary clothes.\nStyle/medium: Clean semi-flat editorial illustration; restrained dark slate outlines #344054, rounded forms, subtle upper-left light, minimal shadows, natural proportions.\nComposition/framing: Square, teacher is central and clearly recognizable; board is secondary; 10–15% safe margins.\nConstraints: Board contains absolutely no writing, marks, numbers, or letters. No students, logos, extra props, frames, watermarks, photorealism, or clutter. One separate image, not a collage or crop.",
       "assets": {
-        "source": { "path": "assets/batches/B01/v1/source/ew-0008.png", "width": 1254, "height": 1254, "bytes": 1174165, "sha256": "7bf139cf70da44f6ef5f403dd7725c60bb04d02eaa706f3906e9a4e4106b846e" },
-        "master": { "path": "assets/batches/B01/v1/master-v2/ew-0008.png", "width": 1024, "height": 1024, "bytes": 589369, "sha256": "103a6d545d94de02a06b11181b634f886efa056c060498302354a9c5a2b535d4" },
-        "reviewWebp": { "path": "assets/batches/B01/v1/review-webp-v2/ew-0008.webp", "width": 512, "height": 512, "bytes": 10120, "sha256": "0fb0903e460e4ed227a52b52b0d4b8617203bd7342173cc79eceb8c731ac2ab0", "budget": "below-target; within 100 KiB hard limit" }
+        "source": {
+          "path": "assets/batches/B01/v1/source/ew-0008.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1174165,
+          "sha256": "7bf139cf70da44f6ef5f403dd7725c60bb04d02eaa706f3906e9a4e4106b846e"
+        },
+        "master": {
+          "path": "assets/batches/B01/v1/master-v2/ew-0008.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 589369,
+          "sha256": "103a6d545d94de02a06b11181b634f886efa056c060498302354a9c5a2b535d4"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B01/v1/review-webp-v2/ew-0008.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 10120,
+          "sha256": "0fb0903e460e4ed227a52b52b0d4b8617203bd7342173cc79eceb8c731ac2ab0",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
       },
-      "checks": { "pngDecoded": true, "webpDecoded": true, "opaque": true, "metadataStripped": true, "backgroundRgbCorners": [ [246,248,250], [246,248,250], [246,248,250], [246,248,250] ], "backgroundMaxDelta": 1, "allHashesUnique": true },
-      "visualQa": "Учитель и полностью пустая доска распознаются; на рисунке есть небольшая чистая книга в руке, дополнительный предмет не перекрывает сцену."
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "allHashesUnique": true
+      },
+      "visualQa": "Учитель и полностью пустая доска распознаются; на рисунке есть небольшая чистая книга в руке, дополнительный предмет не перекрывает сцену.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B01/v1/review-webp-v2/ew-0008.webp",
+        "reviewedFileSha256": "0fb0903e460e4ed227a52b52b0d4b8617203bd7342173cc79eceb8c731ac2ab0",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z",
+        "decisionDocument": "docs/content/B01_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по docs/content/B01_OWNER_DECISION.md и SHA-256 из независимого Review B01."
+      }
     },
     {
       "id": "ew-0009",
       "lemma": "doctor",
       "translation": "врач",
-      "status": "candidate-pending-independent-review",
-      "provenance": { "outputId": "exec-cb764a4e-c155-4fc5-91f5-49f963c6fb74.png", "referenceId": "ew-0087", "promptSource": "docs/content/B01_PEOPLE.md", "modelVersion": "не предоставлена" },
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-cb764a4e-c155-4fc5-91f5-49f963c6fb74.png",
+        "referenceId": "ew-0087",
+        "promptSource": "docs/content/B01_PEOPLE.md",
+        "modelVersion": "не предоставлена"
+      },
       "prompt": "Use case: illustration-story\nAsset type: one square EnglishWords Visual Style v1 flashcard source for ID ew-0009, “doctor” (врач).\nInput image: Image 1 is the approved ew-0087 drink master, used only for illustration style.\nScene/backdrop: Simple clean clinic suggested by a pale neutral background #F7F8FA and minimal wall detail; soft ground shadow.\nSubject: One doctor in a plain medical coat over ordinary clothes, wearing a stethoscope. No patients.\nStyle/medium: Clean semi-flat editorial illustration; restrained dark slate outlines #344054, rounded forms, subtle upper-left light, minimal shadows, natural respectful depiction.\nComposition/framing: Square, doctor is central and clearly recognizable; fully visible with 10–15% safe margins.\nConstraints: No procedures, needles, injuries, medical logos, signs, writing, or patients. No extra props, frames, watermarks, photorealism, or clutter. One separate image, not a collage or crop.",
       "assets": {
-        "source": { "path": "assets/batches/B01/v1/source/ew-0009.png", "width": 1254, "height": 1254, "bytes": 1268970, "sha256": "429b40bf51097025c09cff683e6b7e4c3f37977ecf257347332427e90a5d8086" },
-        "master": { "path": "assets/batches/B01/v1/master-v2/ew-0009.png", "width": 1024, "height": 1024, "bytes": 497548, "sha256": "b62162ff349c19e69fc0db2aa5c6924e885ab12369b5ba6ecfcfa352bbc14b80" },
-        "reviewWebp": { "path": "assets/batches/B01/v1/review-webp-v2/ew-0009.webp", "width": 512, "height": 512, "bytes": 11324, "sha256": "3338b6c93e1e0a1ce6596f348a17aff4579cbf6e5c4b28f00477b94ead1565bd", "budget": "below-target; within 100 KiB hard limit" }
+        "source": {
+          "path": "assets/batches/B01/v1/source/ew-0009.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1268970,
+          "sha256": "429b40bf51097025c09cff683e6b7e4c3f37977ecf257347332427e90a5d8086"
+        },
+        "master": {
+          "path": "assets/batches/B01/v1/master-v2/ew-0009.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 497548,
+          "sha256": "b62162ff349c19e69fc0db2aa5c6924e885ab12369b5ba6ecfcfa352bbc14b80"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B01/v1/review-webp-v2/ew-0009.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 11324,
+          "sha256": "3338b6c93e1e0a1ce6596f348a17aff4579cbf6e5c4b28f00477b94ead1565bd",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
       },
-      "checks": { "pngDecoded": true, "webpDecoded": true, "opaque": true, "metadataStripped": true, "backgroundRgbCorners": [ [246,248,250], [246,248,250], [246,248,250], [246,248,250] ], "backgroundMaxDelta": 1, "allHashesUnique": true },
-      "visualQa": "Стетоскоп и медицинский халат читаются; процедур, пациентов и текста нет. Фон клиники минимальный."
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "allHashesUnique": true
+      },
+      "visualQa": "Стетоскоп и медицинский халат читаются; процедур, пациентов и текста нет. Фон клиники минимальный.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B01/v1/review-webp-v2/ew-0009.webp",
+        "reviewedFileSha256": "3338b6c93e1e0a1ce6596f348a17aff4579cbf6e5c4b28f00477b94ead1565bd",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z",
+        "decisionDocument": "docs/content/B01_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по docs/content/B01_OWNER_DECISION.md и SHA-256 из независимого Review B01."
+      }
     },
     {
       "id": "ew-0010",
       "lemma": "person",
       "translation": "человек",
-      "status": "candidate-pending-independent-review",
-      "provenance": { "outputId": "exec-6989e263-12c0-4d8f-aa9d-91d6dd2ff158.png", "referenceId": "ew-0087", "promptSource": "docs/content/B01_PEOPLE.md", "modelVersion": "не предоставлена", "selectionNote": "Выбран второй сгенерированный вариант: более нейтральная короткая причёска и обычная одежда без ролевых признаков." },
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-6989e263-12c0-4d8f-aa9d-91d6dd2ff158.png",
+        "referenceId": "ew-0087",
+        "promptSource": "docs/content/B01_PEOPLE.md",
+        "modelVersion": "не предоставлена",
+        "selectionNote": "Выбран второй сгенерированный вариант: более нейтральная короткая причёска и обычная одежда без ролевых признаков."
+      },
       "prompt": "Use case: illustration-story\nAsset type: one square EnglishWords Visual Style v1 flashcard source for ID ew-0010, “person” (человек).\nInput image: Image 1 is the approved ew-0087 drink master, used only for illustration style.\nScene/backdrop: Minimal pale neutral background #F7F8FA with a soft ground shadow.\nSubject: One neutral adult person standing alone, relaxed posture, plain everyday unisex clothes, no props or role cues. Use an ordinary androgynous adult appearance with short neutral hairstyle; do not emphasize gender, identity, or body shape.\nStyle/medium: Clean semi-flat editorial illustration; restrained dark slate outlines #344054, rounded forms, subtle upper-left light, minimal shadows, natural proportions.\nComposition/framing: Square, single centered full figure, 10–15% safe margins.\nConstraints: General category “person,” not an inferred gender identity or body ideal. No other people, objects, text, letters, digits, logos, frames, watermarks, photorealism, or clutter. One separate image, not a collage or crop.",
       "assets": {
-        "source": { "path": "assets/batches/B01/v1/source/ew-0010-v2.png", "width": 1254, "height": 1254, "bytes": 808660, "sha256": "70636a7721be3253de3c69aa21905c529ff2e2bc886b1ec2466f758c1cb7dab9" },
-        "master": { "path": "assets/batches/B01/v1/master-v2/ew-0010.png", "width": 1024, "height": 1024, "bytes": 295122, "sha256": "e131afbceabd70e3a054568792f6119b050bef5d91547ca2c13d13792688394e" },
-        "reviewWebp": { "path": "assets/batches/B01/v1/review-webp-v2/ew-0010.webp", "width": 512, "height": 512, "bytes": 7652, "sha256": "d700e279b5f83880c0d5ef65134f19fca4bd9f8c56b0b8e4d288dc7a8cf26ac4", "budget": "below-target; within 100 KiB hard limit" }
+        "source": {
+          "path": "assets/batches/B01/v1/source/ew-0010-v2.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 808660,
+          "sha256": "70636a7721be3253de3c69aa21905c529ff2e2bc886b1ec2466f758c1cb7dab9"
+        },
+        "master": {
+          "path": "assets/batches/B01/v1/master-v2/ew-0010.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 295122,
+          "sha256": "e131afbceabd70e3a054568792f6119b050bef5d91547ca2c13d13792688394e"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B01/v1/review-webp-v2/ew-0010.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7652,
+          "sha256": "d700e279b5f83880c0d5ef65134f19fca4bd9f8c56b0b8e4d288dc7a8cf26ac4",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
       },
-      "checks": { "pngDecoded": true, "webpDecoded": true, "opaque": true, "metadataStripped": true, "backgroundRgbCorners": [ [246,248,250], [246,248,250], [246,248,250], [246,248,250] ], "backgroundMaxDelta": 1, "allHashesUnique": true },
-      "visualQa": "Одна нейтрально одетая взрослая фигура без предметов и роли; контекст карточки не должен использовать man/woman/person как взаимоисключающие ответы."
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "allHashesUnique": true
+      },
+      "visualQa": "Одна нейтрально одетая взрослая фигура без предметов и роли; контекст карточки не должен использовать man/woman/person как взаимоисключающие ответы.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B01/v1/review-webp-v2/ew-0010.webp",
+        "reviewedFileSha256": "d700e279b5f83880c0d5ef65134f19fca4bd9f8c56b0b8e4d288dc7a8cf26ac4",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z",
+        "decisionDocument": "docs/content/B01_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по docs/content/B01_OWNER_DECISION.md и SHA-256 из независимого Review B01."
+      }
     }
   ],
   "summary": {
     "candidateCount": 10,
-    "productionApproved": 0,
-    "productionPlannedUnchanged": 142,
+    "productionApproved": 10,
+    "productionPlanned": 132,
     "pilotApprovedUnchanged": 8,
-    "webpBytesRange": [7588, 23634],
-    "webpTargetRangeKiB": [25, 70],
+    "webpBytesRange": [
+      7588,
+      23634
+    ],
+    "webpTargetRangeKiB": [
+      25,
+      70
+    ],
     "webpAllUnderHardMaximum": true,
     "webpAllBelowTargetRange": true,
     "webpAllHashesUnique": true,
     "allWebpBackgroundCornersWithinTolerance": true,
-    "ownerApprovalRequired": true
+    "ownerApprovalRequired": true,
+    "ownerApprovalStatus": "approved",
+    "importStatus": "completed"
+  },
+  "independentReview": {
+    "status": "accepted",
+    "reviewer": "ChatGPT",
+    "reviewDocument": "codex/reviews/002-b01-review.md",
+    "reviewedHead": "8d3b67b369781ea3383d6825794b44668702850a",
+    "reviewedOn": "2026-12-15",
+    "candidates": [
+      {
+        "id": "ew-0001",
+        "webpSha256": "f07b66a7d5fba9d394270bdefb7d97515f412c27d11c9c55990835d9386447ff"
+      },
+      {
+        "id": "ew-0002",
+        "webpSha256": "4c8d23d5382cfb27a09395048596b93acdc0abad735650d0af76fe2e5af083a4"
+      },
+      {
+        "id": "ew-0003",
+        "webpSha256": "716be0d267b55ba2bab55ce42e903383c81deea618775c3d496b83d350b0c820"
+      },
+      {
+        "id": "ew-0004",
+        "webpSha256": "064520ba6809c8ce21f94d55bd6dcd7e1df3d63b6fb841fe4468ff0b49846aa3"
+      },
+      {
+        "id": "ew-0005",
+        "webpSha256": "068c365b603ae18d6196248c9d6298945c87d68b81caa348e2ae3635e0b9a6f8"
+      },
+      {
+        "id": "ew-0006",
+        "webpSha256": "996ffbd07f09f1bcb2c41acf79c104d0559f7e01939a35e222e239f9d92be358"
+      },
+      {
+        "id": "ew-0007",
+        "webpSha256": "845720e8754a16ebc062e743262c41e29b8fd1f204c86ab3940949940aad0839"
+      },
+      {
+        "id": "ew-0008",
+        "webpSha256": "0fb0903e460e4ed227a52b52b0d4b8617203bd7342173cc79eceb8c731ac2ab0"
+      },
+      {
+        "id": "ew-0009",
+        "webpSha256": "3338b6c93e1e0a1ce6596f348a17aff4579cbf6e5c4b28f00477b94ead1565bd"
+      },
+      {
+        "id": "ew-0010",
+        "webpSha256": "d700e279b5f83880c0d5ef65134f19fca4bd9f8c56b0b8e4d288dc7a8cf26ac4"
+      }
+    ]
   }
 }

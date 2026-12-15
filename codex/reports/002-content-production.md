@@ -176,3 +176,15 @@ GitHub Actions CI для implementation commit `f0f343ba70ad85428e50abb7e470a982
 Коммит `b2f0e947d8625ca54d11e086d832e1a18446fc33` отправлен в ветку `task/002-content-production` PR #2. GitHub Actions CI прошёл успешно: [push run #60](https://github.com/dvpot/EnglishWords/actions/runs/49526170864) и [PR run #59](https://github.com/dvpot/EnglishWords/actions/runs/49526154325). Описание PR обновлено и отражает статус кандидатов.
 
 В PR #2 размещён [запрос независимого ChatGPT Review](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7732857747) с критериями по каждому ID, композиции, стилю, деталям teacher/doctor, SHA и техническим ограничениям. Кандидаты не являются решением владельца и не получили production approval. После результата Review владелец отдельно принимает или отклоняет точные WebP/SHA; до этого B02 не начинать. PR #2 остаётся draft; merge, release и Telegram deployment не выполнялись.
+
+## B01 — решение владельца, безопасный импорт и интеграция — 15.12.2026
+
+Владелец утвердил все десять WebP, рекомендованных независимым [Review B01](../reviews/002-b01-review.md). Дословная регистрация, путь к Review и все SHA-256 записаны в [решении владельца](../../docs/content/B01_OWNER_DECISION.md); решения каждого кандидата в batch manifest привязаны к его фактическому пути и хешу.
+
+Добавлен универсальный `assets:batch:import` с явными batch ID, revision и списком ID. `--dry-run` запускает те же проверки без записи. Импорт сверяет принадлежность кандидата принятому независимому Review и решению владельца, точный SHA в документах, соответствие каталогу и production plan, provenance, source/master PNG и их контрольные суммы, безопасные пути без symlink, RIFF-структуру WebP, уникальность и фактическое декодирование Chromium. Весь выбранный набор проверяется до записи; целевые файлы не перезаписываются, уже импортированные кандидаты повторно сверяются и возвращаются как `alreadyImported`.
+
+Команда импорта B01 завершилась успешно для `ew-0001`–`ew-0010`; повторный запуск вернул все 10 `alreadyImported`. Production manifest и `app/public` согласованы: 18 `approved` / 132 `planned`, ровно 18 approved WebP. Остальные 132 файла отсутствуют и остаются плановыми.
+
+На Node.js `24.24.0` / npm `11.21.3`: `node --test tests/batch-import.test.mjs` — 23/23; `node --test tests/pilot-import.test.mjs` — 10/10; `npm run check` — 75/75 тестов, content validation 150/150, 150 source-verified IPA, baseline 82/82, воспроизводимый draft payload и Browser QA passed. SHA-256 payload: `80412ca29c5b6c1c9c694cc56a0d5d4551e132a303030e6a72fd7c6ed0054947`. `npm run validate:release` ожидаемо завершился с 396 ошибками отсутствующих WebP у 132 плановых строк; release gate остаётся закрыт. `git diff --check` проходит.
+
+GitHub Actions CI и независимый ChatGPT Review реализации импорта будут записаны после публикации текущих коммитов в PR #2. Следующий этап — Review импорта; B02 только после приёмки. PR остаётся draft. Release build, merge и публикация в Telegram не выполнялись.
