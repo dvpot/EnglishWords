@@ -3,7 +3,7 @@
   "batchId": "B02",
   "batchName": "home",
   "revision": "1",
-  "status": "candidate-production-in-progress",
+  "status": "candidate-set-ready-for-independent-review",
   "generatedOn": "2026-12-15",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -17,13 +17,26 @@
       "id": "ew-0033",
       "path": "assets/pilot/v1/master/ew-0033.png",
       "sha256": "33dbc9b65c483ab0bdc7188156fa40001f30c94b60a4dfe5531bc75ac8d6701d",
-      "use": "Стиль простых объектов; не копировать книгу"
+      "use": "Стиль простых объектов; не копировать книгу",
+      "usedBy": [
+        "ew-0011",
+        "ew-0013",
+        "ew-0014",
+        "ew-0020"
+      ]
     },
     {
       "id": "ew-0143",
       "path": "assets/pilot/v1/master/ew-0143.png",
       "sha256": "05854db44e3014c86d0bdf8ccb8b49cb62980893ff952cabe19d42b77b6e5912",
-      "use": "Только стиль мебели; не копировать шар, стол или действие"
+      "use": "Только стиль мебели; не копировать шар, стол или действие",
+      "usedBy": [
+        "ew-0015",
+        "ew-0016",
+        "ew-0017",
+        "ew-0012",
+        "ew-0018"
+      ]
     }
   ],
   "processing": {
@@ -113,6 +126,89 @@
         "allHashesUnique": true
       },
       "visualQa": "Отдельно стоящий дом в ракурсе три четверти; видны скатная крыша, входная дверь и два окна. В кадре нет людей, ограждения или другого дома.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0012",
+      "lemma": "room",
+      "translation": "комната",
+      "visualBrief": "Cutaway of one simple furnished room",
+      "status": "candidate-ready-for-independent-review; owner decision pending",
+      "provenance": {
+        "outputId": "exec-3798e3a6-de79-4db3-ad69-dce481db46cc.png",
+        "referenceId": "ew-0143",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "EnglishWords Visual Style v1 square flashcard for ew-0012 room. Open-front cutaway of one living room with two plain walls and a floor, one compact sofa and one small empty side table. No other furniture or decor. Use attached approved ew-0143 under only as a furniture style reference; do not copy the table or red ball. Clean semi-flat editorial shapes, soft cool off-white background, bold dark navy outlines, restrained blue accents, gentle natural shadows, centered, readable at thumbnail size.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0012.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 992874,
+          "sha256": "27dcf25e02db37660f0bc416bded8ad954b212f6834103b029657882514588a6"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0012.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 584190,
+          "sha256": "f187b095ebd017be47f6c20a14edeccd6329a043a8db6358a59d9b27e15dddc7"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0012.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7036,
+          "sha256": "49dba6308a4d248ffa86f913d7934a23c730011e78fdb917bdddb15e2bd643cd",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Лаконичный открытый срез одной гостиной: пол, две стены, компактный диван и небольшой пустой столик. Дополнительного декора нет; сцена комнаты целиком остаётся главным объектом.",
       "ownerReview": {
         "status": "pending",
         "reviewedFilePath": null,
@@ -539,6 +635,173 @@
       }
     },
     {
+      "id": "ew-0018",
+      "lemma": "kitchen",
+      "translation": "кухня",
+      "visualBrief": "Simple kitchen with sink and cabinets",
+      "status": "candidate-ready-for-independent-review; owner decision pending",
+      "provenance": {
+        "outputId": "exec-ee0a673c-bc17-43a1-8ea0-90d69d1b02da.png",
+        "referenceId": "ew-0143",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "EnglishWords Visual Style v1 square flashcard, ew-0018 kitchen. Use the attached approved under illustration only as a style reference; do not include its table or ball. Clear open-front cutaway of one simple kitchen: two plain walls, visible floor, one continuous counter with a sink, lower cabinets, and one recognizable stove. Sparse composition, the kitchen itself is unmistakably the subject. No people, food, words, labels, or extra clutter. Clean semi-flat editorial illustration, soft cool off-white background, bold dark navy outlines, restrained blue accents, gentle natural shadows, centered, readable at thumbnail size.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0018.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1529337,
+          "sha256": "8fc7de6282468a9933ceb6e90d48b6e6c740dc3cf1f2e34eaf4c337179df30f9"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0018.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 768546,
+          "sha256": "335dbd0109f8d451d0ca1f954902756ecab0176c3c1c29fde04f41e003b99ac1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0018.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8878,
+          "sha256": "feccde31951ee8fb205dfc4a29cd88c5011251d8b28e1ff1d83d8aa45502f147",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Открытый срез кухни с двумя стенами и полом; отдельно различимы столешница, раковина, нижние шкафы и плита. Простая композиция без еды, людей, подписей и лишнего декора.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0019",
+      "lemma": "bathroom",
+      "translation": "ванная комната",
+      "visualBrief": "Bathroom with sink and bathtub",
+      "status": "candidate-ready-for-independent-review; owner decision pending",
+      "provenance": {
+        "outputId": "exec-da262687-f22b-4679-9375-6719bf3a314c.png",
+        "referenceId": null,
+        "referenceNote": "Кандидат создан встроенным ImageGen по текстовому Visual Style v1 без прикреплённой картинки-референса: повторные вызовы сцены bathroom с утверждённым референсом завершались timeout.",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "Square educational flashcard illustration for EnglishWords ID ew-0019 bathroom. Show one clean bathroom as an open-front cutaway room with visible floor and two walls, one clearly recognizable bathtub and one sink. The whole bathroom is the subject. Simple light tile or wall treatment. No people, toiletries, kitchen items, text, or extra prominent fixtures. Visual Style v1: clean semi-flat editorial illustration, restrained dark slate #344054 outlines, rounded shapes, soft upper-left light, minimal shadow, pale neutral #F7F8FA background, centered and uncluttered with safe margins. No letters, digits, logos, watermark, frame, photorealism, or collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0019.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1352890,
+          "sha256": "f46f0e102f187ce7a7d7cbfbd0961f8163a23e046d40bdebe1eeea27f79a26d8"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0019.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 808982,
+          "sha256": "cbeeeebcd063a007d8106e11fa05b77a339f18ada9c2f1f5cc202fd1e4024427"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0019.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8884,
+          "sha256": "53558ff86eea98356d41ff27b3113870b700f14a1a96ff7a5915a0c7dc2e11c7",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Открытый срез чистой ванной; ванна и отдельная раковина отчётливо различимы на фоне светлой плитки. Посторонних предметов и текста нет.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
       "id": "ew-0020",
       "lemma": "lamp",
       "translation": "лампа",
@@ -619,6 +882,54 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
+      }
+    }
+  ],
+  "supersededCandidates": [
+    {
+      "id": "ew-0012",
+      "outputId": "exec-15d0cf33-449e-4372-8da6-ca3d54db4a3a.png",
+      "status": "superseded-before-owner-review",
+      "reason": "Заменён более лаконичным вариантом, созданным с approved style reference ew-0143; прежние файлы сохранены.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/superseded/ew-0012-v1-source.png",
+          "bytes": 928336,
+          "sha256": "214cc7da87adae29e073352210736223c5e1ceb548a55381d85cd11f6f7c7a5b"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/superseded/ew-0012-v1-master.png",
+          "bytes": 610210,
+          "sha256": "4a12ba3d11ccc61c69d174019d620f85baf182ceab695944a1642e9dbc8db6f5"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/superseded/ew-0012-v1-review.webp",
+          "bytes": 11878,
+          "sha256": "82a540daf8aeffed2fe62a3648fc0bc4a3137ab9bd703c0312971776838da255"
+        }
+      }
+    },
+    {
+      "id": "ew-0018",
+      "outputId": "exec-516fb0db-b814-4624-9379-30a845cb102a.png",
+      "status": "superseded-before-owner-review",
+      "reason": "Заменён вариантом кухни, созданным с approved style reference ew-0143; прежние файлы сохранены.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/superseded/ew-0018-v1-source.png",
+          "bytes": 995674,
+          "sha256": "b2ea8141172065531a241276615f15195bb68614978aa71da4e1517341e07532"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/superseded/ew-0018-v1-master.png",
+          "bytes": 736032,
+          "sha256": "0f6718c552c9da9ba2d961322f7d4c41b100f5dad4c6ec8baa6b4494094cee9d"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/superseded/ew-0018-v1-review.webp",
+          "bytes": 11356,
+          "sha256": "195597ef49696e448f9cd28a7510637759cb776ba78352f31fb6846335239a45"
+        }
       }
     }
   ]
