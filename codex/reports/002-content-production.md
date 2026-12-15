@@ -259,3 +259,21 @@ Pipeline создал мастера в Chromium canvas sRGB с краевым f
 - **npm run validate:release** завершилась кодом 1 с 366 ожидаемыми ошибками отсутствующих публичных изображений для 122 плановых ресурсов. Release gate остаётся закрытым; release build не выполнялась.
 
 Production manifest не менялся: 28 approved / 122 planned; B03 не импортирована. На коммите `6bcc215f16e26db0acf5526baa776a45c741e456` GitHub Actions на закреплённом Node.js 26.15.0 завершились успешно: [push CI #91](https://github.com/dvpot/EnglishWords/actions/runs/49596089514) и [PR CI #92](https://github.com/dvpot/EnglishWords/actions/runs/49596108254). [Независимый ChatGPT Review запрошен в PR #2](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7742913593); ожидаются результат и отдельное решение владельца по SHA. До утверждения общего batch importer B03 не запускать. B04 — после приёмки B03; merge, release и публикация в Telegram не выполнялись.
+
+## Импорт B03 и выполнение P03 — 16.12.2026
+
+Решение владельца на девять точных SHA зарегистрировано в [B03_OWNER_DECISION.md](../../docs/content/B03_OWNER_DECISION.md). Существующий batch importer выполнен последовательно: dry-run проверил все 9 ID; импорт добавил все 9 WebP; повторный запуск вернул все 9 как `alreadyImported`. Графические файлы кандидатов не менялись. В `app/public/assets/vocabulary/` теперь 37 WebP; production manifest — 37 `approved` / 113 `planned`. Предыдущие 28 отслеживаемых публичных файлов не изменены.
+
+Для P03 в [существующий batch importer](../../scripts/import-approved-batch-assets.mjs) добавлен read-only preflight реального манифеста до проверки owner decision. Он переиспользует проверку production plan и категории, валидирует полный независимый Review и SHA, когда Review уже принят, и принимает формат `independentReview=pending` до независимой проверки. В обоих состояниях сверяются ID/лемма/путь в каталоге и production manifest, provenance, пути файлов, размеры, длины/SHA исходников, мастеров и WebP, WebP hard limit и Chromium pixel decoding. Preflight не требует owner approval; сам importer по-прежнему отклоняет pending independent Review и owner decisions. Новых importer или тестовых файлов не создавалось. Тест существующего `tests/production-batch-plan.test.mjs` динамически проверяет каждый `assets/batches/*/v*/manifest.json`, поэтому B03 и будущие пакеты включены в `npm run check`. Отдельные регрессии подтверждают отказ при неправильной категории и при отсутствии width/height у WebP.
+
+Локальные проверки выполнены на Node.js `24.24.0` / npm `11.21.3`; проект закрепляет Node.js `26.15.0`, для которого ожидаются GitHub Actions:
+
+- Dry-run импорта — 9/9 ID проверены без записи. Фактический импорт — 9/9; повтор — 9/9 `alreadyImported`.
+- `node --test tests/production-batch-plan.test.mjs tests/batch-import.test.mjs` — 36/36 тестов успешно, включая live preflight B01–B03, оба pending Review state, отказ импорта до Review и Chromium-декодирование кандидатов.
+- `npm run check` — успешно: 88/88 тестов; content validation 150/150, 150 проверенных IPA, 113 плановых ресурсов; baseline 82/82 записей и 44/44 legacy image blobs; две draft-сборки воспроизводимы, payload SHA-256 `44d107c61bd5486666b7207b3794768a632e868d8e4586925fb322a237142ad0`; Browser QA passed.
+- `npm run validate:release` — ожидаемый код 1, 339 ошибок по 113 ещё не созданным ресурсам; release gate закрыт.
+- `git diff --check` — успешно.
+
+Review B03 зарегистрировал единичное локальное несовпадение имени `QA learner`; исходный полный stack trace в репозитории и GitHub Actions не сохранён. Логи проверенных [push Actions #91](https://github.com/dvpot/EnglishWords/actions/runs/49596089514) и [PR Actions #92](https://github.com/dvpot/EnglishWords/actions/runs/49596108254) показывают Browser QA passed; текущий полный `npm run check` также прошёл точную проверку текста приветствия. Код Browser QA и assertion не ослаблялись, безусловные retry не добавлялись; причина единичного сбоя по имеющимся логам не доказана.
+
+На момент подготовки этого отчёта GitHub Actions для реализации ещё не завершились; их head и ссылки будут добавлены после запуска. PR #2 остаётся draft. Release build, merge и публикация в Telegram не выполнялись. Следующий шаг — GitHub Actions и независимый ChatGPT Review; B04 только после приёмки импорта B03 и P03.

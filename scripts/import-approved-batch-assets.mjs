@@ -39,7 +39,7 @@ function pngDimensions(bytes, label) {
   return { width: bytes.readUInt32BE(16), height: bytes.readUInt32BE(20) };
 }
 
-function validateBatchIdentity(batchManifest, batchId, revision) {
+function validateBatchIdentity(batchManifest, batchId, revision, { allowPendingIndependentReview = false } = {}) {
   if (batchManifest?.schemaVersion !== 1 || batchManifest.batchId !== batchId || String(batchManifest.revision) !== revision) {
     throw new Error('batch manifest identity does not match the requested batch and revision');
   }
@@ -53,12 +53,20 @@ function validateBatchIdentity(batchManifest, batchId, revision) {
   }
 
   const review = batchManifest.independentReview;
-  if (review?.status !== 'accepted' || typeof review.reviewer !== 'string' || !review.reviewer.trim()
-    || typeof review.reviewedHead !== 'string' || !/^[a-f0-9]{40}$/u.test(review.reviewedHead)
-    || typeof review.reviewDocument !== 'string' || !review.reviewDocument.startsWith('codex/reviews/')
-    || !Array.isArray(review.candidates) || review.candidates.length === 0) {
-    throw new Error('batch must record an accepted independent review');
+  if (review?.status === 'accepted' && typeof review.reviewer === 'string' && review.reviewer.trim()
+    && typeof review.reviewedHead === 'string' && /^[a-f0-9]{40}$/u.test(review.reviewedHead)
+    && typeof review.reviewDocument === 'string' && review.reviewDocument.startsWith('codex/reviews/')
+    && Array.isArray(review.candidates) && review.candidates.length > 0) {
+    return;
   }
+  if (allowPendingIndependentReview && review?.status === 'pending'
+    && typeof review.reviewer === 'string' && review.reviewer.trim()
+    && review.reviewedHead === null
+    && typeof review.reviewPackage === 'string' && review.reviewPackage.startsWith('docs/content/')
+    && Array.isArray(review.candidates) && review.candidates.length === 0) {
+    return;
+  }
+  throw new Error('batch must record an accepted independent review');
 }
 
 function assertDecisionTableRow(documentText, id, hash, label) {
@@ -87,7 +95,7 @@ function validateCatalogAndManifest(catalog, productionManifest) {
   };
 }
 
-function validateReviewAndCandidateIndex(rootDir, batchManifest, batchRoot) {
+function validateReviewAndCandidateIndex(rootDir, batchManifest, batchRoot, { allowPendingReview = false } = {}) {
   const candidates = batchManifest.candidates;
   const candidateIds = candidates.map(({ id }) => id);
   assertUnique(candidateIds, 'batch candidate IDs');
@@ -95,7 +103,12 @@ function validateReviewAndCandidateIndex(rootDir, batchManifest, batchRoot) {
     throw new Error('batch contains an invalid catalog asset ID');
   }
 
-  const reviewRows = batchManifest.independentReview.candidates;
+  const review = batchManifest.independentReview;
+  const reviewRows = review?.candidates;
+  if (!Array.isArray(reviewRows)) throw new Error('batch independent review candidate list is invalid');
+  if (review.status === 'pending' && (!allowPendingReview || reviewRows.length !== 0)) {
+    throw new Error('batch independent review is pending or incomplete');
+  }
   assertUnique(reviewRows.map(({ id }) => id), 'independent review IDs');
   const candidateById = new Map(candidates.map((candidate) => [candidate.id, candidate]));
   const reviewedById = new Map(reviewRows.map((candidate) => [candidate.id, candidate.webpSha256]));
@@ -120,9 +133,13 @@ function validateReviewAndCandidateIndex(rootDir, batchManifest, batchRoot) {
       throw new Error(`independent review contains an unknown candidate or invalid SHA-256: ${id}`);
     }
   }
-  const reviewPath = resolveRegularFile(rootDir, batchManifest.independentReview.reviewDocument, 'codex/reviews');
-  const reviewDocument = readFileSync(reviewPath, 'utf8');
-  for (const [id, hash] of reviewedById) assertDecisionTableRow(reviewDocument, id, hash, 'independent review');
+  if (reviewRows.length > 0) {
+    const reviewPath = resolveRegularFile(rootDir, review.reviewDocument, 'codex/reviews');
+    const reviewDocument = readFileSync(reviewPath, 'utf8');
+    for (const [id, hash] of reviewedById) assertDecisionTableRow(reviewDocument, id, hash, 'independent review');
+  } else if (review.status !== 'pending' || !allowPendingReview) {
+    throw new Error('batch independent review has no candidate decisions');
+  }
   const webpHashes = candidates.map(({ assets }) => assets?.reviewWebp?.sha256).filter(Boolean);
   assertUnique(webpHashes, 'batch WebP SHA-256 values');
   const outputIds = candidates.map(({ provenance }) => provenance?.outputId).filter(Boolean);
@@ -213,6 +230,69 @@ function approvedProductionProvenance(batchManifest, candidate, ownerReview) {
     reviewer: ownerReview.reviewer,
     reviewedAt: ownerReview.reviewedAt,
   };
+}
+
+export async function validateBatchCandidateManifest({ rootDir = projectRoot, batchId, revision, batchManifest: providedManifest }) {
+  if (typeof batchId !== 'string' || !/^[A-Z][A-Z0-9-]{0,15}$/u.test(batchId)) throw new Error('batch ID is invalid');
+  const normalizedRevision = String(revision ?? '');
+  if (!/^[1-9][0-9]*$/u.test(normalizedRevision)) throw new Error('batch revision must be a positive integer');
+
+  const batchRoot = `assets/batches/${batchId}/v${normalizedRevision}`;
+  const catalog = readJson(rootDir, 'data/content/starter-v1.json', 'data/content');
+  const productionManifest = readJson(rootDir, 'data/content/assets-v1.json', 'data/content');
+  const projection = readJson(rootDir, 'data/content/production-batches-v1.json', 'data/content');
+  const pilotManifest = readJson(rootDir, 'data/content/pilot-assets-v1.json', 'data/content');
+  const planDocumentPath = resolveRegularFile(rootDir, 'docs/content/PRODUCTION_PLAN.md', 'docs/content');
+  const plannedBatches = validateProductionBatchPlan({
+    projection,
+    catalog,
+    productionPlanText: readFileSync(planDocumentPath, 'utf8'),
+    pilotManifest,
+  });
+  if (!plannedBatches.has(batchId)) throw new Error(`unknown production batch ${batchId}`);
+
+  const batchManifestPath = `${batchRoot}/manifest.json`;
+  assertSafeDirectory(rootDir, batchRoot);
+  const batchManifest = providedManifest ?? readJson(rootDir, batchManifestPath, batchRoot);
+  validateBatchIdentity(batchManifest, batchId, normalizedRevision, { allowPendingIndependentReview: true });
+  validateBatchManifestAgainstPlan(batchManifest, batchId, plannedBatches, catalog);
+  if (batchManifest.independentReview.status === 'pending') {
+    resolveRegularFile(rootDir, batchManifest.independentReview.reviewPackage, 'docs/content');
+  }
+  const { candidateById, reviewedById } = validateReviewAndCandidateIndex(rootDir, batchManifest, batchRoot, { allowPendingReview: true });
+  if (batchManifest.independentReview.status === 'accepted'
+    && (candidateById.size !== reviewedById.size || [...candidateById.keys()].some((id) => !reviewedById.has(id)))) {
+    throw new Error('accepted independent review must cover every batch candidate');
+  }
+
+  const { catalogById, productionById } = validateCatalogAndManifest(catalog, productionManifest);
+  const webpBuffers = [];
+  for (const [id, candidate] of candidateById) {
+    const entry = catalogById.get(id);
+    const productionAsset = productionById.get(id);
+    if (!entry || entry.lemma !== candidate.lemma || entry.visual?.assetId !== id
+      || !productionAsset || productionAsset.path !== `assets/vocabulary/${id}.webp`
+      || productionAsset.width !== 512 || productionAsset.height !== 512 || productionAsset.format !== 'webp') {
+      throw new Error(`${id} does not map consistently between batch, catalog, and production manifest`);
+    }
+    const promptSource = candidate.provenance?.promptSource;
+    if (typeof promptSource !== 'string' || !promptSource.startsWith('docs/content/')) {
+      throw new Error(`${id} prompt provenance must point to project content documentation`);
+    }
+    resolveRegularFile(rootDir, promptSource, 'docs/content');
+    const files = readCandidateFiles(rootDir, batchRoot, candidate);
+    webpBuffers.push({ id, bytes: files.webpBytes });
+  }
+
+  const decodedWebp = await decodeWebpBuffers(webpBuffers);
+  for (const { id } of webpBuffers) {
+    const result = decodedWebp.get(id);
+    if (!result || result.error || result.width !== 512 || result.height !== 512) {
+      throw new Error(`${id} WebP failed Chromium pixel decoding: ${result?.error ?? 'no decoder result'}`);
+    }
+  }
+
+  return { batchId, revision: normalizedRevision, validated: [...candidateById.keys()] };
 }
 
 export async function importApprovedBatchAssets({ rootDir = projectRoot, batchId, revision, ids, dryRun = false }) {

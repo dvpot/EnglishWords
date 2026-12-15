@@ -189,6 +189,24 @@ test('batch importer rejects pending, rejected, mixed, and unreviewed candidates
     await assert.rejects(importApprovedBatchAssets({ rootDir, batchId: 'B01', revision: 1, ids: [ids[0]] }), /accepted independent review|not approved by the recorded independent review/u);
     assertNoNewPublicFiles(rootDir);
   }));
+
+  await t.test('pending independent review remains ineligible for import', async () => withFixture(async ({ rootDir }) => {
+    approve(rootDir, [ids[0]]);
+    const batch = readJson(rootDir, batchPath);
+    batch.independentReview = {
+      status: 'pending',
+      reviewer: 'ChatGPT',
+      reviewedHead: null,
+      reviewPackage: 'docs/content/B01_PEOPLE.md',
+      candidates: [],
+    };
+    writeJson(rootDir, batchPath, batch);
+    await assert.rejects(
+      importApprovedBatchAssets({ rootDir, batchId: 'B01', revision: 1, ids: [ids[0]] }),
+      /batch must record an accepted independent review/u,
+    );
+    assertNoNewPublicFiles(rootDir);
+  }));
 });
 
 test('batch importer binds approval, review, catalog membership, and exact file hashes', async (t) => {
