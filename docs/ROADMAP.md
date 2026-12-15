@@ -9,5 +9,5 @@
 ## Контрольная точка (16.12.2026)
 - Пилот, B01, B02 и P01/P02 приняты.
 - B03: независимый Review принят, все 9 WebP утверждены владельцем и импортированы; P03 реализован и локально проверен. Повторное утверждение не требуется.
-- Активное действие Codex: дождаться GitHub Actions CI и получить ChatGPT Review импорта/P03 в PR #2.
+- GitHub Actions [push CI #99](https://github.com/dvpot/EnglishWords/actions/runs/49618673873) и [PR CI #100](https://github.com/dvpot/EnglishWords/actions/runs/49618688078) прошли; независимый ChatGPT Review импорта/P03 [запрошен в PR #2](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7746031829) и ожидает результата.
 - Фактическое состояние: 37 approved / 113 planned. B04 — после независимой приёмки импорта B03 и P03. PR #2 draft, release gate закрыт, без публикации.
