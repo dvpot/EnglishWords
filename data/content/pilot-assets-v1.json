@@ -12,7 +12,7 @@
     {
       "id": "ew-0025",
       "lemma": "apple",
-      "status": "candidate-pending-owner-review",
+      "status": "approved",
       "provenance": {
         "creationMethod": "model",
         "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
@@ -73,7 +73,7 @@
           "budget": "below-target"
         },
         "background": {
-          "status": "pending-owner-review",
+          "status": "accepted-by-owner",
           "machineSamples": {
             "expectedHex": "#F7F8FA",
             "sampleInsetPx": 2,
@@ -122,22 +122,22 @@
           }
         },
         "visualBrief": {
-          "status": "pending-owner-review"
+          "status": "accepted-by-owner"
         }
       },
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/pilot/v1/review-webp/ew-0025.webp",
+        "reviewedFileSha256": "008cf889c41ed7f7d1ccf6cefdb4568b2d0ad97d75a2de4fd602702ea1d2c33f",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z",
+        "notes": "Решение владельца в чате от 15.12.2026; время — время регистрации решения в GitHub, не точное время исходного сообщения. См. docs/content/PILOT_OWNER_DECISION.md. Принято документированное отклонение углового фона от #F7F8FA: максимум 4 RGB уровней."
       }
     },
     {
       "id": "ew-0033",
       "lemma": "book",
-      "status": "candidate-pending-owner-review",
+      "status": "approved",
       "provenance": {
         "creationMethod": "model",
         "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
@@ -198,7 +198,7 @@
           "budget": "below-target"
         },
         "background": {
-          "status": "pending-owner-review",
+          "status": "accepted-by-owner",
           "machineSamples": {
             "expectedHex": "#F7F8FA",
             "sampleInsetPx": 2,
@@ -247,22 +247,22 @@
           }
         },
         "visualBrief": {
-          "status": "pending-owner-review"
+          "status": "accepted-by-owner"
         }
       },
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/pilot/v1/review-webp/ew-0033.webp",
+        "reviewedFileSha256": "7c11a075ec2c0ecc5bef1122383aa4c74c9c4dce703849113e5a96fc7fab1088",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z",
+        "notes": "Решение владельца в чате от 15.12.2026; время — время регистрации решения в GitHub, не точное время исходного сообщения. См. docs/content/PILOT_OWNER_DECISION.md. Принято документированное отклонение углового фона от #F7F8FA: максимум 4 RGB уровней."
       }
     },
     {
       "id": "ew-0067",
       "lemma": "dog",
-      "status": "candidate-pending-owner-review",
+      "status": "approved",
       "provenance": {
         "creationMethod": "model",
         "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
@@ -323,7 +323,7 @@
           "budget": "below-target"
         },
         "background": {
-          "status": "pending-owner-review",
+          "status": "accepted-by-owner",
           "machineSamples": {
             "expectedHex": "#F7F8FA",
             "sampleInsetPx": 2,
@@ -372,22 +372,22 @@
           }
         },
         "visualBrief": {
-          "status": "pending-owner-review"
+          "status": "accepted-by-owner"
         }
       },
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/pilot/v1/review-webp/ew-0067.webp",
+        "reviewedFileSha256": "33dab4cb0ebe413abc92556bbd21166039a2c9dcc20c2c6b29571b495d5e43ae",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z",
+        "notes": "Решение владельца в чате от 15.12.2026; время — время регистрации решения в GitHub, не точное время исходного сообщения. См. docs/content/PILOT_OWNER_DECISION.md. Принято документированное отклонение углового фона от #F7F8FA: максимум 5 RGB уровней."
       }
     },
     {
       "id": "ew-0087",
       "lemma": "drink",
-      "status": "candidate-pending-owner-review",
+      "status": "approved",
       "provenance": {
         "creationMethod": "model",
         "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
@@ -448,7 +448,7 @@
           "budget": "below-target"
         },
         "background": {
-          "status": "pending-owner-review",
+          "status": "accepted-by-owner",
           "machineSamples": {
             "expectedHex": "#F7F8FA",
             "sampleInsetPx": 2,
@@ -497,22 +497,22 @@
           }
         },
         "visualBrief": {
-          "status": "pending-owner-review"
+          "status": "accepted-by-owner"
         }
       },
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/pilot/v1/review-webp/ew-0087.webp",
+        "reviewedFileSha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z",
+        "notes": "Решение владельца в чате от 15.12.2026; время — время регистрации решения в GitHub, не точное время исходного сообщения. См. docs/content/PILOT_OWNER_DECISION.md. Принято документированное отклонение углового фона от #F7F8FA: максимум 6 RGB уровней."
       }
     },
     {
       "id": "ew-0101",
       "lemma": "big",
-      "status": "candidate-pending-owner-review",
+      "status": "approved",
       "provenance": {
         "creationMethod": "model",
         "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
@@ -573,7 +573,7 @@
           "budget": "below-target"
         },
         "background": {
-          "status": "pending-owner-review",
+          "status": "accepted-by-owner",
           "machineSamples": {
             "expectedHex": "#F7F8FA",
             "sampleInsetPx": 2,
@@ -622,22 +622,22 @@
           }
         },
         "visualBrief": {
-          "status": "pending-owner-review"
+          "status": "accepted-by-owner"
         }
       },
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/pilot/v1/review-webp/ew-0101.webp",
+        "reviewedFileSha256": "ce3270d6f6a86dcf0f738b3e7d85eb80eee0f5a847070a40aa617752495fd674",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z",
+        "notes": "Решение владельца в чате от 15.12.2026; время — время регистрации решения в GitHub, не точное время исходного сообщения. См. docs/content/PILOT_OWNER_DECISION.md. Принято документированное отклонение углового фона от #F7F8FA: максимум 4 RGB уровней."
       }
     },
     {
       "id": "ew-0121",
       "lemma": "red",
-      "status": "candidate-pending-owner-review",
+      "status": "approved",
       "provenance": {
         "creationMethod": "model",
         "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
@@ -698,7 +698,7 @@
           "budget": "below-target"
         },
         "background": {
-          "status": "pending-owner-review",
+          "status": "accepted-by-owner",
           "machineSamples": {
             "expectedHex": "#F7F8FA",
             "sampleInsetPx": 2,
@@ -747,22 +747,22 @@
           }
         },
         "visualBrief": {
-          "status": "pending-owner-review"
+          "status": "accepted-by-owner"
         }
       },
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/pilot/v1/review-webp/ew-0121.webp",
+        "reviewedFileSha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z",
+        "notes": "Решение владельца в чате от 15.12.2026; время — время регистрации решения в GitHub, не точное время исходного сообщения. См. docs/content/PILOT_OWNER_DECISION.md. Принято документированное отклонение углового фона от #F7F8FA: максимум 4 RGB уровней."
       }
     },
     {
       "id": "ew-0133",
       "lemma": "three",
-      "status": "candidate-pending-owner-review",
+      "status": "approved",
       "provenance": {
         "creationMethod": "model",
         "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
@@ -823,7 +823,7 @@
           "budget": "below-target"
         },
         "background": {
-          "status": "pending-owner-review",
+          "status": "accepted-by-owner",
           "machineSamples": {
             "expectedHex": "#F7F8FA",
             "sampleInsetPx": 2,
@@ -872,22 +872,22 @@
           }
         },
         "visualBrief": {
-          "status": "pending-owner-review"
+          "status": "accepted-by-owner"
         }
       },
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/pilot/v1/review-webp/ew-0133.webp",
+        "reviewedFileSha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z",
+        "notes": "Решение владельца в чате от 15.12.2026; время — время регистрации решения в GitHub, не точное время исходного сообщения. См. docs/content/PILOT_OWNER_DECISION.md. Принято документированное отклонение углового фона от #F7F8FA: максимум 4 RGB уровней."
       }
     },
     {
       "id": "ew-0143",
       "lemma": "under",
-      "status": "candidate-pending-owner-review",
+      "status": "approved",
       "provenance": {
         "creationMethod": "model",
         "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
@@ -948,7 +948,7 @@
           "budget": "below-target"
         },
         "background": {
-          "status": "pending-owner-review",
+          "status": "accepted-by-owner",
           "machineSamples": {
             "expectedHex": "#F7F8FA",
             "sampleInsetPx": 2,
@@ -997,16 +997,16 @@
           }
         },
         "visualBrief": {
-          "status": "pending-owner-review"
+          "status": "accepted-by-owner"
         }
       },
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/pilot/v1/review-webp/ew-0143.webp",
+        "reviewedFileSha256": "7b0a53069999929f5af9c59f5c4847fcf4d51e13d5d829ba0f3cacaf99361d50",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z",
+        "notes": "Решение владельца в чате от 15.12.2026; время — время регистрации решения в GitHub, не точное время исходного сообщения. См. docs/content/PILOT_OWNER_DECISION.md. Принято документированное отклонение углового фона от #F7F8FA: максимум 5 RGB уровней."
       }
     }
   ]
