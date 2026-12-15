@@ -94,3 +94,6 @@ P01 принят на head ddb26c055c0ab7c999ab7d9ed33356cad429bdad. См. [не
 
 ## Импорт B02 выполнен; ожидается независимый Review (15.12.2026)
 Владелец утвердил все десять конкретных WebP B02; точные решения сохранены в [B02_OWNER_DECISION.md](../../docs/content/B02_OWNER_DECISION.md), все ownerReview approved. Существующий batch importer с P02 успешно прошёл dry-run, импортировал `ew-0011`–`ew-0020` и подтвердил идемпотентность повторным запуском. Состояние production manifest — 28 approved / 122 planned; прежние 18 ресурсов сохранены. `npm run check` прошёл, `npm run validate:release` ожидаемо закрыт плановыми ресурсами. Push CI #85 и PR CI #86 прошли. Независимый Review импорта запрошен [в PR #2](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7740957927); ожидается его приёмка. B03 (9 food candidates) только после приёмки B02. Не merge/release/deploy. Этот раздел — актуальная контрольная точка; прежние состояния исторические.
+
+## Активный шаг — B03 (15.12.2026)
+Импорт B02 принят ([Review](../reviews/002-b02-import-acceptance.md)). Выполнить [B03 — еда и напитки](../../docs/content/B03_FOOD.md): 9 реальных кандидатов, существующий pipeline, тесты, CI и отчёт. 28 approved / 122 planned неизменны до приёмки новых файлов. B04 после приёмки B03. Не merge/release/deploy. Предыдущие состояния исторические.

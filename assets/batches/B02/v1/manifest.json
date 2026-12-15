@@ -3,7 +3,7 @@
   "batchId": "B02",
   "batchName": "home",
   "revision": "1",
-  "status": "approved-by-owner-pending-import",
+  "status": "imported-to-production",
   "generatedOn": "2026-12-15",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -974,5 +974,14 @@
         }
       }
     }
-  ]
+  ],
+  "summary": {
+    "candidateCount": 10,
+    "productionApproved": 10,
+    "productionPlanned": 122,
+    "previousApprovedUnchanged": 18,
+    "ownerApprovalRequired": true,
+    "ownerApprovalStatus": "approved",
+    "importStatus": "completed"
+  }
 }
