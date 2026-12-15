@@ -3,7 +3,7 @@
   "batchId": "B02",
   "batchName": "home",
   "revision": "1",
-  "status": "candidate-set-ready-for-owner-review",
+  "status": "approved-by-owner-pending-import",
   "generatedOn": "2026-12-15",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -100,7 +100,7 @@
       "lemma": "house",
       "translation": "дом",
       "visualBrief": "A small detached house",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-2699b718-b97d-48d1-a04c-370f224b1e51.png",
         "referenceId": "ew-0033",
@@ -169,13 +169,13 @@
       },
       "visualQa": "Отдельно стоящий дом в ракурсе три четверти; видны скатная крыша, входная дверь и два окна. В кадре нет людей, ограждения или другого дома.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0011.webp",
+        "reviewedFileSha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -183,7 +183,7 @@
       "lemma": "room",
       "translation": "комната",
       "visualBrief": "Cutaway of one simple furnished room",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-3798e3a6-de79-4db3-ad69-dce481db46cc.png",
         "referenceId": "ew-0143",
@@ -252,13 +252,13 @@
       },
       "visualQa": "Лаконичный открытый срез одной гостиной: пол, две стены, компактный диван и небольшой пустой столик. Дополнительного декора нет; сцена комнаты целиком остаётся главным объектом.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0012.webp",
+        "reviewedFileSha256": "49dba6308a4d248ffa86f913d7934a23c730011e78fdb917bdddb15e2bd643cd",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -266,7 +266,7 @@
       "lemma": "door",
       "translation": "дверь",
       "visualBrief": "A single closed wooden door",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-05031378-bdc9-4618-a272-25df8309ab1f.png",
         "referenceId": "ew-0033",
@@ -335,13 +335,13 @@
       },
       "visualQa": "Одна закрытая деревянная дверь, в кадре различимы ручка и простая рама; лишних объектов и окон нет.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0013.webp",
+        "reviewedFileSha256": "e1eeb956ef12e5df62e26152588fbce284b2a2032977ae950ea5f4aee5011ced",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -349,7 +349,7 @@
       "lemma": "window",
       "translation": "окно",
       "visualBrief": "A simple four-pane window",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-321c88ac-4256-4075-849a-f8764d32184e.png",
         "referenceId": "ew-0033",
@@ -418,13 +418,13 @@
       },
       "visualQa": "Одно окно с чёткой сеткой 2×2 и светло-голубыми стёклами; зелёная рама заметна, предмет однозначно читается как окно.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0014.webp",
+        "reviewedFileSha256": "52ad2b86eb3656f5116a22e7eb1a654fb52e61e8350a5e68655779fe10cbb639",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -432,7 +432,7 @@
       "lemma": "table",
       "translation": "стол",
       "visualBrief": "One dining table",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-f1cd3959-f01d-4d09-8f54-45fca3b2f0b8.png",
         "referenceId": "ew-0143",
@@ -501,13 +501,13 @@
       },
       "visualQa": "Один пустой прямоугольный стол в ракурсе три четверти; четыре ножки различимы, стульев и предметов на столе нет.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0015.webp",
+        "reviewedFileSha256": "215eee28c33f85efae110a6a8f4470d809c2310a1308429c1ad383eb35b8c84d",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -515,7 +515,7 @@
       "lemma": "chair",
       "translation": "стул",
       "visualBrief": "One wooden chair",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-f310c016-fbf8-411d-a0bf-2f9b873f6c2c.png",
         "referenceId": "ew-0143",
@@ -584,13 +584,13 @@
       },
       "visualQa": "Один деревянный стул; отдельно читаются сиденье, спинка и четыре ножки, второго стула или стола нет.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0016.webp",
+        "reviewedFileSha256": "a056ab5515e6758a29e7cfb4a2d501569d825fbbec44553382867dd5d10be8bc",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -598,7 +598,7 @@
       "lemma": "bed",
       "translation": "кровать",
       "visualBrief": "A single made bed",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-3041bc0d-b225-42d1-a8e1-1685e6216e21.png",
         "referenceId": "ew-0143",
@@ -667,13 +667,13 @@
       },
       "visualQa": "Одна застеленная односпальная кровать с изголовьем, одной подушкой и аккуратно уложенным покрывалом; людей и комнаты нет.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0017.webp",
+        "reviewedFileSha256": "67eb7e2bbb69de188908a0aaf0345a3696f70e5a307d159a9c9ca974c2673494",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -681,7 +681,7 @@
       "lemma": "kitchen",
       "translation": "кухня",
       "visualBrief": "Simple kitchen with sink and cabinets",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-ee0a673c-bc17-43a1-8ea0-90d69d1b02da.png",
         "referenceId": "ew-0143",
@@ -750,13 +750,13 @@
       },
       "visualQa": "Открытый срез кухни с двумя стенами и полом; отдельно различимы столешница, раковина, нижние шкафы и плита. Простая композиция без еды, людей, подписей и лишнего декора.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0018.webp",
+        "reviewedFileSha256": "feccde31951ee8fb205dfc4a29cd88c5011251d8b28e1ff1d83d8aa45502f147",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -764,7 +764,7 @@
       "lemma": "bathroom",
       "translation": "ванная комната",
       "visualBrief": "Bathroom with sink and bathtub",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-da262687-f22b-4679-9375-6719bf3a314c.png",
         "referenceId": null,
@@ -834,13 +834,13 @@
       },
       "visualQa": "Открытый срез чистой ванной; ванна и отдельная раковина отчётливо различимы на фоне светлой плитки. Посторонних предметов и текста нет.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0019.webp",
+        "reviewedFileSha256": "53558ff86eea98356d41ff27b3113870b700f14a1a96ff7a5915a0c7dc2e11c7",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -848,7 +848,7 @@
       "lemma": "lamp",
       "translation": "лампа",
       "visualBrief": "One illuminated table lamp",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-0ef86f9f-fb6f-443e-9cb3-8806c979314a.png",
         "referenceId": "ew-0033",
@@ -917,13 +917,13 @@
       },
       "visualQa": "Одна включённая настольная лампа с различимыми абажуром, стойкой и основанием; тёплое свечение локальное, фон остаётся светлым.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0020.webp",
+        "reviewedFileSha256": "5bbfcc279ff1193bdaef69230c259845dbf7d00d9199ffba8436b3122c3d16db",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     }
   ],
