@@ -3,7 +3,7 @@
   "batchId": "B02",
   "batchName": "home",
   "revision": "1",
-  "status": "candidate-set-ready-for-independent-review",
+  "status": "candidate-set-ready-for-owner-review",
   "generatedOn": "2026-12-15",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -46,11 +46,53 @@
     "outputDirectory": "Вне app/public; B02 кандидаты не включены в production manifest"
   },
   "independentReview": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewedHead": null,
+    "status": "accepted",
+    "reviewer": "ChatGPT",
+    "reviewedHead": "75caff417dc88aa153b8626732b594ab339457a2",
     "reviewDocument": "codex/reviews/002-b02-review.md",
-    "candidates": []
+    "reviewedOn": "2026-12-15",
+    "candidates": [
+      {
+        "id": "ew-0011",
+        "webpSha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb"
+      },
+      {
+        "id": "ew-0012",
+        "webpSha256": "49dba6308a4d248ffa86f913d7934a23c730011e78fdb917bdddb15e2bd643cd"
+      },
+      {
+        "id": "ew-0013",
+        "webpSha256": "e1eeb956ef12e5df62e26152588fbce284b2a2032977ae950ea5f4aee5011ced"
+      },
+      {
+        "id": "ew-0014",
+        "webpSha256": "52ad2b86eb3656f5116a22e7eb1a654fb52e61e8350a5e68655779fe10cbb639"
+      },
+      {
+        "id": "ew-0015",
+        "webpSha256": "215eee28c33f85efae110a6a8f4470d809c2310a1308429c1ad383eb35b8c84d"
+      },
+      {
+        "id": "ew-0016",
+        "webpSha256": "a056ab5515e6758a29e7cfb4a2d501569d825fbbec44553382867dd5d10be8bc"
+      },
+      {
+        "id": "ew-0017",
+        "webpSha256": "67eb7e2bbb69de188908a0aaf0345a3696f70e5a307d159a9c9ca974c2673494"
+      },
+      {
+        "id": "ew-0018",
+        "webpSha256": "feccde31951ee8fb205dfc4a29cd88c5011251d8b28e1ff1d83d8aa45502f147"
+      },
+      {
+        "id": "ew-0019",
+        "webpSha256": "53558ff86eea98356d41ff27b3113870b700f14a1a96ff7a5915a0c7dc2e11c7"
+      },
+      {
+        "id": "ew-0020",
+        "webpSha256": "5bbfcc279ff1193bdaef69230c259845dbf7d00d9199ffba8436b3122c3d16db"
+      }
+    ]
   },
   "candidates": [
     {
@@ -58,7 +100,7 @@
       "lemma": "house",
       "translation": "дом",
       "visualBrief": "A small detached house",
-      "status": "candidate-pending-independent-review-and-owner",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-2699b718-b97d-48d1-a04c-370f224b1e51.png",
         "referenceId": "ew-0033",
@@ -141,7 +183,7 @@
       "lemma": "room",
       "translation": "комната",
       "visualBrief": "Cutaway of one simple furnished room",
-      "status": "candidate-ready-for-independent-review; owner decision pending",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-3798e3a6-de79-4db3-ad69-dce481db46cc.png",
         "referenceId": "ew-0143",
@@ -224,7 +266,7 @@
       "lemma": "door",
       "translation": "дверь",
       "visualBrief": "A single closed wooden door",
-      "status": "candidate-pending-independent-review-and-owner",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-05031378-bdc9-4618-a272-25df8309ab1f.png",
         "referenceId": "ew-0033",
@@ -307,7 +349,7 @@
       "lemma": "window",
       "translation": "окно",
       "visualBrief": "A simple four-pane window",
-      "status": "candidate-pending-independent-review-and-owner",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-321c88ac-4256-4075-849a-f8764d32184e.png",
         "referenceId": "ew-0033",
@@ -390,7 +432,7 @@
       "lemma": "table",
       "translation": "стол",
       "visualBrief": "One dining table",
-      "status": "candidate-pending-independent-review-and-owner",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-f1cd3959-f01d-4d09-8f54-45fca3b2f0b8.png",
         "referenceId": "ew-0143",
@@ -473,7 +515,7 @@
       "lemma": "chair",
       "translation": "стул",
       "visualBrief": "One wooden chair",
-      "status": "candidate-pending-independent-review-and-owner",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-f310c016-fbf8-411d-a0bf-2f9b873f6c2c.png",
         "referenceId": "ew-0143",
@@ -556,7 +598,7 @@
       "lemma": "bed",
       "translation": "кровать",
       "visualBrief": "A single made bed",
-      "status": "candidate-pending-independent-review-and-owner",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-3041bc0d-b225-42d1-a8e1-1685e6216e21.png",
         "referenceId": "ew-0143",
@@ -639,7 +681,7 @@
       "lemma": "kitchen",
       "translation": "кухня",
       "visualBrief": "Simple kitchen with sink and cabinets",
-      "status": "candidate-ready-for-independent-review; owner decision pending",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-ee0a673c-bc17-43a1-8ea0-90d69d1b02da.png",
         "referenceId": "ew-0143",
@@ -722,7 +764,7 @@
       "lemma": "bathroom",
       "translation": "ванная комната",
       "visualBrief": "Bathroom with sink and bathtub",
-      "status": "candidate-ready-for-independent-review; owner decision pending",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-da262687-f22b-4679-9375-6719bf3a314c.png",
         "referenceId": null,
@@ -806,7 +848,7 @@
       "lemma": "lamp",
       "translation": "лампа",
       "visualBrief": "One illuminated table lamp",
-      "status": "candidate-pending-independent-review-and-owner",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-0ef86f9f-fb6f-443e-9cb3-8806c979314a.png",
         "referenceId": "ew-0033",
