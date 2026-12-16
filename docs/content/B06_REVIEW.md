@@ -1,6 +1,6 @@
 # B06 — пакет независимого Review
 
-**Статус:** 10/10 статических кандидатов готовы; независимый Review и отдельное утверждение владельца ожидаются. Текущий production manifest остаётся **56 approved / 94 planned**. Импорт B06 не выполнен.
+**Статус v1:** технический Review прошёл; визуальный [независимый Review](../../codex/reviews/002-b06-review.md) требует редакции всех 10. Не утверждать и не импортировать v1. Текущий production manifest остаётся **56 approved / 94 planned**. Импорт B06 не выполнен.
 
 ## Метод и отклонение от исходного плана
 
@@ -67,7 +67,7 @@ Source SVG SHA-256, размеры файлов, pipeline encoder, background sa
 - npm run check: успешно, 88/88 тестов; content validation 150/150, legacy baseline 82/82 записей и 44/44 исторических image blobs, воспроизводимый draft payload SHA-256 885c050942e68617a6da2dccf1f79ae7c8f63d28b1d8e9c97eda14776df4d44e, Browser QA passed.
 - npm run validate:release: ожидаемый код 1, 282 ошибки из-за 94 planned; release gate закрыт, публичный manifest не менялся.
 - GitHub Actions CI прошёл на опубликованном коммите `50c7cfa`: [run 49816906568](https://github.com/dvpot/EnglishWords/actions/runs/49816906568) и [run 49816925831](https://github.com/dvpot/EnglishWords/actions/runs/49816925831). Отчётный коммит запустит повторный CI на итоговом head.
-- Независимый ChatGPT Review ещё не запрошен; он будет опубликован в PR #2 на точном итоговом head после повторного CI. SHA кандидатов зафиксированы выше и в manifest.
-- Решение владельца по SHA: ожидается. До него import запрещён.
+- Независимый Review выполнен на 2ca4bc455bf6ecc65a0c9e995c8fcaa88c7339d0: технические проверки пройдены, визуальный результат v1 не принят. См. [замечания](../../codex/reviews/002-b06-review.md).
+- Решение владельца по SHA v1 не запрашивается. Требуется новая редакция B06 v2 и повторный Review; import запрещён.
 
 Импорт, release, deployment и публикация в Telegram не выполнялись. B07 — после приёмки импорта B06; Task 002C остаётся запланированным после B07 и не реализуется в этой партии.
