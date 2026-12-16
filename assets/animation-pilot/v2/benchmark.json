@@ -1,0 +1,614 @@
+{
+  "task": "Task 002C-A",
+  "revision": "v2",
+  "generatedAt": "2026-12-16T20:23:35.155Z",
+  "browser": {
+    "engine": "Chromium",
+    "version": "160.0.8195.19",
+    "headless": true,
+    "host": "local loopback"
+  },
+  "rasterVariants": [
+    {
+      "id": "ew-0040",
+      "width": 512,
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/animated/ew-0040-512-q82-one-shot.webp",
+      "sha256": "b6fad3d99d98ac17953b2681de16e356e3b42d9259807bc1969c0035b82dec26",
+      "bytes": 24422,
+      "frameCount": 5,
+      "frameDurationsMs": [
+        250,
+        250,
+        250,
+        250,
+        1000
+      ],
+      "durationMs": 2000,
+      "loopCount": 1,
+      "transitionDurationMs": 1000,
+      "terminalHoldMs": 1000,
+      "quality": 0.82,
+      "decodedMiBPerFrame": 1,
+      "allFramesDecodedUpperBoundMiB": 5,
+      "browserMeasure": {
+        "width": 512,
+        "height": 512,
+        "fetchDecodeMedianMs": 13.300000000279397,
+        "fetchDecodeP95Ms": 26.40000000037253,
+        "repetitions": 7,
+        "decoder": {
+          "supported": true,
+          "frameCount": 5,
+          "decodedFrames": 5,
+          "frameDecodeMedianMs": 2.3000000002793968,
+          "frameDecodeP95Ms": 5.899999999906868,
+          "frameDecodeMs": [
+            1.5,
+            2.2999999998137355,
+            2.3000000002793968,
+            5,
+            5.899999999906868
+          ]
+        }
+      }
+    },
+    {
+      "id": "ew-0040",
+      "width": 768,
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/animated/ew-0040-768-q82-one-shot.webp",
+      "sha256": "84db3aa36c6cb591b2a244adbbedf4354b1e1e4ab88db82ff88d0a5f37f942ac",
+      "bytes": 38248,
+      "frameCount": 5,
+      "frameDurationsMs": [
+        250,
+        250,
+        250,
+        250,
+        1000
+      ],
+      "durationMs": 2000,
+      "loopCount": 1,
+      "transitionDurationMs": 1000,
+      "terminalHoldMs": 1000,
+      "quality": 0.82,
+      "decodedMiBPerFrame": 2.25,
+      "allFramesDecodedUpperBoundMiB": 11.25,
+      "browserMeasure": {
+        "width": 768,
+        "height": 768,
+        "fetchDecodeMedianMs": 15.299999999813735,
+        "fetchDecodeP95Ms": 19.200000000186265,
+        "repetitions": 7,
+        "decoder": {
+          "supported": true,
+          "frameCount": 5,
+          "decodedFrames": 5,
+          "frameDecodeMedianMs": 3.5,
+          "frameDecodeP95Ms": 8.399999999906868,
+          "frameDecodeMs": [
+            3,
+            3.1999999997206032,
+            3.5,
+            7,
+            8.399999999906868
+          ]
+        }
+      }
+    },
+    {
+      "id": "ew-0040",
+      "width": 1024,
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/animated/ew-0040-1024-q82-one-shot.webp",
+      "sha256": "ff132f0745c303507f05df1f66ca2f17ccfd782b88769338f33a2408d46a4eef",
+      "bytes": 51676,
+      "frameCount": 5,
+      "frameDurationsMs": [
+        250,
+        250,
+        250,
+        250,
+        1000
+      ],
+      "durationMs": 2000,
+      "loopCount": 1,
+      "transitionDurationMs": 1000,
+      "terminalHoldMs": 1000,
+      "quality": 0.82,
+      "decodedMiBPerFrame": 4,
+      "allFramesDecodedUpperBoundMiB": 20,
+      "browserMeasure": {
+        "width": 1024,
+        "height": 1024,
+        "fetchDecodeMedianMs": 16.399999999906868,
+        "fetchDecodeP95Ms": 21.59999999962747,
+        "repetitions": 7,
+        "decoder": {
+          "supported": true,
+          "frameCount": 5,
+          "decodedFrames": 5,
+          "frameDecodeMedianMs": 6.5,
+          "frameDecodeP95Ms": 14.300000000279397,
+          "frameDecodeMs": [
+            4.099999999627471,
+            4.2000000001862645,
+            6.5,
+            11.399999999906868,
+            14.300000000279397
+          ]
+        }
+      }
+    },
+    {
+      "id": "ew-0074",
+      "width": 512,
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
+      "sha256": "c08ab9f21cb9bfe82d5032651a1d5c7a0a06276328632dfee8326a89f0a508f7",
+      "bytes": 71076,
+      "frameCount": 4,
+      "frameDurationsMs": [
+        300,
+        350,
+        450,
+        1400
+      ],
+      "durationMs": 2500,
+      "loopCount": 1,
+      "transitionDurationMs": 1100,
+      "terminalHoldMs": 1400,
+      "quality": 0.82,
+      "decodedMiBPerFrame": 1,
+      "allFramesDecodedUpperBoundMiB": 4,
+      "browserMeasure": {
+        "width": 512,
+        "height": 512,
+        "fetchDecodeMedianMs": 11,
+        "fetchDecodeP95Ms": 12.600000000093132,
+        "repetitions": 7,
+        "decoder": {
+          "supported": true,
+          "frameCount": 4,
+          "decodedFrames": 4,
+          "frameDecodeMedianMs": 7.599999999627471,
+          "frameDecodeP95Ms": 7.7000000001862645,
+          "frameDecodeMs": [
+            3.8999999999068677,
+            6.2999999998137355,
+            7.599999999627471,
+            7.7000000001862645
+          ]
+        }
+      }
+    },
+    {
+      "id": "ew-0089",
+      "width": 512,
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/animated/ew-0089-512-q82-loop.webp",
+      "sha256": "f168179e30b2f39137bde3998744437dc34d0dc00eafa84287e942c488fa851a",
+      "bytes": 39110,
+      "frameCount": 4,
+      "frameDurationsMs": [
+        350,
+        350,
+        350,
+        350
+      ],
+      "durationMs": 1400,
+      "loopCount": 0,
+      "transitionDurationMs": 1400,
+      "terminalHoldMs": 0,
+      "quality": 0.82,
+      "decodedMiBPerFrame": 1,
+      "allFramesDecodedUpperBoundMiB": 4,
+      "browserMeasure": {
+        "width": 512,
+        "height": 512,
+        "fetchDecodeMedianMs": 9.600000000093132,
+        "fetchDecodeP95Ms": 10.600000000093132,
+        "repetitions": 7,
+        "decoder": {
+          "supported": true,
+          "frameCount": 4,
+          "decodedFrames": 4,
+          "frameDecodeMedianMs": 5.7999999998137355,
+          "frameDecodeP95Ms": 5.7999999998137355,
+          "frameDecodeMs": [
+            4.300000000279397,
+            5,
+            5.7999999998137355,
+            5.7999999998137355
+          ]
+        }
+      }
+    },
+    {
+      "id": "ew-0093",
+      "width": 512,
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/animated/ew-0093-512-q82-one-shot.webp",
+      "sha256": "bece4a2b369857eeadf2800b7315692334cd1f6121d66f57fb113152e590f090",
+      "bytes": 22964,
+      "frameCount": 4,
+      "frameDurationsMs": [
+        300,
+        350,
+        450,
+        1400
+      ],
+      "durationMs": 2500,
+      "loopCount": 1,
+      "transitionDurationMs": 1100,
+      "terminalHoldMs": 1400,
+      "quality": 0.82,
+      "decodedMiBPerFrame": 1,
+      "allFramesDecodedUpperBoundMiB": 4,
+      "browserMeasure": {
+        "width": 512,
+        "height": 512,
+        "fetchDecodeMedianMs": 8,
+        "fetchDecodeP95Ms": 10,
+        "repetitions": 7,
+        "decoder": {
+          "supported": true,
+          "frameCount": 4,
+          "decodedFrames": 4,
+          "frameDecodeMedianMs": 5,
+          "frameDecodeP95Ms": 9,
+          "frameDecodeMs": [
+            2.5,
+            5,
+            5,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "id": "ew-0133",
+      "width": 512,
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/animated/ew-0133-512-q82-one-shot.webp",
+      "sha256": "98606d14fb3e7d855e6106f12c3c75037b69a47e3ea2d1d8fb1f57812b0639e2",
+      "bytes": 20216,
+      "frameCount": 4,
+      "frameDurationsMs": [
+        400,
+        400,
+        400,
+        1200
+      ],
+      "durationMs": 2400,
+      "loopCount": 1,
+      "transitionDurationMs": 1200,
+      "terminalHoldMs": 1200,
+      "quality": 0.82,
+      "decodedMiBPerFrame": 1,
+      "allFramesDecodedUpperBoundMiB": 4,
+      "browserMeasure": {
+        "width": 512,
+        "height": 512,
+        "fetchDecodeMedianMs": 9.200000000186265,
+        "fetchDecodeP95Ms": 10.099999999627471,
+        "repetitions": 7,
+        "decoder": {
+          "supported": true,
+          "frameCount": 4,
+          "decodedFrames": 4,
+          "frameDecodeMedianMs": 2.5,
+          "frameDecodeP95Ms": 2.8999999999068677,
+          "frameDecodeMs": [
+            2.2000000001862645,
+            2.3999999999068677,
+            2.5,
+            2.8999999999068677
+          ]
+        }
+      }
+    },
+    {
+      "id": "ew-0133",
+      "width": 768,
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/animated/ew-0133-768-q82-one-shot.webp",
+      "sha256": "f8ae6028dea770421d75ac5e3c69bab16b1de13720fcba5d99cfb52075ce05a0",
+      "bytes": 31798,
+      "frameCount": 4,
+      "frameDurationsMs": [
+        400,
+        400,
+        400,
+        1200
+      ],
+      "durationMs": 2400,
+      "loopCount": 1,
+      "transitionDurationMs": 1200,
+      "terminalHoldMs": 1200,
+      "quality": 0.82,
+      "decodedMiBPerFrame": 2.25,
+      "allFramesDecodedUpperBoundMiB": 9,
+      "browserMeasure": {
+        "width": 768,
+        "height": 768,
+        "fetchDecodeMedianMs": 15.299999999813735,
+        "fetchDecodeP95Ms": 18.40000000037253,
+        "repetitions": 7,
+        "decoder": {
+          "supported": true,
+          "frameCount": 4,
+          "decodedFrames": 4,
+          "frameDecodeMedianMs": 3.7000000001862645,
+          "frameDecodeP95Ms": 5.699999999720603,
+          "frameDecodeMs": [
+            3.2000000001862645,
+            3.3999999999068677,
+            3.7000000001862645,
+            5.699999999720603
+          ]
+        }
+      }
+    },
+    {
+      "id": "ew-0133",
+      "width": 1024,
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/animated/ew-0133-1024-q82-one-shot.webp",
+      "sha256": "8a829fd8b33564dc75af134cb054eb8116629dc963d883d0387e9691259ed694",
+      "bytes": 43970,
+      "frameCount": 4,
+      "frameDurationsMs": [
+        400,
+        400,
+        400,
+        1200
+      ],
+      "durationMs": 2400,
+      "loopCount": 1,
+      "transitionDurationMs": 1200,
+      "terminalHoldMs": 1200,
+      "quality": 0.82,
+      "decodedMiBPerFrame": 4,
+      "allFramesDecodedUpperBoundMiB": 16,
+      "browserMeasure": {
+        "width": 1024,
+        "height": 1024,
+        "fetchDecodeMedianMs": 18.700000000186265,
+        "fetchDecodeP95Ms": 21.399999999906868,
+        "repetitions": 7,
+        "decoder": {
+          "supported": true,
+          "frameCount": 4,
+          "decodedFrames": 4,
+          "frameDecodeMedianMs": 9.600000000093132,
+          "frameDecodeP95Ms": 13.399999999906868,
+          "frameDecodeMs": [
+            7.5,
+            8.600000000093132,
+            9.600000000093132,
+            13.399999999906868
+          ]
+        }
+      }
+    },
+    {
+      "id": "ew-0149",
+      "width": 512,
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/animated/ew-0149-512-q82-one-shot.webp",
+      "sha256": "a447532cea6f81fbf1035f88bbf4dd7d8f747a7683d2e8392d6809ae9ae84a4a",
+      "bytes": 8062,
+      "frameCount": 4,
+      "frameDurationsMs": [
+        300,
+        350,
+        450,
+        1400
+      ],
+      "durationMs": 2500,
+      "loopCount": 1,
+      "transitionDurationMs": 1100,
+      "terminalHoldMs": 1400,
+      "quality": 0.82,
+      "decodedMiBPerFrame": 1,
+      "allFramesDecodedUpperBoundMiB": 4,
+      "browserMeasure": {
+        "width": 512,
+        "height": 512,
+        "fetchDecodeMedianMs": 9.200000000186265,
+        "fetchDecodeP95Ms": 10.100000000093132,
+        "repetitions": 7,
+        "decoder": {
+          "supported": true,
+          "frameCount": 4,
+          "decodedFrames": 4,
+          "frameDecodeMedianMs": 2.3999999999068677,
+          "frameDecodeP95Ms": 2.6999999997206032,
+          "frameDecodeMs": [
+            2,
+            2.1000000000931323,
+            2.3999999999068677,
+            2.6999999997206032
+          ]
+        }
+      }
+    }
+  ],
+  "spriteVariants": [
+    {
+      "id": "ew-0074",
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/sprites/ew-0074-4frame-sprite.webp",
+      "sha256": "28132162dcd8b2bf7fbdd860b7b602ea9b903a4a92f0671790a5ee12f8b866e5",
+      "bytes": 68544,
+      "width": 2048,
+      "height": 512,
+      "frameCount": 4,
+      "decodedImageMiB": 4,
+      "browserMeasure": {
+        "width": 2048,
+        "height": 512,
+        "fetchDecodeMedianMs": 24.199999999720603,
+        "fetchDecodeP95Ms": 26.700000000186265,
+        "repetitions": 7,
+        "decoder": {
+          "supported": false,
+          "frameCount": null,
+          "decodedFrames": 0,
+          "frameDecodeMs": []
+        }
+      }
+    },
+    {
+      "id": "ew-0089",
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/sprites/ew-0089-4frame-sprite.webp",
+      "sha256": "78f8d0466f4aba43c00f7670d65ca0d5fd679496d4b5776776ee21d400266939",
+      "bytes": 37380,
+      "width": 2048,
+      "height": 512,
+      "frameCount": 4,
+      "decodedImageMiB": 4,
+      "browserMeasure": {
+        "width": 2048,
+        "height": 512,
+        "fetchDecodeMedianMs": 17.800000000279397,
+        "fetchDecodeP95Ms": 21.100000000093132,
+        "repetitions": 7,
+        "decoder": {
+          "supported": false,
+          "frameCount": null,
+          "decodedFrames": 0,
+          "frameDecodeMs": []
+        }
+      }
+    },
+    {
+      "id": "ew-0093",
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/sprites/ew-0093-4frame-sprite.webp",
+      "sha256": "1ccb8ce4a4f7d9819188abb641c669b150f68bf95fba09e8f5f81d5c22f027ce",
+      "bytes": 20806,
+      "width": 2048,
+      "height": 512,
+      "frameCount": 4,
+      "decodedImageMiB": 4,
+      "browserMeasure": {
+        "width": 2048,
+        "height": 512,
+        "fetchDecodeMedianMs": 17.799999999813735,
+        "fetchDecodeP95Ms": 19.5,
+        "repetitions": 7,
+        "decoder": {
+          "supported": false,
+          "frameCount": null,
+          "decodedFrames": 0,
+          "frameDecodeMs": []
+        }
+      }
+    },
+    {
+      "id": "ew-0149",
+      "format": "image/webp",
+      "path": "assets/animation-pilot/v2/sprites/ew-0149-4frame-sprite.webp",
+      "sha256": "4400993d7a1de7e925e9637853def159f9544e476c50400aea8843279eb54170",
+      "bytes": 10596,
+      "width": 2048,
+      "height": 512,
+      "frameCount": 4,
+      "decodedImageMiB": 4,
+      "browserMeasure": {
+        "width": 2048,
+        "height": 512,
+        "fetchDecodeMedianMs": 16.700000000186265,
+        "fetchDecodeP95Ms": 21.899999999906868,
+        "repetitions": 7,
+        "decoder": {
+          "supported": false,
+          "frameCount": null,
+          "decodedFrames": 0,
+          "frameDecodeMs": []
+        }
+      }
+    }
+  ],
+  "approachComparison": {
+    "id": "ew-0074",
+    "sameArtwork": true,
+    "sourceFrames": [
+      {
+        "path": "assets/animation-pilot/v2/frames/ew-0074/frame-01.png",
+        "sha256": "c29ad96d317874b7c324df629670488e5d600d44ef8c2778d823f8f97f9f9ae2",
+        "bytes": 181701
+      },
+      {
+        "path": "assets/animation-pilot/v2/frames/ew-0074/frame-02.png",
+        "sha256": "00f68ef4c35db84a4944b109d0c2a3a72757effcd4045dc0fe8b1bcfe2560205",
+        "bytes": 183821
+      },
+      {
+        "path": "assets/animation-pilot/v2/frames/ew-0074/frame-03.png",
+        "sha256": "20fcfeb4c9b5226a9310e03566bf3c273009e314403b27c2e6edd97a2838f804",
+        "bytes": 183740
+      },
+      {
+        "path": "assets/animation-pilot/v2/frames/ew-0074/frame-04.png",
+        "sha256": "de20f4c81d6e0bdddaba27eb092bda5fa47cb216fbb1270400bc215d39d9bfe5",
+        "bytes": 182039
+      }
+    ],
+    "animatedWebp": {
+      "path": "assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
+      "bytes": 71076,
+      "firstFrameFetchDecodeMedianMs": 11,
+      "frameDecodeMedianMs": 7.599999999627471,
+      "frameDecodeP95Ms": 7.7000000001862645,
+      "decodedFrameMiB": 1,
+      "allFramesDecodedUpperBoundMiB": 4,
+      "loopCount": 1,
+      "frameDurationsMs": [
+        300,
+        350,
+        450,
+        1400
+      ]
+    },
+    "cssSprite": {
+      "path": "assets/animation-pilot/v2/sprites/ew-0074-4frame-sprite.webp",
+      "bytes": 68544,
+      "firstFrameFetchDecodeMedianMs": 24.199999999720603,
+      "decodedImageMiB": 4,
+      "frameCount": 4,
+      "loopCount": 1,
+      "frameDurationsMs": [
+        300,
+        350,
+        450,
+        1400
+      ]
+    },
+    "sharedArtSourcePngBytes": 731301,
+    "limitations": [
+      "Измерения выполнены в headless Chromium на локальном loopback, а не в Telegram WebView или на физическом телефоне.",
+      "Память декодированных кадров рассчитана по ширине×высоте×4; реальную стратегию кэширования кадров браузера эти цифры не измеряют.",
+      "Измерено время локальной загрузки и декодирования, но не CPU телефона или расход энергии."
+    ]
+  },
+  "payload": {
+    "uniqueRuntimeResourceCount": 23,
+    "uniqueRuntimeBytes": 578664,
+    "storedRasterBytesAcrossAllSizes": 351542,
+    "storedSpriteBytes": 137326,
+    "approvedPosterBytes": 45294,
+    "generatedPosterBytes": 44502,
+    "selectedRasterBytesAt240CssPxDpr2": 185850,
+    "selectedRasterBytesAt240CssPxDpr4": 236858,
+    "retainedFramePngCount": 29,
+    "retainedFramePngBytes": 3914300,
+    "retainedStoryboardPngCount": 10,
+    "retainedStoryboardPngBytes": 11252658,
+    "fullDevImageBytes": 15745622
+  }
+}

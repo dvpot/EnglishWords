@@ -1,0 +1,1029 @@
+{
+  "schemaVersion": 2,
+  "task": "Task 002C-A",
+  "revision": "v2",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "lifecycle": "Только dev; не утверждено для production; все кандидаты вне app/public.",
+  "baseline": {
+    "approvedStaticCount": 56,
+    "plannedCount": 94,
+    "pilotRosterCount": 9,
+    "staticManifestSha256": "035d94d51e643487c8c8dab33a2ef41f3a05eb0e254678fc00324da0b1dcd7cc",
+    "approvedStaticResourcesUnchanged": true
+  },
+  "budgets": {
+    "maxSingleRasterBytes": 500000,
+    "maxStoredAlternativesPerIdBytes": 700000,
+    "maxUniquePilotResources": 32,
+    "maxTotalPilotRasterBytes": 5000000
+  },
+  "playback": {
+    "autoplayDelayMs": 400,
+    "hiddenPagePolicy": "no-fetch-and-no-resume",
+    "reducedMotionPolicy": "poster-only",
+    "oneShotStatePolicy": "retain-final-frame-until-stop-or-card-change",
+    "userStopPolicy": "do-not-autoplay-until-user-action"
+  },
+  "entries": [
+    {
+      "id": "ew-0040",
+      "lemma": "clock",
+      "meaningRu": "часы",
+      "status": "candidate-animation",
+      "reason": "Постер утверждён и не изменён; короткий проход второй стрелки по пяти равномерным шагам. Только dev-кандидат.",
+      "poster": {
+        "authority": "approved-production",
+        "path": "app/public/assets/vocabulary/ew-0040.webp",
+        "sha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+        "bytes": 10964,
+        "width": 512,
+        "height": 512,
+        "sourceArtworkPath": "assets/batches/B04/v1/master/ew-0040.png",
+        "sourceArtworkSha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f",
+        "revision": "approved-static-v1"
+      },
+      "sceneId": "clock-tick-v2",
+      "sceneRevision": "2.1.0",
+      "sceneConfigSha256": "fec8abc13e667474010dd372809b56fb865409a359300adb18c8cfe75550a315",
+      "sceneConfigPath": "assets/animation-pilot/v2/scene-config.json",
+      "sourceArtworkPath": "assets/batches/B04/v1/master/ew-0040.png",
+      "sourceArtworkSha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f",
+      "attempts": [],
+      "prototypes": {
+        "sceneId": "clock-tick-v2",
+        "revision": "2.1.0",
+        "raster": [
+          {
+            "path": "assets/animation-pilot/v2/animated/ew-0040-512-q82-one-shot.webp",
+            "sha256": "b6fad3d99d98ac17953b2681de16e356e3b42d9259807bc1969c0035b82dec26",
+            "bytes": 24422,
+            "width": 512,
+            "height": 512,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 5,
+            "frameDurationsMs": [
+              250,
+              250,
+              250,
+              250,
+              1000
+            ],
+            "durationMs": 2000,
+            "transitionDurationMs": 1000,
+            "terminalHoldMs": 1000,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          },
+          {
+            "path": "assets/animation-pilot/v2/animated/ew-0040-768-q82-one-shot.webp",
+            "sha256": "84db3aa36c6cb591b2a244adbbedf4354b1e1e4ab88db82ff88d0a5f37f942ac",
+            "bytes": 38248,
+            "width": 768,
+            "height": 768,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 5,
+            "frameDurationsMs": [
+              250,
+              250,
+              250,
+              250,
+              1000
+            ],
+            "durationMs": 2000,
+            "transitionDurationMs": 1000,
+            "terminalHoldMs": 1000,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          },
+          {
+            "path": "assets/animation-pilot/v2/animated/ew-0040-1024-q82-one-shot.webp",
+            "sha256": "ff132f0745c303507f05df1f66ca2f17ccfd782b88769338f33a2408d46a4eef",
+            "bytes": 51676,
+            "width": 1024,
+            "height": 1024,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 5,
+            "frameDurationsMs": [
+              250,
+              250,
+              250,
+              250,
+              1000
+            ],
+            "durationMs": 2000,
+            "transitionDurationMs": 1000,
+            "terminalHoldMs": 1000,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          }
+        ],
+        "sprite": null,
+        "composition": {
+          "kind": "trusted-svg-scene-v2",
+          "sceneId": "clock-tick-v2",
+          "revision": "2.1.0",
+          "configPath": "assets/animation-pilot/v2/scene-config.json",
+          "configSha256": "fec8abc13e667474010dd372809b56fb865409a359300adb18c8cfe75550a315",
+          "rendererPath": "assets/animation-pilot/v2/preview/scenes.js",
+          "rendererSha256": "5944665c911f52f927c7ca7c6abdfc1081827ee472c5d195c600bc553c6e3bc5"
+        },
+        "sourceFrames": [
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0040/512/frame-01.png",
+            "sha256": "ba4a0db83a50b555b265d9b05cfbb329eab5bf44873f4693ca98b665109a0fe4",
+            "bytes": 158821,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0040/512/frame-02.png",
+            "sha256": "c8c0ef58f5f13c07749bf666470e1d517f1362d61be790557ff72e218b15394e",
+            "bytes": 158896,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0040/512/frame-03.png",
+            "sha256": "12077a57c393d8a65e3be61f2126dd9f7f21a7fdbe5df32c2dcfa7d0af0d901a",
+            "bytes": 158928,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0040/512/frame-04.png",
+            "sha256": "d85fd622ce9d400d5a072ba88dd254c3a0f80bb29e6871f45571aa199c8591d4",
+            "bytes": 158927,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0040/512/frame-05.png",
+            "sha256": "76ea2fb7183abba437646d26818c2fd9d0fc85659afffae0af6eb3587416434c",
+            "bytes": 158990,
+            "width": 512,
+            "height": 512
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0042",
+      "lemma": "eye",
+      "meaningRu": "глаз",
+      "status": "rejected-static-only",
+      "reason": "Оставить утверждённый статический постер. Геометрия неверного overlay v1 подтверждена Review; динамика отклонена.",
+      "poster": {
+        "authority": "approved-production",
+        "path": "app/public/assets/vocabulary/ew-0042.webp",
+        "sha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+        "bytes": 10236,
+        "width": 512,
+        "height": 512,
+        "sourceArtworkPath": "app/public/assets/vocabulary/ew-0042.webp",
+        "sourceArtworkSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+        "revision": "approved-static-v1"
+      },
+      "sceneId": null,
+      "sceneRevision": "2.0.0",
+      "sceneConfigSha256": "8df2e051b3cbb2e95b9cd8472d05e85ce21d537f249d6771edc44d3939dbe02d",
+      "sceneConfigPath": "assets/animation-pilot/v2/scene-config.json",
+      "sourceArtworkPath": null,
+      "sourceArtworkSha256": null,
+      "attempts": [],
+      "prototypes": null
+    },
+    {
+      "id": "ew-0074",
+      "lemma": "give",
+      "meaningRu": "давать",
+      "status": "candidate-animation",
+      "reason": "Кандидат с завершённой передачей книги, четырьмя фазами и двумя сравниваемыми способами воспроизведения.",
+      "poster": {
+        "authority": "generated-candidate",
+        "path": "assets/animation-pilot/v2/posters/ew-0074.webp",
+        "sha256": "7bd4c064d1f9d64ebd8b5c76fdb54de7d1625e2773ef6b45ec2c5c0f7530fa80",
+        "bytes": 17346,
+        "width": 512,
+        "height": 512,
+        "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-2/ew-0074-storyboard.png",
+        "sourceArtworkSha256": "17be10335d01d0b4b7078ee73905838e09865ad14ea807631fb4322c280dda0b",
+        "revision": "1.0.0"
+      },
+      "sceneId": "give-transfer-v1",
+      "sceneRevision": "1.0.0",
+      "sceneConfigSha256": "e6338bb7d284d0a6eb653ab349e407139e06a1a37c72f3f8ee82265718d97732",
+      "sceneConfigPath": "assets/animation-pilot/v2/scene-config.json",
+      "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-2/ew-0074-storyboard.png",
+      "sourceArtworkSha256": "17be10335d01d0b4b7078ee73905838e09865ad14ea807631fb4322c280dda0b",
+      "attempts": [
+        {
+          "attempt": 1,
+          "artifactId": "exec-bbc7f2bc-b4b4-4222-ae57-5bfffbc530dc.png",
+          "sourcePath": "assets/animation-pilot/v2/source/attempt-1/ew-0074-storyboard.png",
+          "sourceSha256": "55765f8671b5d1e87b6b91fce270d917f39a13e805c3dbafe35671538f87ad59",
+          "promptSha256": "2b33b75a3a36e39d19a8c061e6c905f5599157d16f7673484feeb9c236c87a8c",
+          "references": [],
+          "prompt": "Use case: illustration-story\nAsset type: development-only educational animation storyboard for an English vocabulary card\nPrimary request: Create a four-stage 2×2 storyboard, read left-to-right then top-to-bottom, that clearly depicts the meaning “give” as a completed transfer between two people. Stage 1: an adult woman on the left holds a small closed green book; an adult man on the right has empty hands. Stage 2: she extends the book toward him. Stage 3: both briefly hold the same book during the handoff. Stage 4: he holds the book and she has empty hands. The last frame must unmistakably show that the book changed owners; keep both people and camera positions constant.\nStyle/medium: original clean semi-flat editorial illustration, friendly for a broad audience, rounded forms, restrained dark gray outlines, gentle upper-left shading, consistent character design in all four cells.\nScene/backdrop: pale neutral #F7F8FA background in every cell.\nComposition/framing: four equal square cells, clear narrow neutral gutters, centered scene occupying 65–80% of each cell with safe margins; no perspective changes.\nLighting/mood: soft consistent light, calm and clear.\nConstraints: exactly two adults and one book; retain same clothing, faces, scale, room and camera in all cells; depict transfer, not merely pointing or offering; no other actions.\nAvoid: text, letters, captions, arrows, labels, logos, watermark, frames, extra books, extra people, photorealism, collage decoration."
+        },
+        {
+          "attempt": 2,
+          "artifactId": "exec-38e80d8e-4f7d-4c6f-9d50-68b6b314806d.png",
+          "sourcePath": "assets/animation-pilot/v2/source/attempt-2/ew-0074-storyboard.png",
+          "sourceSha256": "17be10335d01d0b4b7078ee73905838e09865ad14ea807631fb4322c280dda0b",
+          "promptSha256": "a4045a6e5557013acb6cd56929a8a654fef24bcbddeb2a8887864608186e3ea9",
+          "references": [
+            "app/public/assets/vocabulary/ew-0040.webp",
+            "app/public/assets/vocabulary/ew-0133.webp"
+          ],
+          "prompt": "Create an original four-stage illustration storyboard that unmistakably shows the meaning “give” as a completed transfer. Same two adults remain in the same positions: woman on left and man on right. One small green book only. Panel 1 woman holds the book and man has empty hands. Panel 2 she extends it. Panel 3 both hold the same book during handoff. Panel 4 man holds it and woman’s hands are empty. The final ownership change must be clear. Calm simple room; no other action. Match the semi-flat Visual Style v1 shown only as a style reference: pale flat #F7F8FA background, clean rounded shapes, restrained #344054 outlines, gentle upper-left shading, natural clear colors, no glossy photorealism or 3D render. The references do not define the subject or composition. Use exactly four equal square storyboard panels in a 2×2 grid, read left-to-right then top-to-bottom, no captions, no visible panel frames or decorative borders. Keep the scene centered with 10–15% safe margins in each panel. Each panel is a separate moment from one stable camera view; preserve subject scale, identity, props and background. This is a development-only storyboard candidate, not a production image."
+        }
+      ],
+      "prototypes": {
+        "sceneId": "give-transfer-v1",
+        "revision": "1.0.0",
+        "raster": [
+          {
+            "path": "assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
+            "sha256": "c08ab9f21cb9bfe82d5032651a1d5c7a0a06276328632dfee8326a89f0a508f7",
+            "bytes": 71076,
+            "width": 512,
+            "height": 512,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              300,
+              350,
+              450,
+              1400
+            ],
+            "durationMs": 2500,
+            "transitionDurationMs": 1100,
+            "terminalHoldMs": 1400,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          }
+        ],
+        "sprite": {
+          "path": "assets/animation-pilot/v2/sprites/ew-0074-4frame-sprite.webp",
+          "sha256": "28132162dcd8b2bf7fbdd860b7b602ea9b903a4a92f0671790a5ee12f8b866e5",
+          "bytes": 68544,
+          "width": 2048,
+          "height": 512,
+          "kind": "css-frame-sprite-v1",
+          "format": "image/webp",
+          "frameCount": 4,
+          "frameDurationsMs": [
+            300,
+            350,
+            450,
+            1400
+          ],
+          "loopCount": 1,
+          "frameSources": [
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0074/frame-01.png",
+              "sha256": "c29ad96d317874b7c324df629670488e5d600d44ef8c2778d823f8f97f9f9ae2",
+              "bytes": 181701,
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0074/frame-02.png",
+              "sha256": "00f68ef4c35db84a4944b109d0c2a3a72757effcd4045dc0fe8b1bcfe2560205",
+              "bytes": 183821,
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0074/frame-03.png",
+              "sha256": "20fcfeb4c9b5226a9310e03566bf3c273009e314403b27c2e6edd97a2838f804",
+              "bytes": 183740,
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0074/frame-04.png",
+              "sha256": "de20f4c81d6e0bdddaba27eb092bda5fa47cb216fbb1270400bc215d39d9bfe5",
+              "bytes": 182039,
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+        },
+        "composition": null,
+        "sourceFrames": [
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0074/frame-01.png",
+            "sha256": "c29ad96d317874b7c324df629670488e5d600d44ef8c2778d823f8f97f9f9ae2",
+            "bytes": 181701,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0074/frame-02.png",
+            "sha256": "00f68ef4c35db84a4944b109d0c2a3a72757effcd4045dc0fe8b1bcfe2560205",
+            "bytes": 183821,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0074/frame-03.png",
+            "sha256": "20fcfeb4c9b5226a9310e03566bf3c273009e314403b27c2e6edd97a2838f804",
+            "bytes": 183740,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0074/frame-04.png",
+            "sha256": "de20f4c81d6e0bdddaba27eb092bda5fa47cb216fbb1270400bc215d39d9bfe5",
+            "bytes": 182039,
+            "width": 512,
+            "height": 512
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0087",
+      "lemma": "drink",
+      "meaningRu": "пить",
+      "status": "static-only",
+      "reason": "Статический утверждённый постер уже показывает стакан у рта; сцена без подходящего движения руки не добавляется.",
+      "poster": {
+        "authority": "approved-production",
+        "path": "app/public/assets/vocabulary/ew-0087.webp",
+        "sha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+        "bytes": 15070,
+        "width": 512,
+        "height": 512,
+        "sourceArtworkPath": "app/public/assets/vocabulary/ew-0087.webp",
+        "sourceArtworkSha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+        "revision": "approved-static-v1"
+      },
+      "sceneId": null,
+      "sceneRevision": "2.0.0",
+      "sceneConfigSha256": "ba4ba424605ec7ab26bb7510cdaf602bf622d5a48c10d020936e6e6a5093040c",
+      "sceneConfigPath": "assets/animation-pilot/v2/scene-config.json",
+      "sourceArtworkPath": null,
+      "sourceArtworkSha256": null,
+      "attempts": [],
+      "prototypes": null
+    },
+    {
+      "id": "ew-0089",
+      "lemma": "walk",
+      "meaningRu": "ходить пешком",
+      "status": "candidate-animation",
+      "reason": "Кандидат: четыре различимых фазы ходьбы; цикл замыкается в близкой походке.",
+      "poster": {
+        "authority": "generated-candidate",
+        "path": "assets/animation-pilot/v2/posters/ew-0089.webp",
+        "sha256": "ef8ee3523f827f529850e25e087448bedab1276e6cf06f3ec5f203ba5916be1d",
+        "bytes": 10054,
+        "width": 512,
+        "height": 512,
+        "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-2/ew-0089-storyboard.png",
+        "sourceArtworkSha256": "9ccd581cfece83eea64d58d229b9ca731193d256fe00a4c070ef0669429b4143",
+        "revision": "1.0.0"
+      },
+      "sceneId": "walk-gait-cycle-v1",
+      "sceneRevision": "1.0.0",
+      "sceneConfigSha256": "7da17b8e75a9bb043ce8dd8798120a52081bb20f63b727a772b7d24a432cbada",
+      "sceneConfigPath": "assets/animation-pilot/v2/scene-config.json",
+      "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-2/ew-0089-storyboard.png",
+      "sourceArtworkSha256": "9ccd581cfece83eea64d58d229b9ca731193d256fe00a4c070ef0669429b4143",
+      "attempts": [
+        {
+          "attempt": 1,
+          "artifactId": "exec-e532ff1f-c860-4b3a-8f54-3349ef837faf.png",
+          "sourcePath": "assets/animation-pilot/v2/source/attempt-1/ew-0089-storyboard.png",
+          "sourceSha256": "515cd648dcfa295aa3a59a40afd206414869653b71d5e34df3320c170e8a6ced",
+          "promptSha256": "0edd11f7ccdcd38e47977050d73d04b231cc1028f3b7e1c605af7c4c0adc8f32",
+          "references": [],
+          "prompt": "Use case: illustration-story\nAsset type: development-only educational animation storyboard for an English vocabulary card\nPrimary request: Create a four-stage 2×2 storyboard, read left-to-right then top-to-bottom, of one adult walking steadily from left to right. Show clear distinct gait phases: left foot forward, feet passing, right foot forward, feet passing again. The person makes modest forward progress; all four frames retain the same camera and background so leg and arm motion communicate “walk.”\nStyle/medium: original clean semi-flat editorial illustration, rounded forms, restrained dark gray outlines, gentle upper-left shading, identical adult character in every cell.\nScene/backdrop: pale neutral #F7F8FA background.\nComposition/framing: four equal square cells with narrow neutral gutters; centered full-body figure occupying 65–75% of each cell, safe margins.\nConstraints: one adult, ordinary walking with both feet on ground at each step phase, consistent clothing, face, scale, camera and setting; no running, jumping, or dramatic pose.\nAvoid: text, captions, arrows, logos, watermark, frames, extra people or objects, photorealism."
+        },
+        {
+          "attempt": 2,
+          "artifactId": "exec-0783d066-0dc6-4489-85e5-712eb49ab8f1.png",
+          "sourcePath": "assets/animation-pilot/v2/source/attempt-2/ew-0089-storyboard.png",
+          "sourceSha256": "9ccd581cfece83eea64d58d229b9ca731193d256fe00a4c070ef0669429b4143",
+          "promptSha256": "bbcf07cdd9843d51d888d61e36a458eb6257ee25633ca335c1f12037aa3b7544",
+          "references": [
+            "app/public/assets/vocabulary/ew-0040.webp",
+            "app/public/assets/vocabulary/ew-0133.webp"
+          ],
+          "prompt": "Create an original four-stage illustration storyboard of one adult walking steadily from left to right. Show four clear gait poses with opposite legs/arms alternating and modest forward progress; feet stay grounded, no jump and no run. Keep the full body, clothing, identity, scale and camera consistent. Simple pale neutral background. Match the semi-flat Visual Style v1 shown only as a style reference: pale flat #F7F8FA background, clean rounded shapes, restrained #344054 outlines, gentle upper-left shading, natural clear colors, no glossy photorealism or 3D render. The references do not define the subject or composition. Use exactly four equal square storyboard panels in a 2×2 grid, read left-to-right then top-to-bottom, no captions, no visible panel frames or decorative borders. Keep the scene centered with 10–15% safe margins in each panel. Each panel is a separate moment from one stable camera view; preserve subject scale, identity, props and background. This is a development-only storyboard candidate, not a production image."
+        }
+      ],
+      "prototypes": {
+        "sceneId": "walk-gait-cycle-v1",
+        "revision": "1.0.0",
+        "raster": [
+          {
+            "path": "assets/animation-pilot/v2/animated/ew-0089-512-q82-loop.webp",
+            "sha256": "f168179e30b2f39137bde3998744437dc34d0dc00eafa84287e942c488fa851a",
+            "bytes": 39110,
+            "width": 512,
+            "height": 512,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              350,
+              350,
+              350,
+              350
+            ],
+            "durationMs": 1400,
+            "transitionDurationMs": 1400,
+            "terminalHoldMs": 0,
+            "loopCount": 0,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          }
+        ],
+        "sprite": {
+          "path": "assets/animation-pilot/v2/sprites/ew-0089-4frame-sprite.webp",
+          "sha256": "78f8d0466f4aba43c00f7670d65ca0d5fd679496d4b5776776ee21d400266939",
+          "bytes": 37380,
+          "width": 2048,
+          "height": 512,
+          "kind": "css-frame-sprite-v1",
+          "format": "image/webp",
+          "frameCount": 4,
+          "frameDurationsMs": [
+            350,
+            350,
+            350,
+            350
+          ],
+          "loopCount": 0,
+          "frameSources": [
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0089/frame-01.png",
+              "sha256": "27ae8bfaf1d9ae466a10d73192bfb5e07462532d0dc2ec00d97e4ed256189c89",
+              "bytes": 100779,
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0089/frame-02.png",
+              "sha256": "70ed84e6cba36762f083ceff4686f39c0e44399c3c953a1defaf0b1116ce1a85",
+              "bytes": 88332,
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0089/frame-03.png",
+              "sha256": "17be0a62290473e4731ec280e93a8905fe7b8fe41a418852c38b58c1e98d5405",
+              "bytes": 101688,
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0089/frame-04.png",
+              "sha256": "98c0ae969b7896527a23d657bcab7d3fee97c458eb1bc0ea752791f24e7731b2",
+              "bytes": 88913,
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+        },
+        "composition": null,
+        "sourceFrames": [
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0089/frame-01.png",
+            "sha256": "27ae8bfaf1d9ae466a10d73192bfb5e07462532d0dc2ec00d97e4ed256189c89",
+            "bytes": 100779,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0089/frame-02.png",
+            "sha256": "70ed84e6cba36762f083ceff4686f39c0e44399c3c953a1defaf0b1116ce1a85",
+            "bytes": 88332,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0089/frame-03.png",
+            "sha256": "17be0a62290473e4731ec280e93a8905fe7b8fe41a418852c38b58c1e98d5405",
+            "bytes": 101688,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0089/frame-04.png",
+            "sha256": "98c0ae969b7896527a23d657bcab7d3fee97c458eb1bc0ea752791f24e7731b2",
+            "bytes": 88913,
+            "width": 512,
+            "height": 512
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0093",
+      "lemma": "open",
+      "meaningRu": "открывать",
+      "status": "candidate-animation",
+      "reason": "Кандидат изменения состояния: та же дверь из закрытого положения открывается и остаётся открытой.",
+      "poster": {
+        "authority": "generated-candidate",
+        "path": "assets/animation-pilot/v2/posters/ew-0093.webp",
+        "sha256": "c59047ce2b494593d4d28686e305938e19ad9e914033af3df18cc50f86eefa70",
+        "bytes": 4856,
+        "width": 512,
+        "height": 512,
+        "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-2/ew-0093-storyboard.png",
+        "sourceArtworkSha256": "1f9e7bc80ea8a81036cf0f4cb883ae1d33d74341e44c5d284ca7c0759e573344",
+        "revision": "1.0.0"
+      },
+      "sceneId": "door-open-state-v1",
+      "sceneRevision": "1.0.0",
+      "sceneConfigSha256": "2f4adff42f79316f6a8838c95788e91ab1d2357b587062835eebab807fe10edf",
+      "sceneConfigPath": "assets/animation-pilot/v2/scene-config.json",
+      "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-2/ew-0093-storyboard.png",
+      "sourceArtworkSha256": "1f9e7bc80ea8a81036cf0f4cb883ae1d33d74341e44c5d284ca7c0759e573344",
+      "attempts": [
+        {
+          "attempt": 1,
+          "artifactId": "exec-ff1c2850-ed69-4b22-8460-2ffac0544338.png",
+          "sourcePath": "assets/animation-pilot/v2/source/attempt-1/ew-0093-storyboard.png",
+          "sourceSha256": "e1888a0f29307d0ee133baa3ac580d6d4c9df62de7515adab5e6d0f752d61174",
+          "promptSha256": "e86e04267cf7a8094cb26582829286fb1297d74a8d62cbaafd208d22591957c0",
+          "references": [],
+          "prompt": "Use case: illustration-story\nAsset type: development-only educational animation storyboard for an English vocabulary card\nPrimary request: Create a four-stage 2×2 storyboard, read left-to-right then top-to-bottom, showing the same simple interior door changing state from closed to open on its hinges: fully closed; slightly open; halfway open; clearly open with the room visible through the doorway. Door, hinge side, handle, frame, camera and adjacent wall remain fixed. The state transition must be visually unmistakable and preserve the noun door as the subject.\nStyle/medium: original clean semi-flat editorial illustration, rounded forms, restrained dark gray outlines, gentle upper-left shading.\nScene/backdrop: pale neutral #F7F8FA background and one quiet pale interior wall.\nComposition/framing: four equal square cells with narrow neutral gutters; whole door and frame fit centered with safe margins; steady front three-quarter camera.\nConstraints: exactly one door; rotate only the door leaf around its fixed hinge; no person, no change to room contents, no camera movement; final frame is open.\nAvoid: text, captions, arrows, labels, logos, watermark, decorative borders, extra doors, photorealism."
+        },
+        {
+          "attempt": 2,
+          "artifactId": "exec-d44fbd65-861a-4c4a-879c-76117e0cf630.png",
+          "sourcePath": "assets/animation-pilot/v2/source/attempt-2/ew-0093-storyboard.png",
+          "sourceSha256": "1f9e7bc80ea8a81036cf0f4cb883ae1d33d74341e44c5d284ca7c0759e573344",
+          "promptSha256": "4db7afaa0250f2723ea85b4fdd38e9077858c52a0ed9882e9f87053e86503339",
+          "references": [
+            "app/public/assets/vocabulary/ew-0040.webp",
+            "app/public/assets/vocabulary/ew-0133.webp"
+          ],
+          "prompt": "Create an original four-stage illustration storyboard of one wooden door changing state from closed to open. Same fixed wall, frame, hinge side, handle and camera. Panels: fully closed, slightly open, halfway open, clearly open. Only the door leaf rotates around its hinge; no person or other changes. Make the final open state unmistakable. Match the semi-flat Visual Style v1 shown only as a style reference: pale flat #F7F8FA background, clean rounded shapes, restrained #344054 outlines, gentle upper-left shading, natural clear colors, no glossy photorealism or 3D render. The references do not define the subject or composition. Use exactly four equal square storyboard panels in a 2×2 grid, read left-to-right then top-to-bottom, no captions, no visible panel frames or decorative borders. Keep the scene centered with 10–15% safe margins in each panel. Each panel is a separate moment from one stable camera view; preserve subject scale, identity, props and background. This is a development-only storyboard candidate, not a production image."
+        }
+      ],
+      "prototypes": {
+        "sceneId": "door-open-state-v1",
+        "revision": "1.0.0",
+        "raster": [
+          {
+            "path": "assets/animation-pilot/v2/animated/ew-0093-512-q82-one-shot.webp",
+            "sha256": "bece4a2b369857eeadf2800b7315692334cd1f6121d66f57fb113152e590f090",
+            "bytes": 22964,
+            "width": 512,
+            "height": 512,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              300,
+              350,
+              450,
+              1400
+            ],
+            "durationMs": 2500,
+            "transitionDurationMs": 1100,
+            "terminalHoldMs": 1400,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          }
+        ],
+        "sprite": {
+          "path": "assets/animation-pilot/v2/sprites/ew-0093-4frame-sprite.webp",
+          "sha256": "1ccb8ce4a4f7d9819188abb641c669b150f68bf95fba09e8f5f81d5c22f027ce",
+          "bytes": 20806,
+          "width": 2048,
+          "height": 512,
+          "kind": "css-frame-sprite-v1",
+          "format": "image/webp",
+          "frameCount": 4,
+          "frameDurationsMs": [
+            300,
+            350,
+            450,
+            1400
+          ],
+          "loopCount": 1,
+          "frameSources": [
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0093/frame-01.png",
+              "sha256": "3d65f67b83f71b172787cbf06dcecdef3d342c85c4101cb57c2da0211a2c1ce8",
+              "bytes": 114854,
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0093/frame-02.png",
+              "sha256": "7bfb2d6aca309e65b373fa8ddc10ba1f9b15df67bbd3d6bc76b34f3061fa7e53",
+              "bytes": 124629,
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0093/frame-03.png",
+              "sha256": "8c10180f83f80948507e5b4205ae2178839a27b72a120133c7423b8cef415dd6",
+              "bytes": 122018,
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0093/frame-04.png",
+              "sha256": "5c91c64238683bf10aaf6fcb72fff7b7d151d63fb541bd0a3e8ee9d0e0914285",
+              "bytes": 118947,
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+        },
+        "composition": null,
+        "sourceFrames": [
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0093/frame-01.png",
+            "sha256": "3d65f67b83f71b172787cbf06dcecdef3d342c85c4101cb57c2da0211a2c1ce8",
+            "bytes": 114854,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0093/frame-02.png",
+            "sha256": "7bfb2d6aca309e65b373fa8ddc10ba1f9b15df67bbd3d6bc76b34f3061fa7e53",
+            "bytes": 124629,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0093/frame-03.png",
+            "sha256": "8c10180f83f80948507e5b4205ae2178839a27b72a120133c7423b8cef415dd6",
+            "bytes": 122018,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0093/frame-04.png",
+            "sha256": "5c91c64238683bf10aaf6fcb72fff7b7d151d63fb541bd0a3e8ee9d0e0914285",
+            "bytes": 118947,
+            "width": 512,
+            "height": 512
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0119",
+      "lemma": "full",
+      "meaningRu": "полный",
+      "status": "candidate-static-only",
+      "reason": "Статический кандидат. Во всех исходных кадрах стакан уже полный; слабая рябь не усиливает значение full.",
+      "poster": {
+        "authority": "generated-candidate",
+        "path": "assets/animation-pilot/v2/posters/ew-0119.webp",
+        "sha256": "2c77898eef5a1a22452b78f8af9428f1cf430a0f07339e8bf9b54284fccc565a",
+        "bytes": 9424,
+        "width": 512,
+        "height": 512,
+        "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-2/ew-0119-storyboard.png",
+        "sourceArtworkSha256": "3e23a232def87cfc7d6ed1677b3772c37334437c3e38a5e55e791330ccabd380",
+        "revision": "1.0.0"
+      },
+      "sceneId": null,
+      "sceneRevision": "1.0.0",
+      "sceneConfigSha256": "0483a882e82110a4f96b9de69f199325e01b56d7dce3572a97e88a0f358cbf8a",
+      "sceneConfigPath": "assets/animation-pilot/v2/scene-config.json",
+      "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-2/ew-0119-storyboard.png",
+      "sourceArtworkSha256": "3e23a232def87cfc7d6ed1677b3772c37334437c3e38a5e55e791330ccabd380",
+      "attempts": [
+        {
+          "attempt": 1,
+          "artifactId": "exec-f4f83ed0-f1d4-4d9f-a706-0f3467d50097.png",
+          "sourcePath": "assets/animation-pilot/v2/source/attempt-1/ew-0119-storyboard.png",
+          "sourceSha256": "123ae08365664311c5e89018b3ff67ba40f8b75e17cb182ea61be1ad6676eee1",
+          "promptSha256": "6301885a041715d674cf67dad2b85c188ddaada45185187c33a07afcfa3a9cf0",
+          "references": [],
+          "prompt": "Use case: stylized-concept\nAsset type: development-only educational vocabulary illustration storyboard candidate\nPrimary request: Create a four-stage 2×2 storyboard, read left-to-right then top-to-bottom, of one clear glass already filled nearly to the brim with orange juice. The glass is full in every panel; only a tiny, natural surface ripple settles across the juice, without changing its amount or spilling. Make “full” readable as the glass’s stable state, not the action of filling it.\nStyle/medium: original clean semi-flat editorial illustration, rounded forms, restrained dark gray outlines, gentle upper-left shading.\nScene/backdrop: pale neutral #F7F8FA.\nComposition/framing: four equal square cells with narrow neutral gutters; single centered transparent tumbler occupying about 65% of each cell, safe margins.\nConstraints: exactly one identical glass, same liquid level at the rim in all panels, same camera and lighting; no pouring and no change of state from empty to full.\nAvoid: hands, bottle, stream, empty glass, text, captions, arrows, logos, watermark, frames, extra glasses, photorealism."
+        },
+        {
+          "attempt": 2,
+          "artifactId": "exec-4b4667d2-3cf1-4140-99ca-e847aca22341.png",
+          "sourcePath": "assets/animation-pilot/v2/source/attempt-2/ew-0119-storyboard.png",
+          "sourceSha256": "3e23a232def87cfc7d6ed1677b3772c37334437c3e38a5e55e791330ccabd380",
+          "promptSha256": "3a4fae0de55c114911733ca6e7fa23f00270330674614d04ba18c44560d030ff",
+          "references": [
+            "app/public/assets/vocabulary/ew-0040.webp",
+            "app/public/assets/vocabulary/ew-0133.webp"
+          ],
+          "prompt": "Create an original four-panel illustration of one clear glass that is already full of orange juice in every panel. Keep the liquid level at the brim and unchanged. Only a very small natural surface ripple settles; the glass remains full throughout. Make the adjective “full” clear as a stable state, never show pouring or an empty-to-full transition. Same glass, camera and lighting in every panel. Match the semi-flat Visual Style v1 shown only as a style reference: pale flat #F7F8FA background, clean rounded shapes, restrained #344054 outlines, gentle upper-left shading, natural clear colors, no glossy photorealism or 3D render. The references do not define the subject or composition. Use exactly four equal square storyboard panels in a 2×2 grid, read left-to-right then top-to-bottom, no captions, no visible panel frames or decorative borders. Keep the scene centered with 10–15% safe margins in each panel. Each panel is a separate moment from one stable camera view; preserve subject scale, identity, props and background. This is a development-only storyboard candidate, not a production image."
+        }
+      ],
+      "prototypes": null
+    },
+    {
+      "id": "ew-0133",
+      "lemma": "three",
+      "meaningRu": "три",
+      "status": "candidate-animation",
+      "reason": "Постер утверждён и не изменён; последовательные мягкие контуры охватывают целые яблоки по точным bounding boxes.",
+      "poster": {
+        "authority": "approved-production",
+        "path": "app/public/assets/vocabulary/ew-0133.webp",
+        "sha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+        "bytes": 9024,
+        "width": 512,
+        "height": 512,
+        "sourceArtworkPath": "assets/pilot/v1/master/ew-0133.png",
+        "sourceArtworkSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f",
+        "revision": "approved-static-v1"
+      },
+      "sceneId": "three-count-v2",
+      "sceneRevision": "2.0.0",
+      "sceneConfigSha256": "1f88030bb930bceba58592e4db04606e65908a5e3c9b3f6b4f066369930148d6",
+      "sceneConfigPath": "assets/animation-pilot/v2/scene-config.json",
+      "sourceArtworkPath": "assets/pilot/v1/master/ew-0133.png",
+      "sourceArtworkSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f",
+      "attempts": [],
+      "prototypes": {
+        "sceneId": "three-count-v2",
+        "revision": "2.0.0",
+        "raster": [
+          {
+            "path": "assets/animation-pilot/v2/animated/ew-0133-512-q82-one-shot.webp",
+            "sha256": "98606d14fb3e7d855e6106f12c3c75037b69a47e3ea2d1d8fb1f57812b0639e2",
+            "bytes": 20216,
+            "width": 512,
+            "height": 512,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              400,
+              400,
+              400,
+              1200
+            ],
+            "durationMs": 2400,
+            "transitionDurationMs": 1200,
+            "terminalHoldMs": 1200,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          },
+          {
+            "path": "assets/animation-pilot/v2/animated/ew-0133-768-q82-one-shot.webp",
+            "sha256": "f8ae6028dea770421d75ac5e3c69bab16b1de13720fcba5d99cfb52075ce05a0",
+            "bytes": 31798,
+            "width": 768,
+            "height": 768,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              400,
+              400,
+              400,
+              1200
+            ],
+            "durationMs": 2400,
+            "transitionDurationMs": 1200,
+            "terminalHoldMs": 1200,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          },
+          {
+            "path": "assets/animation-pilot/v2/animated/ew-0133-1024-q82-one-shot.webp",
+            "sha256": "8a829fd8b33564dc75af134cb054eb8116629dc963d883d0387e9691259ed694",
+            "bytes": 43970,
+            "width": 1024,
+            "height": 1024,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              400,
+              400,
+              400,
+              1200
+            ],
+            "durationMs": 2400,
+            "transitionDurationMs": 1200,
+            "terminalHoldMs": 1200,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          }
+        ],
+        "sprite": null,
+        "composition": {
+          "kind": "trusted-svg-scene-v2",
+          "sceneId": "three-count-v2",
+          "revision": "2.0.0",
+          "configPath": "assets/animation-pilot/v2/scene-config.json",
+          "configSha256": "1f88030bb930bceba58592e4db04606e65908a5e3c9b3f6b4f066369930148d6",
+          "rendererPath": "assets/animation-pilot/v2/preview/scenes.js",
+          "rendererSha256": "5944665c911f52f927c7ca7c6abdfc1081827ee472c5d195c600bc553c6e3bc5"
+        },
+        "sourceFrames": [
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0133/512/frame-01.png",
+            "sha256": "0af5742ae312c7eab02125713374c01b3b27775c97c383d6b1aa4b1129ece971",
+            "bytes": 234605,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0133/512/frame-02.png",
+            "sha256": "70edf4ec6581ac5d8be5f988feab322096f580f55fc58c5d861c2c8d377cada9",
+            "bytes": 233842,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0133/512/frame-03.png",
+            "sha256": "afc4103b588bf887fe06a7cfcc40c86d2dec0d228e838c29690e723d7e2437c0",
+            "bytes": 232658,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0133/512/frame-04.png",
+            "sha256": "337e5ee45183e557ec92caf75cf0eacf828c8d2039826f4d74a63656df727b87",
+            "bytes": 231224,
+            "width": 512,
+            "height": 512
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0149",
+      "lemma": "up",
+      "meaningRu": "вверх",
+      "status": "candidate-animation",
+      "reason": "Кандидат: исходный сгенерированный красный мяч перемещается относительно неподвижной платформы; второй storyboard отклонён из-за подмены мяча яблоком.",
+      "poster": {
+        "authority": "generated-candidate",
+        "path": "assets/animation-pilot/v2/posters/ew-0149.webp",
+        "sha256": "9321c089ebd6fe6c3a103a489a61f4226dafa8f6e5c9053facd44af4ca5f62ae",
+        "bytes": 2822,
+        "width": 512,
+        "height": 512,
+        "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-1/ew-0149-storyboard.png",
+        "sourceArtworkSha256": "e9b7ad57645a6999c60c252a812e5b70a0c5b55f16d0ce8f016a44b6fa9f7fa4",
+        "revision": "1.0.0"
+      },
+      "sceneId": "up-ball-translation-v1",
+      "sceneRevision": "1.0.0",
+      "sceneConfigSha256": "bba37666a07333fa8cb63fb8ecd4a202ed14c2ceedd150f45a5c7208c8cee5e3",
+      "sceneConfigPath": "assets/animation-pilot/v2/scene-config.json",
+      "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-1/ew-0149-storyboard.png",
+      "sourceArtworkSha256": "e9b7ad57645a6999c60c252a812e5b70a0c5b55f16d0ce8f016a44b6fa9f7fa4",
+      "attempts": [
+        {
+          "attempt": 1,
+          "artifactId": "exec-64c23a29-fc2c-4d5c-af96-632c8f3b6608.png",
+          "sourcePath": "assets/animation-pilot/v2/source/attempt-1/ew-0149-storyboard.png",
+          "sourceSha256": "e9b7ad57645a6999c60c252a812e5b70a0c5b55f16d0ce8f016a44b6fa9f7fa4",
+          "promptSha256": "292e4ed091b4fc87920003523dae1b9feba600dadff5df525d2c3259e5e11d35",
+          "references": [],
+          "prompt": "Use case: illustration-story\nAsset type: development-only educational animation storyboard for an English vocabulary card\nPrimary request: Create a four-stage 2×2 storyboard, read left-to-right then top-to-bottom, showing one red ball moving upward in four small clear increments from just above a low platform to a visibly higher position. Keep the ball shape, camera, platform, and background fixed. This should communicate direction “up,” not a person throwing or catching it.\nStyle/medium: original clean semi-flat editorial illustration, rounded forms, restrained dark gray outlines, gentle upper-left shading.\nScene/backdrop: pale neutral #F7F8FA background.\nComposition/framing: four equal square cells with narrow neutral gutters; red ball and short neutral platform centered with ample safe margins.\nConstraints: exactly one ball and one platform, ball never touches the bottom edge; constant scale and camera; monotonic upward position in each successive frame; no objects appear or disappear.\nAvoid: text, captions, arrows, logos, watermark, frames, people, extra objects, photorealism."
+        },
+        {
+          "attempt": 2,
+          "artifactId": "exec-71a008d4-adcf-47bb-9f44-6d10cb27c421.png",
+          "sourcePath": "assets/animation-pilot/v2/source/attempt-2/ew-0149-storyboard.png",
+          "sourceSha256": "461aa5ca09191d6d31a296a5ce4627727967c8b0ea52f4e8eb41d7b4e3f94311",
+          "promptSha256": "866f0ed6235c90026a320755d2afee87909ce2bb47da4507e0efd771d80a97b9",
+          "references": [
+            "app/public/assets/vocabulary/ew-0040.webp",
+            "app/public/assets/vocabulary/ew-0133.webp"
+          ],
+          "prompt": "Create an original four-stage illustration storyboard of one red ball moving upward in four small strictly increasing steps above one fixed low gray platform. Same ball, scale and camera; do not throw, catch or move the platform. The final ball is clearly higher than the first. Match the semi-flat Visual Style v1 shown only as a style reference: pale flat #F7F8FA background, clean rounded shapes, restrained #344054 outlines, gentle upper-left shading, natural clear colors, no glossy photorealism or 3D render. The references do not define the subject or composition. Use exactly four equal square storyboard panels in a 2×2 grid, read left-to-right then top-to-bottom, no captions, no visible panel frames or decorative borders. Keep the scene centered with 10–15% safe margins in each panel. Each panel is a separate moment from one stable camera view; preserve subject scale, identity, props and background. This is a development-only storyboard candidate, not a production image."
+        }
+      ],
+      "prototypes": {
+        "sceneId": "up-ball-translation-v1",
+        "revision": "1.0.0",
+        "raster": [
+          {
+            "path": "assets/animation-pilot/v2/animated/ew-0149-512-q82-one-shot.webp",
+            "sha256": "a447532cea6f81fbf1035f88bbf4dd7d8f747a7683d2e8392d6809ae9ae84a4a",
+            "bytes": 8062,
+            "width": 512,
+            "height": 512,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              300,
+              350,
+              450,
+              1400
+            ],
+            "durationMs": 2500,
+            "transitionDurationMs": 1100,
+            "terminalHoldMs": 1400,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          }
+        ],
+        "sprite": {
+          "path": "assets/animation-pilot/v2/sprites/ew-0149-4frame-sprite.webp",
+          "sha256": "4400993d7a1de7e925e9637853def159f9544e476c50400aea8843279eb54170",
+          "bytes": 10596,
+          "width": 2048,
+          "height": 512,
+          "kind": "css-frame-sprite-v1",
+          "format": "image/webp",
+          "frameCount": 4,
+          "frameDurationsMs": [
+            300,
+            350,
+            450,
+            1400
+          ],
+          "loopCount": 1,
+          "frameSources": [
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0149/frame-01.png",
+              "sha256": "96b6a6f9b1d69be65b290db66b5aec641c7378432c06097b4989b1b5e81b00e7",
+              "bytes": 37553,
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0149/frame-02.png",
+              "sha256": "1acad4f90c4b439cd41ccf338c364439fa79417204fb21f7b59db7580d11336c",
+              "bytes": 37553,
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0149/frame-03.png",
+              "sha256": "461e24e699b3b7d5fd2c9961b3ae0cf6a0f0ad5ec76a38925d939c68940f01f0",
+              "bytes": 37551,
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "assets/animation-pilot/v2/frames/ew-0149/frame-04.png",
+              "sha256": "af68355e7c09b7c771613154541e80bc9d19e9e99fa474059ac479dc59697f30",
+              "bytes": 37551,
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+        },
+        "composition": null,
+        "sourceFrames": [
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0149/frame-01.png",
+            "sha256": "96b6a6f9b1d69be65b290db66b5aec641c7378432c06097b4989b1b5e81b00e7",
+            "bytes": 37553,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0149/frame-02.png",
+            "sha256": "1acad4f90c4b439cd41ccf338c364439fa79417204fb21f7b59db7580d11336c",
+            "bytes": 37553,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0149/frame-03.png",
+            "sha256": "461e24e699b3b7d5fd2c9961b3ae0cf6a0f0ad5ec76a38925d939c68940f01f0",
+            "bytes": 37551,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/animation-pilot/v2/frames/ew-0149/frame-04.png",
+            "sha256": "af68355e7c09b7c771613154541e80bc9d19e9e99fa474059ac479dc59697f30",
+            "bytes": 37551,
+            "width": 512,
+            "height": 512
+          }
+        ]
+      }
+    }
+  ]
+}

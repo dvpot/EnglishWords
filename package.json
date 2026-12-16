@@ -26,10 +26,14 @@
     "pilot:animation:composition-benchmark": "node scripts/animation-pilot-composition-benchmark.mjs",
     "pilot:animation:verify": "node scripts/animation-pilot-verify-webp.mjs",
     "pilot:animation:qa": "node scripts/animation-pilot-qa.mjs",
+    "pilot:animation:v2:assets": "python3 scripts/prepare-animation-pilot-v2.py",
+    "pilot:animation:v2:manifest": "node scripts/create-animation-pilot-v2-manifest.mjs",
+    "pilot:animation:v2:benchmark": "node scripts/animation-pilot-v2-benchmark.mjs",
+    "pilot:animation:v2:qa": "node scripts/animation-pilot-v2-qa.mjs",
     "validate:animation-pilot": "node scripts/validate-animation-pilot.mjs",
     "validate:content": "node scripts/content-validation.mjs --mode draft",
     "validate:release": "node scripts/content-validation.mjs --mode release",
-    "check": "npm run test && npm run validate:content && npm run validate:animation-pilot && node scripts/verify-legacy-baseline.mjs && node scripts/check-build-output.mjs && node scripts/browser-qa.mjs && npm run pilot:animation:qa",
+    "check": "npm run test && npm run validate:content && npm run validate:animation-pilot && node scripts/verify-legacy-baseline.mjs && node scripts/check-build-output.mjs && node scripts/browser-qa.mjs && npm run pilot:animation:qa && npm run pilot:animation:v2:qa",
     "status": "tgcloud status"
   },
   "devDependencies": {

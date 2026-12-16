@@ -1,0 +1,394 @@
+{
+  "task": "Task 002C-A",
+  "revision": "v2",
+  "generatedAt": "2026-12-16T20:27:59.282Z",
+  "browser": {
+    "engine": "Chromium",
+    "version": "160.0.8195.19"
+  },
+  "deviceEmulationOnly": true,
+  "assertions": [
+    {
+      "name": "give-webp-one-shot-hold-pause-replay",
+      "passed": true,
+      "loopCount": 1,
+      "durationMs": 2500,
+      "networkAnimationRequestsAfterReplay": 2
+    },
+    {
+      "name": "give-css-sprite-same-artwork-state-transition",
+      "passed": true,
+      "animatedWebpBytes": 71076,
+      "cssSpriteBytes": 68544,
+      "finalFrameHash": "e39f3bcab19c6ef4871ca722e3e412a95d437053c9497f2b7df17f8bac7ed342"
+    },
+    {
+      "name": "give-walk-open-up-semantic-art-movement",
+      "passed": true,
+      "scenes": [
+        {
+          "id": "ew-0093",
+          "frameHashChanged": true,
+          "finalStateHeld": true
+        },
+        {
+          "id": "ew-0089",
+          "loopingGait": true
+        },
+        {
+          "id": "ew-0149",
+          "frameHashChanged": true,
+          "finalStateHeld": true
+        }
+      ]
+    },
+    {
+      "name": "clock-pivot-and-three-whole-apple-geometry",
+      "passed": true,
+      "clockFinalTransform": "rotate(6.000 256 250)",
+      "appleTargets": [
+        {
+          "minX": 33,
+          "minY": 180,
+          "maxX": 164,
+          "maxY": 332,
+          "count": 13642
+        },
+        {
+          "minX": 188,
+          "minY": 180,
+          "maxX": 321,
+          "maxY": 333,
+          "count": 13668
+        },
+        {
+          "minX": 346,
+          "minY": 180,
+          "maxX": 477,
+          "maxY": 332,
+          "count": 13728
+        }
+      ]
+    },
+    {
+      "name": "static-and-rejected-scenes-remain-static",
+      "passed": true
+    },
+    {
+      "name": "hidden-no-resume-global-setting-stop-replay",
+      "passed": true
+    },
+    {
+      "name": "prefers-reduced-motion-no-fetch",
+      "passed": true
+    },
+    {
+      "name": "initially-hidden-document-no-fetch-no-resume",
+      "passed": true
+    },
+    {
+      "name": "hidden-before-autoplay-delay-cancels-fetch",
+      "passed": true
+    },
+    {
+      "name": "slow-request-rapid-switch-generation-guard",
+      "passed": true
+    },
+    {
+      "name": "failed-replay-preserves-error-status",
+      "passed": true
+    },
+    {
+      "name": "quiz-answer-hidden-visually-and-accessibly-until-reveal",
+      "passed": true,
+      "hiddenOptionLabels": "Карточка 1 Карточка 2 Карточка 3 Карточка 4 Карточка 5 Карточка 6 Карточка 7 Карточка 8 Карточка 9"
+    },
+    {
+      "name": "mobile-viewports-dpr-safe-area-large-text",
+      "passed": true,
+      "samples": 15,
+      "largeText": {
+        "scrollWidth": 568,
+        "viewportWidth": 568,
+        "safeTop": "32px",
+        "safeBottom": "28px"
+      }
+    },
+    {
+      "name": "dpr-2-3-4-resolution-selection-and-screenshots",
+      "passed": true,
+      "samples": 9
+    }
+  ],
+  "mobileViewportSamples": [
+    {
+      "width": 320,
+      "height": 568,
+      "displaySizeCssPx": 160,
+      "scrollWidth": 320,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "displaySizeCssPx": 200,
+      "scrollWidth": 320,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "displaySizeCssPx": 240,
+      "scrollWidth": 320,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "displaySizeCssPx": 160,
+      "scrollWidth": 360,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "displaySizeCssPx": 200,
+      "scrollWidth": 360,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "displaySizeCssPx": 240,
+      "scrollWidth": 360,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "displaySizeCssPx": 160,
+      "scrollWidth": 390,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "displaySizeCssPx": 200,
+      "scrollWidth": 390,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "displaySizeCssPx": 240,
+      "scrollWidth": 390,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "displaySizeCssPx": 160,
+      "scrollWidth": 430,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "displaySizeCssPx": 200,
+      "scrollWidth": 430,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "displaySizeCssPx": 240,
+      "scrollWidth": 430,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "displaySizeCssPx": 160,
+      "scrollWidth": 568,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "displaySizeCssPx": 200,
+      "scrollWidth": 568,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "displaySizeCssPx": 240,
+      "scrollWidth": 568,
+      "touchTargetsMinCssPx": 44
+    }
+  ],
+  "highDensityResolutionSamples": [
+    {
+      "displaySizeCssPx": 160,
+      "dpr": 2,
+      "selectedSourcePx": 512,
+      "selectedPath": "/assets/animation-pilot/v2/animated/ew-0040-512-q82-one-shot.webp",
+      "screenshot": "assets/animation-pilot/v2/qa/mobile-css160-dpr2.png",
+      "image": {
+        "x": 115,
+        "y": 515.5625,
+        "width": 160,
+        "height": 160,
+        "right": 275,
+        "bottom": 675.5625
+      }
+    },
+    {
+      "displaySizeCssPx": 200,
+      "dpr": 2,
+      "selectedSourcePx": 512,
+      "selectedPath": "/assets/animation-pilot/v2/animated/ew-0040-512-q82-one-shot.webp",
+      "screenshot": "assets/animation-pilot/v2/qa/mobile-css200-dpr2.png",
+      "image": {
+        "x": 95,
+        "y": 495.5625,
+        "width": 200,
+        "height": 200,
+        "right": 295,
+        "bottom": 695.5625
+      }
+    },
+    {
+      "displaySizeCssPx": 240,
+      "dpr": 2,
+      "selectedSourcePx": 512,
+      "selectedPath": "/assets/animation-pilot/v2/animated/ew-0040-512-q82-one-shot.webp",
+      "screenshot": "assets/animation-pilot/v2/qa/mobile-css240-dpr2.png",
+      "image": {
+        "x": 75,
+        "y": 475.5625,
+        "width": 240,
+        "height": 240,
+        "right": 315,
+        "bottom": 715.5625
+      }
+    },
+    {
+      "displaySizeCssPx": 160,
+      "dpr": 3,
+      "selectedSourcePx": 512,
+      "selectedPath": "/assets/animation-pilot/v2/animated/ew-0040-512-q82-one-shot.webp",
+      "screenshot": "assets/animation-pilot/v2/qa/mobile-css160-dpr3.png",
+      "image": {
+        "x": 115,
+        "y": 515.5625,
+        "width": 160,
+        "height": 160,
+        "right": 275,
+        "bottom": 675.5625
+      }
+    },
+    {
+      "displaySizeCssPx": 200,
+      "dpr": 3,
+      "selectedSourcePx": 768,
+      "selectedPath": "/assets/animation-pilot/v2/animated/ew-0040-768-q82-one-shot.webp",
+      "screenshot": "assets/animation-pilot/v2/qa/mobile-css200-dpr3.png",
+      "image": {
+        "x": 95,
+        "y": 495.5625,
+        "width": 200,
+        "height": 200,
+        "right": 295,
+        "bottom": 695.5625
+      }
+    },
+    {
+      "displaySizeCssPx": 240,
+      "dpr": 3,
+      "selectedSourcePx": 768,
+      "selectedPath": "/assets/animation-pilot/v2/animated/ew-0040-768-q82-one-shot.webp",
+      "screenshot": "assets/animation-pilot/v2/qa/mobile-css240-dpr3.png",
+      "image": {
+        "x": 75,
+        "y": 475.5625,
+        "width": 240,
+        "height": 240,
+        "right": 315,
+        "bottom": 715.5625
+      }
+    },
+    {
+      "displaySizeCssPx": 160,
+      "dpr": 4,
+      "selectedSourcePx": 768,
+      "selectedPath": "/assets/animation-pilot/v2/animated/ew-0040-768-q82-one-shot.webp",
+      "screenshot": "assets/animation-pilot/v2/qa/mobile-css160-dpr4.png",
+      "image": {
+        "x": 115,
+        "y": 515.5625,
+        "width": 160,
+        "height": 160,
+        "right": 275,
+        "bottom": 675.5625
+      }
+    },
+    {
+      "displaySizeCssPx": 200,
+      "dpr": 4,
+      "selectedSourcePx": 1024,
+      "selectedPath": "/assets/animation-pilot/v2/animated/ew-0040-1024-q82-one-shot.webp",
+      "screenshot": "assets/animation-pilot/v2/qa/mobile-css200-dpr4.png",
+      "image": {
+        "x": 95,
+        "y": 495.5625,
+        "width": 200,
+        "height": 200,
+        "right": 295,
+        "bottom": 695.5625
+      }
+    },
+    {
+      "displaySizeCssPx": 240,
+      "dpr": 4,
+      "selectedSourcePx": 1024,
+      "selectedPath": "/assets/animation-pilot/v2/animated/ew-0040-1024-q82-one-shot.webp",
+      "screenshot": "assets/animation-pilot/v2/qa/mobile-css240-dpr4.png",
+      "image": {
+        "x": 75,
+        "y": 475.5625,
+        "width": 240,
+        "height": 240,
+        "right": 315,
+        "bottom": 715.5625
+      }
+    }
+  ],
+  "totalBrowserErrors": 0,
+  "expectedNetworkFailureEvents": [
+    {
+      "url": "http://127.0.0.1:36799/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
+      "reason": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:36799/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
+      "reason": "net::ERR_FAILED"
+    },
+    {
+      "console": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:36799/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
+      "reason": "net::ERR_FAILED"
+    },
+    {
+      "console": "Failed to load resource: net::ERR_FAILED"
+    }
+  ],
+  "notes": [
+    "Playwright viewport/DPR результаты не являются испытанием Telegram WebView или физического устройства.",
+    "Для state-change WebP запускается один раз и удерживает финальный кадр; остановка возвращает к poster, повтор начинается по действию пользователя.",
+    "SVG сцены используют постоянные элементы и меняют transform/visibility; eye остаётся static-only по Review v1.",
+    "Кандидаты generated-art имеют только native 512px мастер; при DPR 3/4 выбирается 512px без искусственного увеличения входного изображения."
+  ]
+}

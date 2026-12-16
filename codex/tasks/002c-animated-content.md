@@ -19,3 +19,9 @@
 ## Независимый Review 002C-A v1 (16.12.2026)
 
 **REVISE — 002C-A остаётся активным.** [Review и критерии R1–R5](../reviews/002c-a-review.md) на HEAD `284c17afb9a210275ba7746ce0b60fec3fcdaae7`. 56 статических SHA и девять анимированных WebP независимо сверены, 117 кадров декодированы; CI на точном HEAD 96/96. Выявлены неверная геометрия eye/three, неполный пилот (5 missing), меж-ID подмена в схеме/validator и пробелы quiz/visibility/replay/mobile QA. Исполнитель Codex: одна исправительная итерация по R1–R5, новая ревизия кандидатов, фактический отчёт и повторный Review. Старую v1 сохранить, production ресурсы не менять. 002C-B не активировать, B06 v2 ожидает. Без merge/release/deploy.
+
+## Исправления независимого Review R1–R5 (17.12.2026 UTC)
+
+По [Review на head `284c17a`](https://github.com/dvpot/EnglishWords/blob/task/002-content-production/codex/reviews/002c-a-review.md) подготовлена отдельная [revision v2 и отчёт R1–R5](../../assets/animation-pilot/v2/REPORT_002C-A-R1-R5.md). Исправлены геометрия `clock`/`three`, отклонён неверный `eye` overlay, сохранены и сравнены повторные ImageGen storyboard для пяти сцен; `full` оставлен static-only. Добавлены schema v2, adversarial-проверки привязки ID/scene/raster/provenance, измеренные decode/payload-данные, мобильная матрица, accessibility/quiz, скрытая вкладка и управление воспроизведением. Утверждённые SHA и production static gate не изменялись; B06 v1 и 56 approved / 94 planned сохранены.
+
+Сценарный QA v2 прошёл: 14 групп проверок, 15 viewport samples, 9 DPR/размер samples, 0 неожиданных browser errors; результаты и снимки записаны в `assets/animation-pilot/v2/qa/`. `npm run check` прошёл локально: 102/102 теста, content validation 150/150, валидаторы v1/v2, baseline 82/82, draft build и browser QA v1/v2. CI и повторный независимый Review фиксируются на новом commit. 002C-A остаётся активным до Review и решения владельца. Не переходить к 002C-B/B06 v2 и не выполнять merge/release/deploy.

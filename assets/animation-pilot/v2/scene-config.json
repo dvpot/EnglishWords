@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "scenes": [
+    {
+      "id": "ew-0040",
+      "sceneId": "clock-tick-v2",
+      "revision": "2.1.0",
+      "kind": "trusted-svg-overlay-v2",
+      "posterPath": "assets/vocabulary/ew-0040.webp",
+      "sourceArtworkPath": "assets/batches/B04/v1/master/ew-0040.png",
+      "geometry": { "center": [256, 250], "handTipAt12": [256, 114], "handSweepDegrees": [0, 1.5, 3, 4.5, 6] },
+      "meaning": "Часы: красная секундная стрелка делает один естественный шаг на 6° к следующей минутной отметке за 1 секунду и удерживает положение; исходные часовая и минутная стрелки не меняются.",
+      "frameDurationsMs": [250, 250, 250, 250, 1000],
+      "transitionDurationMs": 1000,
+      "terminalHoldMs": 1000,
+      "loopCount": 1
+    },
+    {
+      "id": "ew-0042",
+      "sceneId": null,
+      "revision": "2.0.0",
+      "kind": "static-only",
+      "posterPath": "assets/vocabulary/ew-0042.webp",
+      "reason": "В Review v1 кольцо оказалось на щеке/ухе, а не на глазу. Постер сохраняется; неверный overlay отклонён."
+    },
+    {
+      "id": "ew-0074",
+      "sceneId": "give-transfer-v1",
+      "revision": "1.0.0",
+      "kind": "generated-storyboard-raster-v1",
+      "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-2/ew-0074-storyboard.png",
+      "storyStateSequence": ["woman holds book", "woman extends book", "both hold book during handoff", "man holds book; woman has empty hands"],
+      "frameDurationsMs": [300, 350, 450, 1400],
+      "transitionDurationMs": 1100,
+      "terminalHoldMs": 1400,
+      "loopCount": 1,
+      "meaning": "Один зелёный экземпляр книги переходит от женщины к мужчине; финальное владение меняется."
+    },
+    {
+      "id": "ew-0087",
+      "sceneId": null,
+      "revision": "2.0.0",
+      "kind": "static-only",
+      "posterPath": "assets/vocabulary/ew-0087.webp",
+      "reason": "Утверждённая статическая сцена уже показывает стакан у рта; дополнительное действие без корректной сцены руки/стакана не добавляется."
+    },
+    {
+      "id": "ew-0089",
+      "sceneId": "walk-gait-cycle-v1",
+      "revision": "1.0.0",
+      "kind": "generated-storyboard-raster-v1",
+      "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-2/ew-0089-storyboard.png",
+      "storyStateSequence": ["left foot forward", "feet pass", "right foot forward", "feet pass"],
+      "frameDurationsMs": [350, 350, 350, 350],
+      "transitionDurationMs": 1400,
+      "terminalHoldMs": 0,
+      "loopCount": 0,
+      "meaning": "Один персонаж выполняет спокойный цикл ходьбы; камера, одежда и масштаб постоянны."
+    },
+    {
+      "id": "ew-0093",
+      "sceneId": "door-open-state-v1",
+      "revision": "1.0.0",
+      "kind": "generated-storyboard-raster-v1",
+      "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-2/ew-0093-storyboard.png",
+      "storyStateSequence": ["door closed", "door slightly open", "door halfway open", "door open"],
+      "frameDurationsMs": [300, 350, 450, 1400],
+      "transitionDurationMs": 1100,
+      "terminalHoldMs": 1400,
+      "loopCount": 1,
+      "meaning": "Одна дверь поворачивается на закреплённых петлях из закрытого положения в открытое; состояние сохраняется в финале."
+    },
+    {
+      "id": "ew-0119",
+      "sceneId": null,
+      "revision": "1.0.0",
+      "kind": "candidate-static-only",
+      "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-2/ew-0119-storyboard.png",
+      "reason": "Стакан остаётся полным во всех кадрах, но колебание поверхности почти не меняет читаемость прилагательного full. Статический кандидат; не показывать наполнение."
+    },
+    {
+      "id": "ew-0133",
+      "sceneId": "three-count-v2",
+      "revision": "2.0.0",
+      "kind": "trusted-svg-overlay-v2",
+      "posterPath": "assets/vocabulary/ew-0133.webp",
+      "sourceArtworkPath": "assets/pilot/v1/master/ew-0133.png",
+      "geometry": {
+        "targetBounds": [
+          { "id": "apple-left", "x": 27, "y": 171, "width": 146, "height": 174 },
+          { "id": "apple-center", "x": 179, "y": 171, "width": 152, "height": 174 },
+          { "id": "apple-right", "x": 337, "y": 171, "width": 148, "height": 174 }
+        ],
+        "maxTargetCenterErrorPx": 8,
+        "minimumTargetCoverage": 0.98
+      },
+      "meaning": "Ровно три исходных яблока сохраняются; мягкие контуры появляются последовательно слева направо и в финале покрывают все три целых объекта.",
+      "frameDurationsMs": [400, 400, 400, 1200],
+      "transitionDurationMs": 1200,
+      "terminalHoldMs": 1200,
+      "loopCount": 1
+    },
+    {
+      "id": "ew-0149",
+      "sceneId": "up-ball-translation-v1",
+      "revision": "1.0.0",
+      "kind": "generated-raster-layer-v1",
+      "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-1/ew-0149-storyboard.png",
+      "geometry": { "object": "red ball", "fixedObject": "platform", "upwardOffsetsPx": [0, 16, 32, 48], "sourceBallBoundsPx": [190, 284, 316, 398] },
+      "frameDurationsMs": [300, 350, 450, 1400],
+      "transitionDurationMs": 1100,
+      "terminalHoldMs": 1400,
+      "loopCount": 1,
+      "meaning": "Один сгенерированный красный мяч поднимается относительно неподвижной платформы; новая геометрия не рисуется вручную."
+    }
+  ]
+}
