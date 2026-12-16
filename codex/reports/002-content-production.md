@@ -336,3 +336,15 @@ GitHub Actions на импортном коммите `4baf7e06272a3e0e3caa7a85a
 - `git diff --cached --check` — успешно для staged-файлов.
 
 Коммит с B05 отправлен в `task/002-content-production`: `630fe8a69d50d21ce67850269672922c8ba9bf6a`. GitHub Actions прошли: [push CI #125](https://github.com/dvpot/EnglishWords/actions/runs/49783111590), [PR CI #126](https://github.com/dvpot/EnglishWords/actions/runs/49783121885). Независимый [ChatGPT Review запрошен в PR #2](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7768730626) на этом head; ответ ожидается. Все десять WebP остаются кандидатами; требуется отдельное SHA-bound решение владельца. Импорт B05 и переход к B06 не выполняются до Review, решения владельца и приёмки импорта. PR #2 остаётся draft; merge, release и Telegram deployment не выполняются.
+
+## Импорт утверждённой B05 — 16.12.2026 UTC
+
+Решение владельца на 10 точных WebP SHA зарегистрировано в [B05_OWNER_DECISION.md](../../docs/content/B05_OWNER_DECISION.md). Ветка синхронизирована с GitHub до `0343e1ca9bf87b585409a2877a0776854ecc019b`. Существующий batch importer выполнен последовательно: dry-run проверил 10/10 ID, первый импорт добавил все десять WebP, повтор вернул 10/10 как `alreadyImported`. Бинарные файлы после решения не менялись. Production manifest содержит 56 `approved` / 94 `planned`, в `app/public/assets/vocabulary/` — 56 WebP; прежние 46 tracked-файлов сохранены.
+
+Локальные проверки выполнены на Node.js `24.24.0` / npm `11.21.3`:
+
+- `npm run check` — успешно: 88/88 тестов, content validation 150/150, 150 source-verified IPA, legacy baseline 82/82 записей и 44/44 исторических image blobs, воспроизводимый draft payload SHA-256 `885c050942e68617a6da2dccf1f79ae7c8f63d28b1d8e9c97eda14776df4d44e`, Browser QA passed.
+- `npm run validate:release` — ожидаемый код 1, 282 ошибки из-за 94 оставшихся `planned` ресурсов. Release gate закрыт; `dist/` отсутствует.
+- `git diff --check` и `git diff --cached --check` — успешно.
+
+Импортный коммит `894a48e` отправлен в `task/002-content-production`. GitHub Actions на нём прошли: [push CI #129](https://github.com/dvpot/EnglishWords/actions/runs/49796829456) и [PR CI #130](https://github.com/dvpot/EnglishWords/actions/runs/49796840718). Следующий шаг — независимый ChatGPT Review импорта B05; B06 только после приёмки. PR #2 остаётся draft; merge, release и публикация в Telegram не выполняются.

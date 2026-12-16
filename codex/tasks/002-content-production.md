@@ -1,6 +1,6 @@
 # Task 002 — редакционная проверка и производство иллюстраций
 
-Статус: активен, Task 002B. Импорт B03 и P03 реализованы; локальный check и GitHub Actions CI #99/#100 прошли, независимый ChatGPT Review импорта запрошен и ожидает приёмки. Исполнители: Codex (проверка, документация, обработка ресурсов и тесты), ChatGPT (редакционное решение и Review), владелец (утверждение стиля и отдельных эталонов). Ветка: task/002-content-production. Основание: Task 001 принят, PR #1 объединён в main, 4d507c6bce5b8cd93a6b0cce0f3d032ea6381602.
+Статус: активен, Task 002B. Импорт B05 завершён, production manifest содержит 56 approved / 94 planned; локальный check и GitHub Actions CI #129/#130 успешны. Следующий шаг — независимый ChatGPT Review импорта B05; B06 только после его приёмки. Исполнители: Codex (проверка, документация, обработка ресурсов и тесты), ChatGPT (редакционное решение и Review), владелец (утверждение стиля и отдельных эталонов). Ветка: task/002-content-production, PR #2 draft. Основание: Task 001 принят, PR #1 объединён в main, 4d507c6bce5b8cd93a6b0cce0f3d032ea6381602.
 
 ## Этап A — выполнить сейчас
 1. Прочитать AGENTS.md и документацию. Общаться с владельцем строго на русском языке. Перевести существующую авторскую документацию, включая README/AGENTS/WORKFLOW (уже переведены, проверить), архитектуру, миграцию, публикацию, стратегию контента, style guide, pipeline, историческое задание/отчёт/review Task 001. Сохранить все факты, команды, ссылки, SHA, критерии и ограничения. Оригинал docs/tgcloud-sdk.md и внешние лицензии сохранить; промпты и английский учебный материал не переводить. Не переписывать историю Git.
@@ -133,5 +133,17 @@ P01 принят на head ddb26c055c0ab7c999ab7d9ed33356cad429bdad. См. [не
 ## Независимый Review B05 (16.12.2026)
 [Review](../reviews/002-b05-review.md) принят. 10/10 WebP просмотрены, SHA и размеры независимо подтверждены, P03 успешно отработал. Текущий шаг — решение владельца по десяти конкретным SHA, затем Codex импортирует существующим importer, выполняет проверки, CI, отчёт и запрос ChatGPT Review. 46 approved / 104 planned до импорта, цель 56/94. B06 только после приёмки B05. Не merge/release/deploy. Не запрашивать повторное разрешение на производство.
 
-## Активный шаг — импорт утверждённой B05 (16.12.2026 UTC)
-Владелец утвердил все десять конкретных WebP B05, решение зарегистрировано в [B05_OWNER_DECISION.md](../../docs/content/B05_OWNER_DECISION.md), все ownerReview approved. Исполнитель Codex. Использовать существующий batch importer: dry-run, импорт, повтор для идемпотентности. Цель 56 approved / 94 planned, прежние 46 неизменны; актуализировать статус B05 после импорта. npm run check, validate:release (ожидаемый отказ), git diff --check, CI, отчёт и ChatGPT Review. Не менять утверждённые бинарные файлы и importer без конкретного дефекта. B06 (10 places-transport candidates) только после независимой приёмки импорта B05. Не merge/release/deploy. Этот раздел — актуальная контрольная точка; прежние состояния исторические.
+## Решение владельца и план импорта B05 (16.12.2026 UTC)
+Владелец утвердил все десять конкретных WebP B05, решение зарегистрировано в [B05_OWNER_DECISION.md](../../docs/content/B05_OWNER_DECISION.md), все ownerReview approved. Исполнитель Codex. Использовать существующий batch importer: dry-run, импорт, повтор для идемпотентности. Цель 56 approved / 94 planned, прежние 46 неизменны; актуализировать статус B05 после импорта. npm run check, validate:release (ожидаемый отказ), git diff --check, CI, отчёт и ChatGPT Review. Не менять утверждённые бинарные файлы и importer без конкретного дефекта. B06 (10 places-transport candidates) только после независимой приёмки импорта B05. Не merge/release/deploy. Этот раздел фиксирует план на момент решения владельца.
+
+## Импорт B05 выполнен — 16.12.2026 UTC
+
+Решение владельца на 10 точных WebP SHA зарегистрировано в [B05_OWNER_DECISION.md](../../docs/content/B05_OWNER_DECISION.md). Ветка синхронизирована с GitHub до `0343e1ca9bf87b585409a2877a0776854ecc019b`. Существующий batch importer выполнен последовательно: dry-run проверил 10/10 ID, первый импорт добавил все десять WebP, повтор вернул 10/10 как `alreadyImported`. Бинарные файлы после решения не менялись. Production manifest содержит 56 `approved` / 94 `planned`, в `app/public/assets/vocabulary/` — 56 WebP; прежние 46 tracked-файлов сохранены.
+
+Локальные проверки выполнены на Node.js `24.24.0` / npm `11.21.3`:
+
+- `npm run check` — успешно: 88/88 тестов, content validation 150/150, 150 source-verified IPA, legacy baseline 82/82 записей и 44/44 исторических image blobs, воспроизводимый draft payload SHA-256 `885c050942e68617a6da2dccf1f79ae7c8f63d28b1d8e9c97eda14776df4d44e`, Browser QA passed.
+- `npm run validate:release` — ожидаемый код 1, 282 ошибки из-за 94 оставшихся `planned` ресурсов. Release gate закрыт; `dist/` отсутствует.
+- `git diff --check` и `git diff --cached --check` — успешно.
+
+Импортный коммит `894a48e` отправлен в `task/002-content-production`. GitHub Actions на нём прошли: [push CI #129](https://github.com/dvpot/EnglishWords/actions/runs/49796829456) и [PR CI #130](https://github.com/dvpot/EnglishWords/actions/runs/49796840718). Следующий шаг — независимый ChatGPT Review импорта B05; B06 только после приёмки. PR #2 остаётся draft; merge, release и публикация в Telegram не выполняются.
