@@ -319,3 +319,20 @@ Dry-run проверил 9/9 кандидатов без записи. Перв�
 - `git diff --check` — успешно.
 
 GitHub Actions на импортном коммите `4baf7e06272a3e0e3caa7a85abc5a20619dba0f1` прошли успешно: [push CI #113](https://github.com/dvpot/EnglishWords/actions/runs/49755463602) и [PR CI #114](https://github.com/dvpot/EnglishWords/actions/runs/49755471086). Повторный CI на head `63ade233513d965933a42db674feb6d1e6fae7f6` также прошёл: [push CI #115](https://github.com/dvpot/EnglishWords/actions/runs/49756017031) и [PR CI #116](https://github.com/dvpot/EnglishWords/actions/runs/49756029596). Независимый [ChatGPT Review импорта B04 запрошен в PR #2](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7764480604); приёмка ожидается. B05 только после приёмки Review. PR остаётся draft; merge, release и публикация в Telegram не выполняются.
+
+## B05 — части тела: кандидаты подготовлены, 16.12.2026 UTC
+
+Подготовлены 10/10 реальных иллюстраций `ew-0041`–`ew-0050` по [спецификации B05](../../docs/content/B05_BODY.md). Для каждого кандидата сохранены отдельные source PNG 1254 × 1254, master PNG 1024 × 1024 и review WebP 512 × 512 в `assets/batches/B05/v1/`, вне `app/public`. Полные prompts, output IDs встроенного генератора, использованные ID утверждённых референсов, SHA-256, размеры, проверки и визуальный QA записаны в [manifest](../../assets/batches/B05/v1/manifest.json); превью и критерии независимого Review — в [пакете B05](../../docs/content/B05_REVIEW.md). Использовался встроенный ImageGen; OpenAI API и CLI не вызывались.
+
+Для растеризации применён существующий `scripts/prepare-batch-image.mjs`: Chromium canvas sRGB, edge-connected flood fill связанного с границей фона в пределах ±12 каналов к `#F7F8FA`, WebP quality 0.82 на Playwright 1.66.0 / Chromium 160.0.8195.19. Все десять WebP имеют 512 × 512, декодируются, непрозрачны, содержат один статический кадр и очищены от ICC/EXIF/XMP. Размеры — 4 724–12 800 байт, каждый ниже жёсткого лимита 100 KiB и ниже целевого диапазона 25–70 KiB; размер не увеличивался искусственно. Максимальное отклонение четырёх угловых проб WebP от `#F7F8FA` — 1 RGB, разброс — 0. SHA всех 30 финальных source/master/WebP уникальны. Несоответствующие первые варианты nose, foot и hair сохранены в `superseded/` с причинами в manifest.
+
+Существующий P03 `validateBatchCandidateManifest` успешно проверил реальный B05 manifest с ожидающими independent Review и owner decisions: прошли все 10 ID, соответствие каталогу и production plan, provenance, пути, размеры, байты, SHA-256 и Chromium decoding WebP. Production manifest и `app/public` не изменялись; состояние остаётся 46 approved / 104 planned.
+
+Локальные проверки выполнены на Node.js `24.24.0` / npm `11.21.3`:
+
+- `npm run check` — успешно: 88/88 тестов, content validation 150/150 (150 IPA source-verified), legacy baseline 82/82 записей и 44/44 исторических image blobs, воспроизводимый draft payload SHA-256 `65c564f764ee4167651ada326915a743dd7f47831efc9563cf91db6a582ae5cd`, Browser QA passed.
+- `npm run validate:release` — ожидаемый код 1, 312 блокирующих ошибок из-за 104 оставшихся `planned` изображений; release gate закрыт.
+- P03 preflight — успешно, `validated`: `ew-0041`–`ew-0050`.
+- `git diff --cached --check` — успешно для staged-файлов.
+
+Следующий шаг — отправить ветку, подтвердить GitHub Actions CI и запросить независимый ChatGPT Review в PR #2. Все десять WebP остаются кандидатами; требуется отдельное SHA-bound решение владельца. Импорт B05 и переход к B06 не выполняются до Review, решения владельца и приёмки импорта. PR #2 остаётся draft; merge, release и Telegram deployment не выполняются.

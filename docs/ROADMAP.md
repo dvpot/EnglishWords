@@ -9,5 +9,5 @@
 ## Контрольная точка (16.12.2026 UTC)
 - Пилот, B01–B04, P01–P03 приняты.
 - [Приёмка импорта B04](../codex/reviews/002-b04-import-acceptance.md) — завершена.
-- Активна [B05](content/B05_BODY.md), 10 кандидатов, preflight и независимый Review.
+- [B05](content/B05_BODY.md): 10/10 реальных кандидатов подготовлены; source, master и WebP сохранены вне `app/public`, P03 preflight и локальные проверки пройдены. Следующий шаг — CI на ветке и независимый ChatGPT Review, затем отдельное решение владельца по каждому SHA.
 - 46/150 approved, 104 planned. PR #2 draft, release gate закрыт. Без публикации.
