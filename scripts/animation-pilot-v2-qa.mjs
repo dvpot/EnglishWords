@@ -71,6 +71,12 @@ async function waitForApp(page) {
   }, null, { timeout: 5000 });
 }
 
+async function replaySelectedMode(page, expectedState) {
+  await page.waitForFunction(() => !document.querySelector('#replay').disabled, null, { timeout: 10000 });
+  await page.locator('#replay').click();
+  await page.waitForFunction((state) => window.__animationPilot.state === state, expectedState, { timeout: 10000 });
+}
+
 async function layout(page) {
   return page.evaluate(() => {
     const rect = (element) => {
@@ -170,7 +176,7 @@ try {
 
   await page.locator('#word-select').selectOption('ew-0040');
   await page.locator('#mode-select').selectOption('trusted-svg');
-  await page.waitForFunction(() => window.__animationPilot.state === 'trusted-svg', null, { timeout: 5000 });
+  await replaySelectedMode(page, 'trusted-svg');
   const clockStartHash = await screenshotSha(page);
   await page.waitForTimeout(1100);
   const clockFinalHash = await screenshotSha(page);
@@ -187,7 +193,7 @@ try {
 
   await page.locator('#word-select').selectOption('ew-0133');
   await page.locator('#mode-select').selectOption('trusted-svg');
-  await page.waitForFunction(() => window.__animationPilot.state === 'trusted-svg', null, { timeout: 5000 });
+  await replaySelectedMode(page, 'trusted-svg');
   const actualBoxes = await page.locator('#svg-overlay rect').evaluateAll((nodes) => nodes.map((node) => ({
     x: Number(node.getAttribute('x')), y: Number(node.getAttribute('y')),
     width: Number(node.getAttribute('width')), height: Number(node.getAttribute('height')),
