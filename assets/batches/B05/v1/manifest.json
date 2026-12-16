@@ -3,7 +3,7 @@
   "batchId": "B05",
   "batchName": "body",
   "revision": "1",
-  "status": "candidate-set-ready-for-owner-review",
+  "status": "approved-by-owner-pending-import",
   "generatedOn": "2026-12-16",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -128,7 +128,7 @@
     "productionPlanned": 104,
     "previousApprovedUnchanged": 46,
     "ownerApprovalRequired": true,
-    "ownerApprovalStatus": "pending",
+    "ownerApprovalStatus": "approved",
     "importStatus": "not-started"
   },
   "supersededCandidates": [
@@ -244,7 +244,7 @@
       "lemma": "head",
       "translation": "голова",
       "visualBrief": "Neutral fully clothed character pointing to head",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-199b7b86-1132-4b85-af67-2318e24d4981.png",
         "referenceIds": [
@@ -321,13 +321,13 @@
       },
       "visualQa": "Взрослый полностью одет; вся голова видна, рука касается её верхней части. Цель — голова целиком, а не волосы.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0041.webp",
+        "reviewedFileSha256": "a1b5675927f982e11ccceb036b2265c8130f70fc90ce1729ec2f62b65d902e7b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -335,7 +335,7 @@
       "lemma": "eye",
       "translation": "глаз",
       "visualBrief": "Neutral face with one eye gently highlighted",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-6a027a4d-97d4-47a9-b5bf-3d581a32ab2c.png",
         "referenceIds": [
@@ -412,13 +412,13 @@
       },
       "visualQa": "На нейтральном лице выделен ровно один глаз; второй глаз естественный, указатель не закрывает цель.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0042.webp",
+        "reviewedFileSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -426,7 +426,7 @@
       "lemma": "ear",
       "translation": "ухо",
       "visualBrief": "Side view of neutral head with ear highlighted",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-6e02e60a-39a0-4317-a7d9-54fef527452c.png",
         "referenceIds": [
@@ -503,13 +503,13 @@
       },
       "visualQa": "Профиль показывает открытое ухо; волосы убраны, украшений нет.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0043.webp",
+        "reviewedFileSha256": "40a5087a4a73d9f566f39524f226fbf1d8eeb29dafefc2a5920e2bad47726be3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -517,7 +517,7 @@
       "lemma": "nose",
       "translation": "нос",
       "visualBrief": "Neutral face with nose highlighted",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-9650f10f-f26c-488a-9b03-4693ffe3b058.png",
         "referenceIds": [
@@ -594,13 +594,13 @@
       },
       "visualQa": "Нос подчёркнут маленьким синим указателем с видимым зазором; нет карикатуры или медицинской схемы.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0044.webp",
+        "reviewedFileSha256": "183bb825585f515fadf336ef517e2b2abf216290f1e76d295d0addb0d343250f",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -608,7 +608,7 @@
       "lemma": "mouth",
       "translation": "рот",
       "visualBrief": "Neutral face with mouth highlighted",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-daf418df-c6cc-4424-9f8f-c3e7670663bf.png",
         "referenceIds": [
@@ -685,13 +685,13 @@
       },
       "visualQa": "Рот слегка открыт и отмечен указателем ниже губ с зазором; внутреннее строение рта не детализировано.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0045.webp",
+        "reviewedFileSha256": "3e5aa9fabd566ec14c0ef026b6107d045d65f921d57ab8825821b5e849ec5435",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -699,7 +699,7 @@
       "lemma": "hand",
       "translation": "кисть руки",
       "visualBrief": "One open hand with wrist visible",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-7abf141c-a383-43f6-8781-27dbb52b1a68.png",
         "referenceIds": [
@@ -776,13 +776,13 @@
       },
       "visualQa": "Открытая кисть, ровно пять пальцев, запястье продолжается в манжету; кисть не отсоединена.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0046.webp",
+        "reviewedFileSha256": "af8c42420b1aa17b585fb714b26428cff2e4da0b70c162a7acd422ad6d326382",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -790,7 +790,7 @@
       "lemma": "arm",
       "translation": "рука (от плеча до кисти)",
       "visualBrief": "Fully clothed character with entire arm highlighted",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-a34991ef-bebc-4fc9-b05e-864541d776e7.png",
         "referenceIds": [
@@ -867,13 +867,13 @@
       },
       "visualQa": "Одетая фигура показывает руку целиком от плеча через локоть до запястья; кисть видна, выделена рука, а не только ладонь.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0047.webp",
+        "reviewedFileSha256": "b14ae8b71442f6eddb86f224ee40d429064bd132b0fda497f86a1eb423e5c314",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -881,7 +881,7 @@
       "lemma": "leg",
       "translation": "нога",
       "visualBrief": "Fully clothed character with one leg highlighted",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-14347622-eabf-43a4-9b2b-b86bedbdb23b.png",
         "referenceIds": [
@@ -958,13 +958,13 @@
       },
       "visualQa": "Одетая фигура показана целиком; одна штанина выделена от бедра до голеностопа, колено читается, обувь не выделена.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0048.webp",
+        "reviewedFileSha256": "5886f2654a0a815de6e2ad487b1d7358695e20dbc5186c6e402b6dc90cbf149c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -972,7 +972,7 @@
       "lemma": "foot",
       "translation": "ступня",
       "visualBrief": "Neutral foot in a plain sock, ankle visible",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-4152fc71-36e4-413f-842d-29afeca9f5a9.png",
         "referenceIds": [
@@ -1049,13 +1049,13 @@
       },
       "visualQa": "Один носок закрывает всю стопу и голеностоп; видны форма пальцев, пятка и нижняя часть ноги с манжетой брюк; второй стопы и обуви нет.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0049.webp",
+        "reviewedFileSha256": "22a5a948b0dc0d01187b1730d82361c936ac92315925c84310bf5371912d9268",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -1063,7 +1063,7 @@
       "lemma": "hair",
       "translation": "волосы",
       "visualBrief": "Neutral head with hair highlighted",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-2dd3ae7b-c72d-4c54-8139-257130e2951f.png",
         "referenceIds": [
@@ -1140,13 +1140,13 @@
       },
       "visualQa": "Естественные волосы выделены синей обводкой; одежда закрытая, лицо и голова остаются контекстом, внешность не оценивается.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0050.webp",
+        "reviewedFileSha256": "d118be5983202d86e1e67ea922bfd6610da7bc4c2e290bf287f1c1d607e50639",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     }
   ]
