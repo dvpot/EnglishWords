@@ -63,3 +63,5 @@ P01 принят независимым Review на ddb26c055c0ab7c999ab7d9ed333
 15.12.2026 UTC: импорт B03 и P03 приняты на 9b4713902387f7b21ff31de883baa8e65ea4a9cf. 37 approved / 113 planned. Активна B04, 9 кандидатов, исполнитель Codex (docs/content/B04_EVERYDAY.md). Preflight в npm run check до Review, затем отдельное утверждение SHA. Повторное утверждение B03 не требуется. Без merge/deploy.
 
 16.12.2026: независимый Review B04 принят на bc6e98a5d234414ba2b6b58c9d39c6ff54f53346. Все 9 WebP просмотрены, SHA и размеры независимо подтверждены. P03 успешно отработал, новых замечаний нет. Ожидается утверждение владельца по SHA; затем импорт, CI и независимый Review. 37 approved / 113 planned, 104 ещё предстоит создать. B05 после приёмки. Без merge/deploy.
+
+16.12.2026 UTC: владелец утвердил 9 WebP B04 по независимому Review. Решение зарегистрировано в docs/content/B04_OWNER_DECISION.md и batch manifest; все 27 активных графических blobs неизменны. Активный шаг Codex — импорт B04 существующим importer, цель 46 approved / 104 planned, проверки, CI и Review. B05 после приёмки импорта. Повторное утверждение B04 не требуется. PR #2 draft, без merge/deploy.

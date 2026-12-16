@@ -3,7 +3,7 @@
   "batchId": "B04",
   "batchName": "everyday",
   "revision": "1",
-  "status": "candidate-set-ready-for-owner-review",
+  "status": "approved-by-owner-pending-import",
   "generatedOn": "2026-12-16",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -125,7 +125,7 @@
       "lemma": "phone",
       "translation": "телефон",
       "visualBrief": "One smartphone with blank screen",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-9827de9a-676e-450f-a0e1-7843c814c63f.png",
         "referenceIds": [
@@ -203,12 +203,13 @@
       },
       "visualQa": "Один смартфон с пустым тёмно-синим экраном; при 512×512 читается форма телефона, текста и значков нет.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0031.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "aff8296f5fc9c2dfab668ecfdc5700ec46fca5f95be3bd176fdfd736114c21d6",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z",
+        "decisionDocument": "docs/content/B04_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B04. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -216,7 +217,7 @@
       "lemma": "key",
       "translation": "ключ",
       "visualBrief": "One ordinary house key",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-79ae3626-cc80-4d62-bee1-a41b8f2ac17f.png",
         "referenceIds": [
@@ -294,12 +295,13 @@
       },
       "visualQa": "Один металлический ключ; круглое отверстие и зубчатый стержень различимы, брелока и посторонних предметов нет.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0032.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "cd3683e1d2a46010eb2fd1d06413600d3fd0852ef3e95c466925e41d4751ebc2",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z",
+        "decisionDocument": "docs/content/B04_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B04. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -307,7 +309,7 @@
       "lemma": "bag",
       "translation": "сумка",
       "visualBrief": "One everyday shoulder bag",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-6e37656c-2da4-41f4-8f99-373d7894b242.png",
         "referenceIds": [
@@ -385,12 +387,13 @@
       },
       "visualQa": "Одна повседневная сумка с закрытым клапаном и отчётливо видимым плечевым ремнём.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0034.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "7a7fdfe7a7f790eb8968bedafd274dfa42c16a5ea7ee92f306ec7058179597b8",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z",
+        "decisionDocument": "docs/content/B04_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B04. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -398,7 +401,7 @@
       "lemma": "pen",
       "translation": "ручка",
       "visualBrief": "One ballpoint pen",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-0e57c66a-3e52-4cb1-abeb-a66d67906695.png",
         "referenceIds": [
@@ -476,12 +479,13 @@
       },
       "visualQa": "Одна синяя шариковая ручка: пластиковый корпус, короткий металлический наконечник, клип и кнопка; дерево и графит отсутствуют, образ не спутан с карандашом.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0035.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "6e5a1945dbb99c69c116ef8c4c64f8aa08405ab78a6d740d880a3ef5194243b3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z",
+        "decisionDocument": "docs/content/B04_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B04. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -489,7 +493,7 @@
       "lemma": "cup",
       "translation": "чашка",
       "visualBrief": "One ceramic cup with handle",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-7ebea6c8-fc2c-46a7-858f-32b5f024e17a.png",
         "referenceIds": [
@@ -567,12 +571,13 @@
       },
       "visualQa": "Одна пустая непрозрачная керамическая чашка: видны стенка, открытый ободок и ручка; визуально отличается от прозрачного стакана воды.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0036.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z",
+        "decisionDocument": "docs/content/B04_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B04. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -580,7 +585,7 @@
       "lemma": "shoe",
       "translation": "туфля",
       "visualBrief": "One simple everyday shoe",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-d6868968-56d7-4c8f-bd43-a318dff5b5f5.png",
         "referenceIds": [
@@ -658,12 +663,13 @@
       },
       "visualQa": "Одна закрытая повседневная туфля с носком и подошвой; пары, человека и высокого каблука нет.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0037.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "8e2630852321806bad9a68dd7a306304fa0fcb9eb6581ef41456d82b66367cca",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z",
+        "decisionDocument": "docs/content/B04_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B04. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -671,7 +677,7 @@
       "lemma": "shirt",
       "translation": "рубашка",
       "visualBrief": "One button-up shirt",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-7f58b241-150d-4f97-b5f4-40012777d9ac.png",
         "referenceIds": [
@@ -749,12 +755,13 @@
       },
       "visualQa": "Одна синяя рубашка с воротником, планкой пуговиц и рукавами; легко отличается от футболки и другой одежды.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0038.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "6c7bc59068535a4d86657d06bf30aaf5b578b54e53b8a0686af0e4de625a3222",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z",
+        "decisionDocument": "docs/content/B04_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B04. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -762,7 +769,7 @@
       "lemma": "money",
       "translation": "деньги",
       "visualBrief": "Generic coins and banknotes without markings",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-01ced8ae-a7fd-4716-a5e1-5efac071c671.png",
         "referenceIds": [
@@ -840,12 +847,13 @@
       },
       "visualQa": "Две условные пустые банкноты и три монеты; нет текста, цифр, портретов, знаков или обозначений реальной валюты.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0039.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "6a534c85c7812250a6930709554ffe5a313de22c467d4120c326fe66caae8ed3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z",
+        "decisionDocument": "docs/content/B04_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B04. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     },
     {
@@ -853,7 +861,7 @@
       "lemma": "clock",
       "translation": "часы",
       "visualBrief": "Analog wall clock with tick marks and hands, no numerals",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-a9bb2386-f417-4c02-b1c7-2ecaea133938.png",
         "referenceIds": [
@@ -931,12 +939,13 @@
       },
       "visualQa": "Один круглый аналоговый циферблат с 12 делениями и двумя стрелками, без цифр и окружения.",
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B04/v1/review-webp/ew-0040.webp",
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewedFileSha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z",
+        "decisionDocument": "docs/content/B04_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B04. reviewedAt — время регистрации решения, не точное время сообщения."
       }
     }
   ]

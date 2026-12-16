@@ -1,6 +1,6 @@
 # B04 — повседневные предметы: пакет независимого Review
 
-Независимый [ChatGPT Review](../../codex/reviews/002-b04-review.md) принят; 9/9 рекомендованы. Пакет содержит 9/9 кандидатов по [спецификации B04](B04_EVERYDAY.md). Все три файла каждого кандидата — source PNG, master PNG и review WebP — находятся в assets/batches/B04/v1/ вне app/public. Использованы утверждённый пилотный book ew-0033 и утверждённые B02 lamp ew-0020 и chair ew-0016 только как стилевые образцы.
+Независимый [ChatGPT Review](../../codex/reviews/002-b04-review.md) принят; все 9 утверждены владельцем по конкретным SHA ([решение](B04_OWNER_DECISION.md)). Импорт ещё не выполнен. Пакет содержит 9/9 кандидатов по [спецификации B04](B04_EVERYDAY.md). Все три файла каждого кандидата — source PNG, master PNG и review WebP — находятся в assets/batches/B04/v1/ вне app/public. Использованы утверждённый пилотный book ew-0033 и утверждённые B02 lamp ew-0020 и chair ew-0016 только как стилевые образцы.
 
 Промпты, output IDs генератора, SHA-256, размеры, provenance и QA записаны в [manifest B04](../../assets/batches/B04/v1/manifest.json). Технические проверки выполняются существующим P03 preflight и npm run check.
 
@@ -45,4 +45,4 @@
 4. Сверить source, master, WebP, output IDs, фактические prompts, референсы и SHA-256 с manifest и этим Review.
 5. Для каждого WebP SHA дать рекомендацию accept, revise или reject с конкретными замечаниями.
 
-Все 9 изображений остаются кандидатами. Независимый Review принят; ownerReview у каждого кандидата pending. Не импортировать их в app/public и не изменять production manifest до отдельного утверждения владельцем конкретных SHA. На момент подготовки B04 в production остаётся 37 approved / 113 planned.
+Все 9 WebP утверждены владельцем по конкретным SHA. Независимый Review принят; ownerReview у каждого кандидата approved. Текущий шаг — импорт существующим batch importer, проверки, CI и Review. До импорта production manifest остаётся 37 approved / 113 planned.
