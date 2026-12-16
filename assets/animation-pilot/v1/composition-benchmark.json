@@ -1,0 +1,235 @@
+{
+  "generatedAt": "2026-12-16T17:32:26.572Z",
+  "browser": {
+    "engine": "Chromium",
+    "version": "160.0.8195.19"
+  },
+  "method": "Один и тот же approved master 1024px и 12 SVG overlay при 8 fps; измерены время обновления DOM в главном потоке, интервал кадров, активные 1,5 с и чистый постер в течение 2 с.",
+  "timing": {
+    "autoplayDelayMs": 400,
+    "motionDurationMs": 1500,
+    "cyclePauseMs": 2000,
+    "framesPerSecond": 8
+  },
+  "sharedCode": [
+    {
+      "path": "assets/animation-pilot/v1/preview/scenes.js",
+      "bytes": 1516,
+      "gzipBytes": 733,
+      "sha256": "6aaf6f9c1546c24cd7160d587bc896bdb067200fd44e9dde09b5039249ee241a"
+    },
+    {
+      "path": "assets/animation-pilot/v1/preview/pilot.js",
+      "bytes": 9915,
+      "gzipBytes": 2946,
+      "sha256": "38ef1fc34534a4da9fe20d8dbb847e69dec76cb723feb9f48dc7c590f3044af3"
+    }
+  ],
+  "nativeComposition": [
+    {
+      "id": "ew-0040",
+      "scene": "clock",
+      "size": 512,
+      "quality": null,
+      "format": "approved WebP poster + trusted runtime SVG overlay",
+      "updates": 12,
+      "updateMedianMs": 0.3,
+      "updateP95Ms": 0.7,
+      "observedFrameMedianMs": 124.8,
+      "motionElapsedMs": 1500,
+      "cyclePauseElapsedMs": 2000.3,
+      "finalOverlayEmpty": true
+    },
+    {
+      "id": "ew-0040",
+      "scene": "clock",
+      "size": 768,
+      "quality": null,
+      "format": "approved WebP poster + trusted runtime SVG overlay",
+      "updates": 12,
+      "updateMedianMs": 0.3,
+      "updateP95Ms": 0.5,
+      "observedFrameMedianMs": 124.8,
+      "motionElapsedMs": 1500.2,
+      "cyclePauseElapsedMs": 2000.4,
+      "finalOverlayEmpty": true
+    },
+    {
+      "id": "ew-0040",
+      "scene": "clock",
+      "size": 1024,
+      "quality": null,
+      "format": "approved WebP poster + trusted runtime SVG overlay",
+      "updates": 12,
+      "updateMedianMs": 0.2,
+      "updateP95Ms": 0.5,
+      "observedFrameMedianMs": 124.9,
+      "motionElapsedMs": 1499.5,
+      "cyclePauseElapsedMs": 2000.3,
+      "finalOverlayEmpty": true
+    },
+    {
+      "id": "ew-0042",
+      "scene": "eye",
+      "size": 512,
+      "quality": null,
+      "format": "approved WebP poster + trusted runtime SVG overlay",
+      "updates": 12,
+      "updateMedianMs": 0.3,
+      "updateP95Ms": 0.4,
+      "observedFrameMedianMs": 125.2,
+      "motionElapsedMs": 1499.7,
+      "cyclePauseElapsedMs": 2002.4,
+      "finalOverlayEmpty": true
+    },
+    {
+      "id": "ew-0042",
+      "scene": "eye",
+      "size": 768,
+      "quality": null,
+      "format": "approved WebP poster + trusted runtime SVG overlay",
+      "updates": 12,
+      "updateMedianMs": 0.2,
+      "updateP95Ms": 0.4,
+      "observedFrameMedianMs": 124.6,
+      "motionElapsedMs": 1499.9,
+      "cyclePauseElapsedMs": 2000.4,
+      "finalOverlayEmpty": true
+    },
+    {
+      "id": "ew-0042",
+      "scene": "eye",
+      "size": 1024,
+      "quality": null,
+      "format": "approved WebP poster + trusted runtime SVG overlay",
+      "updates": 12,
+      "updateMedianMs": 0.2,
+      "updateP95Ms": 0.7,
+      "observedFrameMedianMs": 125.3,
+      "motionElapsedMs": 1500,
+      "cyclePauseElapsedMs": 2000.5,
+      "finalOverlayEmpty": true
+    },
+    {
+      "id": "ew-0133",
+      "scene": "three",
+      "size": 512,
+      "quality": null,
+      "format": "approved WebP poster + trusted runtime SVG overlay",
+      "updates": 12,
+      "updateMedianMs": 0.2,
+      "updateP95Ms": 0.4,
+      "observedFrameMedianMs": 125.1,
+      "motionElapsedMs": 1499.5,
+      "cyclePauseElapsedMs": 2000.6,
+      "finalOverlayEmpty": true
+    },
+    {
+      "id": "ew-0133",
+      "scene": "three",
+      "size": 768,
+      "quality": null,
+      "format": "approved WebP poster + trusted runtime SVG overlay",
+      "updates": 12,
+      "updateMedianMs": 0.2,
+      "updateP95Ms": 0.4,
+      "observedFrameMedianMs": 125.1,
+      "motionElapsedMs": 1500.4,
+      "cyclePauseElapsedMs": 2000.3,
+      "finalOverlayEmpty": true
+    },
+    {
+      "id": "ew-0133",
+      "scene": "three",
+      "size": 1024,
+      "quality": null,
+      "format": "approved WebP poster + trusted runtime SVG overlay",
+      "updates": 12,
+      "updateMedianMs": 0.2,
+      "updateP95Ms": 0.8,
+      "observedFrameMedianMs": 125.1,
+      "motionElapsedMs": 1499.6,
+      "cyclePauseElapsedMs": 2000.6,
+      "finalOverlayEmpty": true
+    }
+  ],
+  "animatedWebp": [
+    {
+      "id": "ew-0040",
+      "size": 512,
+      "bytes": 23472,
+      "sha256": "892135b9deb03f2232b934768c05bed20b0b9b8232903a75bc883f02b653fb4a",
+      "encoderElapsedMs": 233.546,
+      "firstFrameDecodeMs": 6.299999997019768
+    },
+    {
+      "id": "ew-0040",
+      "size": 768,
+      "bytes": 33982,
+      "sha256": "5c94061d5e8a47b25c58f37f887fe938f0c43cedfc1dc248fafc9f1e0be347f6",
+      "encoderElapsedMs": 428.238,
+      "firstFrameDecodeMs": 16.200000002980232
+    },
+    {
+      "id": "ew-0040",
+      "size": 1024,
+      "bytes": 46376,
+      "sha256": "ae4c611dc80ece94f2b936db9a02d88cd0071995d308826b133cb4651449c9fc",
+      "encoderElapsedMs": 1042.05,
+      "firstFrameDecodeMs": 20.200000002980232
+    },
+    {
+      "id": "ew-0042",
+      "size": 512,
+      "bytes": 19084,
+      "sha256": "96609e2c468d71bd519905dc6b5c99dee024290a46f992c7f991c9792e64ef8f",
+      "encoderElapsedMs": 241.922,
+      "firstFrameDecodeMs": 9.200000002980232
+    },
+    {
+      "id": "ew-0042",
+      "size": 768,
+      "bytes": 28140,
+      "sha256": "09ec508e61304b6b2f6333c551a597d06eab0221211b00939e6abfa40f9c8e86",
+      "encoderElapsedMs": 483.229,
+      "firstFrameDecodeMs": 16.400000005960464
+    },
+    {
+      "id": "ew-0042",
+      "size": 1024,
+      "bytes": 39364,
+      "sha256": "ff584ef14e1d0a5046979f0da2c55dd5705604566c4c0370ca9215868c203f90",
+      "encoderElapsedMs": 1039.774,
+      "firstFrameDecodeMs": 21.599999994039536
+    },
+    {
+      "id": "ew-0133",
+      "size": 512,
+      "bytes": 37500,
+      "sha256": "b0405ac833f96b97bd9366993958c5d4675929cd31409c959219881b7e8f7ceb",
+      "encoderElapsedMs": 327.482,
+      "firstFrameDecodeMs": 6.700000002980232
+    },
+    {
+      "id": "ew-0133",
+      "size": 768,
+      "bytes": 57966,
+      "sha256": "f037cfc23c7cbe1ba8849dec1d3089d5882ff8984ea95fd830cc5ad40726edd0",
+      "encoderElapsedMs": 577.074,
+      "firstFrameDecodeMs": 10.399999991059303
+    },
+    {
+      "id": "ew-0133",
+      "size": 1024,
+      "bytes": 81260,
+      "sha256": "0af9c918af5b1f3861ac357621a0ce909a3902c55df8e22118d8819c5152b66b",
+      "encoderElapsedMs": 1361.687,
+      "firstFrameDecodeMs": 16.69999998807907
+    }
+  ],
+  "notes": [
+    "Замеры главного потока Playwright сделаны в настольном headless Chromium; это не результат для CPU телефона или Telegram WebView.",
+    "SVG-композиция не добавляет растровый payload на карточку; approved poster загружается один раз. Размер общего кода приведён отдельно и не является замером production bundle.",
+    "Animated WebP — самостоятельный файл; элемент img не останавливается на произвольном кадре, поэтому pause/stop переключает на approved poster."
+  ]
+}

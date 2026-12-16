@@ -1,0 +1,328 @@
+{
+  "task": "Task 002C-A",
+  "generatedAt": "2026-12-16T17:38:38.374Z",
+  "browser": {
+    "engine": "Chromium",
+    "version": "160.0.8195.19"
+  },
+  "deviceEmulationOnly": true,
+  "assertions": [
+    {
+      "name": "autoplay-delay-selected-payload-and-touch-targets",
+      "passed": true,
+      "layout": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "dpr": 3
+        },
+        "scrollWidth": 390,
+        "image": {
+          "x": 75,
+          "y": 498.75,
+          "width": 240,
+          "height": 240
+        },
+        "controls": [
+          {
+            "x": 27.859375,
+            "y": 820.9375,
+            "width": 75.234375,
+            "height": 44
+          },
+          {
+            "x": 111.09375,
+            "y": 820.9375,
+            "width": 116.8125,
+            "height": 44
+          },
+          {
+            "x": 235.90625,
+            "y": 820.9375,
+            "width": 126.234375,
+            "height": 44
+          }
+        ],
+        "heading": {
+          "x": 25,
+          "y": 754.75,
+          "width": 340,
+          "height": 27
+        },
+        "status": {
+          "x": 25,
+          "y": 872.9375,
+          "width": 340,
+          "height": 23.1875
+        }
+      },
+      "request": "http://127.0.0.1:44785/assets/animation-pilot/v1/benchmark/animated/ew-0040-768-q82-8fps-pause2s.webp"
+    },
+    {
+      "name": "pause-replay-stop-and-svg-composition",
+      "passed": true
+    },
+    {
+      "name": "static-only-and-missing-artwork-fallback",
+      "passed": true
+    },
+    {
+      "name": "hidden-deactivated-and-global-disable",
+      "passed": true
+    },
+    {
+      "name": "prefers-reduced-motion",
+      "passed": true
+    },
+    {
+      "name": "test-mode-withholds-animation-and-answer-until-explicit-reveal",
+      "passed": true
+    },
+    {
+      "name": "animation-and-poster-load-error-fallback",
+      "passed": true
+    },
+    {
+      "name": "resolution-selection-512-768-1024-at-dpr-2-3-4",
+      "passed": true,
+      "samples": 9
+    },
+    {
+      "name": "mobile-viewport-matrix-light-dark-landscape",
+      "passed": true,
+      "samples": 15
+    }
+  ],
+  "mobileViewportSamples": [
+    {
+      "width": 320,
+      "height": 568,
+      "displaySizeCssPx": 160,
+      "scrollWidth": 320,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "displaySizeCssPx": 200,
+      "scrollWidth": 320,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "displaySizeCssPx": 240,
+      "scrollWidth": 320,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "displaySizeCssPx": 160,
+      "scrollWidth": 360,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "displaySizeCssPx": 200,
+      "scrollWidth": 360,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "displaySizeCssPx": 240,
+      "scrollWidth": 360,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "displaySizeCssPx": 160,
+      "scrollWidth": 390,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "displaySizeCssPx": 200,
+      "scrollWidth": 390,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "displaySizeCssPx": 240,
+      "scrollWidth": 390,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "displaySizeCssPx": 160,
+      "scrollWidth": 430,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "displaySizeCssPx": 200,
+      "scrollWidth": 430,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "displaySizeCssPx": 240,
+      "scrollWidth": 430,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "displaySizeCssPx": 160,
+      "scrollWidth": 568,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "displaySizeCssPx": 200,
+      "scrollWidth": 568,
+      "touchTargetsMinCssPx": 44
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "displaySizeCssPx": 240,
+      "scrollWidth": 568,
+      "touchTargetsMinCssPx": 44
+    }
+  ],
+  "highDensityResolutionSamples": [
+    {
+      "displaySizeCssPx": 160,
+      "dpr": 2,
+      "selectedSourcePx": 512,
+      "selectedPath": "assets/animation-pilot/v1/benchmark/animated/ew-0040-512-q82-8fps-pause2s.webp",
+      "screenshot": "assets/animation-pilot/v1/qa/mobile-css160-dpr2.png",
+      "image": {
+        "x": 115,
+        "y": 517.75,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "displaySizeCssPx": 200,
+      "dpr": 2,
+      "selectedSourcePx": 512,
+      "selectedPath": "assets/animation-pilot/v1/benchmark/animated/ew-0040-512-q82-8fps-pause2s.webp",
+      "screenshot": "assets/animation-pilot/v1/qa/mobile-css200-dpr2.png",
+      "image": {
+        "x": 95,
+        "y": 497.75,
+        "width": 200,
+        "height": 200
+      }
+    },
+    {
+      "displaySizeCssPx": 240,
+      "dpr": 2,
+      "selectedSourcePx": 512,
+      "selectedPath": "assets/animation-pilot/v1/benchmark/animated/ew-0040-512-q82-8fps-pause2s.webp",
+      "screenshot": "assets/animation-pilot/v1/qa/mobile-css240-dpr2.png",
+      "image": {
+        "x": 75,
+        "y": 477.75,
+        "width": 240,
+        "height": 240
+      }
+    },
+    {
+      "displaySizeCssPx": 160,
+      "dpr": 3,
+      "selectedSourcePx": 512,
+      "selectedPath": "assets/animation-pilot/v1/benchmark/animated/ew-0040-512-q82-8fps-pause2s.webp",
+      "screenshot": "assets/animation-pilot/v1/qa/mobile-css160-dpr3.png",
+      "image": {
+        "x": 115,
+        "y": 517.75,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "displaySizeCssPx": 200,
+      "dpr": 3,
+      "selectedSourcePx": 768,
+      "selectedPath": "assets/animation-pilot/v1/benchmark/animated/ew-0040-768-q82-8fps-pause2s.webp",
+      "screenshot": "assets/animation-pilot/v1/qa/mobile-css200-dpr3.png",
+      "image": {
+        "x": 95,
+        "y": 497.75,
+        "width": 200,
+        "height": 200
+      }
+    },
+    {
+      "displaySizeCssPx": 240,
+      "dpr": 3,
+      "selectedSourcePx": 768,
+      "selectedPath": "assets/animation-pilot/v1/benchmark/animated/ew-0040-768-q82-8fps-pause2s.webp",
+      "screenshot": "assets/animation-pilot/v1/qa/mobile-css240-dpr3.png",
+      "image": {
+        "x": 75,
+        "y": 477.75,
+        "width": 240,
+        "height": 240
+      }
+    },
+    {
+      "displaySizeCssPx": 160,
+      "dpr": 4,
+      "selectedSourcePx": 768,
+      "selectedPath": "assets/animation-pilot/v1/benchmark/animated/ew-0040-768-q82-8fps-pause2s.webp",
+      "screenshot": "assets/animation-pilot/v1/qa/mobile-css160-dpr4.png",
+      "image": {
+        "x": 115,
+        "y": 517.75,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "displaySizeCssPx": 200,
+      "dpr": 4,
+      "selectedSourcePx": 1024,
+      "selectedPath": "assets/animation-pilot/v1/benchmark/animated/ew-0040-1024-q82-8fps-pause2s.webp",
+      "screenshot": "assets/animation-pilot/v1/qa/mobile-css200-dpr4.png",
+      "image": {
+        "x": 95,
+        "y": 497.75,
+        "width": 200,
+        "height": 200
+      }
+    },
+    {
+      "displaySizeCssPx": 240,
+      "dpr": 4,
+      "selectedSourcePx": 1024,
+      "selectedPath": "assets/animation-pilot/v1/benchmark/animated/ew-0040-1024-q82-8fps-pause2s.webp",
+      "screenshot": "assets/animation-pilot/v1/qa/mobile-css240-dpr4.png",
+      "image": {
+        "x": 75,
+        "y": 477.75,
+        "width": 240,
+        "height": 240
+      }
+    }
+  ],
+  "totalBrowserErrors": 0,
+  "notes": [
+    "Эти Playwright viewport/DPR проверки не являются испытанием реального Telegram WebView или физического устройства.",
+    "Animated WebP показан только после загрузки poster и задержки 400 ms; native SVG-композиция обновляется с целевым шагом 125 ms.",
+    "При скрытии/деактивации движение удаляется; восстановление страницы не запускает его без действия пользователя."
+  ]
+}

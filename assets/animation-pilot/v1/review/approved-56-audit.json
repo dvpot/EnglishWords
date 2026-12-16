@@ -1,0 +1,966 @@
+{
+  "task": "Task 002C-A",
+  "status": "предложение Codex; ожидает независимого Review и решения владельца",
+  "generatedAt": "2026-12-16T17:32:32.075Z",
+  "method": "Все 56 approved WebP показаны на контактных листах в масштабах 160, 200 и 240 CSS px и просмотрены. Исходные production paths и SHA-256 проверены повторно. Аудит не меняет файлы или production manifest.",
+  "contactSheetManifest": "assets/animation-pilot/v1/review/audit-sheets/manifest.json",
+  "decisionCounts": {
+    "keep": 53,
+    "supplement": 2,
+    "revise": 1
+  },
+  "images": [
+    {
+      "id": "ew-0001",
+      "lemma": "mother",
+      "meaningRu": "мама",
+      "category": "people",
+      "approvedPosterPath": "assets/vocabulary/ew-0001.webp",
+      "approvedPosterSha256": "f07b66a7d5fba9d394270bdefb7d97515f412c27d11c9c55990835d9386447ff",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Мать и ребёнок различимы при 160 CSS px; движение лица не уточняет значение и меняет сцену отношений."
+    },
+    {
+      "id": "ew-0002",
+      "lemma": "father",
+      "meaningRu": "папа",
+      "category": "people",
+      "approvedPosterPath": "assets/vocabulary/ew-0002.webp",
+      "approvedPosterSha256": "4c8d23d5382cfb27a09395048596b93acdc0abad735650d0af76fe2e5af083a4",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Один взрослый и приветствие ребёнка уже задают нужное различие; добавленное движение переводит кадр в глагол «greet»."
+    },
+    {
+      "id": "ew-0003",
+      "lemma": "child",
+      "meaningRu": "ребёнок",
+      "category": "people",
+      "approvedPosterPath": "assets/vocabulary/ew-0003.webp",
+      "approvedPosterSha256": "716be0d267b55ba2bab55ce42e903383c81deea618775c3d496b83d350b0c820",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Возрастная фигура и игрушка читаются без анимации; движение игрушки не помогает выбрать значение «child»."
+    },
+    {
+      "id": "ew-0004",
+      "lemma": "friend",
+      "meaningRu": "друг, подруга",
+      "category": "people",
+      "approvedPosterPath": "assets/vocabulary/ew-0004.webp",
+      "approvedPosterSha256": "064520ba6809c8ce21f94d55bd6dcd7e1df3d63b6fb841fe4468ff0b49846aa3",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Два человека и приветственный жест видимы на всех трёх размерах; движение дублирует сцену приветствия."
+    },
+    {
+      "id": "ew-0005",
+      "lemma": "family",
+      "meaningRu": "семья",
+      "category": "people",
+      "approvedPosterPath": "assets/vocabulary/ew-0005.webp",
+      "approvedPosterSha256": "068c365b603ae18d6196248c9d6298945c87d68b81caa348e2ae3635e0b9a6f8",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Групповая композиция читается при 160 CSS px; движение отдельных лиц усложнит группу и не добавит смысла слову «family»."
+    },
+    {
+      "id": "ew-0006",
+      "lemma": "man",
+      "meaningRu": "мужчина",
+      "category": "people",
+      "approvedPosterPath": "assets/vocabulary/ew-0006.webp",
+      "approvedPosterSha256": "996ffbd07f09f1bcb2c41acf79c104d0559f7e01939a35e222e239f9d92be358",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Один взрослый нейтрально стоит; анимация жеста добавила бы постороннее действие."
+    },
+    {
+      "id": "ew-0007",
+      "lemma": "woman",
+      "meaningRu": "женщина",
+      "category": "people",
+      "approvedPosterPath": "assets/vocabulary/ew-0007.webp",
+      "approvedPosterSha256": "845720e8754a16ebc062e743262c41e29b8fd1f204c86ab3940949940aad0839",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Один взрослый нейтрально стоит; анимация жеста добавила бы постороннее действие."
+    },
+    {
+      "id": "ew-0008",
+      "lemma": "teacher",
+      "meaningRu": "учитель",
+      "category": "people",
+      "approvedPosterPath": "assets/vocabulary/ew-0008.webp",
+      "approvedPosterSha256": "0fb0903e460e4ed227a52b52b0d4b8617203bd7342173cc79eceb8c731ac2ab0",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Фигура учителя и пустая классная доска уже дают контекст; анимация могла бы добавить письмо или преподавание как отдельный смысл."
+    },
+    {
+      "id": "ew-0009",
+      "lemma": "doctor",
+      "meaningRu": "врач",
+      "category": "people",
+      "approvedPosterPath": "assets/vocabulary/ew-0009.webp",
+      "approvedPosterSha256": "3338b6c93e1e0a1ce6596f348a17aff4579cbf6e5c4b28f00477b94ead1565bd",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Стетоскоп и фигура врача различимы на 160 CSS px; движение не отличает профессию точнее."
+    },
+    {
+      "id": "ew-0010",
+      "lemma": "person",
+      "meaningRu": "человек",
+      "category": "people",
+      "approvedPosterPath": "assets/vocabulary/ew-0010.webp",
+      "approvedPosterSha256": "d700e279b5f83880c0d5ef65134f19fca4bd9f8c56b0b8e4d288dc7a8cf26ac4",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Изолированная нейтральная фигура уже представляет значение; движение добавило бы случайную позу."
+    },
+    {
+      "id": "ew-0011",
+      "lemma": "house",
+      "meaningRu": "дом",
+      "category": "home",
+      "approvedPosterPath": "assets/vocabulary/ew-0011.webp",
+      "approvedPosterSha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Изолированный силуэт дома остаётся читаемым на 160 CSS px; движение не уточняет предмет."
+    },
+    {
+      "id": "ew-0012",
+      "lemma": "room",
+      "meaningRu": "комната",
+      "category": "home",
+      "approvedPosterPath": "assets/vocabulary/ew-0012.webp",
+      "approvedPosterSha256": "49dba6308a4d248ffa86f913d7934a23c730011e78fdb917bdddb15e2bd643cd",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Разрез комнаты показывает мебель и пространство; движение отдельного предмета отвлечёт от целой комнаты."
+    },
+    {
+      "id": "ew-0013",
+      "lemma": "door",
+      "meaningRu": "дверь",
+      "category": "home",
+      "approvedPosterPath": "assets/vocabulary/ew-0013.webp",
+      "approvedPosterSha256": "e1eeb956ef12e5df62e26152588fbce284b2a2032977ae950ea5f4aee5011ced",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Закрытая дверь ясно показывает предмет; её открытие смешало бы существительное с отдельным глаголом «open»."
+    },
+    {
+      "id": "ew-0014",
+      "lemma": "window",
+      "meaningRu": "окно",
+      "category": "home",
+      "approvedPosterPath": "assets/vocabulary/ew-0014.webp",
+      "approvedPosterSha256": "52ad2b86eb3656f5116a22e7eb1a654fb52e61e8350a5e68655779fe10cbb639",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Четыре панели и рама окна читаются при 160 CSS px; движение стекла или света не нужно для значения."
+    },
+    {
+      "id": "ew-0015",
+      "lemma": "table",
+      "meaningRu": "стол",
+      "category": "home",
+      "approvedPosterPath": "assets/vocabulary/ew-0015.webp",
+      "approvedPosterSha256": "215eee28c33f85efae110a6a8f4470d809c2310a1308429c1ad383eb35b8c84d",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Контур стола и его опоры сохраняются в мобильном масштабе; движение предметов на столе добавило бы чужую сцену."
+    },
+    {
+      "id": "ew-0016",
+      "lemma": "chair",
+      "meaningRu": "стул",
+      "category": "home",
+      "approvedPosterPath": "assets/vocabulary/ew-0016.webp",
+      "approvedPosterSha256": "a056ab5515e6758a29e7cfb4a2d501569d825fbbec44553382867dd5d10be8bc",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Силуэт стула и четыре опоры видны на 160 CSS px; движение не добавило бы учебного различия."
+    },
+    {
+      "id": "ew-0017",
+      "lemma": "bed",
+      "meaningRu": "кровать",
+      "category": "home",
+      "approvedPosterPath": "assets/vocabulary/ew-0017.webp",
+      "approvedPosterSha256": "67eb7e2bbb69de188908a0aaf0345a3696f70e5a307d159a9c9ca974c2673494",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Застеленная кровать различима без масштабирования; движение постельных принадлежностей не усиливает значение."
+    },
+    {
+      "id": "ew-0018",
+      "lemma": "kitchen",
+      "meaningRu": "кухня",
+      "category": "home",
+      "approvedPosterPath": "assets/vocabulary/ew-0018.webp",
+      "approvedPosterSha256": "feccde31951ee8fb205dfc4a29cd88c5011251d8b28e1ff1d83d8aa45502f147",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Раковина и шкафы задают кухню как целую комнату; анимация одного прибора сместила бы фокус."
+    },
+    {
+      "id": "ew-0019",
+      "lemma": "bathroom",
+      "meaningRu": "ванная комната",
+      "category": "home",
+      "approvedPosterPath": "assets/vocabulary/ew-0019.webp",
+      "approvedPosterSha256": "53558ff86eea98356d41ff27b3113870b700f14a1a96ff7a5915a0c7dc2e11c7",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Ванна и раковина остаются различимыми при 160 CSS px; движение воды не требуется для названия комнаты."
+    },
+    {
+      "id": "ew-0020",
+      "lemma": "lamp",
+      "meaningRu": "лампа",
+      "category": "home",
+      "approvedPosterPath": "assets/vocabulary/ew-0020.webp",
+      "approvedPosterSha256": "5bbfcc279ff1193bdaef69230c259845dbf7d00d9199ffba8436b3122c3d16db",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Включённая настольная лампа уже показывает назначение; мерцание внесло бы отвлекающее и стилистически нежелательное движение."
+    },
+    {
+      "id": "ew-0021",
+      "lemma": "water",
+      "meaningRu": "вода",
+      "category": "food",
+      "approvedPosterPath": "assets/vocabulary/ew-0021.webp",
+      "approvedPosterSha256": "71a0b64b1282bda7588f6d1bf57c86668223a06a30fb3d8ceab794dfa87c625a",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Прозрачный стакан однозначно показывает воду; волны не улучшают различение и могут выглядеть как другой напиток."
+    },
+    {
+      "id": "ew-0022",
+      "lemma": "bread",
+      "meaningRu": "хлеб",
+      "category": "food",
+      "approvedPosterPath": "assets/vocabulary/ew-0022.webp",
+      "approvedPosterSha256": "69078f89cea9a44e3eaf2626e0578c05398893fd769ddf920f10a98844b8180b",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Буханка и отдельный ломтик остаются узнаваемыми; пар или нарезание добавили бы процесс, которого нет в значении."
+    },
+    {
+      "id": "ew-0023",
+      "lemma": "milk",
+      "meaningRu": "молоко",
+      "category": "food",
+      "approvedPosterPath": "assets/vocabulary/ew-0023.webp",
+      "approvedPosterSha256": "a93f0e302fd53fd5d978626a521372b63a5823f8b8423dd563f2900ef4aae504",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Белое молоко в стакане и кувшине различимо по форме и цвету; наливание переключит смысл на действие."
+    },
+    {
+      "id": "ew-0024",
+      "lemma": "egg",
+      "meaningRu": "яйцо",
+      "category": "food",
+      "approvedPosterPath": "assets/vocabulary/ew-0024.webp",
+      "approvedPosterSha256": "d310fd380dfd2b504576e215fe3386f1e0570f46042633ea94d26217c551da4a",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Целое яйцо и половинка задают объект; движение скорлупы может ошибочно показать процесс готовки."
+    },
+    {
+      "id": "ew-0025",
+      "lemma": "apple",
+      "meaningRu": "яблоко",
+      "category": "food",
+      "approvedPosterPath": "assets/vocabulary/ew-0025.webp",
+      "approvedPosterSha256": "008cf889c41ed7f7d1ccf6cefdb4568b2d0ad97d75a2de4fd602702ea1d2c33f",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Один красный плод и лист читаются при всех тестовых размерах; движение изменит внимание с объекта на жест."
+    },
+    {
+      "id": "ew-0026",
+      "lemma": "banana",
+      "meaningRu": "банан",
+      "category": "food",
+      "approvedPosterPath": "assets/vocabulary/ew-0026.webp",
+      "approvedPosterSha256": "ced9c619fac31a3220dc1c6d1c8413b638f7ffec5182c9958d7b020aef72ed0e",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Изогнутый жёлтый плод легко узнаётся; вращение не добавляет учебной информации."
+    },
+    {
+      "id": "ew-0027",
+      "lemma": "rice",
+      "meaningRu": "рис",
+      "category": "food",
+      "approvedPosterPath": "assets/vocabulary/ew-0027.webp",
+      "approvedPosterSha256": "8cb6b6d2c47abec820f771265c64b71f5bf0bdcd234678bb3f794e7f0b7b234a",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Миска и отдельные зёрна читаются как приготовленный рис; движение зёрен будет декоративным."
+    },
+    {
+      "id": "ew-0028",
+      "lemma": "meat",
+      "meaningRu": "мясо",
+      "category": "food",
+      "approvedPosterPath": "assets/vocabulary/ew-0028.webp",
+      "approvedPosterSha256": "e8aaaafb4287f0c8d81122dd840112b24dab15ca5919b9ee651308ab37c07635",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Порция мяса на тарелке узнаваема без движения; анимация жарки добавит отдельное действие."
+    },
+    {
+      "id": "ew-0029",
+      "lemma": "fish",
+      "meaningRu": "рыба",
+      "category": "food",
+      "approvedPosterPath": "assets/vocabulary/ew-0029.webp",
+      "approvedPosterSha256": "e88f93aa69115bd85c78f97bd60b07dfb76b6fc96560144227632b6114bbca55",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Филе и тарелка обозначают еду, а не животное; движение рыбы изменило бы выбранное значение."
+    },
+    {
+      "id": "ew-0030",
+      "lemma": "soup",
+      "meaningRu": "суп",
+      "category": "food",
+      "approvedPosterPath": "assets/vocabulary/ew-0030.webp",
+      "approvedPosterSha256": "123270cbc768500ff722ef80e0f349acc761ccb1743664c2450364fd9be70d44",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Миска супа и уже нарисованный пар различимы в мобильном размере; повторное движение пара не добавит значения."
+    },
+    {
+      "id": "ew-0031",
+      "lemma": "phone",
+      "meaningRu": "телефон",
+      "category": "everyday",
+      "approvedPosterPath": "assets/vocabulary/ew-0031.webp",
+      "approvedPosterSha256": "aff8296f5fc9c2dfab668ecfdc5700ec46fca5f95be3bd176fdfd736114c21d6",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Форма смартфона и пустой экран хорошо видны; подсветка экрана превратит иллюстрацию в сцену использования."
+    },
+    {
+      "id": "ew-0032",
+      "lemma": "key",
+      "meaningRu": "ключ",
+      "category": "everyday",
+      "approvedPosterPath": "assets/vocabulary/ew-0032.webp",
+      "approvedPosterSha256": "cd3683e1d2a46010eb2fd1d06413600d3fd0852ef3e95c466925e41d4751ebc2",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Обычный ключ изолирован и различим; вращение ключа покажет отдельное действие, но не усилит слово «key»."
+    },
+    {
+      "id": "ew-0033",
+      "lemma": "book",
+      "meaningRu": "книга",
+      "category": "everyday",
+      "approvedPosterPath": "assets/vocabulary/ew-0033.webp",
+      "approvedPosterSha256": "7c11a075ec2c0ecc5bef1122383aa4c74c9c4dce703849113e5a96fc7fab1088",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Закрытая книга с пустой обложкой сохраняет узнаваемый силуэт; перелистывание меняет объект на действие чтения."
+    },
+    {
+      "id": "ew-0034",
+      "lemma": "bag",
+      "meaningRu": "сумка",
+      "category": "everyday",
+      "approvedPosterPath": "assets/vocabulary/ew-0034.webp",
+      "approvedPosterSha256": "7a7fdfe7a7f790eb8968bedafd274dfa42c16a5ea7ee92f306ec7058179597b8",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Плечевой ремень и корпус сумки различимы при 160 CSS px; качание сумки будет декоративным."
+    },
+    {
+      "id": "ew-0035",
+      "lemma": "pen",
+      "meaningRu": "ручка",
+      "category": "everyday",
+      "approvedPosterPath": "assets/vocabulary/ew-0035.webp",
+      "approvedPosterSha256": "6e5a1945dbb99c69c116ef8c4c64f8aa08405ab78a6d740d880a3ef5194243b3",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Узкий силуэт шариковой ручки остаётся узнаваемым; движение или след чернил добавит значение «write»."
+    },
+    {
+      "id": "ew-0036",
+      "lemma": "cup",
+      "meaningRu": "чашка",
+      "category": "everyday",
+      "approvedPosterPath": "assets/vocabulary/ew-0036.webp",
+      "approvedPosterSha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Керамическая чашка и ручка читаемы; пар или наливание укажут на напиток, отсутствующий в целевом значении."
+    },
+    {
+      "id": "ew-0037",
+      "lemma": "shoe",
+      "meaningRu": "туфля",
+      "category": "everyday",
+      "approvedPosterPath": "assets/vocabulary/ew-0037.webp",
+      "approvedPosterSha256": "8e2630852321806bad9a68dd7a306304fa0fcb9eb6581ef41456d82b66367cca",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Форма повседневной туфли читается; шаг или вращение превратят noun-карточку в действие."
+    },
+    {
+      "id": "ew-0038",
+      "lemma": "shirt",
+      "meaningRu": "рубашка",
+      "category": "everyday",
+      "approvedPosterPath": "assets/vocabulary/ew-0038.webp",
+      "approvedPosterSha256": "6c7bc59068535a4d86657d06bf30aaf5b578b54e53b8a0686af0e4de625a3222",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Воротник, рукава и пуговицы сохраняют форму рубашки в мобильном размере; движение ткани не помогает распознаванию."
+    },
+    {
+      "id": "ew-0039",
+      "lemma": "money",
+      "meaningRu": "деньги",
+      "category": "everyday",
+      "approvedPosterPath": "assets/vocabulary/ew-0039.webp",
+      "approvedPosterSha256": "6a534c85c7812250a6930709554ffe5a313de22c467d4120c326fe66caae8ed3",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Монеты и нейтральные банкноты составляют читаемую группу; движение денег не нужно и может подразумевать обмен."
+    },
+    {
+      "id": "ew-0040",
+      "lemma": "clock",
+      "meaningRu": "часы",
+      "category": "everyday",
+      "approvedPosterPath": "assets/vocabulary/ew-0040.webp",
+      "approvedPosterSha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "supplement",
+      "proposedMotion": "clock-hand sweep",
+      "reason": "Циферблат и стрелки различимы на 160/200/240 CSS px; секундная стрелка усиливает функцию часов, не меняя постер. Пилот показал плавное движение и стабильную паузу."
+    },
+    {
+      "id": "ew-0041",
+      "lemma": "head",
+      "meaningRu": "голова",
+      "category": "body",
+      "approvedPosterPath": "assets/vocabulary/ew-0041.webp",
+      "approvedPosterSha256": "a1b5675927f982e11ccceb036b2265c8130f70fc90ce1729ec2f62b65d902e7b",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Голова выделена указанием на фигуре; дополнительное движение указателя избыточно и может стать подсказкой в упражнении."
+    },
+    {
+      "id": "ew-0042",
+      "lemma": "eye",
+      "meaningRu": "глаз",
+      "category": "body",
+      "approvedPosterPath": "assets/vocabulary/ew-0042.webp",
+      "approvedPosterSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Глаз уже выделен утверждённой синей стрелкой; пилотное пульсирующее кольцо повторяет тот же акцент и заметной учебной пользы не добавляет."
+    },
+    {
+      "id": "ew-0043",
+      "lemma": "ear",
+      "meaningRu": "ухо",
+      "category": "body",
+      "approvedPosterPath": "assets/vocabulary/ew-0043.webp",
+      "approvedPosterSha256": "40a5087a4a73d9f566f39524f226fbf1d8eeb29dafefc2a5920e2bad47726be3",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Ухо выделено на профильной голове; звуковые волны подменили бы часть тела понятием «hear»."
+    },
+    {
+      "id": "ew-0044",
+      "lemma": "nose",
+      "meaningRu": "нос",
+      "category": "body",
+      "approvedPosterPath": "assets/vocabulary/ew-0044.webp",
+      "approvedPosterSha256": "183bb825585f515fadf336ef517e2b2abf216290f1e76d295d0addb0d343250f",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Нос уже выделен на нейтральном лице; дыхание или запах добавят нецелевое значение."
+    },
+    {
+      "id": "ew-0045",
+      "lemma": "mouth",
+      "meaningRu": "рот",
+      "category": "body",
+      "approvedPosterPath": "assets/vocabulary/ew-0045.webp",
+      "approvedPosterSha256": "3e5aa9fabd566ec14c0ef026b6107d045d65f921d57ab8825821b5e849ec5435",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Рот выделен на лице; открывание рта будет читаться как «open» или «speak», а не уточнит часть тела."
+    },
+    {
+      "id": "ew-0046",
+      "lemma": "hand",
+      "meaningRu": "кисть руки",
+      "category": "body",
+      "approvedPosterPath": "assets/vocabulary/ew-0046.webp",
+      "approvedPosterSha256": "af8c42420b1aa17b585fb714b26428cff2e4da0b70c162a7acd422ad6d326382",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Открытая кисть с запястьем читается изолированно; движение пальцев добавит жест вместо анатомического термина."
+    },
+    {
+      "id": "ew-0047",
+      "lemma": "arm",
+      "meaningRu": "рука (от плеча до кисти)",
+      "category": "body",
+      "approvedPosterPath": "assets/vocabulary/ew-0047.webp",
+      "approvedPosterSha256": "b14ae8b71442f6eddb86f224ee40d429064bd132b0fda497f86a1eb423e5c314",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Нейтральная одежда и выделенная рука задают анатомический участок; движение конечности сместит смысл к действию."
+    },
+    {
+      "id": "ew-0048",
+      "lemma": "leg",
+      "meaningRu": "нога",
+      "category": "body",
+      "approvedPosterPath": "assets/vocabulary/ew-0048.webp",
+      "approvedPosterSha256": "5886f2654a0a815de6e2ad487b1d7358695e20dbc5186c6e402b6dc90cbf149c",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Выделенная нога контрастирует с одеждой и фоном; шаг будет читаться как отдельный глагол."
+    },
+    {
+      "id": "ew-0049",
+      "lemma": "foot",
+      "meaningRu": "ступня",
+      "category": "body",
+      "approvedPosterPath": "assets/vocabulary/ew-0049.webp",
+      "approvedPosterSha256": "22a5a948b0dc0d01187b1730d82361c936ac92315925c84310bf5371912d9268",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "revise",
+      "proposedMotion": "none",
+      "reason": "В масштабе 160/200/240 CSS px большая часть видимой ступни закрыта носком; текущий approved SHA сохраняется, но для будущей редакции стоит показать саму ступню яснее. Анимация не устранит эту неоднозначность."
+    },
+    {
+      "id": "ew-0050",
+      "lemma": "hair",
+      "meaningRu": "волосы",
+      "category": "body",
+      "approvedPosterPath": "assets/vocabulary/ew-0050.webp",
+      "approvedPosterSha256": "d118be5983202d86e1e67ea922bfd6610da7bc4c2e290bf287f1c1d607e50639",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Волосы уже выделены на нейтральной голове; колыхание будет декоративным и не повысит точность выделения."
+    },
+    {
+      "id": "ew-0067",
+      "lemma": "dog",
+      "meaningRu": "собака",
+      "category": "nature-animals",
+      "approvedPosterPath": "assets/vocabulary/ew-0067.webp",
+      "approvedPosterSha256": "33dab4cb0ebe413abc92556bbd21166039a2c9dcc20c2c6b29571b495d5e43ae",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Полный силуэт собаки различим на 160 CSS px; виляние хвоста добавит поведение, но не нужно для распознавания вида."
+    },
+    {
+      "id": "ew-0087",
+      "lemma": "drink",
+      "meaningRu": "пить",
+      "category": "actions",
+      "approvedPosterPath": "assets/vocabulary/ew-0087.webp",
+      "approvedPosterSha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Человек уже подносит стакан ко рту, поэтому действие drink выражено статично; движение жидкости или руки внесёт недостоверную траекторию."
+    },
+    {
+      "id": "ew-0101",
+      "lemma": "big",
+      "meaningRu": "большой",
+      "category": "qualities",
+      "approvedPosterPath": "assets/vocabulary/ew-0101.webp",
+      "approvedPosterSha256": "ce3270d6f6a86dcf0f738b3e7d85eb80eee0f5a847070a40aa617752495fd674",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Два одинаковых шара дают прямое сравнение размера; движение изменит масштаб или положение и усложнит стабильный эталон."
+    },
+    {
+      "id": "ew-0121",
+      "lemma": "red",
+      "meaningRu": "красный",
+      "category": "colors",
+      "approvedPosterPath": "assets/vocabulary/ew-0121.webp",
+      "approvedPosterSha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Один красный шар — фиксированный цветовой эталон; движение или смена оттенка противоречит категории."
+    },
+    {
+      "id": "ew-0133",
+      "lemma": "three",
+      "meaningRu": "три",
+      "category": "numbers",
+      "approvedPosterPath": "assets/vocabulary/ew-0133.webp",
+      "approvedPosterSha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "supplement",
+      "proposedMotion": "sequential-count highlight",
+      "reason": "Все три одинаковых яблока остаются на месте; поочерёдное мягкое выделение улучшает счёт при неизменном количестве. В пилоте остановка на чистом постере визуально стабильна."
+    },
+    {
+      "id": "ew-0143",
+      "lemma": "under",
+      "meaningRu": "под",
+      "category": "position",
+      "approvedPosterPath": "assets/vocabulary/ew-0143.webp",
+      "approvedPosterSha256": "7b0a53069999929f5af9c59f5c4847fcf4d51e13d5d829ba0f3cacaf99361d50",
+      "resolution": "512×512",
+      "renderedCssPxReviewed": [
+        160,
+        200,
+        240
+      ],
+      "proposedDecision": "keep",
+      "proposedMotion": "none",
+      "reason": "Красный шар уже находится под столом; его перемещение показало бы траекторию, а не устойчивое отношение «under»."
+    }
+  ]
+}
