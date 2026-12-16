@@ -3,7 +3,7 @@
   "batchId": "B05",
   "batchName": "body",
   "revision": "1",
-  "status": "approved-by-owner-pending-import",
+  "status": "imported-to-production",
   "generatedOn": "2026-12-16",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -124,12 +124,12 @@
   },
   "summary": {
     "candidateCount": 10,
-    "productionApproved": 0,
-    "productionPlanned": 104,
+    "productionApproved": 10,
+    "productionPlanned": 94,
     "previousApprovedUnchanged": 46,
     "ownerApprovalRequired": true,
     "ownerApprovalStatus": "approved",
-    "importStatus": "not-started"
+    "importStatus": "completed"
   },
   "supersededCandidates": [
     {

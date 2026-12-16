@@ -147,3 +147,6 @@ P01 принят на head ddb26c055c0ab7c999ab7d9ed33356cad429bdad. См. [не
 - `git diff --check` и `git diff --cached --check` — успешно.
 
 Импортный коммит `894a48e` отправлен в `task/002-content-production`. GitHub Actions на нём прошли: [push CI #129](https://github.com/dvpot/EnglishWords/actions/runs/49796829456) и [PR CI #130](https://github.com/dvpot/EnglishWords/actions/runs/49796840718). Следующий шаг — независимый ChatGPT Review импорта B05; B06 только после приёмки. PR #2 остаётся draft; merge, release и публикация в Telegram не выполняются.
+
+## Активный шаг — B06 (16.12.2026)
+Импорт B05 принят ([Review](../reviews/002-b05-import-acceptance.md)). Выполнить [B06 — места и транспорт](../../docs/content/B06_PLACES_TRANSPORT.md): 10 реальных кандидатов, существующий pipeline и P03, mobile QA 160/200/240 CSS px, npm run check, CI и отчёт. 56 approved / 94 planned неизменны до утверждения новых файлов. B07 после приёмки B06. Новое решение владельца: [Task 002C](002c-animated-content.md) запланирован после B07 перед B08–B09; анимация может дополнять любые подходящие слова, включая утверждённые, но не заменяет статические SHA. Пока не реализовывать 002C. Не merge/release/deploy. Предыдущие состояния исторические.
