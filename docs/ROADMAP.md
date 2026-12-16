@@ -11,5 +11,5 @@
 - B04: независимый Review принят, все 9 WebP утверждены владельцем и импортированы по конкретным SHA.
 - Production manifest и app/public/assets/vocabulary/: 46 approved / 104 planned, всего 46 WebP; прежние 37 файлов SHA-побайтно сохранены.
 - Локальный npm run check прошёл 88/88 тестов; npm run validate:release ожидаемо блокируется 312 ошибками по 104 planned assets.
-- Активное действие Codex: CI и независимый ChatGPT Review импорта B04. B05 после приёмки Review импорта.
+- GitHub Actions #113/#114 на импортном коммите прошли; после записи CI в отчёт — повтор CI итогового head и независимый ChatGPT Review импорта. B05 после приёмки Review импорта.
 - PR #2 оставить draft; release gate закрыт. Не выполнять merge, release или публикацию в Telegram.

@@ -318,4 +318,4 @@ Dry-run проверил 9/9 кандидатов без записи. Перв�
 - `npm run validate:release` — ожидаемый код 1 и 312 блокирующих ошибок для 104 ещё плановых изображений; release gate остаётся закрытым, release build не запускалась.
 - `git diff --check` — успешно.
 
-GitHub Actions CI и независимый [ChatGPT Review импорта B04](../../docs/content/B04_REVIEW.md) ожидают выполнения после отправки изменений в PR #2. Следующий этап — только после приёмки Review импорта B04. PR остаётся draft; merge, release и публикация в Telegram не выполняются.
+GitHub Actions на коммите `4baf7e06272a3e0e3caa7a85abc5a20619dba0f1` прошли успешно: [push CI #113](https://github.com/dvpot/EnglishWords/actions/runs/49755463602) и [PR CI #114](https://github.com/dvpot/EnglishWords/actions/runs/49755471086). Для актуального head будет выполнен повторный CI после фиксации этой записи. Затем запрашивается независимый [ChatGPT Review импорта B04](../../docs/content/B04_REVIEW.md), привязанный к точному SHA. Следующий этап — только после приёмки Review. PR остаётся draft; merge, release и публикация в Telegram не выполняются.
