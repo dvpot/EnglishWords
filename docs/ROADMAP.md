@@ -11,3 +11,6 @@
 - 56 approved / 94 planned. Активна [B06](content/B06_PLACES_TRANSPORT.md), 10 статических кандидатов, mobile QA.
 - Task 002C запланирован после B07: [стратегия](content/ANIMATION_STRATEGY.md), [скрининг всех 150 ID](content/ANIMATION_CANDIDATES.md). Статика и предыдущие approvals сохранены; новые анимации ещё не созданы.
 - PR #2 draft, release gate закрыт. Без публикации.
+
+## Локальный результат B06 (16.12.2026 UTC)
+10/10 кандидатов и mobile QA 160/200/240 CSS px подготовлены; оригинальный programmatic SVG workflow, отклонение от исходной техники, SHA и происхождение отмечены в B06 manifest и Review. P03 10/10 и npm run check прошли; release gate остаётся закрытым (282 ошибки, 94 planned). Кандидаты не импортированы, 56 approved / 94 planned. Публикация ветки, GitHub Actions CI и запрос ChatGPT Review ожидают восстановления GitHub-доступа. Отдельное утверждение владельца по SHA обязательно до импорта. Task 002C по-прежнему запланирован после приёмки B07; не начинался.

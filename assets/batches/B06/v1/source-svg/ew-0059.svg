@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#F7F8FA"/><ellipse cx="255" cy="383" rx="187" ry="17" fill="#d8dde3" opacity=".45"/>
+  <g fill="none" stroke="#344054" stroke-width="9"><circle cx="143" cy="310" r="72"/><circle cx="365" cy="310" r="72"/><circle cx="143" cy="310" r="59" stroke="#8fa0a9" stroke-width="5"/><circle cx="365" cy="310" r="59" stroke="#8fa0a9" stroke-width="5"/></g>
+  <g stroke="#9aa8ae" stroke-width="4" stroke-linecap="round"><path d="M143 251v118m-59-59h118m-100-42 83 84m-83 0 83-84M365 251v118m-59-59h118m-100-42 83 84m-83 0 83-84"/></g>
+  <g fill="none" stroke="#668b85" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M143 310 231 226 335 236 276 310Z M143 310h133 M335 236l30 74"/></g>
+  <path d="M231 226v-23m-23 0h46" fill="none" stroke="#344054" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M274 310h18m55 0h18" stroke="#344054" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="283" cy="310" r="18" fill="none" stroke="#344054" stroke-width="7"/>
+  <path d="M283 310 270 329m13-19 17 12" stroke="#344054" stroke-width="7" stroke-linecap="round"/>
+  <path d="M335 236v-28m-20 0h40" stroke="#344054" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

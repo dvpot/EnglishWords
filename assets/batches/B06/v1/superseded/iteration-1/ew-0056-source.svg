@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <defs><linearGradient id="car" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ed8b78"/><stop offset="1" stop-color="#c9554e"/></linearGradient></defs>
+  <rect width="512" height="512" fill="#F7F8FA"/><ellipse cx="260" cy="381" rx="190" ry="22" fill="#d5d9de" opacity=".52"/>
+  <path d="M86 314q8-27 43-34l45-58q14-18 41-20l110-1q29 2 46 25l34 48q30 8 38 32l-7 50H94Z" fill="url(#car)" stroke="#344054" stroke-width="9" stroke-linejoin="round"/>
+  <path d="m187 224-44 54 105-1v-61l-42 1q-12 1-19 7Zm75-8v61l121-2-31-43q-12-16-31-16Z" fill="#a9d4e2" stroke="#344054" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M249 221v54m18 7v67" stroke="#344054" stroke-width="6"/>
+  <path d="M101 311h380" stroke="#f4c0a2" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+  <path d="M107 320h37m314 0h22" stroke="#fff0c7" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#344054" stroke="#344054" stroke-width="7"><ellipse cx="184" cy="352" rx="38" ry="44"/><ellipse cx="374" cy="352" rx="38" ry="44"/></g>
+  <g fill="#d7e0e4" stroke="#7e8b96" stroke-width="7"><ellipse cx="184" cy="352" rx="18" ry="22"/><ellipse cx="374" cy="352" rx="18" ry="22"/></g>
+  <path d="M114 362h42m217 0h43" stroke="#344054" stroke-width="7"/>
+</svg>

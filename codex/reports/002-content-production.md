@@ -348,3 +348,15 @@ GitHub Actions на импортном коммите `4baf7e06272a3e0e3caa7a85a
 - `git diff --check` и `git diff --cached --check` — успешно.
 
 Импортный коммит `894a48e` отправлен в `task/002-content-production`. GitHub Actions на нём прошли: [push CI #129](https://github.com/dvpot/EnglishWords/actions/runs/49796829456) и [PR CI #130](https://github.com/dvpot/EnglishWords/actions/runs/49796840718). Следующий шаг — независимый ChatGPT Review импорта B05; B06 только после приёмки. PR #2 остаётся draft; merge, release и публикация в Telegram не выполняются.
+
+## B06 подготовлена локально — 16.12.2026 UTC
+
+Подготовлены 10 оригинальных статических иллюстраций `ew-0051`–`ew-0060`. Встроенный ImageGen трижды завершился сетевой ошибкой; по просьбе владельца продолжить без `OPENAI_API_KEY` выполнены авторские SVG-композиции (`generator.mode=programmatic`), растеризованные локальным Chromium. Внешние изображения и сток не использовались. Это открыто отмеченное отклонение от способа, предписанного B06; исходные SVG, PNG, master PNG, WebP, внутренняя версия каждого артефакта, проверенные стилевые эталоны B02 `ew-0011` и B04 `ew-0036`, SHA и причины superseded-версий сохранены в [manifest B06](../../assets/batches/B06/v1/manifest.json). Полный пакет с таблицей SHA и мобильной QA — [B06 Review](../../docs/content/B06_REVIEW.md).
+
+Все изображения проверены в Chromium как отдельные WebP при фактических размерах 160, 200 и 240 CSS px, DPR 1. [Обзор 160 px](../../assets/batches/B06/v1/qa/mobile-160.html), [200 px](../../assets/batches/B06/v1/qa/mobile-200.html) и [240 px](../../assets/batches/B06/v1/qa/mobile-240.html) сохранён в партии. Фасады school/shop/hospital, street/city и car/bus/train сравнивались отдельно. После первой визуальной проверки исправлены фасад школы, витрина, медицинский плюс, перспектива улицы, состав поезда, геометрия велосипеда и ракурс автомобиля; superseded raster snapshots сохранены.
+
+Существующий P03 preflight прошёл для 10/10 ID. `npm run check` прошёл: 88/88 тестов, content validation 150/150, legacy baseline 82/82 записей и 44/44 image blobs, воспроизводимый draft payload SHA-256 `885c050942e68617a6da2dccf1f79ae7c8f63d28b1d8e9c97eda14776df4d44e`, Browser QA passed. `npm run validate:release` завершился ожидаемым кодом 1 с 282 ошибками по 94 planned; gate закрыт.
+
+WebP имеют размер 4,564–8,710 байт, то есть ниже целевого диапазона 25–70 KiB, но в пределах жёсткого ограничения 100 KiB; размер не увеличивали искусственно. Все файлы 512×512, непрозрачные, декодируются; углы фона отличаются от `#F7F8FA` не более чем на 2 RGB уровня, ICC/EXIF/XMP отсутствуют.
+
+B06 остаётся вне `app/public`; `data/content/assets-v1.json` не менялся, состояние — 56 approved / 94 planned. Импорт не выполнялся: ожидаются независимый Review и отдельное утверждение владельца по SHA. Пакет ещё не опубликован; GitHub Actions CI и запрос ChatGPT Review будут зарегистрированы после синхронизации коммита с PR #2. Кандидаты ожидают независимого Review и отдельного утверждения владельца по SHA. Импорт, release и deploy не выполнялись. B07 — после приёмки импорта B06; Task 002C запланирован после B07 и не реализуется сейчас.
