@@ -66,8 +66,8 @@ Source SVG SHA-256, размеры файлов, pipeline encoder, background sa
 - Существующий P03 preflight: успешно, 10/10 ID B06 прошли.
 - npm run check: успешно, 88/88 тестов; content validation 150/150, legacy baseline 82/82 записей и 44/44 исторических image blobs, воспроизводимый draft payload SHA-256 885c050942e68617a6da2dccf1f79ae7c8f63d28b1d8e9c97eda14776df4d44e, Browser QA passed.
 - npm run validate:release: ожидаемый код 1, 282 ошибки из-за 94 planned; release gate закрыт, публичный manifest не менялся.
-- GitHub Actions CI: не запускался — GitHub connector и shell DNS не соединяются с github.com; CI нельзя заявлять.
-- Независимый ChatGPT Review: ещё не запрошен, поскольку commit пока нельзя опубликовать при недоступном GitHub; SHA кандидатов зафиксированы выше и в manifest.
+- GitHub Actions CI прошёл на опубликованном коммите `50c7cfa`: [run 49816906568](https://github.com/dvpot/EnglishWords/actions/runs/49816906568) и [run 49816925831](https://github.com/dvpot/EnglishWords/actions/runs/49816925831). Отчётный коммит запустит повторный CI на итоговом head.
+- Независимый ChatGPT Review ещё не запрошен; он будет опубликован в PR #2 на точном итоговом head после повторного CI. SHA кандидатов зафиксированы выше и в manifest.
 - Решение владельца по SHA: ожидается. До него import запрещён.
 
 Импорт, release, deployment и публикация в Telegram не выполнялись. B07 — после приёмки импорта B06; Task 002C остаётся запланированным после B07 и не реализуется в этой партии.
