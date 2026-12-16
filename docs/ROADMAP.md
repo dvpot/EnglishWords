@@ -15,7 +15,7 @@
 
 ## Контрольная точка (17.12.2026)
 - Исходный аудит 56 approved и первая версия испытаний сохранены в [отчёте v1](../assets/animation-pilot/v1/REPORT_002C-A.md). По независимому Review R1–R5 подготовлены [исправленная revision v2, сравнительные измерения и мобильные артефакты](../assets/animation-pilot/v2/REPORT_002C-A-R1-R5.md); сценарный v2 QA прошёл 14 групп, 15 viewport samples и 9 DPR/размер samples. Утверждённые SHA и production manifest не менялись.
-- Полный локальный `npm run check` прошёл: 102/102 теста, content validation 150/150, animation validators v1/v2, baseline 82/82, draft build и browser QA v1/v2. CI для нового commit и повторный независимый ChatGPT Review ожидаются. Локально доступен Node 24.24.0, проект закрепляет 26.15.0 в `.nvmrc`.
+- Полный локальный `npm run check` прошёл: 102/102 теста, content validation 150/150, animation validators v1/v2, baseline 82/82, draft build и browser QA v1/v2. Первый CI после исправления QA выявил гонку смены формата при загрузке постера; добавлен сценарий с задержкой 1 500 мс, гонка исправлена. CI успешен на `1ea427ab27aafd7a4e999c5af3d0853d6bcba2a1`: [push run #155](https://github.com/dvpot/EnglishWords/actions/runs/49900534971), [PR #2 run #156](https://github.com/dvpot/EnglishWords/actions/runs/49900549971). Следующий шаг — повторный независимый ChatGPT Review в PR #2. Локально доступен Node 24.24.0, проект закрепляет 26.15.0 в `.nvmrc`.
 - 002C-A остаётся активным до Review и решения владельца. После выбора формата и параметров — 002C-B с отдельной приёмкой добавочных анимаций ранее утверждённых слов; затем B06 v2; затем B07–B14. Не менять утверждённые ресурсы, не активировать B06 v2 и не выполнять merge/release/deploy.
 
 ## Актуальный следующий шаг — повторный Review 002C-A
