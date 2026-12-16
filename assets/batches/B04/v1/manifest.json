@@ -3,7 +3,7 @@
   "batchId": "B04",
   "batchName": "everyday",
   "revision": "1",
-  "status": "candidate-review-pending",
+  "status": "candidate-set-ready-for-owner-review",
   "generatedOn": "2026-12-16",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -73,11 +73,49 @@
     "outputDirectory": "Все исходники, мастера и WebP находятся в assets/batches/B04/v1/ вне app/public; production manifest не менялся."
   },
   "independentReview": {
-    "status": "pending",
+    "status": "accepted",
     "reviewer": "ChatGPT",
-    "reviewedHead": null,
-    "reviewPackage": "docs/content/B04_REVIEW.md",
-    "candidates": []
+    "reviewedHead": "bc6e98a5d234414ba2b6b58c9d39c6ff54f53346",
+    "reviewDocument": "codex/reviews/002-b04-review.md",
+    "reviewedOn": "2026-12-16",
+    "candidates": [
+      {
+        "id": "ew-0031",
+        "webpSha256": "aff8296f5fc9c2dfab668ecfdc5700ec46fca5f95be3bd176fdfd736114c21d6"
+      },
+      {
+        "id": "ew-0032",
+        "webpSha256": "cd3683e1d2a46010eb2fd1d06413600d3fd0852ef3e95c466925e41d4751ebc2"
+      },
+      {
+        "id": "ew-0034",
+        "webpSha256": "7a7fdfe7a7f790eb8968bedafd274dfa42c16a5ea7ee92f306ec7058179597b8"
+      },
+      {
+        "id": "ew-0035",
+        "webpSha256": "6e5a1945dbb99c69c116ef8c4c64f8aa08405ab78a6d740d880a3ef5194243b3"
+      },
+      {
+        "id": "ew-0036",
+        "webpSha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa"
+      },
+      {
+        "id": "ew-0037",
+        "webpSha256": "8e2630852321806bad9a68dd7a306304fa0fcb9eb6581ef41456d82b66367cca"
+      },
+      {
+        "id": "ew-0038",
+        "webpSha256": "6c7bc59068535a4d86657d06bf30aaf5b578b54e53b8a0686af0e4de625a3222"
+      },
+      {
+        "id": "ew-0039",
+        "webpSha256": "6a534c85c7812250a6930709554ffe5a313de22c467d4120c326fe66caae8ed3"
+      },
+      {
+        "id": "ew-0040",
+        "webpSha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b"
+      }
+    ]
   },
   "summary": null,
   "supersededCandidates": [],
@@ -87,7 +125,7 @@
       "lemma": "phone",
       "translation": "телефон",
       "visualBrief": "One smartphone with blank screen",
-      "status": "candidate-pending-review",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-9827de9a-676e-450f-a0e1-7843c814c63f.png",
         "referenceIds": [
@@ -178,7 +216,7 @@
       "lemma": "key",
       "translation": "ключ",
       "visualBrief": "One ordinary house key",
-      "status": "candidate-pending-review",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-79ae3626-cc80-4d62-bee1-a41b8f2ac17f.png",
         "referenceIds": [
@@ -269,7 +307,7 @@
       "lemma": "bag",
       "translation": "сумка",
       "visualBrief": "One everyday shoulder bag",
-      "status": "candidate-pending-review",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-6e37656c-2da4-41f4-8f99-373d7894b242.png",
         "referenceIds": [
@@ -360,7 +398,7 @@
       "lemma": "pen",
       "translation": "ручка",
       "visualBrief": "One ballpoint pen",
-      "status": "candidate-pending-review",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-0e57c66a-3e52-4cb1-abeb-a66d67906695.png",
         "referenceIds": [
@@ -451,7 +489,7 @@
       "lemma": "cup",
       "translation": "чашка",
       "visualBrief": "One ceramic cup with handle",
-      "status": "candidate-pending-review",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-7ebea6c8-fc2c-46a7-858f-32b5f024e17a.png",
         "referenceIds": [
@@ -542,7 +580,7 @@
       "lemma": "shoe",
       "translation": "туфля",
       "visualBrief": "One simple everyday shoe",
-      "status": "candidate-pending-review",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-d6868968-56d7-4c8f-bd43-a318dff5b5f5.png",
         "referenceIds": [
@@ -633,7 +671,7 @@
       "lemma": "shirt",
       "translation": "рубашка",
       "visualBrief": "One button-up shirt",
-      "status": "candidate-pending-review",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-7f58b241-150d-4f97-b5f4-40012777d9ac.png",
         "referenceIds": [
@@ -724,7 +762,7 @@
       "lemma": "money",
       "translation": "деньги",
       "visualBrief": "Generic coins and banknotes without markings",
-      "status": "candidate-pending-review",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-01ced8ae-a7fd-4716-a5e1-5efac071c671.png",
         "referenceIds": [
@@ -815,7 +853,7 @@
       "lemma": "clock",
       "translation": "часы",
       "visualBrief": "Analog wall clock with tick marks and hands, no numerals",
-      "status": "candidate-pending-review",
+      "status": "candidate-pending-owner-review",
       "provenance": {
         "outputId": "exec-a9bb2386-f417-4c02-b1c7-2ecaea133938.png",
         "referenceIds": [
