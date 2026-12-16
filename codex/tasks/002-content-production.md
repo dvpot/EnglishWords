@@ -123,3 +123,6 @@ P01 принят на head ddb26c055c0ab7c999ab7d9ed33356cad429bdad. См. [не
 ## Импорт B04 выполнен — 16.12.2026 UTC
 
 Выполнены dry-run, импорт девяти утверждённых SHA и повторный запуск существующего batch importer; повтор подтвердил идемпотентность. Production manifest содержит 46 approved / 104 planned, каталог публичных WebP — ровно 46 файлов. SHA прежних 37 публичных изображений не изменились. Локальный npm run check прошёл (88/88 тестов, content validation 150/150, baseline 82/82, воспроизводимый draft payload и Browser QA); npm run validate:release ожидаемо заблокирован 312 ошибками по 104 planned ресурсам. GitHub Actions #113–#116 прошли, ссылки записаны в отчёте. Независимый ChatGPT Review импорта B04 запрошен в [PR #2](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7764480604); ожидается приёмка. B05 только после приёмки. Не merge/release/deploy.
+
+## Активный шаг — B05 (16.12.2026 UTC)
+Импорт B04 принят ([Review](../reviews/002-b04-import-acceptance.md)). Выполнить [B05 — части тела](../../docs/content/B05_BODY.md): 10 реальных кандидатов, существующий pipeline и preflight, тесты, CI и отчёт. 46 approved / 104 planned неизменны до утверждения новых файлов. B06 после приёмки B05. Не merge/release/deploy. Предыдущие состояния исторические.
