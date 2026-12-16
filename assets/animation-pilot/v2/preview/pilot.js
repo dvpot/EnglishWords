@@ -308,7 +308,7 @@ revealAnswerButton.addEventListener('click', () => {
 wordSelect.addEventListener('change', () => loadEntry(wordSelect.value, { userSelected: true }));
 modeSelect.addEventListener('change', () => {
   if (activeEntry?.status === 'candidate-animation' && !explicitlyStopped) {
-    showPosterState('');
+    if (['animated-webp', 'css-sprite', 'trusted-svg'].includes(media.dataset.state)) showPosterState('');
     explicitlyStopped = false;
     scheduleAutoplay();
   }

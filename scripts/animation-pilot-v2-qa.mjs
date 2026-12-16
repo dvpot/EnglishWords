@@ -15,6 +15,8 @@ const qaDir = resolve(pilotDir, 'qa');
 mkdirSync(qaDir, { recursive: true });
 const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');
 const mimeTypes = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.webp': 'image/webp' };
+let delayedPosterPath = null;
+let delayedPosterMs = 0;
 const server = createServer((request, response) => {
   let pathname;
   try { pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname); }
@@ -23,11 +25,15 @@ const server = createServer((request, response) => {
   const servedPath = pathname.startsWith('/assets/vocabulary/') ? `/app/public${pathname}` : pathname;
   const file = resolve(root, `.${servedPath}`);
   if (!file.startsWith(`${root}${sep}`)) { response.writeHead(403).end(); return; }
-  try {
-    const bytes = readFileSync(file);
-    response.writeHead(200, { 'content-type': `${mimeTypes[extname(file)] ?? 'application/octet-stream'}; charset=utf-8`, 'cache-control': 'no-store' });
-    response.end(bytes);
-  } catch { response.writeHead(404).end(); }
+  const respond = () => {
+    try {
+      const bytes = readFileSync(file);
+      response.writeHead(200, { 'content-type': `${mimeTypes[extname(file)] ?? 'application/octet-stream'}; charset=utf-8`, 'cache-control': 'no-store' });
+      response.end(bytes);
+    } catch { response.writeHead(404).end(); }
+  };
+  if (pathname === delayedPosterPath && delayedPosterMs > 0) setTimeout(respond, delayedPosterMs);
+  else respond();
 });
 
 await new Promise((resolveListen, reject) => {
@@ -191,9 +197,17 @@ try {
   await page.locator('#pause').click();
   assert.equal(await page.locator('#svg-overlay svg').count(), 0, 'poster state must remove the clock overlay');
 
+  delayedPosterPath = '/assets/vocabulary/ew-0133.webp';
+  delayedPosterMs = 1500;
+  const delayedPosterRequest = page.waitForRequest((request) => request.url().endsWith('/assets/vocabulary/ew-0133.webp'));
   await page.locator('#word-select').selectOption('ew-0133');
+  await delayedPosterRequest;
+  await page.locator('#mode-select').selectOption('animated-webp');
   await page.locator('#mode-select').selectOption('trusted-svg');
+  assert.equal(await page.locator('#replay').isDisabled(), true, 'replay stays disabled until the delayed poster can be displayed');
   await replaySelectedMode(page, 'trusted-svg');
+  delayedPosterPath = null;
+  delayedPosterMs = 0;
   const actualBoxes = await page.locator('#svg-overlay rect').evaluateAll((nodes) => nodes.map((node) => ({
     x: Number(node.getAttribute('x')), y: Number(node.getAttribute('y')),
     width: Number(node.getAttribute('width')), height: Number(node.getAttribute('height')),
@@ -228,7 +242,7 @@ try {
   const visibleCountTargets = await page.locator('#svg-overlay rect').evaluateAll((nodes) => nodes.filter((node) => node.getAttribute('visibility') === 'visible').length);
   assert.equal(visibleCountTargets, 3, 'count overlay should finish with exactly three whole-object targets');
   checks.push({ name: 'clock-pivot-and-three-whole-apple-geometry', passed: true,
-    clockFinalTransform: clockTransform, appleTargets });
+    clockFinalTransform: clockTransform, appleTargets, posterFormatSwitchDuringDelayedLoad: true, delayedPosterMs: 1500 });
 
   await page.locator('#word-select').selectOption('ew-0042');
   assert.equal(await page.locator('#replay').isDisabled(), true, 'rejected eye overlay must not be available');

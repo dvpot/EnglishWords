@@ -1,7 +1,7 @@
 {
   "task": "Task 002C-A",
   "revision": "v2",
-  "generatedAt": "2026-12-16T20:35:38.082Z",
+  "generatedAt": "2026-12-16T20:44:16.921Z",
   "browser": {
     "engine": "Chromium",
     "version": "160.0.8195.19"
@@ -68,7 +68,9 @@
           "maxY": 332,
           "count": 13728
         }
-      ]
+      ],
+      "posterFormatSwitchDuringDelayedLoad": true,
+      "delayedPosterMs": 1500
     },
     {
       "name": "static-and-rejected-scenes-remain-static",
@@ -367,18 +369,18 @@
   "totalBrowserErrors": 0,
   "expectedNetworkFailureEvents": [
     {
-      "url": "http://127.0.0.1:40237/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
+      "url": "http://127.0.0.1:43583/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
       "reason": "net::ERR_ABORTED"
     },
     {
-      "url": "http://127.0.0.1:40237/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
+      "url": "http://127.0.0.1:43583/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
       "reason": "net::ERR_FAILED"
     },
     {
       "console": "Failed to load resource: net::ERR_FAILED"
     },
     {
-      "url": "http://127.0.0.1:40237/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
+      "url": "http://127.0.0.1:43583/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
       "reason": "net::ERR_FAILED"
     },
     {
