@@ -15,5 +15,5 @@
 
 ## Контрольная точка (17.12.2026)
 - Codex завершил локальную реализацию и испытания 002C-A; отчёт и артефакты находятся в [assets/animation-pilot/v1](../assets/animation-pilot/v1/REPORT_002C-A.md). Аудит 56 approved: 53 keep, 2 предложения дополнить, 1 предложение пересмотреть; утверждённые SHA и production manifest не менялись.
-- Локальный `npm run check` прошёл: 96 тестов, валидации, draft-сборка и браузерные QA. Требуемый GitHub CI ещё ожидает push; независимый ChatGPT Review ожидает запроса/ответа. Указанный в `.nvmrc` Node 26.15.0 отличается от локально доступного 24.24.0.
+- Локальный `npm run check` прошёл: 96 тестов, валидации, draft-сборка и браузерные QA. GitHub Actions на commit `c37eddf` прошли: [push CI](https://github.com/dvpot/EnglishWords/actions/runs/49865801157), [PR CI](https://github.com/dvpot/EnglishWords/actions/runs/49865820073). [Независимый ChatGPT Review запрошен в PR #2](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7780621586); ответ ожидается. Указанный в `.nvmrc` Node 26.15.0 отличается от локально доступного 24.24.0.
 - 002C-A остаётся активным до Review и решения владельца. После выбора формата и параметров — 002C-B с отдельной приёмкой добавочных анимаций ранее утверждённых слов; затем B06 v2; затем B07–B14. Не менять утверждённые ресурсы, не активировать B06 v2 и не выполнять merge/release/deploy.
