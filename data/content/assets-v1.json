@@ -545,22 +545,38 @@
     {
       "id": "ew-0031",
       "path": "assets/vocabulary/ew-0031.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "aff8296f5fc9c2dfab668ecfdc5700ec46fca5f95be3bd176fdfd736114c21d6",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-9827de9a-676e-450f-a0e1-7843c814c63f.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0031; sha256=4010d99097dcdc7b3b65808c638c0e9173b9e2aac77bc4a077b6065109cf7b41",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0032",
       "path": "assets/vocabulary/ew-0032.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "cd3683e1d2a46010eb2fd1d06413600d3fd0852ef3e95c466925e41d4751ebc2",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-79ae3626-cc80-4d62-bee1-a41b8f2ac17f.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0032; sha256=2f2cdda02cbfcf2c19a64ddf150fb1bbc1a29b52659fc0f81ce415a20b263325",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0033",
@@ -583,72 +599,128 @@
     {
       "id": "ew-0034",
       "path": "assets/vocabulary/ew-0034.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "7a7fdfe7a7f790eb8968bedafd274dfa42c16a5ea7ee92f306ec7058179597b8",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-6e37656c-2da4-41f4-8f99-373d7894b242.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0034; sha256=150f7a5b4ba2c24ed990c09065f5cd36e5fcbcb42a161ffee456fb208fc8ed8b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0035",
       "path": "assets/vocabulary/ew-0035.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "6e5a1945dbb99c69c116ef8c4c64f8aa08405ab78a6d740d880a3ef5194243b3",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-0e57c66a-3e52-4cb1-abeb-a66d67906695.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0035; sha256=66242b5da86709e2507c9889873b98f97ebfbfee162c36da2ea32e71ac8e2a80",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0036",
       "path": "assets/vocabulary/ew-0036.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-7ebea6c8-fc2c-46a7-858f-32b5f024e17a.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0036; sha256=59a1bdb88738b5d5009ea8c7e045a01e1f58175c8f73dd6daf88054d68663302",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0037",
       "path": "assets/vocabulary/ew-0037.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "8e2630852321806bad9a68dd7a306304fa0fcb9eb6581ef41456d82b66367cca",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-d6868968-56d7-4c8f-bd43-a318dff5b5f5.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0037; sha256=1a1fb61ca52f9dc217d5fc9ea9b5c791d6f8cdd9801f7f0af98eef4ace096fac",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0038",
       "path": "assets/vocabulary/ew-0038.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "6c7bc59068535a4d86657d06bf30aaf5b578b54e53b8a0686af0e4de625a3222",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-7f58b241-150d-4f97-b5f4-40012777d9ac.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0038; sha256=b2452af2da8001c6d3eb59a39984c5bf6e546677aae3579040a9757c3f33ae96",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0039",
       "path": "assets/vocabulary/ew-0039.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "6a534c85c7812250a6930709554ffe5a313de22c467d4120c326fe66caae8ed3",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-01ced8ae-a7fd-4716-a5e1-5efac071c671.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0039; sha256=af230d5d7e0b4515e3e6904e43817fe6dcbcbf32c8a89280d267abe29d52794a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0040",
       "path": "assets/vocabulary/ew-0040.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-a9bb2386-f417-4c02-b1c7-2ecaea133938.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0040; sha256=90a91a29e1acebd0d44d55116a75943dab39261fade59180a35d0a247d05821a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0041",

@@ -119,3 +119,7 @@ P01 принят на head ddb26c055c0ab7c999ab7d9ed33356cad429bdad. См. [не
 
 ## Активный шаг — импорт утверждённой B04 (16.12.2026 UTC)
 Владелец утвердил все девять конкретных WebP B04, решение зарегистрировано в [B04_OWNER_DECISION.md](../../docs/content/B04_OWNER_DECISION.md), все ownerReview approved. Исполнитель Codex. Использовать существующий batch importer: dry-run, импорт, повтор для идемпотентности. Цель 46 approved / 104 planned, прежние 37 неизменны. npm run check, validate:release (ожидаемый отказ), git diff --check, CI, отчёт и ChatGPT Review. Не менять утверждённые бинарные файлы и importer без конкретного дефекта. B05 (10 body candidates) только после независимой приёмки импорта B04. Не merge/release/deploy. Этот раздел — актуальная контрольная точка; прежние состояния исторические.
+
+## Импорт B04 выполнен — 16.12.2026 UTC
+
+Выполнены dry-run, импорт девяти утверждённых SHA и повторный запуск существующего batch importer; повтор подтвердил идемпотентность. Production manifest содержит 46 approved / 104 planned, каталог публичных WebP — ровно 46 файлов. SHA прежних 37 публичных изображений не изменились. Локальный npm run check прошёл (88/88 тестов, content validation 150/150, baseline 82/82, воспроизводимый draft payload и Browser QA); npm run validate:release ожидаемо заблокирован 312 ошибками по 104 planned ресурсам. Следующий шаг — CI, отчёт и независимый ChatGPT Review импорта B04. B05 только после приёмки. Не merge/release/deploy.

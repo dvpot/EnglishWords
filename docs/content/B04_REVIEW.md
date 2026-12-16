@@ -46,3 +46,9 @@
 5. Для каждого WebP SHA дать рекомендацию accept, revise или reject с конкретными замечаниями.
 
 Все 9 WebP утверждены владельцем по конкретным SHA. Независимый Review принят; ownerReview у каждого кандидата approved. Текущий шаг — импорт существующим batch importer, проверки, CI и Review. До импорта production manifest остаётся 37 approved / 113 planned.
+
+## Текущее состояние после импорта
+
+Все девять WebP импортированы существующим batch importer по утверждённым SHA. Dry-run проверил все 9 кандидатов, первый запуск добавил 9 файлов, повторный запуск подтвердил идемпотентность: все 9 вернулись как alreadyImported. Production manifest и app/public/assets/vocabulary содержат 46 approved WebP / 104 planned; SHA всех прежних 37 WebP совпадают с исходным состоянием.
+
+Локальный npm run check прошёл: 88/88 тестов, content validation 150/150, baseline 82/82 и Browser QA. npm run validate:release ожидаемо заблокирован 312 ошибками для 104 оставшихся planned ресурсов. Текущий шаг — CI и независимый ChatGPT Review импорта. B05 только после приёмки этого Review. PR #2 остаётся draft; merge, release и публикация в Telegram не выполняются.

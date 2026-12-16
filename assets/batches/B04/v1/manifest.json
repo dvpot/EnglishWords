@@ -3,7 +3,7 @@
   "batchId": "B04",
   "batchName": "everyday",
   "revision": "1",
-  "status": "approved-by-owner-pending-import",
+  "status": "imported-to-production",
   "generatedOn": "2026-12-16",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -117,7 +117,15 @@
       }
     ]
   },
-  "summary": null,
+  "summary": {
+    "candidateCount": 9,
+    "productionApproved": 9,
+    "productionPlanned": 104,
+    "previousApprovedUnchanged": 37,
+    "ownerApprovalRequired": true,
+    "ownerApprovalStatus": "approved",
+    "importStatus": "completed"
+  },
   "supersededCandidates": [],
   "candidates": [
     {

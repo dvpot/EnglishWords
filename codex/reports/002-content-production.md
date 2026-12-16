@@ -299,3 +299,23 @@ WebP декодируются, непрозрачны, без ICC/EXIF/XMP. Ра
 Production manifest остаётся 37 approved / 113 planned; девять B04 файлов находятся вне app/public. Независимый ChatGPT Review и CI запрашиваются после фиксации полного пакета на ветке task/002-content-production. Кандидаты остаются pending; импорт, release, merge и Telegram deployment не выполнялись.
 
 GitHub Actions для пакета B04 на коммите f9d551ddde4ed3527448ab56c402592d59019f93 успешно завершились: [push CI #105](https://github.com/dvpot/EnglishWords/actions/runs/49650007091) и [PR CI #106](https://github.com/dvpot/EnglishWords/actions/runs/49650021251). Кандидаты всё ещё ожидают независимого Review и отдельного решения владельца по точным WebP SHA. Запрос Review будет привязан к актуальному head после фиксации этого отчёта.
+
+## Импорт утверждённой B04 — 16.12.2026
+
+Владелец утвердил девять точных SHA в [решении B04](../../docs/content/B04_OWNER_DECISION.md). Предварительная проверка P03 прошла для всех кандидатов. Выполнены dry-run, импорт и повторный запуск существующего batch importer:
+
+```text
+npm run assets:batch:import -- --batch B04 --revision 1 --ids ew-0031,ew-0032,ew-0034,ew-0035,ew-0036,ew-0037,ew-0038,ew-0039,ew-0040 --dry-run
+npm run assets:batch:import -- --batch B04 --revision 1 --ids ew-0031,ew-0032,ew-0034,ew-0035,ew-0036,ew-0037,ew-0038,ew-0039,ew-0040
+npm run assets:batch:import -- --batch B04 --revision 1 --ids ew-0031,ew-0032,ew-0034,ew-0035,ew-0036,ew-0037,ew-0038,ew-0039,ew-0040
+```
+
+Dry-run проверил 9/9 кандидатов без записи. Первый импорт добавил все девять WebP в `app/public/assets/vocabulary/`; повторный запуск вернул 9/9 как `alreadyImported`. Production manifest содержит 46 `approved` / 104 `planned`, каталог — 46 WebP. SHA прежних 37 файлов совпали с сохранённым до импорта baseline. Изображения и SHA соответствуют решению владельца; бинарные файлы после утверждения не менялись.
+
+Локальная проверка выполнена на Node.js `24.24.0` / npm `11.21.3`; целевая версия проекта — Node.js `26.15.0`:
+
+- `npm run check` — успешно: 88/88 тестов, content validation 150/150 и 150 IPA, baseline 82/82 записей и 44/44 исторических image blobs, воспроизводимый draft payload SHA-256 `65c564f764ee4167651ada326915a743dd7f47831efc9563cf91db6a582ae5cd`, Browser QA passed.
+- `npm run validate:release` — ожидаемый код 1 и 312 блокирующих ошибок для 104 ещё плановых изображений; release gate остаётся закрытым, release build не запускалась.
+- `git diff --check` — успешно.
+
+GitHub Actions CI и независимый [ChatGPT Review импорта B04](../../docs/content/B04_REVIEW.md) ожидают выполнения после отправки изменений в PR #2. Следующий этап — только после приёмки Review импорта B04. PR остаётся draft; merge, release и публикация в Telegram не выполняются.
