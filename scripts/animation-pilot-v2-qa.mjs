@@ -12,7 +12,9 @@ const pilotDir = resolve(root, 'assets/animation-pilot/v2');
 const previewUrlPath = '/assets/animation-pilot/v2/preview/index.html';
 const manifest = JSON.parse(readFileSync(resolve(pilotDir, 'manifest.json'), 'utf8'));
 const qaDir = resolve(pilotDir, 'qa');
+const spriteTimelineDir = resolve(qaDir, 'sprite-timeline');
 mkdirSync(qaDir, { recursive: true });
+mkdirSync(spriteTimelineDir, { recursive: true });
 const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');
 const mimeTypes = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.webp': 'image/webp' };
 let delayedPosterPath = null;
@@ -136,18 +138,93 @@ try {
   await page.locator('#mode-select').selectOption('css-sprite');
   await page.locator('#replay').click();
   await page.waitForFunction(() => window.__animationPilot.state === 'css-sprite', null, { timeout: 5000 });
-  const spriteTransitionMs = entryById.get('ew-0074').prototypes.raster[0].transitionDurationMs;
-  const spriteMidpointMs = Math.floor(spriteTransitionMs / 2);
-  await page.waitForTimeout(spriteMidpointMs);
-  const spriteMidHash = await screenshotSha(page);
-  await page.waitForTimeout(entryById.get('ew-0074').prototypes.raster[0].durationMs - spriteMidpointMs + 100);
-  const spriteFinalHash = await screenshotSha(page);
+  const giveSprite = entryById.get('ew-0074').prototypes.sprite;
+  const spriteDurations = giveSprite.frameDurationsMs;
+  const spriteDurationMs = spriteDurations.reduce((sum, value) => sum + value, 0);
+  assert.deepEqual(spriteDurations, [300, 350, 450, 1400], 'give sprite must use the reviewed manifest frame durations');
+  const cumulativeBoundaries = [];
+  for (const duration of spriteDurations.slice(0, -1)) {
+    cumulativeBoundaries.push((cumulativeBoundaries.at(-1) ?? 0) + duration);
+  }
+  const expectedOffsets = [0, ...cumulativeBoundaries.map((time) => time / spriteDurationMs), 1];
+  const cssTimeline = await page.evaluate(() => {
+    const animation = [...document.querySelector('#sprite-image').getAnimations()]
+      .find((candidate) => candidate.animationName === 'sprite-sequence');
+    if (!animation) throw new Error('give CSS sprite animation is missing');
+    return { durationMs: animation.effect.getTiming().duration,
+      offsets: animation.effect.getKeyframes().map(({ offset }) => offset) };
+  });
+  assert.equal(cssTimeline.durationMs, spriteDurationMs, 'CSS sprite duration must equal the manifest frame durations');
+  assert.deepEqual(cssTimeline.offsets.map((offset) => Math.round(offset * 1_000_000) / 1_000_000), expectedOffsets,
+    'CSS keyframe offsets must be derived from cumulative manifest frame durations');
+
+  const captureSpriteAt = async (timeMs, fileName = null) => {
+    const state = await page.evaluate((time) => {
+      const image = document.querySelector('#sprite-image');
+      const animation = [...image.getAnimations()].find((candidate) => candidate.animationName === 'sprite-sequence');
+      if (!animation) throw new Error('give CSS sprite animation disappeared during timeline sampling');
+      animation.pause();
+      animation.currentTime = time;
+      const bounds = document.querySelector('#sprite-viewport').getBoundingClientRect();
+      const matrix = new DOMMatrixReadOnly(getComputedStyle(image).transform);
+      return { timeMs: time, translateX: matrix.m41, viewportWidth: bounds.width,
+        frameIndex: Math.max(0, Math.round(-matrix.m41 / bounds.width)), state: window.__animationPilot.state };
+    }, timeMs);
+    const screenshot = await page.locator('#sprite-viewport').screenshot();
+    if (fileName) writeFileSync(resolve(spriteTimelineDir, fileName), screenshot);
+    return { ...state, screenshotSha256: sha256(screenshot) };
+  };
+
+  const firstSpriteFrame = await captureSpriteAt(0, 'give-frame-01.png');
+  assert.equal(firstSpriteFrame.frameIndex, 0, 'sprite must begin on frame 1');
+  const spriteBoundaryChecks = [];
+  for (let index = 0; index < cumulativeBoundaries.length; index += 1) {
+    const boundaryMs = cumulativeBoundaries[index];
+    const before = await captureSpriteAt(boundaryMs - 5);
+    const after = await captureSpriteAt(boundaryMs + 5, `give-frame-${String(index + 2).padStart(2, '0')}.png`);
+    assert.equal(before.frameIndex, index, `frame ${index + 1} must remain visible 5 ms before ${boundaryMs} ms`);
+    assert.equal(after.frameIndex, index + 1, `frame ${index + 2} must appear 5 ms after ${boundaryMs} ms`);
+    assert.notEqual(before.screenshotSha256, after.screenshotSha256, `sprite pixels must change at ${boundaryMs} ms`);
+    spriteBoundaryChecks.push({ boundaryMs, beforeFrame: before.frameIndex + 1, afterFrame: after.frameIndex + 1,
+      beforeSha256: before.screenshotSha256, afterSha256: after.screenshotSha256 });
+  }
+  const spriteAtEnd = await captureSpriteAt(spriteDurationMs);
+  const spriteAfterEnd = await captureSpriteAt(spriteDurationMs + 500, 'give-frame-04-terminal.png');
+  assert.equal(spriteAtEnd.frameIndex, 3, 'CSS sprite must finish on frame 4');
+  assert.equal(spriteAfterEnd.frameIndex, 3, 'CSS sprite must retain frame 4 after the manifest duration');
+  assert.equal(spriteAfterEnd.screenshotSha256, spriteAtEnd.screenshotSha256, 'CSS sprite terminal hold must be visually stable');
+
+  await captureSpriteAt(700);
+  assert.equal(await page.locator('#stop').isDisabled(), false, 'stop must remain available during sprite playback');
+  await page.locator('#stop').click();
+  assert.equal(await page.evaluate(() => window.__animationPilot.state), 'poster', 'stop must return to the approved poster');
+  assert.equal(await page.locator('#sprite-image').evaluate((image) => image.getAnimations().length), 0,
+    'stop must cancel the CSS sprite animation');
+
+  await page.locator('#replay').click();
+  await page.waitForFunction(() => window.__animationPilot.state === 'css-sprite', null, { timeout: 5000 });
+  const replayStart = await page.locator('#sprite-image').evaluate((image) => {
+    const animation = [...image.getAnimations()].find((candidate) => candidate.animationName === 'sprite-sequence');
+    if (!animation) throw new Error('CSS sprite replay did not create an animation');
+    const matrix = new DOMMatrixReadOnly(getComputedStyle(image).transform);
+    return { currentTime: animation.currentTime, translateX: matrix.m41 };
+  });
+  assert.ok(replayStart.currentTime >= 0 && replayStart.currentTime < spriteDurations[0], 'replay must restart inside frame 1');
+  assert.equal(replayStart.translateX, 0, 'replay must restart at the first sprite frame');
+  await page.waitForTimeout(spriteDurationMs + 100);
+  const spriteReplayFinalHash = await screenshotSha(page, '#sprite-viewport');
+  assert.equal(await page.locator('#sprite-image').evaluate((image) => {
+    const matrix = new DOMMatrixReadOnly(getComputedStyle(image).transform);
+    const viewportWidth = document.querySelector('#sprite-viewport').getBoundingClientRect().width;
+    return Math.round(-matrix.m41 / viewportWidth);
+  }), 3, 'replayed sprite must finish at frame 4');
   await page.waitForTimeout(300);
-  assert.equal(spriteFinalHash, await screenshotSha(page), 'CSS sprite must retain the final book owner state');
-  assert.notEqual(spriteMidHash, spriteFinalHash, 'CSS sprite must visibly change pose/state using the generated frames');
+  assert.equal(spriteReplayFinalHash, await screenshotSha(page, '#sprite-viewport'), 'replay must hold the terminal frame');
   checks.push({ name: 'give-css-sprite-same-artwork-state-transition', passed: true,
-    animatedWebpBytes: giveRaster.bytes, cssSpriteBytes: entryById.get('ew-0074').prototypes.sprite.bytes,
-    finalFrameHash: spriteFinalHash });
+    animatedWebpBytes: giveRaster.bytes, cssSpriteBytes: giveSprite.bytes, frameDurationsMs: spriteDurations,
+    durationMs: spriteDurationMs, cssKeyframeOffsets: cssTimeline.offsets, boundaryToleranceMs: 5,
+    boundaryChecks: spriteBoundaryChecks, terminalFrameHeld: true,
+    stopReturnsToPoster: true, replayStartsAtFrameOne: true, replayFinalSha256: spriteReplayFinalHash });
 
   await page.locator('#pause').click();
   await page.locator('#mode-select').selectOption('animated-webp');

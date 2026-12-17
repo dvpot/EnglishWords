@@ -1,7 +1,7 @@
 {
   "task": "Task 002C-A",
   "revision": "v2",
-  "generatedAt": "2026-12-16T20:44:16.921Z",
+  "generatedAt": "2026-12-17T08:08:24.493Z",
   "browser": {
     "engine": "Chromium",
     "version": "160.0.8195.19"
@@ -20,7 +20,48 @@
       "passed": true,
       "animatedWebpBytes": 71076,
       "cssSpriteBytes": 68544,
-      "finalFrameHash": "e39f3bcab19c6ef4871ca722e3e412a95d437053c9497f2b7df17f8bac7ed342"
+      "frameDurationsMs": [
+        300,
+        350,
+        450,
+        1400
+      ],
+      "durationMs": 2500,
+      "cssKeyframeOffsets": [
+        0,
+        0.12,
+        0.26,
+        0.44,
+        1
+      ],
+      "boundaryToleranceMs": 5,
+      "boundaryChecks": [
+        {
+          "boundaryMs": 300,
+          "beforeFrame": 1,
+          "afterFrame": 2,
+          "beforeSha256": "44b126ad4ce47bdea7b3b185c6cd66f2ecc9742dd5a523b073afda6d0cfe753b",
+          "afterSha256": "aad32406941d150ee0dd04a5dc56c344545f325c71772cf0cb13acc303abd0a1"
+        },
+        {
+          "boundaryMs": 650,
+          "beforeFrame": 2,
+          "afterFrame": 3,
+          "beforeSha256": "aad32406941d150ee0dd04a5dc56c344545f325c71772cf0cb13acc303abd0a1",
+          "afterSha256": "a4d92d0b2dfb5d53740fa378e07177a75ed4f8d314b237196fd204a5132da6bf"
+        },
+        {
+          "boundaryMs": 1100,
+          "beforeFrame": 3,
+          "afterFrame": 4,
+          "beforeSha256": "a4d92d0b2dfb5d53740fa378e07177a75ed4f8d314b237196fd204a5132da6bf",
+          "afterSha256": "e39f3bcab19c6ef4871ca722e3e412a95d437053c9497f2b7df17f8bac7ed342"
+        }
+      ],
+      "terminalFrameHeld": true,
+      "stopReturnsToPoster": true,
+      "replayStartsAtFrameOne": true,
+      "replayFinalSha256": "e39f3bcab19c6ef4871ca722e3e412a95d437053c9497f2b7df17f8bac7ed342"
     },
     {
       "name": "give-walk-open-up-semantic-art-movement",
@@ -369,18 +410,18 @@
   "totalBrowserErrors": 0,
   "expectedNetworkFailureEvents": [
     {
-      "url": "http://127.0.0.1:43583/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
+      "url": "http://127.0.0.1:46635/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
       "reason": "net::ERR_ABORTED"
     },
     {
-      "url": "http://127.0.0.1:43583/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
+      "url": "http://127.0.0.1:46635/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
       "reason": "net::ERR_FAILED"
     },
     {
       "console": "Failed to load resource: net::ERR_FAILED"
     },
     {
-      "url": "http://127.0.0.1:43583/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
+      "url": "http://127.0.0.1:46635/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
       "reason": "net::ERR_FAILED"
     },
     {

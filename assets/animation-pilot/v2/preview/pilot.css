@@ -96,12 +96,19 @@ p { margin: 8px 0; line-height: 1.45; }
   transform: translateX(0);
 }
 #media[data-state="css-sprite"][data-loop="false"] #sprite-image {
-  animation: sprite-sequence var(--motion-duration, 2.5s) steps(3, end) forwards;
+  animation: sprite-sequence var(--motion-duration, 2500ms) linear forwards;
 }
 #media[data-state="css-sprite"][data-loop="true"] #sprite-image {
-  animation: sprite-sequence var(--motion-duration, 1.4s) steps(4, end) infinite;
+  animation: sprite-sequence var(--motion-duration, 2500ms) linear infinite;
 }
-@keyframes sprite-sequence { to { transform: translateX(-75%); } }
+@keyframes sprite-sequence {
+  /* Тайминги give из manifest: 300/350/450/1400 мс, границы 12/26/44/100%. */
+  0% { transform: translateX(0); animation-timing-function: steps(1, end); }
+  12% { transform: translateX(-25%); animation-timing-function: steps(1, end); }
+  26% { transform: translateX(-50%); animation-timing-function: steps(1, end); }
+  44% { transform: translateX(-75%); animation-timing-function: steps(1, end); }
+  100% { transform: translateX(-75%); }
+}
 
 #svg-overlay svg { display: block; width: 100%; height: 100%; }
 

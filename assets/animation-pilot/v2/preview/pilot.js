@@ -182,8 +182,8 @@ async function startMotion() {
     try {
       await spriteImage.decode();
       if (!callbackIsCurrent(runId, entryId) || document.hidden || !isPageVisible()) return;
-      const transitionDuration = entry.prototypes.raster[0].transitionDurationMs;
-      spriteImage.style.setProperty('--motion-duration', `${transitionDuration}ms`);
+      const spriteDuration = sprite.frameDurationsMs.reduce((sum, value) => sum + value, 0);
+      spriteImage.style.setProperty('--motion-duration', `${spriteDuration}ms`);
       media.dataset.loop = String(sprite.loopCount === 0);
       media.dataset.state = 'css-sprite';
       if (sprite.loopCount !== 0) {
