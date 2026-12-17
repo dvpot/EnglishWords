@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="presentation" aria-hidden="true" focusable="false" class="ew-svg-scene ew-svg-scene--take" data-scene-id="ew-0075-take-v1">
+  <style>
+    .motion { transform: translateY(0); }
+    .is-playing .motion { animation: ew-take-lift 1500ms cubic-bezier(.2,.65,.35,1) 1 forwards; }
+    @keyframes ew-take-lift { to { transform: translateY(-116px); } }
+    @media (prefers-reduced-motion: reduce) { .is-playing .motion { animation: none !important; transform: none; } }
+  </style>
+  <rect width="512" height="512" fill="#F7F8FA" />
+  <path d="M71 352h370v28H71z" fill="#DFAF7F" stroke="#344054" stroke-width="7" stroke-linejoin="round" />
+  <path d="M99 380v59M412 380v59" stroke="#B87C55" stroke-width="16" stroke-linecap="round" />
+  <ellipse cx="250" cy="336" rx="61" ry="13" fill="#344054" opacity=".13" />
+  <path d="M375 223c-18-11-39-11-52 2l-39 35c-9 8-9 21-1 29 8 8 19 8 28 1l22-17" fill="#E9B999" stroke="#344054" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M389 211v100" stroke="#526F98" stroke-width="36" stroke-linecap="round" />
+  <g class="motion" transform="translate(0 0)">
+    <g transform="translate(201 246)">
+      <path d="M0 13h95l-7 86c-2 19-14 31-33 31H40c-19 0-31-12-33-31z" fill="#75B7AD" stroke="#344054" stroke-width="7" stroke-linejoin="round" />
+      <ellipse cx="47" cy="14" rx="48" ry="16" fill="#A4D3CB" stroke="#344054" stroke-width="7" />
+      <path d="M95 35h21c19 0 26 13 22 28-3 10-12 16-23 16h-14" fill="none" stroke="#344054" stroke-width="12" stroke-linecap="round" />
+    </g>
+  </g>
+</svg>

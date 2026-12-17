@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="presentation" aria-hidden="true" focusable="false" class="ew-svg-scene ew-svg-scene--get" data-scene-id="ew-0073-get-v1">
+  <style>
+    .motion { transform: translateX(0); }
+    .is-playing .motion { animation: ew-get-receive 1500ms cubic-bezier(.2,.65,.35,1) 1 forwards; }
+    @keyframes ew-get-receive { to { transform: translateX(83px); } }
+    @media (prefers-reduced-motion: reduce) { .is-playing .motion { animation: none !important; transform: none; } }
+  </style>
+  <rect width="512" height="512" fill="#F7F8FA" />
+  <path d="M38 414H474" stroke="#C8CDD3" stroke-width="5" stroke-linecap="round" />
+  <g transform="translate(88 312)">
+    <circle cx="0" cy="0" r="23" fill="#E9B999" stroke="#344054" stroke-width="6" />
+    <path d="M-21-5c3-18 12-27 24-27 12 0 20 9 20 22-12-5-27-4-44 5z" fill="#526F98" stroke="#344054" stroke-width="5" />
+    <path d="M0 26v76" stroke="#526F98" stroke-width="29" stroke-linecap="round" />
+    <path d="M9 53 75 69" stroke="#344054" stroke-width="11" stroke-linecap="round" />
+    <path d="M-7 100 28 144M4 101l-17 43" stroke="#344054" stroke-width="12" stroke-linecap="round" />
+    <path d="m26 145 13 1M-24 145h-12" stroke="#45556A" stroke-width="9" stroke-linecap="round" />
+  </g>
+  <g transform="translate(415 312)">
+    <circle cx="0" cy="0" r="23" fill="#E9B999" stroke="#344054" stroke-width="6" />
+    <path d="M-22-6c4-18 13-26 24-26 12 0 20 9 20 21-12-5-26-4-44 5z" fill="#704F43" stroke="#344054" stroke-width="5" />
+    <path d="M0 26v76" stroke="#D98770" stroke-width="29" stroke-linecap="round" />
+    <path d="M-8 53-73 69" stroke="#344054" stroke-width="11" stroke-linecap="round" />
+    <path d="m-7 100-34 44M4 101l18 43" stroke="#344054" stroke-width="12" stroke-linecap="round" />
+    <path d="m-44 145-13 1M21 145h12" stroke="#45556A" stroke-width="9" stroke-linecap="round" />
+  </g>
+  <g class="motion" transform="translate(0 0)">
+    <g transform="translate(164 342)">
+      <path d="M0 0h84v57H0z" fill="#F3E7D5" stroke="#344054" stroke-width="6" stroke-linejoin="round" />
+      <path d="m1 2 41 31L83 2" fill="none" stroke="#C8A981" stroke-width="5" stroke-linejoin="round" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="presentation" aria-hidden="true" focusable="false" class="ew-svg-scene ew-svg-scene--come" data-scene-id="ew-0072-come-v1">
+  <style>
+    .motion { transform: translateX(0); }
+    .is-playing .motion { animation: ew-come-approach 1500ms cubic-bezier(.2,.65,.35,1) 1 forwards; }
+    @keyframes ew-come-approach { to { transform: translateX(120px); } }
+    @media (prefers-reduced-motion: reduce) { .is-playing .motion { animation: none !important; transform: none; } }
+  </style>
+  <rect width="512" height="512" fill="#F7F8FA" />
+  <path d="M42 414H470" fill="none" stroke="#C8CDD3" stroke-width="5" stroke-linecap="round" />
+  <g transform="translate(370 309)">
+    <circle cx="0" cy="0" r="22" fill="#E9B999" stroke="#344054" stroke-width="6" />
+    <path d="M-20-5c2-19 12-27 23-27 12 0 20 9 20 21-10-5-25-4-43 6z" fill="#5A463E" stroke="#344054" stroke-width="5" />
+    <path d="M0 24v72" stroke="#D98770" stroke-width="28" stroke-linecap="round" />
+    <path d="M-6 44 34 57" stroke="#344054" stroke-width="8" stroke-linecap="round" />
+    <path d="m-4 95-21 46M4 95l22 46" stroke="#344054" stroke-width="11" stroke-linecap="round" />
+    <path d="m-29 142-12 1M24 142h12" stroke="#45556A" stroke-width="9" stroke-linecap="round" />
+  </g>
+  <g class="motion" transform="translate(0 0)">
+    <g transform="translate(135 323)">
+      <circle cx="0" cy="0" r="20" fill="#E9B999" stroke="#344054" stroke-width="6" />
+      <path d="M-19-5c3-18 11-26 22-26 11 0 18 8 18 20-10-5-23-4-40 6z" fill="#5A463E" stroke="#344054" stroke-width="5" />
+      <path d="M0 23v66" stroke="#4F897F" stroke-width="27" stroke-linecap="round" />
+      <path d="M-4 43 29 58" stroke="#344054" stroke-width="8" stroke-linecap="round" />
+      <path d="m-4 87-18 48M4 87l23 44" stroke="#344054" stroke-width="11" stroke-linecap="round" />
+      <path d="m-26 136-12 1M24 132l11 5" stroke="#45556A" stroke-width="9" stroke-linecap="round" />
+    </g>
+  </g>
+</svg>

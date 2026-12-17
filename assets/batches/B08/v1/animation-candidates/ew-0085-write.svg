@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="presentation" aria-hidden="true" focusable="false" class="ew-svg-scene ew-svg-scene--write" data-scene-id="ew-0085-write-v1">
+  <style>
+    .motion { stroke-dasharray: 132; stroke-dashoffset: 132; }
+    .is-playing .motion { animation: ew-write-stroke 1500ms linear 1 forwards; }
+    @keyframes ew-write-stroke { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .is-playing .motion { animation: none !important; stroke-dashoffset: 0; } }
+  </style>
+  <rect width="512" height="512" fill="#F7F8FA" />
+  <rect x="67" y="187" width="378" height="222" rx="12" fill="#FFFDF9" stroke="#344054" stroke-width="7" />
+  <path d="M83 202h346v191H83z" fill="#FFFDF9" />
+  <g transform="rotate(-20 188 278)">
+    <path d="M134 302 196 125l35 12-62 177-27 18z" fill="#F2B93D" stroke="#344054" stroke-width="7" stroke-linejoin="round" />
+    <path d="m196 125 9-26 35 12-9 26z" fill="#E88979" stroke="#344054" stroke-width="6" stroke-linejoin="round" />
+    <path d="m134 302-7 34 42-22" fill="#344054" stroke="#344054" stroke-width="5" stroke-linejoin="round" />
+  </g>
+  <path d="M144 319h132" fill="none" stroke="#344054" stroke-width="8" stroke-linecap="round" class="motion" />
+</svg>
