@@ -45,7 +45,6 @@
       ]
     },
     "status": {
-      "const": "candidate-only-awaiting-independent-review-and-owner-approval",
       "enum": [
         "candidate-only-awaiting-independent-review-and-owner-approval",
         "candidate-only-awaiting-exact-owner-approval"
@@ -246,7 +245,6 @@
       ],
       "properties": {
         "independentReview": {
-          "const": "pending",
           "enum": [
             "pending",
             "accepted"
