@@ -4,7 +4,7 @@
   "candidateId": "ew-0133",
   "lemma": "three",
   "meaningRu": "три",
-  "status": "candidate-only-awaiting-independent-review-and-owner-approval",
+  "status": "candidate-only-awaiting-exact-owner-approval",
   "scene": {
     "id": "three-count-v2",
     "revision": "2.0.0",
@@ -49,7 +49,7 @@
   "provenancePath": "assets/animation-pilot/002c-b/v1/ew-0133-three/provenance.json",
   "provenanceSha256": "1b2e49481eff4058daafd110f16d21f059a8dddfd6c79b8ca9e6a634c7375d3f",
   "approval": {
-    "independentReview": "pending",
+    "independentReview": "accepted",
     "ownerApprovalForExactCandidateSha256": "pending",
     "productionImport": "prohibited-until-separate-owner-approval"
   }

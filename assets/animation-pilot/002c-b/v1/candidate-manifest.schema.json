@@ -4,101 +4,408 @@
   "title": "Отдельный dev-манифест кандидата SVG-анимации 002C-B",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schemaVersion", "task", "candidateId", "lemma", "meaningRu", "status", "scene", "poster", "candidate", "timeline", "provenancePath", "provenanceSha256", "approval"],
+  "required": [
+    "schemaVersion",
+    "task",
+    "candidateId",
+    "lemma",
+    "meaningRu",
+    "status",
+    "scene",
+    "poster",
+    "candidate",
+    "timeline",
+    "provenancePath",
+    "provenanceSha256",
+    "approval"
+  ],
   "properties": {
-    "schemaVersion": { "const": 1 },
-    "task": { "const": "Task 002C-B" },
-    "candidateId": { "enum": ["ew-0040", "ew-0133"] },
-    "lemma": { "enum": ["clock", "three"] },
-    "meaningRu": { "enum": ["часы", "три"] },
-    "status": { "const": "candidate-only-awaiting-independent-review-and-owner-approval" },
+    "schemaVersion": {
+      "const": 1
+    },
+    "task": {
+      "const": "Task 002C-B"
+    },
+    "candidateId": {
+      "enum": [
+        "ew-0040",
+        "ew-0133"
+      ]
+    },
+    "lemma": {
+      "enum": [
+        "clock",
+        "three"
+      ]
+    },
+    "meaningRu": {
+      "enum": [
+        "часы",
+        "три"
+      ]
+    },
+    "status": {
+      "const": "candidate-only-awaiting-independent-review-and-owner-approval",
+      "enum": [
+        "candidate-only-awaiting-independent-review-and-owner-approval",
+        "candidate-only-awaiting-exact-owner-approval"
+      ]
+    },
     "scene": {
-      "type": "object", "additionalProperties": false,
-      "required": ["id", "revision", "configPath", "configSha256", "rendererPath", "rendererSha256", "sourceArtworkPath", "sourceArtworkSha256"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "configPath",
+        "configSha256",
+        "rendererPath",
+        "rendererSha256",
+        "sourceArtworkPath",
+        "sourceArtworkSha256"
+      ],
       "properties": {
-        "id": { "enum": ["clock-tick-v2", "three-count-v2"] },
-        "revision": { "enum": ["2.1.0", "2.0.0"] },
-        "configPath": { "const": "assets/animation-pilot/v2/scene-config.json" },
-        "configSha256": { "$ref": "#/$defs/sha256" },
-        "rendererPath": { "const": "assets/animation-pilot/v2/preview/scenes.js" },
-        "rendererSha256": { "$ref": "#/$defs/sha256" },
-        "sourceArtworkPath": { "enum": ["assets/batches/B04/v1/master/ew-0040.png", "assets/pilot/v1/master/ew-0133.png"] },
-        "sourceArtworkSha256": { "$ref": "#/$defs/sha256" }
+        "id": {
+          "enum": [
+            "clock-tick-v2",
+            "three-count-v2"
+          ]
+        },
+        "revision": {
+          "enum": [
+            "2.1.0",
+            "2.0.0"
+          ]
+        },
+        "configPath": {
+          "const": "assets/animation-pilot/v2/scene-config.json"
+        },
+        "configSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "rendererPath": {
+          "const": "assets/animation-pilot/v2/preview/scenes.js"
+        },
+        "rendererSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "sourceArtworkPath": {
+          "enum": [
+            "assets/batches/B04/v1/master/ew-0040.png",
+            "assets/pilot/v1/master/ew-0133.png"
+          ]
+        },
+        "sourceArtworkSha256": {
+          "$ref": "#/$defs/sha256"
+        }
       }
     },
     "poster": {
-      "type": "object", "additionalProperties": false,
-      "required": ["authority", "path", "sha256", "bytes", "width", "height", "revision"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authority",
+        "path",
+        "sha256",
+        "bytes",
+        "width",
+        "height",
+        "revision"
+      ],
       "properties": {
-        "authority": { "const": "approved-production" },
-        "path": { "enum": ["app/public/assets/vocabulary/ew-0040.webp", "app/public/assets/vocabulary/ew-0133.webp"] },
-        "sha256": { "$ref": "#/$defs/sha256" },
-        "bytes": { "type": "integer", "minimum": 1 },
-        "width": { "const": 512 }, "height": { "const": 512 },
-        "revision": { "const": "approved-static-v1" }
+        "authority": {
+          "const": "approved-production"
+        },
+        "path": {
+          "enum": [
+            "app/public/assets/vocabulary/ew-0040.webp",
+            "app/public/assets/vocabulary/ew-0133.webp"
+          ]
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "width": {
+          "const": 512
+        },
+        "height": {
+          "const": 512
+        },
+        "revision": {
+          "const": "approved-static-v1"
+        }
       }
     },
     "candidate": {
-      "type": "object", "additionalProperties": false,
-      "required": ["path", "format", "sha256", "bytes", "width", "height", "composition", "animation"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "format",
+        "sha256",
+        "bytes",
+        "width",
+        "height",
+        "composition",
+        "animation"
+      ],
       "properties": {
-        "path": { "enum": ["assets/animation-pilot/002c-b/v1/ew-0040-clock/clock-tick.svg", "assets/animation-pilot/002c-b/v1/ew-0133-three/three-count.svg"] },
-        "format": { "const": "image/svg+xml" },
-        "sha256": { "$ref": "#/$defs/sha256" },
-        "bytes": { "type": "integer", "minimum": 1, "maximum": 16384 },
-        "width": { "const": 512 }, "height": { "const": 512 },
-        "composition": { "const": "transparent SVG overlay; approved poster remains a separate mandatory layer" },
-        "animation": { "type": "string", "minLength": 40 }
+        "path": {
+          "enum": [
+            "assets/animation-pilot/002c-b/v1/ew-0040-clock/clock-tick.svg",
+            "assets/animation-pilot/002c-b/v1/ew-0133-three/three-count.svg"
+          ]
+        },
+        "format": {
+          "const": "image/svg+xml"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16384
+        },
+        "width": {
+          "const": 512
+        },
+        "height": {
+          "const": 512
+        },
+        "composition": {
+          "const": "transparent SVG overlay; approved poster remains a separate mandatory layer"
+        },
+        "animation": {
+          "type": "string",
+          "minLength": 40
+        }
       }
     },
     "timeline": {
-      "type": "object", "additionalProperties": false,
-      "required": ["frameDurationsMs", "transitionDurationMs", "terminalHoldMs", "loopCount", "repeatPolicy"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frameDurationsMs",
+        "transitionDurationMs",
+        "terminalHoldMs",
+        "loopCount",
+        "repeatPolicy"
+      ],
       "properties": {
-        "frameDurationsMs": { "type": "array", "items": { "type": "integer", "minimum": 1 }, "minItems": 4, "maxItems": 5 },
-        "transitionDurationMs": { "enum": [1000, 1200] },
-        "terminalHoldMs": { "enum": [1000, 1200] },
-        "loopCount": { "const": 1 },
-        "repeatPolicy": { "type": "string", "minLength": 40 }
+        "frameDurationsMs": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 4,
+          "maxItems": 5
+        },
+        "transitionDurationMs": {
+          "enum": [
+            1000,
+            1200
+          ]
+        },
+        "terminalHoldMs": {
+          "enum": [
+            1000,
+            1200
+          ]
+        },
+        "loopCount": {
+          "const": 1
+        },
+        "repeatPolicy": {
+          "type": "string",
+          "minLength": 40
+        }
       }
     },
-    "provenancePath": { "enum": ["assets/animation-pilot/002c-b/v1/ew-0040-clock/provenance.json", "assets/animation-pilot/002c-b/v1/ew-0133-three/provenance.json"] },
-    "provenanceSha256": { "$ref": "#/$defs/sha256" },
+    "provenancePath": {
+      "enum": [
+        "assets/animation-pilot/002c-b/v1/ew-0040-clock/provenance.json",
+        "assets/animation-pilot/002c-b/v1/ew-0133-three/provenance.json"
+      ]
+    },
+    "provenanceSha256": {
+      "$ref": "#/$defs/sha256"
+    },
     "approval": {
-      "type": "object", "additionalProperties": false,
-      "required": ["independentReview", "ownerApprovalForExactCandidateSha256", "productionImport"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "independentReview",
+        "ownerApprovalForExactCandidateSha256",
+        "productionImport"
+      ],
       "properties": {
-        "independentReview": { "const": "pending" },
-        "ownerApprovalForExactCandidateSha256": { "const": "pending" },
-        "productionImport": { "const": "prohibited-until-separate-owner-approval" }
+        "independentReview": {
+          "const": "pending",
+          "enum": [
+            "pending",
+            "accepted"
+          ]
+        },
+        "ownerApprovalForExactCandidateSha256": {
+          "const": "pending"
+        },
+        "productionImport": {
+          "const": "prohibited-until-separate-owner-approval"
+        }
       }
     }
   },
-  "$defs": { "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" } },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
   "allOf": [
     {
-      "if": { "properties": { "candidateId": { "const": "ew-0040" } }, "required": ["candidateId"] },
+      "if": {
+        "properties": {
+          "candidateId": {
+            "const": "ew-0040"
+          }
+        },
+        "required": [
+          "candidateId"
+        ]
+      },
       "then": {
         "properties": {
-          "lemma": { "const": "clock" }, "meaningRu": { "const": "часы" },
-          "scene": { "properties": { "id": { "const": "clock-tick-v2" }, "revision": { "const": "2.1.0" }, "sourceArtworkPath": { "const": "assets/batches/B04/v1/master/ew-0040.png" } } },
-          "poster": { "properties": { "path": { "const": "app/public/assets/vocabulary/ew-0040.webp" } } },
-          "candidate": { "properties": { "path": { "const": "assets/animation-pilot/002c-b/v1/ew-0040-clock/clock-tick.svg" } } },
-          "timeline": { "properties": { "frameDurationsMs": { "const": [250, 250, 250, 250, 1000] }, "transitionDurationMs": { "const": 1000 }, "terminalHoldMs": { "const": 1000 } } },
-          "provenancePath": { "const": "assets/animation-pilot/002c-b/v1/ew-0040-clock/provenance.json" }
+          "lemma": {
+            "const": "clock"
+          },
+          "meaningRu": {
+            "const": "часы"
+          },
+          "scene": {
+            "properties": {
+              "id": {
+                "const": "clock-tick-v2"
+              },
+              "revision": {
+                "const": "2.1.0"
+              },
+              "sourceArtworkPath": {
+                "const": "assets/batches/B04/v1/master/ew-0040.png"
+              }
+            }
+          },
+          "poster": {
+            "properties": {
+              "path": {
+                "const": "app/public/assets/vocabulary/ew-0040.webp"
+              }
+            }
+          },
+          "candidate": {
+            "properties": {
+              "path": {
+                "const": "assets/animation-pilot/002c-b/v1/ew-0040-clock/clock-tick.svg"
+              }
+            }
+          },
+          "timeline": {
+            "properties": {
+              "frameDurationsMs": {
+                "const": [
+                  250,
+                  250,
+                  250,
+                  250,
+                  1000
+                ]
+              },
+              "transitionDurationMs": {
+                "const": 1000
+              },
+              "terminalHoldMs": {
+                "const": 1000
+              }
+            }
+          },
+          "provenancePath": {
+            "const": "assets/animation-pilot/002c-b/v1/ew-0040-clock/provenance.json"
+          }
         }
       }
     },
     {
-      "if": { "properties": { "candidateId": { "const": "ew-0133" } }, "required": ["candidateId"] },
+      "if": {
+        "properties": {
+          "candidateId": {
+            "const": "ew-0133"
+          }
+        },
+        "required": [
+          "candidateId"
+        ]
+      },
       "then": {
         "properties": {
-          "lemma": { "const": "three" }, "meaningRu": { "const": "три" },
-          "scene": { "properties": { "id": { "const": "three-count-v2" }, "revision": { "const": "2.0.0" }, "sourceArtworkPath": { "const": "assets/pilot/v1/master/ew-0133.png" } } },
-          "poster": { "properties": { "path": { "const": "app/public/assets/vocabulary/ew-0133.webp" } } },
-          "candidate": { "properties": { "path": { "const": "assets/animation-pilot/002c-b/v1/ew-0133-three/three-count.svg" } } },
-          "timeline": { "properties": { "frameDurationsMs": { "const": [400, 400, 400, 1200] }, "transitionDurationMs": { "const": 1200 }, "terminalHoldMs": { "const": 1200 } } },
-          "provenancePath": { "const": "assets/animation-pilot/002c-b/v1/ew-0133-three/provenance.json" }
+          "lemma": {
+            "const": "three"
+          },
+          "meaningRu": {
+            "const": "три"
+          },
+          "scene": {
+            "properties": {
+              "id": {
+                "const": "three-count-v2"
+              },
+              "revision": {
+                "const": "2.0.0"
+              },
+              "sourceArtworkPath": {
+                "const": "assets/pilot/v1/master/ew-0133.png"
+              }
+            }
+          },
+          "poster": {
+            "properties": {
+              "path": {
+                "const": "app/public/assets/vocabulary/ew-0133.webp"
+              }
+            }
+          },
+          "candidate": {
+            "properties": {
+              "path": {
+                "const": "assets/animation-pilot/002c-b/v1/ew-0133-three/three-count.svg"
+              }
+            }
+          },
+          "timeline": {
+            "properties": {
+              "frameDurationsMs": {
+                "const": [
+                  400,
+                  400,
+                  400,
+                  1200
+                ]
+              },
+              "transitionDurationMs": {
+                "const": 1200
+              },
+              "terminalHoldMs": {
+                "const": 1200
+              }
+            }
+          },
+          "provenancePath": {
+            "const": "assets/animation-pilot/002c-b/v1/ew-0133-three/provenance.json"
+          }
         }
       }
     }

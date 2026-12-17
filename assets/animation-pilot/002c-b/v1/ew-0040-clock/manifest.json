@@ -4,7 +4,7 @@
   "candidateId": "ew-0040",
   "lemma": "clock",
   "meaningRu": "часы",
-  "status": "candidate-only-awaiting-independent-review-and-owner-approval",
+  "status": "candidate-only-awaiting-exact-owner-approval",
   "scene": {
     "id": "clock-tick-v2",
     "revision": "2.1.0",
@@ -50,7 +50,7 @@
   "provenancePath": "assets/animation-pilot/002c-b/v1/ew-0040-clock/provenance.json",
   "provenanceSha256": "9f1a856527199ca28f92eba1c1d849ef2a8c70c625dcdb8130a99a7ee761a248",
   "approval": {
-    "independentReview": "pending",
+    "independentReview": "accepted",
     "ownerApprovalForExactCandidateSha256": "pending",
     "productionImport": "prohibited-until-separate-owner-approval"
   }

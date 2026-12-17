@@ -1,6 +1,6 @@
 # Task 002C-B — дополнения анимацией к утверждённым карточкам
 
-Статус: **активен с 17.12.2026**. Исполнитель: Codex — реализация и проверки; ChatGPT — независимый Review; владелец — отдельное утверждение точных файлов и SHA-256 перед импортом. Принятое продуктовое решение: [ANIMATION_OWNER_DECISION.md](../../docs/content/ANIMATION_OWNER_DECISION.md). Основание пилота: [аудит 56](../../assets/animation-pilot/v1/review/approved-56-audit.md), [исправления R1–R5](../../assets/animation-pilot/v2/REPORT_002C-A-R1-R5.md), [Review v3](../reviews/002c-a-review-v3.md).
+Статус: **независимый Review принят для обоих кандидатов; ожидается отдельное решение владельца по точным SHA перед импортом**. Исполнитель: Codex — реализация и проверки; ChatGPT — независимый Review; владелец — отдельное утверждение точных файлов и SHA-256. Принятое продуктовое решение: [ANIMATION_OWNER_DECISION.md](../../docs/content/ANIMATION_OWNER_DECISION.md). Основание пилота: [аудит 56](../../assets/animation-pilot/v1/review/approved-56-audit.md), [исправления R1–R5](../../assets/animation-pilot/v2/REPORT_002C-A-R1-R5.md), [Review v3](../reviews/002c-a-review-v3.md).
 
 ## Цель и границы
 
