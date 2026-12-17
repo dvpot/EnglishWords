@@ -17,8 +17,11 @@ function stableStringify(value) {
 }
 
 const catalog = new Map(readJson('data/content/starter-v1.json').entries.map((entry) => [entry.id, entry]));
-const production = new Map(readJson('data/content/assets-v1.json').assets
+const staticManifest = readJson('data/content/assets-v1.json');
+const production = new Map(staticManifest.assets
   .filter((asset) => asset.status === 'approved').map((asset) => [asset.id, asset]));
+const approvedStaticCount = staticManifest.assets.filter((asset) => asset.status === 'approved').length;
+const plannedCount = staticManifest.assets.filter((asset) => asset.status === 'planned').length;
 const build = readJson('assets/animation-pilot/v2/asset-build.json').entries;
 const configDoc = readJson('assets/animation-pilot/v2/scene-config.json');
 const configs = new Map(configDoc.scenes.map((scene) => [scene.id, scene]));
@@ -123,7 +126,7 @@ const manifest = {
   revision: 'v2',
   generatedAt: '2026-12-17T00:00:00Z',
   lifecycle: 'Только dev; не утверждено для production; все кандидаты вне app/public.',
-  baseline: { approvedStaticCount: 56, plannedCount: 94, pilotRosterCount: pilotIds.length,
+  baseline: { approvedStaticCount, plannedCount, pilotRosterCount: pilotIds.length,
     staticManifestSha256: hashFile('data/content/assets-v1.json'),
     approvedStaticResourcesUnchanged: true },
   budgets: { maxSingleRasterBytes: 500000, maxStoredAlternativesPerIdBytes: 700000,

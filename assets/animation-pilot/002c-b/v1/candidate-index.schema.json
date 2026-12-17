@@ -30,12 +30,8 @@
     "baselineStaticManifestSha256": {
       "$ref": "#/$defs/sha256"
     },
-    "approvedStaticCount": {
-      "const": 56
-    },
-    "plannedCount": {
-      "const": 94
-    },
+    "approvedStaticCount": { "type": "integer", "minimum": 0 },
+    "plannedCount": { "type": "integer", "minimum": 0 },
     "entries": {
       "type": "array",
       "minItems": 2,

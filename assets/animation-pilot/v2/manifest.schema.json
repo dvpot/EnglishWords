@@ -15,7 +15,7 @@
       "type": "object", "additionalProperties": false,
       "required": ["approvedStaticCount", "plannedCount", "pilotRosterCount", "staticManifestSha256", "approvedStaticResourcesUnchanged"],
       "properties": {
-        "approvedStaticCount": { "const": 56 }, "plannedCount": { "const": 94 }, "pilotRosterCount": { "const": 9 },
+        "approvedStaticCount": { "type": "integer", "minimum": 0 }, "plannedCount": { "type": "integer", "minimum": 0 }, "pilotRosterCount": { "const": 9 },
         "staticManifestSha256": { "$ref": "#/$defs/sha256" }, "approvedStaticResourcesUnchanged": { "const": true }
       }
     },

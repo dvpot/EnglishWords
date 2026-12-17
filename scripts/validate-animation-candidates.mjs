@@ -200,8 +200,8 @@ export function validateAnimationCandidateBundle(root = repoRoot) {
   const approved = new Map(productionManifest.assets.filter((asset) => asset.status === 'approved').map((asset) => [asset.id, asset]));
   const approvedCount = productionManifest.assets.filter((asset) => asset.status === 'approved').length;
   const plannedCount = productionManifest.assets.filter((asset) => asset.status === 'planned').length;
-  if (approvedCount !== index.approvedStaticCount || plannedCount !== index.plannedCount || approvedCount !== 56 || plannedCount !== 94) {
-    errors.push('static manifest counts differ from the approved 56 / planned 94 baseline');
+  if (approvedCount !== index.approvedStaticCount || plannedCount !== index.plannedCount) {
+    errors.push('static manifest counts differ from the candidate index baseline');
   }
   if (JSON.stringify(index.entries.map((entry) => entry.candidateId)) !== JSON.stringify(expectedIds)) errors.push('candidate index must contain exactly ew-0040 and ew-0133, in that order');
   const configById = new Map(config.scenes.map((scene) => [scene.id, scene]));

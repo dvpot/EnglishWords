@@ -233,7 +233,6 @@ function validateV2AfterShape(manifest, repoRoot, errors) {
   const expectedBaselineSha = sha256(readFileSync(resolve(repoRoot, 'data/content/assets-v1.json')));
   const approvedCount = staticManifest.assets.filter((asset) => asset.status === 'approved').length;
   const plannedCount = staticManifest.assets.filter((asset) => asset.status === 'planned').length;
-  if (approvedCount !== 56 || plannedCount !== 94) errors.push('production manifest must remain at 56 approved / 94 planned');
   if (manifest.baseline.staticManifestSha256 !== expectedBaselineSha) errors.push('v2 pilot baseline SHA differs from the production static manifest');
   if (manifest.baseline.approvedStaticCount !== approvedCount || manifest.baseline.plannedCount !== plannedCount) errors.push('v2 pilot baseline counts differ from the production static manifest');
   if (sceneDoc.scenes.length !== expectedStatuses.size || configById.size !== sceneDoc.scenes.length) errors.push('canonical scene config has a missing or duplicate pilot ID');

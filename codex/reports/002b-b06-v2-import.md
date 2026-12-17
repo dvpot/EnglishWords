@@ -36,3 +36,8 @@
 ## Первичный CI и синхронизация baseline
 
 PR CI run [50102608042](https://github.com/dvpot/EnglishWords/actions/runs/50102608042) завершился ошибкой: 99/105 тестов прошли, 6 упали, поскольку анимационные pilot/candidate manifests и тестовые ожидания по-прежнему закрепляли предыдущий production baseline 56 approved / 94 planned. Ошибки не связаны с SHA или декодированием добавленных WebP. С baseline `assets-v1.json` синхронизированы `data/content/animations-v1.json`, `assets/animation-pilot/002c-b/v1/candidate-index.json` и `assets/animation-pilot/v2/manifest.json`; проверки количества в тестах теперь читают соответствующие значения из версии baseline в manifest вместо старых констант. Бинарные animation resources и правила playback не менялись. Исправление ждёт повторного CI.
+
+
+## Повторный CI: schemas и валидаторы
+
+PR run [50103411076](https://github.com/dvpot/EnglishWords/actions/runs/50103411076) подтвердил, что первый baseline-fix оставил константы 56/94 в JSON Schemas и двух валидаторах. Чтобы следующий production batch не требовал менять validation code, static SHA/counts теперь задаются в связанных manifest/index и сверяются с фактическим `assets-v1.json`; schemas принимают SHA-256 и целые неотрицательные счётчики, а валидаторы сравнивают связанный baseline с реальным manifest без глобального требования ровно 56/94. Генератор animation v2 также вычисляет счётчики из текущего production manifest. В самих animation resources, posters и playback данных изменений нет. Следующий CI проверит исправление на всей цепочке.
