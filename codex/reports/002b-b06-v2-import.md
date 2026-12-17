@@ -1,6 +1,6 @@
 # Импорт статических иллюстраций B06 v2
 
-**Статус:** файлы и production manifest подготовлены для импорта в PR #2; CI и post-import Review выполняются после commit.
+**Статус:** B06 v2 импортирована; post-import Review ACCEPT и CI завершены успешно. Итог зафиксирован ниже.
 
 - Ветка: `task/002-content-production`
 - Исходный PR HEAD: `c9fbe0dafc9bc213d9aef069039e567cb224136b`
@@ -46,3 +46,15 @@ PR run [50103411076](https://github.com/dvpot/EnglishWords/actions/runs/50103411
 ## Оставшаяся тестовая константа
 
 PR CI run [50104223481](https://github.com/dvpot/EnglishWords/actions/runs/50104223481) прошёл 104/105 тестов. В v2-проверке `tests/animation-pilot-manifest.test.mjs` оставалась одна прямая ожидаемая величина `56`; заменена на `manifestV2.baseline.approvedStaticCount`. Других ошибок в test suite на этом запуске не было. Новая CI-проверка выполняется на следующем commit.
+
+## Финальная проверка и post-import Review (17.12.2026 UTC)
+
+Точный Review head — `728051763b85a97dcac142bcb6e280f94c7a04b6`, base `main` — `4d507c6bce5b8cd93a6b0cce0f3d032ea6381602`. Все десять production WebP повторно загружены из GitHub и локально пересчитаны SHA-256; точные хэши и размеры совпали с решением владельца и manifest. `assets-v1.json` содержит 150 строк: 66 approved / 84 planned. Сравнение с pre-import `c9fbe0dafc9bc213d9aef069039e567cb224136b` подтвердило полную неизменность прежних 56 approved строк. Две animation entries не изменились; обновлена только static-manifest hash reference.
+
+GitHub Actions завершился успешно на точном head:
+- Push CI #214 — run [50104596555](https://github.com/dvpot/EnglishWords/actions/runs/50104596555)
+- PR CI #215 — run [50104614584](https://github.com/dvpot/EnglishWords/actions/runs/50104614584)
+
+В логах: 105/105 тестов, content validation — 150 записей, 150 статических строк и 2 утверждённые анимации; animation QA v1/v2 без ошибок; Browser QA — 10 проверок и 126 мобильных samples. Независимый post-import Review: [002b-b06-v2-import-review.md](../reviews/002b-b06-v2-import-review.md), итог ACCEPT.
+
+Ограничение остаётся: штатная команда локального importer не запускалась, поскольку в окружении отсутствовал checkout репозитория. Импорт через GitHub Git Trees API раскрыт выше; итоговое состояние проверено байтовой SHA-256 сверкой и CI. B06 v2 закрыта, B07 активирована: [задание](../tasks/002b-b07-nature-animals.md), [отчёт активации](002b-b07-activation.md). PR #2 draft; merge/release/deploy/Telegram публикация не выполнялись.
