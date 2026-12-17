@@ -41,3 +41,8 @@ PR CI run [50102608042](https://github.com/dvpot/EnglishWords/actions/runs/50102
 ## Повторный CI: schemas и валидаторы
 
 PR run [50103411076](https://github.com/dvpot/EnglishWords/actions/runs/50103411076) подтвердил, что первый baseline-fix оставил константы 56/94 в JSON Schemas и двух валидаторах. Чтобы следующий production batch не требовал менять validation code, static SHA/counts теперь задаются в связанных manifest/index и сверяются с фактическим `assets-v1.json`; schemas принимают SHA-256 и целые неотрицательные счётчики, а валидаторы сравнивают связанный baseline с реальным manifest без глобального требования ровно 56/94. Генератор animation v2 также вычисляет счётчики из текущего production manifest. В самих animation resources, posters и playback данных изменений нет. Следующий CI проверит исправление на всей цепочке.
+
+
+## Оставшаяся тестовая константа
+
+PR CI run [50104223481](https://github.com/dvpot/EnglishWords/actions/runs/50104223481) прошёл 104/105 тестов. В v2-проверке `tests/animation-pilot-manifest.test.mjs` оставалась одна прямая ожидаемая величина `56`; заменена на `manifestV2.baseline.approvedStaticCount`. Других ошибок в test suite на этом запуске не было. Новая CI-проверка выполняется на следующем commit.

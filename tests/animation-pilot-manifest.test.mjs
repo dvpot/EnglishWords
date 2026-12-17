@@ -82,7 +82,7 @@ test('v2 candidate manifest binds the roster, source meaning, posters, and uncha
   assert.deepEqual(validateAnimationPilotManifest(manifestV2, root), []);
   const assets = JSON.parse(readFileSync(join(root, 'data/content/assets-v1.json'), 'utf8'));
   const approved = assets.assets.filter((asset) => asset.status === 'approved');
-  assert.equal(approved.length, 56);
+  assert.equal(approved.length, manifestV2.baseline.approvedStaticCount);
   assert.equal(assets.assets.filter((asset) => asset.status === 'planned').length, manifestV2.baseline.plannedCount);
   assert.equal(manifestV2.baseline.staticManifestSha256, createHash('sha256').update(readFileSync(join(root, 'data/content/assets-v1.json'))).digest('hex'));
   for (const asset of approved) {
