@@ -241,7 +241,8 @@
         },
         "required": [
           "candidateId"
-        ]
+        ],
+        "type": "object"
       },
       "then": {
         "properties": {
@@ -259,7 +260,8 @@
               "revision": {
                 "const": "2.1.0"
               }
-            }
+            },
+            "type": "object"
           },
           "poster": {
             "properties": {
@@ -269,7 +271,8 @@
               "sha256": {
                 "const": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b"
               }
-            }
+            },
+            "type": "object"
           },
           "animation": {
             "properties": {
@@ -282,7 +285,8 @@
               "bytes": {
                 "const": 792
               }
-            }
+            },
+            "type": "object"
           },
           "timeline": {
             "properties": {
@@ -292,16 +296,19 @@
               "terminalHoldMs": {
                 "const": 1000
               }
-            }
+            },
+            "type": "object"
           },
           "ownerApproval": {
             "properties": {
               "candidateSha256": {
                 "const": "932e722d3689c5c19fa2256689e7b228ac02f0dd5bc1607a40dfc245dcb2f6e9"
               }
-            }
+            },
+            "type": "object"
           }
-        }
+        },
+        "type": "object"
       }
     },
     {
@@ -313,7 +320,8 @@
         },
         "required": [
           "candidateId"
-        ]
+        ],
+        "type": "object"
       },
       "then": {
         "properties": {
@@ -331,7 +339,8 @@
               "revision": {
                 "const": "2.0.0"
               }
-            }
+            },
+            "type": "object"
           },
           "poster": {
             "properties": {
@@ -341,7 +350,8 @@
               "sha256": {
                 "const": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e"
               }
-            }
+            },
+            "type": "object"
           },
           "animation": {
             "properties": {
@@ -354,7 +364,8 @@
               "bytes": {
                 "const": 1467
               }
-            }
+            },
+            "type": "object"
           },
           "timeline": {
             "properties": {
@@ -364,16 +375,19 @@
               "terminalHoldMs": {
                 "const": 1200
               }
-            }
+            },
+            "type": "object"
           },
           "ownerApproval": {
             "properties": {
               "candidateSha256": {
                 "const": "b4e2e4aa74302ab995acffdd50167366b2ac1de2b4a86a8dde12889c14631a77"
               }
-            }
+            },
+            "type": "object"
           }
-        }
+        },
+        "type": "object"
       }
     }
   ]

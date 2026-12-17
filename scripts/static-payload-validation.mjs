@@ -10,8 +10,21 @@ function filesUnder(directory) {
   }).sort();
 }
 
-export function validateStaticPayload(outputDir, manifest) {
+export function validateStaticPayload(outputDir, manifest, animationManifest = null) {
   const hash = createHash('sha256');
+  const allowedAnimations = new Map([
+    ['ew-0040', { path: 'assets/animations/ew-0040-clock.svg', sha256: '932e722d3689c5c19fa2256689e7b228ac02f0dd5bc1607a40dfc245dcb2f6e9' }],
+    ['ew-0133', { path: 'assets/animations/ew-0133-three.svg', sha256: 'b4e2e4aa74302ab995acffdd50167366b2ac1de2b4a86a8dde12889c14631a77' }],
+  ]);
+  const animationEntries = animationManifest?.entries ?? [];
+  if (animationManifest) {
+    assert.deepEqual(animationEntries.map((entry) => entry.candidateId), ['ew-0040', 'ew-0133'], 'animation payload must use the two reviewed IDs in the approved order');
+    for (const entry of animationEntries) {
+      const approved = allowedAnimations.get(entry.candidateId);
+      assert.ok(approved && entry.status === 'approved' && entry.animation.path === approved.path
+        && entry.animation.sha256 === approved.sha256, `animation is not on the approved payload allowlist: ${entry.candidateId}`);
+    }
+  }
   const files = filesUnder(outputDir);
   const relativeFiles = files.map((path) => relative(outputDir, path).split(sep).join('/'));
   assert.ok(relativeFiles.includes('index.html'), 'static output must contain index.html');
@@ -19,14 +32,19 @@ export function validateStaticPayload(outputDir, manifest) {
   const styleFile = relativeFiles.find((path) => /^assets\/index-[A-Za-z0-9_-]+\.css$/.test(path));
   assert.ok(scriptFile, 'static output must include one app bundle');
   assert.ok(styleFile, 'static output must include the app styles');
+  const animationFiles = new Map(animationEntries.map((entry) => [entry.animation.path, entry.animation.sha256]));
   const expectedFiles = ['index.html', scriptFile, styleFile, 'licenses/CMUDICT-LICENSE.txt',
-    ...manifest.assets.filter((asset) => asset.status === 'approved').map((asset) => asset.path)];
+    ...manifest.assets.filter((asset) => asset.status === 'approved').map((asset) => asset.path),
+    ...animationFiles.keys()];
   assert.deepEqual(relativeFiles, expectedFiles.sort(), 'static output must contain only the app, CMUdict license notice, and approved manifest assets');
   for (const path of relativeFiles) {
+    const approvedAnimationSha = animationFiles.get(path);
     assert.ok(path === 'index.html' || /^assets\/index-[A-Za-z0-9_-]+\.(js|css)$/.test(path)
       || path === 'licenses/CMUDICT-LICENSE.txt'
-      || /^assets\/vocabulary\/ew-[0-9]{4,}\.webp$/.test(path), `unexpected static payload file: ${path}`);
-    assert.ok(!/\.(jpe?g|png|gif|svg|map)$/i.test(path), `unexpected legacy image or source map in static payload: ${path}`);
+      || /^assets\/vocabulary\/ew-[0-9]{4,}\.webp$/.test(path)
+      || approvedAnimationSha, `unexpected static payload file: ${path}`);
+    assert.ok(!/\.(jpe?g|png|gif|map)$/i.test(path) && (!/\.svg$/i.test(path) || approvedAnimationSha), `unexpected legacy image or source map in static payload: ${path}`);
+    if (approvedAnimationSha) assert.equal(createHash('sha256').update(readFileSync(join(outputDir, path))).digest('hex'), approvedAnimationSha, `animation payload SHA differs from its approved manifest: ${path}`);
     hash.update(path);
     hash.update(readFileSync(join(outputDir, path)));
   }

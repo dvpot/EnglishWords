@@ -25,6 +25,7 @@ export function prepareProjectSandbox(root) {
   cpSync(join(sourceRoot, 'data/content/starter-v1.schema.json'), join(root, 'data/content/starter-v1.schema.json'));
   cpSync(join(sourceRoot, 'data/content/assets-v1.schema.json'), join(root, 'data/content/assets-v1.schema.json'));
   cpSync(join(sourceRoot, 'data/content/pronunciation-evidence-v2.schema.json'), join(root, 'data/content/pronunciation-evidence-v2.schema.json'));
+  cpSync(join(sourceRoot, 'data/content/animations-v1.schema.json'), join(root, 'data/content/animations-v1.schema.json'));
   cpSync(join(sourceRoot, 'data/content/cmudict-ipa-candidate-v1.json'), join(root, 'data/content/cmudict-ipa-candidate-v1.json'));
   cpSync(join(sourceRoot, 'data/content/cmudict-ipa-acceptance-v1.json'), join(root, 'data/content/cmudict-ipa-acceptance-v1.json'));
   cpSync(join(sourceRoot, 'data/content/CMUDICT-LICENSE.txt'), join(root, 'data/content/CMUDICT-LICENSE.txt'));

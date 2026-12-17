@@ -11,10 +11,12 @@ const here = fileURLToPath(new URL('../', import.meta.url));
 const catalogSchema = JSON.parse(readFileSync(join(here, 'data/content/starter-v1.schema.json'), 'utf8'));
 const assetSchema = JSON.parse(readFileSync(join(here, 'data/content/assets-v1.schema.json'), 'utf8'));
 const pronunciationEvidenceSchema = JSON.parse(readFileSync(join(here, 'data/content/pronunciation-evidence-v2.schema.json'), 'utf8'));
+const animationManifestSchema = JSON.parse(readFileSync(join(here, 'data/content/animations-v1.schema.json'), 'utf8'));
 const ajv = new Ajv2020({ allErrors: true, strict: true, validateFormats: false });
 const validateCatalogSchema = ajv.compile(catalogSchema);
 const validateAssetSchema = ajv.compile(assetSchema);
 const validatePronunciationEvidenceSchema = ajv.compile(pronunciationEvidenceSchema);
+const validateAnimationManifestSchema = ajv.compile(animationManifestSchema);
 
 const MAX_ASSET_BYTES = 100 * 1024;
 
@@ -132,7 +134,7 @@ export function inspectWebp(bytes) {
   return dimensions;
 }
 
-async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, rootDir, mode, acceptedSourceContext) {
+async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, rootDir, mode, acceptedSourceContext, animationManifest = null) {
   const errors = [];
   const entries = catalog.entries;
   const assets = manifest.assets;
@@ -328,6 +330,43 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
     if (entryById.get(asset.id).visual.assetId !== asset.id) errors.push(`asset ${asset.id} is not mapped one-to-one to its catalog visual`);
   }
 
+  const approvedAnimationFiles = new Map();
+  if (animationManifest) {
+    const staticManifestPath = resolve(rootDir, 'data/content/assets-v1.json');
+    if (!existsSync(staticManifestPath)
+      || createHash('sha256').update(readFileSync(staticManifestPath)).digest('hex') !== animationManifest.staticManifestSha256) {
+      errors.push('animation manifest does not bind the unchanged static asset manifest');
+    }
+    for (const animation of animationManifest.entries ?? []) {
+      const staticPoster = assetById.get(animation.candidateId);
+      if (animation.status !== 'approved' || !staticPoster || staticPoster.status !== 'approved'
+        || staticPoster.path !== animation.poster.path || staticPoster.sha256 !== animation.poster.sha256) {
+        errors.push(`animation ${animation.candidateId} is not bound to its approved static poster`);
+      }
+      const animationPath = animation.animation.path;
+      const fullPath = resolve(publicRoot, animationPath);
+      if (!isWithin(publicRoot, fullPath)) {
+        errors.push(`animation ${animation.candidateId} resolves outside app/public`);
+        continue;
+      }
+      approvedAnimationFiles.set(animationPath, animation.animation.sha256);
+      if (!existsSync(fullPath)) {
+        errors.push(`approved animation ${animation.candidateId} is missing its SVG file`);
+        continue;
+      }
+      const stat = lstatSync(fullPath);
+      if (!stat.isFile() || stat.isSymbolicLink()) {
+        errors.push(`approved animation ${animation.candidateId} is not a regular file`);
+        continue;
+      }
+      const bytes = readFileSync(fullPath);
+      if (bytes.length !== animation.animation.bytes
+        || createHash('sha256').update(bytes).digest('hex') !== animation.animation.sha256) {
+        errors.push(`approved animation ${animation.candidateId} does not match its manifest size or SHA-256`);
+      }
+    }
+  }
+
   for (const file of walkFiles(publicRoot)) {
     if (file.unsafe) {
       errors.push(`unsafe static asset path ${relative(publicRoot, file.path)}`);
@@ -336,7 +375,12 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
     const path = relative(publicRoot, file.path).split(sep).join('/');
     if (path === 'licenses/CMUDICT-LICENSE.txt') continue;
     const asset = assets.find((candidate) => candidate.path === path);
-    if (!asset) errors.push(`unexpected public file ${path}; only approved catalog assets may be deployed`);
+    const animationSha = approvedAnimationFiles.get(path);
+    if (!asset && animationSha) {
+      if (createHash('sha256').update(readFileSync(file.path)).digest('hex') !== animationSha) {
+        errors.push(`public animation ${path} does not match its approved manifest SHA-256`);
+      }
+    } else if (!asset) errors.push(`unexpected public file ${path}; only approved catalog assets or separately approved animations may be deployed`);
     else if (asset.status !== 'approved') errors.push(`public file ${path} is not approved in the manifest`);
   }
 
@@ -371,21 +415,31 @@ async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, 
       pendingIpaCount: entries.filter((entry) => entry.pronunciation.verificationStatus === 'pending').length,
       plannedAssetCount: assets.filter((asset) => asset.status === 'planned').length,
       approvedAssetCount: assets.filter((asset) => asset.status === 'approved').length,
+      approvedAnimationCount: animationManifest?.entries?.filter((entry) => entry.status === 'approved').length ?? 0,
       categoryCounts,
       partOfSpeechCounts,
     },
   };
 }
 
-export async function validateContent({ catalog, manifest, pronunciationEvidence, rootDir = here, mode = 'draft' }) {
+export async function validateContent({ catalog, manifest, pronunciationEvidence, animationManifest: suppliedAnimationManifest, rootDir = here, mode = 'draft' }) {
   if (!['draft', 'release'].includes(mode)) throw new Error(`Unknown content validation mode: ${mode}`);
   const resolvedRoot = resolve(rootDir);
   const evidence = pronunciationEvidence ?? loadJson(join(resolvedRoot, 'data/content/pronunciation-evidence-v2.json'));
+  const animationManifestPath = join(resolvedRoot, 'data/content/animations-v1.json');
+  let animationManifest = suppliedAnimationManifest ?? null;
+  let animationManifestLoadError = null;
+  if (!animationManifest && existsSync(animationManifestPath)) {
+    try { animationManifest = loadJson(animationManifestPath); }
+    catch (error) { animationManifestLoadError = error.message; }
+  }
 
   const errors = [
     ...schemaErrors(validateCatalogSchema, catalog, 'catalog'),
     ...schemaErrors(validateAssetSchema, manifest, 'asset manifest'),
     ...schemaErrors(validatePronunciationEvidenceSchema, evidence, 'pronunciation evidence'),
+    ...(animationManifest ? schemaErrors(validateAnimationManifestSchema, animationManifest, 'animation manifest') : []),
+    ...(animationManifestLoadError ? [`unable to load animation manifest: ${animationManifestLoadError}`] : []),
   ];
   if (errors.length) throw new ContentValidationError(errors);
 
@@ -406,7 +460,7 @@ export async function validateContent({ catalog, manifest, pronunciationEvidence
     }
   }
 
-  const result = await validateDraftSemantics(catalog, manifest, evidence, resolvedRoot, mode, acceptedSourceContext);
+  const result = await validateDraftSemantics(catalog, manifest, evidence, resolvedRoot, mode, acceptedSourceContext, animationManifest);
   if (result.errors.length) throw new ContentValidationError(result.errors);
   return result.summary;
 }
@@ -426,7 +480,7 @@ async function runCli() {
       rootDir: here,
       mode,
     });
-    console.log(`Content validation (${mode}) passed: ${summary.entryCount} entries, ${summary.assetCount} assets.`);
+    console.log(`Content validation (${mode}) passed: ${summary.entryCount} entries, ${summary.assetCount} static assets, ${summary.approvedAnimationCount} approved animations.`);
     if (mode === 'draft') {
       console.log(`${summary.draftEntryCount} draft entries, ${summary.verifiedIpaCount} source-verified IPA, ${summary.pendingIpaCount} pending IPA, ${summary.plannedAssetCount} planned assets.`);
     }
