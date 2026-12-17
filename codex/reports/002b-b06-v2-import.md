@@ -1,0 +1,33 @@
+# Импорт статических иллюстраций B06 v2
+
+**Статус:** файлы и production manifest подготовлены для импорта в PR #2; CI и post-import Review выполняются после commit.
+
+- Ветка: `task/002-content-production`
+- Исходный PR HEAD: `c9fbe0dafc9bc213d9aef069039e567cb224136b`
+- Независимый Review: ACCEPT 10/10 на candidate HEAD `46d215e877677c87e78e18f848bbc242b6b69e02`
+- Решение владельца: зарегистрировано `2026-12-17T16:31:23.084Z` UTC; точные SHA и размеры — в [B06_OWNER_DECISION.md](../../docs/content/B06_OWNER_DECISION.md)
+- Изменённые производственные пути: `app/public/assets/vocabulary/ew-0051.webp`–`ew-0060.webp`
+- После импорта: 66 approved / 84 planned из 150 записей; прежние 56 approved строк не изменены. Animation manifest и две анимации не менялись.
+
+## Побайтная сверка
+
+Повторно загружены файлы из GitHub на исходной ревизии ветки. SHA-256 вычислены по бинарным байтам и совпали с manifest независимого Review и утверждением владельца.
+
+| ID | SHA-256 WebP | Размер, байт |
+| --- | --- | ---: |
+| ew-0051 | `d1dfd64144277bce5418ef6f4a0b22d5d635ee4aa06a78b5c1c40b59bc2f0e4a` | 11848 |
+| ew-0052 | `3a636569776e6dec388300acde5a41423a4a8cf796b7e3630f6304cd22d8fe3f` | 16346 |
+| ew-0053 | `9c4b09e7cc953f59f6b82b4e2a21181341c51ecae1c0dd17febb6dd6b2a47a98` | 14028 |
+| ew-0054 | `083418c0a67c075af6a46f0835ac94f019ee8599aaff4d89831f8fc63c51183b` | 19412 |
+| ew-0055 | `7a18104ac30dace64afdc9be3bcbc7054e259e9d0425b147fdd8b02415cc5a54` | 19992 |
+| ew-0056 | `60be8da68cb9358ca1b238d7a33120821c843671f6c41fac673cc41689b98532` | 14398 |
+| ew-0057 | `803ff08fc32488fe996cd2ebd8665cd611e2d7dabbe582f90a875de9ff3e96af` | 13306 |
+| ew-0058 | `87272da7151049ff9e5580de7dbacc184738107025ca38f065a2adcbec879cb2` | 15914 |
+| ew-0059 | `b2654e8ac43c7599e68217e940367f370585379798ff89628fe7a872676dc373` | 18108 |
+| ew-0060 | `119b9dc02cfbdac7a5a4da6db37c337ffee0d8948085c2938e94474581c3d8ba` | 18930 |
+
+## Способ выполнения и границы проверки
+
+В текущем рабочем окружении отсутствует checkout EnglishWords, поэтому `npm run assets:batch:import -- --batch B06 --revision 2 --ids ew-0051,ew-0052,ew-0053,ew-0054,ew-0055,ew-0056,ew-0057,ew-0058,ew-0059,ew-0060` локально **не запускался**. Изменения подготовлены через GitHub Git Trees API из загруженных и побайтно сверенных WebP: бинарные файлы скопированы в production-пути, а статические строки и provenance заполнены в формате, который формирует `scripts/import-approved-batch-assets.mjs`. Это зафиксировано отдельно и не выдаётся за запуск локального скрипта.
+
+Окончательная проверка — CI на импортной ревизии: content validation, полный тестовый набор и Browser QA. После успешных проверок требуется отдельный post-import Review ChatGPT. До его принятия B07 не активировать. PR #2 остаётся draft; merge, release, deploy и публикация в Telegram не выполнялись.

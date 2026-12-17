@@ -121,3 +121,8 @@ P01 принят независимым Review на ddb26c055c0ab7c999ab7d9ed333
 
 
 17.12.2026 UTC — независимый Review B06 v2 принят для всех десяти статических WebP (`ew-0051`–`ew-0060`) на точном head `46d215e877677c87e78e18f848bbc242b6b69e02`; [решение с по-ID результатом, независимой SHA-сверкой и ограничениями](../codex/reviews/002b-b06-v2-review.md). Сверены фактические изображения против approved house/cup, mobile QA при 160/200/240/512 CSS px, SHA-256 в manifest и SHA256SUMS, production manifest и неизменность B06 v1. Push CI #204 и PR CI #205 успешны: 105/105 тестов; 150 catalog/static entries; Browser QA passed. Все десять решений — static-only. Owner approval по точным SHA остаётся pending; ни один кандидат не импортирован, production manifest — 56 approved / 94 planned. Следующий шаг — решение владельца, затем Codex выполняет штатный импорт и CI; ChatGPT принимает post-import Review. До него B07 не активировать. PR #2 draft; без merge/release/deploy/Telegram публикации.
+
+
+## Контрольная точка 17.12.2026 — импорт B06 v2
+
+Владелец утвердил все десять WebP B06 v2 по точным SHA; решение и размеры зафиксированы в [B06_OWNER_DECISION.md](content/B06_OWNER_DECISION.md). Все десять файлов добавлены в production-пути, manifest отражает 66 approved / 84 planned. Независимый pre-import Review принят; ожидаются CI на импортированной ревизии и post-import Review ChatGPT. До этого B07 не активировать. PR #2 остаётся draft; merge/release/deploy/Telegram публикация не разрешены.

@@ -905,102 +905,182 @@
     {
       "id": "ew-0051",
       "path": "assets/vocabulary/ew-0051.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "d1dfd64144277bce5418ef6f4a0b22d5d635ee4aa06a78b5c1c40b59bc2f0e4a",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "15c6ac98-b781-4322-8b1f-b1711a14b766",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0051; sha256=90864db4fcf822ecc2eb945c6921bf16910a77d6b3a7037942bc74f967dcafca",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0052",
       "path": "assets/vocabulary/ew-0052.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "3a636569776e6dec388300acde5a41423a4a8cf796b7e3630f6304cd22d8fe3f",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "52108bd9-87b2-448b-a26c-b53a4729a47b",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0052; sha256=183a539b3d81fd6e5af8d740c6cf2f5d40162c25c2b70a4fa30bf65431cfc25c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0053",
       "path": "assets/vocabulary/ew-0053.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "9c4b09e7cc953f59f6b82b4e2a21181341c51ecae1c0dd17febb6dd6b2a47a98",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "9426d95d-6e40-441a-b444-78e2387271da",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0053; sha256=1bbfb21d6e11282e22605e3c38ab4ab98216179aab965f9e0655346a079dff4f",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0054",
       "path": "assets/vocabulary/ew-0054.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "083418c0a67c075af6a46f0835ac94f019ee8599aaff4d89831f8fc63c51183b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "9588628c-fba5-4ef1-9e05-ce039b70d72f",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0054; sha256=29959345a8ab2785be20a500aac7bbc5475ae67c0143db0968103d331732d8e2",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0055",
       "path": "assets/vocabulary/ew-0055.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "7a18104ac30dace64afdc9be3bcbc7054e259e9d0425b147fdd8b02415cc5a54",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "499600a8-0a01-4208-9976-678566919889",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0055; sha256=e6d9489935cd3c1244de49a73b95e716e9d4178823384b10c8e57483d1e3bd6f",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0056",
       "path": "assets/vocabulary/ew-0056.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "60be8da68cb9358ca1b238d7a33120821c843671f6c41fac673cc41689b98532",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "39255c03-ff0e-4ce8-b5dd-26f1fc7ab6ad",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0056; sha256=74a9b911b6a52a26cb01031ac72a9d9c971d7c2a0172c838953bfd75f2f88082",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0057",
       "path": "assets/vocabulary/ew-0057.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "803ff08fc32488fe996cd2ebd8665cd611e2d7dabbe582f90a875de9ff3e96af",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "c4f8b64b-2c8d-48b7-b782-78b9c0d5f91c",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0057; sha256=23ee4401356018c74b25e9c8aa6b098d8ea33d70833f57305df836c9fff77459",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0058",
       "path": "assets/vocabulary/ew-0058.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "87272da7151049ff9e5580de7dbacc184738107025ca38f065a2adcbec879cb2",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "e8b53f61-e748-4fb3-9a35-2d2e3a41ad4a",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0058; sha256=f62b1e64322f09efb4aa422f6c1d48de9fca08ea9000881ed310dd34057f115c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0059",
       "path": "assets/vocabulary/ew-0059.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "b2654e8ac43c7599e68217e940367f370585379798ff89628fe7a872676dc373",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "01a2804f-30c5-7ba0-8173-6ad97680ff18",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0059; sha256=ca07a2747d08edc855de10f7b61293c424f412f148f65de6c2c20071979d9488",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0060",
       "path": "assets/vocabulary/ew-0060.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "119b9dc02cfbdac7a5a4da6db37c337ffee0d8948085c2938e94474581c3d8ba",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "09f3b739-deb4-4891-8dfa-b6bb675fc3ad",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0060; sha256=d2945c208496165489fab6122ca5c6c62fbca2474b7a35d22daefea9506d024c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0061",

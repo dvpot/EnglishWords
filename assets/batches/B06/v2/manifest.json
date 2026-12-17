@@ -3,7 +3,7 @@
   "batchId": "B06",
   "batchName": "places-transport",
   "revision": "2",
-  "status": "candidate-pending-owner-review",
+  "status": "imported-to-production",
   "generatedOn": "2026-12-17",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -59,7 +59,7 @@
     "master": "Pillow LANCZOS resize to RGB 1024x1024.",
     "backgroundNormalization": "Per-channel offset from the median of four source-corner pixels followed by a 16x16 flat #F7F8FA patch at each empty corner; final WebP corner pixels measured in Chromium and remain within ±3 RGB.",
     "webp": "512x512; npm run assets:process; Playwright 1.66.0 / Chromium 160.0.8195.19; quality 0.82; ICC/EXIF/XMP stripped.",
-    "outputDirectory": "Source, master, review WebP, and QA are outside app/public; production manifest is unchanged."
+    "outputDirectory": "Source, master, review WebP, and QA remain outside app/public. The 10 exact owner-approved WebPs were copied to app/public/assets/vocabulary; the static production manifest is now 66 approved / 84 planned."
   },
   "independentReview": {
     "status": "accepted",
@@ -112,12 +112,12 @@
   },
   "summary": {
     "candidateCount": 10,
-    "productionApproved": 0,
-    "productionPlanned": 94,
+    "productionApproved": 10,
+    "productionPlanned": 84,
     "previousApprovedUnchanged": 56,
     "ownerApprovalRequired": true,
-    "ownerApprovalStatus": "pending",
-    "importStatus": "not-started"
+    "ownerApprovalStatus": "approved",
+    "importStatus": "imported"
   },
   "supersededCandidates": [
     {
@@ -171,7 +171,7 @@
       "lemma": "school",
       "translation": "школа",
       "visualBrief": "Recognizable institutional school building without signage",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "15c6ac98-b781-4322-8b1f-b1711a14b766",
         "referenceIds": [
@@ -255,13 +255,13 @@
       ],
       "visualQa": "Wide institutional facade, centered entrance, coherent steps, and no house-like roof.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B06/v2/review-webp/ew-0051.webp",
+        "reviewedFileSha256": "d1dfd64144277bce5418ef6f4a0b22d5d635ee4aa06a78b5c1c40b59bc2f0e4a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z",
+        "decisionDocument": "docs/content/B06_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B06 v2. Импорт разрешён только для указанного WebP SHA-256."
       }
     },
     {
@@ -269,7 +269,7 @@
       "lemma": "shop",
       "translation": "магазин",
       "visualBrief": "Small storefront with display window and plain awning",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "52108bd9-87b2-448b-a26c-b53a4729a47b",
         "referenceIds": [
@@ -353,13 +353,13 @@
       ],
       "visualQa": "Projecting awning with depth, shelf goods, glass display window, and separate entrance.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B06/v2/review-webp/ew-0052.webp",
+        "reviewedFileSha256": "3a636569776e6dec388300acde5a41423a4a8cf796b7e3630f6304cd22d8fe3f",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z",
+        "decisionDocument": "docs/content/B06_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B06 v2. Импорт разрешён только для указанного WebP SHA-256."
       }
     },
     {
@@ -367,7 +367,7 @@
       "lemma": "hospital",
       "translation": "больница",
       "visualBrief": "Hospital with neutral teal medical plus",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "9426d95d-6e40-441a-b444-78e2387271da",
         "referenceIds": [
@@ -451,13 +451,13 @@
       ],
       "visualQa": "Plus sign is separated from every window; facade and entrance canopy have coherent volume.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B06/v2/review-webp/ew-0053.webp",
+        "reviewedFileSha256": "9c4b09e7cc953f59f6b82b4e2a21181341c51ecae1c0dd17febb6dd6b2a47a98",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z",
+        "decisionDocument": "docs/content/B06_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B06 v2. Импорт разрешён только для указанного WebP SHA-256."
       }
     },
     {
@@ -465,7 +465,7 @@
       "lemma": "park",
       "translation": "парк",
       "visualBrief": "Park with path, grass, trees, and bench",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "9588628c-fba5-4ef1-9e05-ce039b70d72f",
         "referenceIds": [
@@ -549,13 +549,13 @@
       ],
       "visualQa": "Both trees are rooted on shared ground; the path and bench rest naturally on the surface.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B06/v2/review-webp/ew-0054.webp",
+        "reviewedFileSha256": "083418c0a67c075af6a46f0835ac94f019ee8599aaff4d89831f8fc63c51183b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z",
+        "decisionDocument": "docs/content/B06_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B06 v2. Импорт разрешён только для указанного WebP SHA-256."
       }
     },
     {
@@ -563,7 +563,7 @@
       "lemma": "street",
       "translation": "улица",
       "visualBrief": "Quiet street with paved road and sidewalks",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "499600a8-0a01-4208-9976-678566919889",
         "referenceIds": [
@@ -647,13 +647,13 @@
       ],
       "visualQa": "One perspective ties roadway, continuous sidewalks, and building side planes together.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B06/v2/review-webp/ew-0055.webp",
+        "reviewedFileSha256": "7a18104ac30dace64afdc9be3bcbc7054e259e9d0425b147fdd8b02415cc5a54",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z",
+        "decisionDocument": "docs/content/B06_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B06 v2. Импорт разрешён только для указанного WebP SHA-256."
       }
     },
     {
@@ -661,7 +661,7 @@
       "lemma": "car",
       "translation": "машина",
       "visualBrief": "One red passenger car",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "39255c03-ff0e-4ce8-b5dd-26f1fc7ab6ad",
         "referenceIds": [
@@ -745,13 +745,13 @@
       ],
       "visualQa": "Removed stray mark; body, glazing, lamps, and wheel arches use one three-quarter view.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B06/v2/review-webp/ew-0056.webp",
+        "reviewedFileSha256": "60be8da68cb9358ca1b238d7a33120821c843671f6c41fac673cc41689b98532",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z",
+        "decisionDocument": "docs/content/B06_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B06 v2. Импорт разрешён только для указанного WebP SHA-256."
       }
     },
     {
@@ -759,7 +759,7 @@
       "lemma": "bus",
       "translation": "автобус",
       "visualBrief": "One city bus with blank route display",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "c4f8b64b-2c8d-48b7-b782-78b9c0d5f91c",
         "referenceIds": [
@@ -843,13 +843,13 @@
       ],
       "visualQa": "Integrated windows, closed door, lamps, and body volume; no lines extend beyond silhouette.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B06/v2/review-webp/ew-0057.webp",
+        "reviewedFileSha256": "803ff08fc32488fe996cd2ebd8665cd611e2d7dabbe582f90a875de9ff3e96af",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z",
+        "decisionDocument": "docs/content/B06_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B06 v2. Импорт разрешён только для указанного WebP SHA-256."
       }
     },
     {
@@ -857,7 +857,7 @@
       "lemma": "train",
       "translation": "поезд",
       "visualBrief": "Passenger train with one attached carriage",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "e8b53f61-e748-4fb3-9a35-2d2e3a41ad4a",
         "referenceIds": [
@@ -941,13 +941,13 @@
       ],
       "visualQa": "Coupled cars, continuous rails, sleepers touching both rails, and wheel pairs on track.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B06/v2/review-webp/ew-0058.webp",
+        "reviewedFileSha256": "87272da7151049ff9e5580de7dbacc184738107025ca38f065a2adcbec879cb2",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z",
+        "decisionDocument": "docs/content/B06_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B06 v2. Импорт разрешён только для указанного WebP SHA-256."
       }
     },
     {
@@ -955,7 +955,7 @@
       "lemma": "bike",
       "translation": "велосипед",
       "visualBrief": "One mechanically coherent bicycle",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "01a2804f-30c5-7ba0-8173-6ad97680ff18",
         "referenceIds": [
@@ -1039,13 +1039,13 @@
       ],
       "visualQa": "Review simplification keeps distinct handlebar, saddle, frame, fork, two wheels, and pedals while reducing spokes to about eight per wheel and simplifying the drivetrain.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B06/v2/review-webp/ew-0059.webp",
+        "reviewedFileSha256": "b2654e8ac43c7599e68217e940367f370585379798ff89628fe7a872676dc373",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z",
+        "decisionDocument": "docs/content/B06_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B06 v2. Импорт разрешён только для указанного WebP SHA-256."
       }
     },
     {
@@ -1053,7 +1053,7 @@
       "lemma": "city",
       "translation": "город",
       "visualBrief": "Compact city skyline of several buildings",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "09f3b739-deb4-4891-8dfa-b6bb675fc3ad",
         "referenceIds": [
@@ -1137,13 +1137,13 @@
       ],
       "visualQa": "Consistent floors and volumes with near/far depth; skyline remains distinct from street.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B06/v2/review-webp/ew-0060.webp",
+        "reviewedFileSha256": "119b9dc02cfbdac7a5a4da6db37c337ffee0d8948085c2938e94474581c3d8ba",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z",
+        "decisionDocument": "docs/content/B06_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B06 v2. Импорт разрешён только для указанного WebP SHA-256."
       }
     }
   ],
@@ -1151,18 +1151,18 @@
   "revisionNumber": 2,
   "createdBy": "Codex; Task 002B B06 v2",
   "reviewState": {
-    "independentReview": "pending",
-    "ownerReview": "pending",
-    "imported": false
+    "independentReview": "accepted",
+    "ownerReview": "approved",
+    "imported": true
   },
   "candidateDirectory": "assets/batches/B06/v2",
   "candidatesUnderAppPublic": false,
-  "productionManifestChanged": false,
+  "productionManifestChanged": true,
   "productionManifest": {
     "path": "data/content/assets-v1.json",
-    "sha256": "035d94d51e643487c8c8dab33a2ef41f3a05eb0e254678fc00324da0b1dcd7cc",
-    "approved": 56,
-    "planned": 94
+    "sha256": "386fc9adf0db92ce609ae05347157b2f67465bc4bdad5fff66a6ba832b1c3ca1",
+    "approved": 66,
+    "planned": 84
   },
   "unchangedApprovedStyleReferences": [
     {
@@ -2515,9 +2515,9 @@
         }
       ],
       "approval": {
-        "independentReview": "pending",
-        "ownerReview": "pending; approval must name this exact WebP SHA-256",
-        "productionImport": "not-imported"
+        "independentReview": "accepted",
+        "ownerReview": "approved",
+        "productionImport": "imported"
       }
     },
     {
@@ -2607,9 +2607,9 @@
         }
       ],
       "approval": {
-        "independentReview": "pending",
-        "ownerReview": "pending; approval must name this exact WebP SHA-256",
-        "productionImport": "not-imported"
+        "independentReview": "accepted",
+        "ownerReview": "approved",
+        "productionImport": "imported"
       }
     },
     {
@@ -2699,9 +2699,9 @@
         }
       ],
       "approval": {
-        "independentReview": "pending",
-        "ownerReview": "pending; approval must name this exact WebP SHA-256",
-        "productionImport": "not-imported"
+        "independentReview": "accepted",
+        "ownerReview": "approved",
+        "productionImport": "imported"
       }
     },
     {
@@ -2791,9 +2791,9 @@
         }
       ],
       "approval": {
-        "independentReview": "pending",
-        "ownerReview": "pending; approval must name this exact WebP SHA-256",
-        "productionImport": "not-imported"
+        "independentReview": "accepted",
+        "ownerReview": "approved",
+        "productionImport": "imported"
       }
     },
     {
@@ -2883,9 +2883,9 @@
         }
       ],
       "approval": {
-        "independentReview": "pending",
-        "ownerReview": "pending; approval must name this exact WebP SHA-256",
-        "productionImport": "not-imported"
+        "independentReview": "accepted",
+        "ownerReview": "approved",
+        "productionImport": "imported"
       }
     },
     {
@@ -2975,9 +2975,9 @@
         }
       ],
       "approval": {
-        "independentReview": "pending",
-        "ownerReview": "pending; approval must name this exact WebP SHA-256",
-        "productionImport": "not-imported"
+        "independentReview": "accepted",
+        "ownerReview": "approved",
+        "productionImport": "imported"
       }
     },
     {
@@ -3067,9 +3067,9 @@
         }
       ],
       "approval": {
-        "independentReview": "pending",
-        "ownerReview": "pending; approval must name this exact WebP SHA-256",
-        "productionImport": "not-imported"
+        "independentReview": "accepted",
+        "ownerReview": "approved",
+        "productionImport": "imported"
       }
     },
     {
@@ -3159,9 +3159,9 @@
         }
       ],
       "approval": {
-        "independentReview": "pending",
-        "ownerReview": "pending; approval must name this exact WebP SHA-256",
-        "productionImport": "not-imported"
+        "independentReview": "accepted",
+        "ownerReview": "approved",
+        "productionImport": "imported"
       }
     },
     {
@@ -3251,9 +3251,9 @@
         }
       ],
       "approval": {
-        "independentReview": "pending",
-        "ownerReview": "pending; approval must name this exact WebP SHA-256",
-        "productionImport": "not-imported"
+        "independentReview": "accepted",
+        "ownerReview": "approved",
+        "productionImport": "imported"
       }
     },
     {
@@ -3343,9 +3343,9 @@
         }
       ],
       "approval": {
-        "independentReview": "pending",
-        "ownerReview": "pending; approval must name this exact WebP SHA-256",
-        "productionImport": "not-imported"
+        "independentReview": "accepted",
+        "ownerReview": "approved",
+        "productionImport": "imported"
       }
     }
   ]
