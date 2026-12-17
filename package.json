@@ -33,7 +33,9 @@
     "validate:animation-pilot": "node scripts/validate-animation-pilot.mjs",
     "validate:content": "node scripts/content-validation.mjs --mode draft",
     "validate:release": "node scripts/content-validation.mjs --mode release",
-    "check": "npm run test && npm run validate:content && npm run validate:animation-pilot && node scripts/verify-legacy-baseline.mjs && node scripts/check-build-output.mjs && node scripts/browser-qa.mjs && npm run pilot:animation:qa && npm run pilot:animation:v2:qa",
+    "validate:animation-candidates": "node scripts/validate-animation-candidates.mjs",
+    "pilot:animation:002c-b:qa": "node scripts/animation-002c-b-browser-qa.mjs",
+    "check": "npm run test && npm run validate:content && npm run validate:animation-pilot && npm run validate:animation-candidates && node scripts/verify-legacy-baseline.mjs && node scripts/check-build-output.mjs && node scripts/browser-qa.mjs && npm run pilot:animation:qa && npm run pilot:animation:v2:qa && node scripts/animation-002c-b-browser-qa.mjs --check-only",
     "status": "tgcloud status"
   },
   "devDependencies": {

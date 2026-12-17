@@ -1,0 +1,4277 @@
+{
+  "task": "Task 002C-B",
+  "revision": "v1",
+  "generatedAt": "2026-12-17T09:49:03.852Z",
+  "browser": {
+    "engine": "Chromium",
+    "version": "160.0.8195.19",
+    "playwright": "1.66.0",
+    "deviceEmulationOnly": true
+  },
+  "lifecycle": "Кандидаты остаются вне app/public; Telegram WebView не проверялся.",
+  "browserChecks": [
+    {
+      "name": "poster-first-400ms-single-active-svg",
+      "passed": true,
+      "measuredDelayMs": 409,
+      "requestedSvgCount": 1
+    },
+    {
+      "name": "clock-stop-poster-replay-start",
+      "passed": true,
+      "stopReturnsToPoster": true,
+      "replayStartsAtZeroDegrees": true
+    },
+    {
+      "name": "three-left-to-right-stop-replay",
+      "passed": true,
+      "exactAppleCount": 3,
+      "targetBoundsMatchSceneConfig": true,
+      "replayStartsWithoutHighlights": true
+    },
+    {
+      "name": "quiz-no-early-animation",
+      "passed": true,
+      "svgRequestsBeforeReveal": 0,
+      "startsAfterReveal": true
+    },
+    {
+      "name": "reduced-motion-poster-only-no-fetch",
+      "passed": true
+    },
+    {
+      "name": "inactive-stop-and-no-auto-resume",
+      "passed": true,
+      "noAutomaticResume": true
+    },
+    {
+      "name": "slow-svg-cancel-does-not-replace-poster",
+      "passed": true,
+      "delayMs": 650
+    },
+    {
+      "name": "failed-svg-fetch-keeps-approved-poster",
+      "passed": true,
+      "failedCandidateResource": "clock-tick.svg"
+    },
+    {
+      "name": "mobile-portrait-landscape-size-and-dpr-matrix",
+      "passed": true,
+      "sampleCount": 126,
+      "dprValues": [
+        2,
+        3,
+        4
+      ],
+      "displaySizeCssPx": [
+        160,
+        200,
+        240
+      ],
+      "orientations": [
+        "portrait",
+        "landscape"
+      ]
+    },
+    {
+      "name": "preview-runtime-no-page-errors",
+      "passed": true
+    }
+  ],
+  "timingEvidence": [
+    {
+      "id": "ew-0040",
+      "sceneId": "clock-tick-v2",
+      "motionDurationMs": 1000,
+      "heldAt2000Ms": true,
+      "samples": [
+        {
+          "timeMs": 0,
+          "expectedAngleDeg": 0,
+          "actualAngleDeg": 0
+        },
+        {
+          "timeMs": 250,
+          "expectedAngleDeg": 1.5,
+          "actualAngleDeg": 1.5
+        },
+        {
+          "timeMs": 500,
+          "expectedAngleDeg": 3,
+          "actualAngleDeg": 3
+        },
+        {
+          "timeMs": 750,
+          "expectedAngleDeg": 4.5,
+          "actualAngleDeg": 4.5
+        },
+        {
+          "timeMs": 1000,
+          "expectedAngleDeg": 6,
+          "actualAngleDeg": 6
+        },
+        {
+          "timeMs": 2000,
+          "expectedAngleDeg": 6,
+          "actualAngleDeg": 6
+        }
+      ]
+    },
+    {
+      "id": "ew-0133",
+      "sceneId": "three-count-v2",
+      "motionDurationMs": 1200,
+      "heldAt2400Ms": true,
+      "targetBoxes": [
+        {
+          "x": 27,
+          "y": 171,
+          "width": 146,
+          "height": 174
+        },
+        {
+          "x": 179,
+          "y": 171,
+          "width": 152,
+          "height": 174
+        },
+        {
+          "x": 337,
+          "y": 171,
+          "width": 148,
+          "height": 174
+        }
+      ],
+      "samples": [
+        {
+          "timeMs": 0,
+          "expectedVisibleHighlights": 0,
+          "expectedCompletedHighlights": 0,
+          "opacity": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "timeMs": 200,
+          "expectedVisibleHighlights": 1,
+          "expectedCompletedHighlights": 0,
+          "opacity": [
+            0.685,
+            0,
+            0
+          ]
+        },
+        {
+          "timeMs": 400,
+          "expectedVisibleHighlights": 1,
+          "expectedCompletedHighlights": 1,
+          "opacity": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "timeMs": 600,
+          "expectedVisibleHighlights": 2,
+          "expectedCompletedHighlights": 1,
+          "opacity": [
+            1,
+            0.685,
+            0
+          ]
+        },
+        {
+          "timeMs": 800,
+          "expectedVisibleHighlights": 2,
+          "expectedCompletedHighlights": 2,
+          "opacity": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "timeMs": 1000,
+          "expectedVisibleHighlights": 3,
+          "expectedCompletedHighlights": 2,
+          "opacity": [
+            1,
+            1,
+            0.685
+          ]
+        },
+        {
+          "timeMs": 1200,
+          "expectedVisibleHighlights": 3,
+          "expectedCompletedHighlights": 3,
+          "opacity": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "timeMs": 2400,
+          "expectedVisibleHighlights": 3,
+          "expectedCompletedHighlights": 3,
+          "opacity": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "mobileViewportSamples": [
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 624.5625,
+      "headingTop": 680.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 644.5625,
+      "headingTop": 680.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 664.5625,
+      "headingTop": 680.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 596.5625,
+      "headingTop": 652.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 616.5625,
+      "headingTop": 652.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 636.5625,
+      "headingTop": 652.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 600.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 620.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 640.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 600.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 620.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 640.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 2,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 328.5625,
+      "headingTop": 384.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 348.5625,
+      "headingTop": 384.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 368.5625,
+      "headingTop": 384.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 400.5625,
+      "headingTop": 456.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 420.5625,
+      "headingTop": 456.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 440.5625,
+      "headingTop": 456.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 600.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 620.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 640.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 600.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 620.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 640.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 2,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 624.5625,
+      "headingTop": 680.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 644.5625,
+      "headingTop": 680.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 664.5625,
+      "headingTop": 680.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 596.5625,
+      "headingTop": 652.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 616.5625,
+      "headingTop": 652.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 636.5625,
+      "headingTop": 652.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 600.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 620.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 640.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 600.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 620.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 640.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 3,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 328.5625,
+      "headingTop": 384.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 348.5625,
+      "headingTop": 384.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 368.5625,
+      "headingTop": 384.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 400.5625,
+      "headingTop": 456.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 420.5625,
+      "headingTop": 456.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 440.5625,
+      "headingTop": 456.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 600.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 620.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 640.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 600.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 620.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 640.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 3,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 624.5625,
+      "headingTop": 680.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 644.5625,
+      "headingTop": 680.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 664.5625,
+      "headingTop": 680.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 596.5625,
+      "headingTop": 652.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 616.5625,
+      "headingTop": 652.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 636.5625,
+      "headingTop": 652.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 600.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 620.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 640.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 600.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 620.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 640.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0040",
+      "dpr": 4,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 0
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 328.5625,
+      "headingTop": 384.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 348.5625,
+      "headingTop": 384.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 368.5625,
+      "headingTop": 384.5625,
+      "buttonTargets": [
+        {
+          "width": 135.28125,
+          "height": 44
+        },
+        {
+          "width": 144.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 400.5625,
+      "headingTop": 456.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 420.5625,
+      "headingTop": 456.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 360,
+        "height": 640,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 360,
+      "scrollWidth": 360,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 440.5625,
+      "headingTop": 456.5625,
+      "buttonTargets": [
+        {
+          "width": 155.28125,
+          "height": 44
+        },
+        {
+          "width": 164.71875,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 600.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 620.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 640.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 600.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 620.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 430,
+        "height": 932,
+        "orientation": "portrait"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 430,
+      "scrollWidth": 430,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 640.5625,
+      "headingTop": 656.5625,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 568,
+        "height": 320,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 568,
+      "scrollWidth": 568,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 640,
+        "height": 360,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 160,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 160,
+      "mediaHeight": 160,
+      "posterWidth": 160,
+      "posterHeight": 160,
+      "svgWidth": 160,
+      "svgHeight": 160,
+      "mediaBottom": 577.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 200,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 200,
+      "mediaHeight": 200,
+      "posterWidth": 200,
+      "posterHeight": 200,
+      "svgWidth": 200,
+      "svgHeight": 200,
+      "mediaBottom": 597.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    },
+    {
+      "candidateId": "ew-0133",
+      "dpr": 4,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "orientation": "landscape"
+      },
+      "displaySizeCssPx": 240,
+      "viewportWidth": 844,
+      "scrollWidth": 844,
+      "mediaWidth": 240,
+      "mediaHeight": 240,
+      "posterWidth": 240,
+      "posterHeight": 240,
+      "svgWidth": 240,
+      "svgHeight": 240,
+      "mediaBottom": 617.375,
+      "headingTop": 633.375,
+      "buttonTargets": [
+        {
+          "width": 116.8125,
+          "height": 44
+        },
+        {
+          "width": 126.234375,
+          "height": 44
+        }
+      ],
+      "svgCount": 1,
+      "rectCount": 3
+    }
+  ],
+  "screenshots": [
+    "qa/screenshots/ew-0040-portrait-dpr3.png",
+    "qa/screenshots/ew-0040-landscape-dpr3.png",
+    "qa/screenshots/ew-0133-portrait-dpr3.png",
+    "qa/screenshots/ew-0133-landscape-dpr3.png"
+  ],
+  "summary": {
+    "candidates": 2,
+    "passedChecks": 10,
+    "mobileSamples": 126,
+    "reducedMotionPosterOnly": true,
+    "quizNoEarlyAnimation": true,
+    "stopAndReplay": true
+  }
+}

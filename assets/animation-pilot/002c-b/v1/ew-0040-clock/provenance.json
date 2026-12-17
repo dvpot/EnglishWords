@@ -1,0 +1,33 @@
+{
+  "candidateId": "ew-0040",
+  "candidatePath": "assets/animation-pilot/002c-b/v1/ew-0040-clock/clock-tick.svg",
+  "candidateSha256": "932e722d3689c5c19fa2256689e7b228ac02f0dd5bc1607a40dfc245dcb2f6e9",
+  "createdAt": "2026-12-17T09:37:33Z",
+  "creationMethod": "Hand-authored transparent SVG overlay from the already reviewed trusted scene; no generated or modified poster pixels.",
+  "authoringTool": "Codex; UTF-8 XML and inline CSS, authored in repository",
+  "rasterGeneration": "none",
+  "sourcePoster": {
+    "authority": "approved-production",
+    "path": "app/public/assets/vocabulary/ew-0040.webp",
+    "sha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b"
+  },
+  "sourceArtwork": {
+    "path": "assets/batches/B04/v1/master/ew-0040.png",
+    "sha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f"
+  },
+  "sceneConfiguration": {
+    "path": "assets/animation-pilot/v2/scene-config.json",
+    "sha256": "e6118095fcbfba7e596eb1c090aecfcadb532a2f6de72805a70edbde1c40e364",
+    "sceneId": "clock-tick-v2",
+    "revision": "2.1.0"
+  },
+  "sceneRenderer": {
+    "path": "assets/animation-pilot/v2/preview/scenes.js",
+    "sha256": "5944665c911f52f927c7ca7c6abdfc1081827ee472c5d195c600bc553c6e3bc5"
+  },
+  "design": {
+    "meaning": "A red second hand moves clockwise by 6 degrees once and keeps the final position.",
+    "geometry": "Pivot (256,250), tip at (256,114), sweep 0 to +6 degrees.",
+    "security": "No script, event handlers, embedded raster, external reference, or network URL; host code starts the allowlisted scene by adding the is-playing class."
+  }
+}
