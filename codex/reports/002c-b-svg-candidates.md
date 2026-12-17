@@ -32,4 +32,6 @@
 
 Изменения `data/content/assets-v1.json`, `app/public/assets/vocabulary/ew-0040.webp`, `app/public/assets/vocabulary/ew-0133.webp` и static release gate отсутствуют. Состояние осталось `56 approved / 94 planned`; новые SVG вне `app/public` и не включены в production manifest/payload. Импорт, merge, release, deploy и публикация не выполнялись.
 
-CI для нового GitHub HEAD и независимый Review будут запрошены после публикации ветки с этой проверенной ревизией. Отдельное решение владельца по каждому точному candidate path/SHA потребуется перед импортом.
+Предварительный read-only code review выявил, что структурный валидатор `three` допускал дополнительный `<circle>`. Валидатор и browser assertions теперь требуют ровно три allowlisted группы и ноль кругов; регрессионный тест проверяет отказ на добавленный круг. Candidate SVG, манифесты, provenance и их SHA при исправлении не менялись.
+
+CI для исправленного GitHub HEAD будет проверен после push; затем будет отправлен независимый Review обоих точных candidate SHA. Отдельное решение владельца по каждому точному candidate path/SHA потребуется перед импортом.

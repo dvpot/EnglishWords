@@ -134,6 +134,7 @@ export function validateMarkupAllowlist(svg, id) {
         || !style.includes('to { transform: rotate(6deg); }')) errors.push(`${id}: clock must make a single 0-to-6-degree clockwise sweep in 1000ms`);
     if (tagNames.filter((name) => name === 'line').length !== 1 || tagNames.filter((name) => name === 'circle').length !== 1
         || tagNames.filter((name) => name === 'rect').length !== 0
+        || JSON.stringify([...svg.matchAll(/<g\b[^>]*>/g)].map(([tag]) => tag)) !== JSON.stringify(['<g class="ew-clock-hand">'])
         || !svg.includes('x1="256" y1="250" x2="256" y2="114"')
         || !svg.includes('transform-origin: 256px 250px;')
         || !svg.includes('stroke="#D9485F" stroke-width="3.5" stroke-linecap="round"')
@@ -147,11 +148,19 @@ export function validateMarkupAllowlist(svg, id) {
       'x="179" y="171" width="152" height="174"',
       'x="337" y="171" width="148" height="174"',
     ];
+    const expectedGroups = [
+      '<g class="ew-apple-left" opacity="0">',
+      '<g class="ew-apple-center" opacity="0">',
+      '<g class="ew-apple-right" opacity="0">',
+    ];
+    const actualGroups = [...svg.matchAll(/<g\b[^>]*>/g)].map(([tag]) => tag);
     if (tagNames.filter((name) => name === 'rect').length !== 3 || tagNames.filter((name) => name === 'line').length !== 0
+        || tagNames.filter((name) => name === 'circle').length !== 0
+        || JSON.stringify(actualGroups) !== JSON.stringify(expectedGroups)
         || !targetRects.every((target) => svg.includes(target))
         || !svg.includes('data-scene-id="three-count-v2"')
         || !svg.includes('fill="#2563EB" fill-opacity="0.08" stroke="#2563EB" stroke-width="3.5"')) {
-      errors.push(`${id}: three must highlight exactly the three whole allowlisted apple bounds and visual treatment`);
+      errors.push(`${id}: three must contain exactly three allowlisted groups and whole-apple outlines with no extra vector objects`);
     }
     for (const [className, delay] of [['ew-apple-left', 0], ['ew-apple-center', 400], ['ew-apple-right', 800]]) {
       if (!style.includes(`.ew-svg-scene.is-playing .${className}`)

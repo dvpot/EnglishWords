@@ -150,6 +150,8 @@ try {
     { x: 179, y: 171, width: 152, height: 174 },
     { x: 337, y: 171, width: 148, height: 174 },
   ], 'three overlays must cover the complete three approved apple targets');
+  assert.equal(await page.locator('#svg-overlay circle').count(), 0, 'three overlay must not introduce a fourth or extra vector object');
+  assert.equal(await page.locator('#svg-overlay g').count(), 3, 'three overlay must contain exactly the three allowlisted apple groups');
   timingEvidence.push({ id: 'ew-0133', sceneId: 'three-count-v2', motionDurationMs: 1200, heldAt2400Ms: true, targetBoxes, samples: threeSamples });
   await page.locator('#stop').click();
   await waitForState(page, 'poster');
@@ -262,6 +264,8 @@ try {
               mediaBottom: mediaRect.bottom, headingTop: mediaHeading.top,
               buttonTargets: buttons, svgCount: document.querySelectorAll('#svg-overlay svg').length,
               rectCount: document.querySelectorAll('#svg-overlay rect').length,
+              circleCount: document.querySelectorAll('#svg-overlay circle').length,
+              groupCount: document.querySelectorAll('#svg-overlay g').length,
             };
           });
           assert.equal(metrics.dpr, dpr, 'mobile device scale factor must match the case');
@@ -271,7 +275,11 @@ try {
           assert.equal(metrics.svgCount, 1, `${id}: at most one candidate SVG may be active`);
           assert.ok(metrics.mediaBottom <= metrics.headingTop + 1, `${id}: image must not overlap its label`);
           assert.ok(metrics.buttonTargets.every((target) => target.width >= 44 && target.height >= 44), 'interactive controls must retain 44px touch targets');
-          if (id === 'ew-0133') assert.equal(metrics.rectCount, 3, 'three remains exactly three whole-object overlays at mobile size');
+          if (id === 'ew-0133') {
+            assert.equal(metrics.rectCount, 3, 'three remains exactly three whole-object overlays at mobile size');
+            assert.equal(metrics.circleCount, 0, 'three may not gain an extra circle or counted object');
+            assert.equal(metrics.groupCount, 3, 'three must retain exactly three allowlisted apple groups');
+          }
           mobileSamples.push({ candidateId: id, dpr, viewport, displaySizeCssPx: displaySize, ...metrics });
         }
       }

@@ -18,6 +18,8 @@ test('clock SVG allowlist rejects active content and backwards motion', () => {
 
 test('three SVG allowlist requires exactly the three complete canonical apple bounds', () => {
   assert.deepEqual(validateMarkupAllowlist(threeSvg, 'ew-0133'), []);
-  assert.ok(validateMarkupAllowlist(threeSvg.replace(/<rect\b[^>]*\/>/, ''), 'ew-0133').some((error) => error.includes('exactly the three')));
+  assert.ok(validateMarkupAllowlist(threeSvg.replace(/<rect\b[^>]*\/>/, ''), 'ew-0133').some((error) => error.includes('no extra vector objects')));
+  assert.ok(validateMarkupAllowlist(threeSvg.replace('</svg>', '<g class="extra"><circle cx="256" cy="256" r="12" fill="#D9485F" /></g></svg>'), 'ew-0133')
+    .some((error) => error.includes('no extra vector objects')));
   assert.ok(validateMarkupAllowlist(threeSvg.replace('800ms 1 both', '0ms 1 both'), 'ew-0133').some((error) => error.includes('left-to-right delay')));
 });
