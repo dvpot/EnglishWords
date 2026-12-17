@@ -1,6 +1,6 @@
 # Task 002B-B07 — природа и животные
 
-**Статус: активно. Исполнитель: Codex.** Предыдущая партия B06 v2 принята после импорта в Review на head `728051763b85a97dcac142bcb6e280f94c7a04b6`; Push CI #214 и PR CI #215 успешны. Решение и заключение: [Review B06 v2](../reviews/002b-b06-v2-import-review.md). Ветка `task/002-content-production`, PR #2 остаётся draft. Источник истины — GitHub.
+**Статус: завершено. Исполнитель: Codex.** Предыдущая партия B06 v2 принята после импорта в Review на head `728051763b85a97dcac142bcb6e280f94c7a04b6`; Push CI #214 и PR CI #215 успешны. Решение и заключение: [Review B06 v2](../reviews/002b-b06-v2-import-review.md). Ветка `task/002-content-production`, PR #2 остаётся draft. Источник истины — GitHub.
 
 ## Цель
 
@@ -50,3 +50,7 @@
 6. После статического approval Codex импортирует только девять утверждённых WebP штатным importer, CI и post-import Review. Любые другие файлы остаются кандидатами. Не выполнять merge, release, deploy и публикацию в Telegram.
 
 Следующий этап определяется post-import Review B07 и актуальным Roadmap.
+
+## Итог выполнения — 17.12.2026
+
+Все 9 WebP получили независимый Review ACCEPT и разовое делегированное SHA-bound решение владельца; импортированы в production branch. Post-import Review — [ACCEPT](../reviews/002b-b07-import-review.md) на exact HEAD `40da0b63cfbc3e90e0023fa076e8f6dc44e665b1`. Push CI [50134347958](https://github.com/dvpot/EnglishWords/actions/runs/50134347958) и PR CI [50134357210](https://github.com/dvpot/EnglishWords/actions/runs/50134357210) успешны. Production manifest — 75 approved / 75 planned. Следующая активная задача: [B08 actions](002b-b08-actions.md). PR #2 остаётся draft; merge/release/deploy и публикации в Telegram не выполнялись.
