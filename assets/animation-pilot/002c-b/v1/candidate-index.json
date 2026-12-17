@@ -3,7 +3,7 @@
   "kind": "candidate-index",
   "task": "Task 002C-B",
   "status": "reviewed sources; exact candidates approved and imported separately",
-  "baselineStaticManifestSha256": "c41f82c9ea3c829f8b93d43e474e52599a9590ed17aecbd58a69c63898328ae5",
+  "baselineStaticManifestSha256": "0a643d3e7b3f0433ca8eb946eb7332f023cb7e2ed2e0c4bf948eb7aab242851d",
   "approvedStaticCount": 75,
   "plannedCount": 75,
   "entries": [
