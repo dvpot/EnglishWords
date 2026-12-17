@@ -107,7 +107,7 @@
   "independentReview": {
     "status": "partial",
     "reviewer": "Independent ChatGPT Review",
-    "reviewedHead": "cecf50f55d68bdd03bb64ad9703391aa31bff7d2",
+    "reviewedHead": "59d78b4a11b600f712099262761ba8aebc3b6d92",
     "reviewDocument": "codex/reviews/002b-b08-animation-review.md",
     "reviewedOn": "2026-12-18",
     "candidates": [
@@ -160,7 +160,18 @@
         "notes": "Сцена поддерживает действие и остаётся однонаправленной."
       }
     ],
-    "staticOnlyScreening": "ACCEPT 9/9"
+    "staticOnlyScreening": "ACCEPT 9/9",
+    "revisionReviews": [
+      {
+        "id": "ew-0075",
+        "reviewedHead": "59d78b4a11b600f712099262761ba8aebc3b6d92",
+        "sceneSha256": "61041d37fec6c15b0e8e8acfd8777a271c6f892d2722e9a9ada31d85972361a9",
+        "posterSha256": "41ae7184fef6701883903e25ab7c6ecac2a0ffc19cc0f69b04b02c69b5396129",
+        "previewGifSha256": "cd6fc49bc990797903ddfdcea823d28aa6bedda5f69184aa903ecd7ed9d55b5a",
+        "decision": "CHANGE REQUEST",
+        "notes": "Контакт кисти с чашкой исправлен, но WebP-постер показывает чашку уже над столом, а первая SVG сцена ставит её на стол перед новым подъёмом."
+      }
+    ]
   },
   "qa": {
     "browserResults": "assets/batches/B08/v1/qa/animation-results.json",
@@ -356,7 +367,7 @@
       "authoring": {
         "method": "Авторская SVG-сцена Codex с CSS-анимацией в локальном Chromium; не ImageGen.",
         "sourcePath": "assets/batches/B08/v1/animation-candidates/ew-0075-take.svg",
-        "sourceSha256": "61041d37fec6c15b0e8e8acfd8777a271c6f892d2722e9a9ada31d85972361a9",
+        "sourceSha256": "2681f9ff2758bd296b7fe99396a6a979b0d2c248125f8ba2f3dcecfcc0081830",
         "externalReferences": false,
         "scripts": false
       },
@@ -367,8 +378,8 @@
       },
       "previewGif": {
         "path": "assets/batches/B08/v1/preview-gifs/ew-0075-take.gif",
-        "sha256": "cd6fc49bc990797903ddfdcea823d28aa6bedda5f69184aa903ecd7ed9d55b5a",
-        "bytes": 99642,
+        "sha256": "6f8a77d168f0f0949bf627ba003210ef7344da3fb8e8569bb3c542b7d4207389",
+        "bytes": 98724,
         "width": 320,
         "height": 320,
         "frameCount": 13,
@@ -388,7 +399,7 @@
         "reducedMotion": "prefers-reduced-motion выключает движение и оставляет статичную композицию видимой.",
         "runtimeIntegration": "не реализована; локальный кандидат."
       },
-      "rationale": "В новой версии кисть и чашка движутся вместе от запястья; сохраняется контакт руки с чашкой во время подъёма от стола.",
+      "rationale": "Старт сцены уже показывает чашку над столом, как WebP-постер; далее кисть, рукав и чашка поднимаются одним движущимся слоем.",
       "ownerReview": {
         "status": "pending"
       }

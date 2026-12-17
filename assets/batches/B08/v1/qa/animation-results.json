@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:45:33.215Z",
+  "generatedAt": "2026-12-17T20:54:33.013Z",
   "browser": "Chromium 160.0.8195.19",
   "playwright": "1.66.0",
   "candidateScenes": 6,
@@ -9,7 +9,7 @@
       "cssSize": 160,
       "dpr": 1,
       "physicalDisplaySizePx": 160,
-      "movementCssPx": 26.53,
+      "movementCssPx": 25.26,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -18,7 +18,7 @@
       "cssSize": 160,
       "dpr": 1,
       "physicalDisplaySizePx": 160,
-      "movementCssPx": 22.64,
+      "movementCssPx": 23.29,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -27,7 +27,7 @@
       "cssSize": 160,
       "dpr": 1,
       "physicalDisplaySizePx": 160,
-      "movementCssPx": 16.13,
+      "movementCssPx": 17.04,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -36,7 +36,7 @@
       "cssSize": 160,
       "dpr": 1,
       "physicalDisplaySizePx": 160,
-      "movementCssPx": 17.68,
+      "movementCssPx": 17.12,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -45,7 +45,7 @@
       "cssSize": 160,
       "dpr": 1,
       "physicalDisplaySizePx": 160,
-      "movementCssPx": 9.95,
+      "movementCssPx": 5.05,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -54,7 +54,7 @@
       "cssSize": 160,
       "dpr": 1,
       "physicalDisplaySizePx": 160,
-      "movementCssPx": 32.26,
+      "movementCssPx": 33.74,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -63,7 +63,7 @@
       "cssSize": 200,
       "dpr": 1,
       "physicalDisplaySizePx": 200,
-      "movementCssPx": 34.19,
+      "movementCssPx": 34.15,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -72,7 +72,7 @@
       "cssSize": 200,
       "dpr": 1,
       "physicalDisplaySizePx": 200,
-      "movementCssPx": 28.31,
+      "movementCssPx": 28.3,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -81,7 +81,7 @@
       "cssSize": 200,
       "dpr": 1,
       "physicalDisplaySizePx": 200,
-      "movementCssPx": 19.55,
+      "movementCssPx": 20.16,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -90,7 +90,7 @@
       "cssSize": 200,
       "dpr": 1,
       "physicalDisplaySizePx": 200,
-      "movementCssPx": 22.1,
+      "movementCssPx": 21.46,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -99,7 +99,7 @@
       "cssSize": 200,
       "dpr": 1,
       "physicalDisplaySizePx": 200,
-      "movementCssPx": 12.44,
+      "movementCssPx": 6.13,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -108,7 +108,7 @@
       "cssSize": 200,
       "dpr": 1,
       "physicalDisplaySizePx": 200,
-      "movementCssPx": 32.27,
+      "movementCssPx": 33.73,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -117,7 +117,7 @@
       "cssSize": 240,
       "dpr": 1,
       "physicalDisplaySizePx": 240,
-      "movementCssPx": 44.66,
+      "movementCssPx": 40.92,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -135,7 +135,7 @@
       "cssSize": 240,
       "dpr": 1,
       "physicalDisplaySizePx": 240,
-      "movementCssPx": 24.19,
+      "movementCssPx": 24.89,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -153,7 +153,7 @@
       "cssSize": 240,
       "dpr": 1,
       "physicalDisplaySizePx": 240,
-      "movementCssPx": 14.44,
+      "movementCssPx": 7.58,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -162,7 +162,7 @@
       "cssSize": 240,
       "dpr": 1,
       "physicalDisplaySizePx": 240,
-      "movementCssPx": 30.8,
+      "movementCssPx": 32.26,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -180,7 +180,7 @@
       "cssSize": 160,
       "dpr": 2,
       "physicalDisplaySizePx": 320,
-      "movementCssPx": 23.31,
+      "movementCssPx": 21.96,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -198,7 +198,7 @@
       "cssSize": 160,
       "dpr": 2,
       "physicalDisplaySizePx": 320,
-      "movementCssPx": 17.17,
+      "movementCssPx": 17.14,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -207,7 +207,7 @@
       "cssSize": 160,
       "dpr": 2,
       "physicalDisplaySizePx": 320,
-      "movementCssPx": 9.66,
+      "movementCssPx": 5.05,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -225,7 +225,7 @@
       "cssSize": 200,
       "dpr": 2,
       "physicalDisplaySizePx": 400,
-      "movementCssPx": 35.22,
+      "movementCssPx": 34.2,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -261,7 +261,7 @@
       "cssSize": 200,
       "dpr": 2,
       "physicalDisplaySizePx": 400,
-      "movementCssPx": 12.78,
+      "movementCssPx": 6.31,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -270,7 +270,7 @@
       "cssSize": 200,
       "dpr": 2,
       "physicalDisplaySizePx": 400,
-      "movementCssPx": 32.27,
+      "movementCssPx": 32.26,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -279,7 +279,7 @@
       "cssSize": 240,
       "dpr": 2,
       "physicalDisplaySizePx": 480,
-      "movementCssPx": 40.97,
+      "movementCssPx": 41.04,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -297,7 +297,7 @@
       "cssSize": 240,
       "dpr": 2,
       "physicalDisplaySizePx": 480,
-      "movementCssPx": 24.19,
+      "movementCssPx": 25.56,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -306,7 +306,7 @@
       "cssSize": 240,
       "dpr": 2,
       "physicalDisplaySizePx": 480,
-      "movementCssPx": 26.52,
+      "movementCssPx": 29.72,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -315,7 +315,7 @@
       "cssSize": 240,
       "dpr": 2,
       "physicalDisplaySizePx": 480,
-      "movementCssPx": 14.92,
+      "movementCssPx": 7.13,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -333,7 +333,7 @@
       "cssSize": 160,
       "dpr": 3,
       "physicalDisplaySizePx": 480,
-      "movementCssPx": 28.17,
+      "movementCssPx": 28.99,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -342,7 +342,7 @@
       "cssSize": 160,
       "dpr": 3,
       "physicalDisplaySizePx": 480,
-      "movementCssPx": 23.32,
+      "movementCssPx": 22.64,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -351,7 +351,7 @@
       "cssSize": 160,
       "dpr": 3,
       "physicalDisplaySizePx": 480,
-      "movementCssPx": 15.63,
+      "movementCssPx": 16.6,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -360,7 +360,7 @@
       "cssSize": 160,
       "dpr": 3,
       "physicalDisplaySizePx": 480,
-      "movementCssPx": 17.14,
+      "movementCssPx": 17.68,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -369,7 +369,7 @@
       "cssSize": 160,
       "dpr": 3,
       "physicalDisplaySizePx": 480,
-      "movementCssPx": 9.66,
+      "movementCssPx": 5.05,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -378,7 +378,7 @@
       "cssSize": 160,
       "dpr": 3,
       "physicalDisplaySizePx": 480,
-      "movementCssPx": 32.27,
+      "movementCssPx": 33.73,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -387,7 +387,7 @@
       "cssSize": 200,
       "dpr": 3,
       "physicalDisplaySizePx": 600,
-      "movementCssPx": 35.21,
+      "movementCssPx": 34.2,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -405,7 +405,7 @@
       "cssSize": 200,
       "dpr": 3,
       "physicalDisplaySizePx": 600,
-      "movementCssPx": 19.58,
+      "movementCssPx": 20.15,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -414,7 +414,7 @@
       "cssSize": 200,
       "dpr": 3,
       "physicalDisplaySizePx": 600,
-      "movementCssPx": 22.74,
+      "movementCssPx": 21.46,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -423,7 +423,7 @@
       "cssSize": 200,
       "dpr": 3,
       "physicalDisplaySizePx": 600,
-      "movementCssPx": 12.78,
+      "movementCssPx": 6.13,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -432,7 +432,7 @@
       "cssSize": 200,
       "dpr": 3,
       "physicalDisplaySizePx": 600,
-      "movementCssPx": 30.8,
+      "movementCssPx": 32.26,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -450,7 +450,7 @@
       "cssSize": 240,
       "dpr": 3,
       "physicalDisplaySizePx": 720,
-      "movementCssPx": 33.96,
+      "movementCssPx": 34.97,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -459,7 +459,7 @@
       "cssSize": 240,
       "dpr": 3,
       "physicalDisplaySizePx": 720,
-      "movementCssPx": 23.45,
+      "movementCssPx": 24.19,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -468,7 +468,7 @@
       "cssSize": 240,
       "dpr": 3,
       "physicalDisplaySizePx": 720,
-      "movementCssPx": 26.52,
+      "movementCssPx": 25.71,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -477,7 +477,7 @@
       "cssSize": 240,
       "dpr": 3,
       "physicalDisplaySizePx": 720,
-      "movementCssPx": 14.92,
+      "movementCssPx": 7.35,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -486,7 +486,7 @@
       "cssSize": 240,
       "dpr": 3,
       "physicalDisplaySizePx": 720,
-      "movementCssPx": 30.79,
+      "movementCssPx": 30.8,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -495,7 +495,7 @@
       "cssSize": 160,
       "dpr": 4,
       "physicalDisplaySizePx": 640,
-      "movementCssPx": 28.99,
+      "movementCssPx": 28.17,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -504,7 +504,7 @@
       "cssSize": 160,
       "dpr": 4,
       "physicalDisplaySizePx": 640,
-      "movementCssPx": 23.31,
+      "movementCssPx": 23.32,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -513,7 +513,7 @@
       "cssSize": 160,
       "dpr": 4,
       "physicalDisplaySizePx": 640,
-      "movementCssPx": 15.63,
+      "movementCssPx": 16.13,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -522,7 +522,7 @@
       "cssSize": 160,
       "dpr": 4,
       "physicalDisplaySizePx": 640,
-      "movementCssPx": 17.68,
+      "movementCssPx": 17.14,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -531,7 +531,7 @@
       "cssSize": 160,
       "dpr": 4,
       "physicalDisplaySizePx": 640,
-      "movementCssPx": 9.66,
+      "movementCssPx": 5.05,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -540,7 +540,7 @@
       "cssSize": 160,
       "dpr": 4,
       "physicalDisplaySizePx": 640,
-      "movementCssPx": 32.28,
+      "movementCssPx": 30.8,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -549,7 +549,7 @@
       "cssSize": 200,
       "dpr": 4,
       "physicalDisplaySizePx": 800,
-      "movementCssPx": 35.22,
+      "movementCssPx": 35.21,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -567,7 +567,7 @@
       "cssSize": 200,
       "dpr": 4,
       "physicalDisplaySizePx": 800,
-      "movementCssPx": 19.54,
+      "movementCssPx": 20.16,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -576,7 +576,7 @@
       "cssSize": 200,
       "dpr": 4,
       "physicalDisplaySizePx": 800,
-      "movementCssPx": 21.43,
+      "movementCssPx": 22.1,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -585,7 +585,7 @@
       "cssSize": 200,
       "dpr": 4,
       "physicalDisplaySizePx": 800,
-      "movementCssPx": 12.44,
+      "movementCssPx": 6.13,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -594,7 +594,7 @@
       "cssSize": 200,
       "dpr": 4,
       "physicalDisplaySizePx": 800,
-      "movementCssPx": 32.26,
+      "movementCssPx": 30.8,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -603,7 +603,7 @@
       "cssSize": 240,
       "dpr": 4,
       "physicalDisplaySizePx": 960,
-      "movementCssPx": 42.25,
+      "movementCssPx": 40.97,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -639,7 +639,7 @@
       "cssSize": 240,
       "dpr": 4,
       "physicalDisplaySizePx": 960,
-      "movementCssPx": 14.92,
+      "movementCssPx": 7.58,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     },
@@ -648,7 +648,7 @@
       "cssSize": 240,
       "dpr": 4,
       "physicalDisplaySizePx": 960,
-      "movementCssPx": 32.27,
+      "movementCssPx": 32.26,
       "oneMovingLayer": true,
       "horizontalOverflow": false
     }
