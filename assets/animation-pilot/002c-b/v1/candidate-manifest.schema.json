@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://englishwords.invalid/schemas/002c-b-candidate-manifest-v1.json",
-  "title": "Отдельный dev-манифест кандидата SVG-анимации 002C-B",
+  "title": "Отдельный манифест SVG-кандидата и SHA-bound approval 002C-B",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -47,7 +47,8 @@
     "status": {
       "enum": [
         "candidate-only-awaiting-independent-review-and-owner-approval",
-        "candidate-only-awaiting-exact-owner-approval"
+        "candidate-only-awaiting-exact-owner-approval",
+        "approved-and-imported"
       ]
     },
     "scene": {
@@ -251,10 +252,16 @@
           ]
         },
         "ownerApprovalForExactCandidateSha256": {
-          "const": "pending"
+          "enum": [
+            "pending",
+            "accepted"
+          ]
         },
         "productionImport": {
-          "const": "prohibited-until-separate-owner-approval"
+          "enum": [
+            "prohibited-until-separate-owner-approval",
+            "imported-after-owner-approval"
+          ]
         }
       }
     }

@@ -4,7 +4,7 @@
   "candidateId": "ew-0040",
   "lemma": "clock",
   "meaningRu": "часы",
-  "status": "candidate-only-awaiting-exact-owner-approval",
+  "status": "approved-and-imported",
   "scene": {
     "id": "clock-tick-v2",
     "revision": "2.1.0",
@@ -51,7 +51,7 @@
   "provenanceSha256": "9f1a856527199ca28f92eba1c1d849ef2a8c70c625dcdb8130a99a7ee761a248",
   "approval": {
     "independentReview": "accepted",
-    "ownerApprovalForExactCandidateSha256": "pending",
-    "productionImport": "prohibited-until-separate-owner-approval"
+    "ownerApprovalForExactCandidateSha256": "accepted",
+    "productionImport": "imported-after-owner-approval"
   }
 }

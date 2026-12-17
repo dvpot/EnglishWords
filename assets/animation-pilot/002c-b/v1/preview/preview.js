@@ -205,7 +205,7 @@ index = await fetch(`/${rootPath}/candidate-index.json`, { cache: 'no-store' }).
   if (!response.ok) throw new Error(`candidate index load failed: ${response.status}`);
   return response.json();
 });
-if (index.status !== 'dev-only; candidates outside app/public; not approved for import') throw new Error('candidate index is not dev-only');
+if (index.status !== 'reviewed sources; exact candidates approved and imported separately') throw new Error('candidate index is not dev-only');
 media.style.setProperty('--display-size', `${size.value}px`);
 if (initialQuery.has('quiz')) quiz.checked = true;
 selectCandidate(select.value);

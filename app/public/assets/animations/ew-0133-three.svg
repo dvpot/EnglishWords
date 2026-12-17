@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="presentation" aria-hidden="true" focusable="false" class="ew-svg-scene ew-svg-scene--three" data-scene-id="three-count-v2">
+  <style>
+    .ew-svg-scene.is-playing .ew-apple-left {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ew-three-highlight 400ms ease-out 0ms 1 both;
+    }
+    .ew-svg-scene.is-playing .ew-apple-center {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ew-three-highlight 400ms ease-out 400ms 1 both;
+    }
+    .ew-svg-scene.is-playing .ew-apple-right {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ew-three-highlight 400ms ease-out 800ms 1 both;
+    }
+    @keyframes ew-three-highlight {
+      from { opacity: 0; transform: scale(0.98); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+  <g class="ew-apple-left" opacity="0">
+    <rect x="27" y="171" width="146" height="174" rx="22" fill="#2563EB" fill-opacity="0.08" stroke="#2563EB" stroke-width="3.5" />
+  </g>
+  <g class="ew-apple-center" opacity="0">
+    <rect x="179" y="171" width="152" height="174" rx="22" fill="#2563EB" fill-opacity="0.08" stroke="#2563EB" stroke-width="3.5" />
+  </g>
+  <g class="ew-apple-right" opacity="0">
+    <rect x="337" y="171" width="148" height="174" rx="22" fill="#2563EB" fill-opacity="0.08" stroke="#2563EB" stroke-width="3.5" />
+  </g>
+</svg>

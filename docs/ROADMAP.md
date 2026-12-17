@@ -31,3 +31,8 @@
 - 002C-A принят независимым Review v3. Активно [задание 002C-B](../codex/tasks/002c-b-approved-asset-supplements.md): подготовить кандидаты SVG-анимаций для ew-0040 clock и ew-0133 three; оставить ew-0050 foot без изменений до отдельного решения.
 - Кандидаты остаются вне app/public и требуют отдельного Review и SHA-bound owner approval до импорта. Статические SHA, static gate и 56 approved / 94 planned не меняются. B06 v1 не импортировать.
 - PR #2 остаётся draft; merge, release, deploy и публикация в Telegram не выполнялись.
+
+
+## Контрольная точка 17.12.2026 — approval и import Task 002C-B
+
+Владелец согласовал оба точных SVG SHA Task 002C-B после просмотра GIF-предпросмотров. Файлы импортированы побайтно в `app/public/assets/animations/`; статический manifest, 56 approved / 94 planned и gate неизменны. Отдельный `data/content/animations-v1.json` связывает ресурсы с постерами и решениями. Послеимпортная CI-проверка выполняется; следующий этап B06 v2 активируется только после её успеха. Runtime карточки ещё не подключён, Telegram WebView и реальные телефоны не тестировались. Merge/release/deploy не выполнялись.

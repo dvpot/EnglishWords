@@ -10,7 +10,7 @@ const expectedIds = ['ew-0040', 'ew-0133'];
 const expectedById = {
   'ew-0040': {
     lemma: 'clock', meaningRu: 'часы', sceneId: 'clock-tick-v2', revision: '2.1.0',
-    sceneDir: 'ew-0040-clock', candidateName: 'clock-tick.svg',
+    sceneDir: 'ew-0040-clock', candidateName: 'clock-tick.svg', productionPath: 'app/public/assets/animations/ew-0040-clock.svg',
     posterPath: 'app/public/assets/vocabulary/ew-0040.webp',
     posterSha256: '9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b',
     posterBytes: 10964, artworkPath: 'assets/batches/B04/v1/master/ew-0040.png',
@@ -19,7 +19,7 @@ const expectedById = {
   },
   'ew-0133': {
     lemma: 'three', meaningRu: 'три', sceneId: 'three-count-v2', revision: '2.0.0',
-    sceneDir: 'ew-0133-three', candidateName: 'three-count.svg',
+    sceneDir: 'ew-0133-three', candidateName: 'three-count.svg', productionPath: 'app/public/assets/animations/ew-0133-three.svg',
     posterPath: 'app/public/assets/vocabulary/ew-0133.webp',
     posterSha256: '8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e',
     posterBytes: 9024, artworkPath: 'assets/pilot/v1/master/ew-0133.png',
@@ -179,17 +179,23 @@ export function validateAnimationCandidateBundle(root = repoRoot) {
   const ajv = new Ajv2020({ allErrors: true, strict: false });
   const indexSchema = readJson(root, `${candidateRoot}/candidate-index.schema.json`, 'candidate index schema', errors);
   const manifestSchema = readJson(root, `${candidateRoot}/candidate-manifest.schema.json`, 'candidate manifest schema', errors);
+  const productionAnimationSchema = readJson(root, 'data/content/animations-v1.schema.json', 'production animation manifest schema', errors);
+  const productionAnimationManifest = readJson(root, 'data/content/animations-v1.json', 'production animation manifest', errors);
   const indexValidator = indexSchema ? ajv.compile(indexSchema) : null;
   const manifestValidator = manifestSchema ? ajv.compile(manifestSchema) : null;
+  const productionAnimationValidator = productionAnimationSchema ? ajv.compile(productionAnimationSchema) : null;
   const index = readJson(root, `${candidateRoot}/candidate-index.json`, 'candidate index', errors);
   const productionManifestBytes = readSafe(root, 'data/content/assets-v1.json', 'production static manifest', errors);
   const productionManifest = productionManifestBytes ? JSON.parse(productionManifestBytes.toString('utf8')) : null;
   const configBytes = readSafe(root, 'assets/animation-pilot/v2/scene-config.json', 'v2 scene config', errors);
   const config = configBytes ? JSON.parse(configBytes.toString('utf8')) : null;
   const rendererBytes = readSafe(root, 'assets/animation-pilot/v2/preview/scenes.js', 'v2 scene renderer', errors);
-  if (!index || !productionManifest || !config || !indexValidator || !manifestValidator) return errors;
+  if (!index || !productionManifest || !config || !indexValidator || !manifestValidator || !productionAnimationManifest || !productionAnimationValidator) return errors;
 
   if (!indexValidator(index)) errors.push(...indexValidator.errors.map((error) => `candidate index ${error.instancePath || '/'}: ${error.message}`));
+  if (!productionAnimationValidator(productionAnimationManifest)) errors.push(...productionAnimationValidator.errors.map((error) => `production animation manifest ${error.instancePath || '/'}: ${error.message}`));
+  if (productionAnimationManifest.staticManifestSha256 !== index.baselineStaticManifestSha256) errors.push('animation manifest does not bind the unchanged static manifest baseline');
+  if (JSON.stringify(productionAnimationManifest.entries.map((entry) => entry.candidateId)) !== JSON.stringify(expectedIds)) errors.push('production animation manifest must contain exactly ew-0040 and ew-0133, in that order');
   if (sha256(productionManifestBytes) !== index.baselineStaticManifestSha256) errors.push('production static manifest SHA differs from the candidate baseline');
   const approved = new Map(productionManifest.assets.filter((asset) => asset.status === 'approved').map((asset) => [asset.id, asset]));
   const approvedCount = productionManifest.assets.filter((asset) => asset.status === 'approved').length;
@@ -215,7 +221,7 @@ export function validateAnimationCandidateBundle(root = repoRoot) {
     const svgPath = `${candidateRoot}/${expected.sceneDir}/${expected.candidateName}`;
     if (indexEntry.manifestPath !== manifestPath || indexEntry.provenancePath !== provenancePath
         || indexEntry.candidatePath !== svgPath || indexEntry.posterPath !== expected.posterPath) {
-      errors.push(`${id}: candidate paths differ from the fixed dev-only allowlist`);
+      errors.push(`${id}: source candidate paths differ from the fixed allowlist`);
       continue;
     }
     const manifestBytes = readSafe(root, manifestPath, `${id} manifest`, errors);
@@ -228,6 +234,9 @@ export function validateAnimationCandidateBundle(root = repoRoot) {
     const provenance = readJson(root, provenancePath, `${id} provenance`, errors);
     if (!manifest || !provenance) continue;
     if (!manifestValidator(manifest)) errors.push(...manifestValidator.errors.map((error) => `${id} manifest ${error.instancePath || '/'}: ${error.message}`));
+    if (manifest.status !== 'approved-and-imported' || manifest.approval?.independentReview !== 'accepted'
+        || manifest.approval?.ownerApprovalForExactCandidateSha256 !== 'accepted'
+        || manifest.approval?.productionImport !== 'imported-after-owner-approval') errors.push(`${id}: candidate approval or import state is incomplete`);
     const candidateSha = sha256(svgBytes);
     const manifestSha = sha256(manifestBytes);
     const provenanceSha = sha256(provenanceBytes);
@@ -271,6 +280,16 @@ export function validateAnimationCandidateBundle(root = repoRoot) {
         || provenance.sceneRenderer?.path !== 'assets/animation-pilot/v2/preview/scenes.js'
         || provenance.sceneRenderer?.sha256 !== rendererSha) errors.push(`${id}: provenance does not resolve to the exact candidate and sources`);
     const svgText = svgBytes.toString('utf8');
+    const importedBytes = readSafe(root, expected.productionPath, id + ' production SVG copy', errors);
+    if (!importedBytes || !importedBytes.equals(svgBytes) || sha256(importedBytes) !== candidateSha) errors.push(id + ': production SVG copy must be byte-identical to the approved candidate SHA');
+    const productionEntry = productionAnimationManifest.entries.find((entry) => entry.candidateId === id);
+    const expectedAnimationPath = expected.productionPath.split('app/public/')[1];
+    const expectedPosterPath = expected.posterPath.split('app/public/')[1];
+    if (!productionEntry || productionEntry.status !== 'approved' || productionEntry.scene?.id !== expected.sceneId
+        || productionEntry.animation?.path !== expectedAnimationPath || productionEntry.animation?.sha256 !== candidateSha
+        || productionEntry.animation?.bytes !== svgBytes.length || productionEntry.poster?.path !== expectedPosterPath
+        || productionEntry.poster?.sha256 !== expected.posterSha256 || productionEntry.review?.result !== 'ACCEPT'
+        || productionEntry.ownerApproval?.candidateSha256 !== candidateSha) errors.push(id + ': production animation entry is not bound to the reviewed candidate and poster');
     errors.push(...validateMarkupAllowlist(svgText, id));
     const hashListPath = `${candidateRoot}/${expected.sceneDir}/SHA256SUMS`;
     const hashList = readSafe(root, hashListPath, `${id} checksum list`, errors)?.toString('utf8');
@@ -291,6 +310,6 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     console.error(`Animation candidate validation failed (${errors.length} errors):\n${errors.map((error) => `- ${error}`).join('\n')}`);
     process.exitCode = 1;
   } else {
-    console.log('Animation candidate validation passed: 2 allowlisted SVG overlays, approved posters, provenance, manifests, and SHA-256 bindings.');
+    console.log('Animation candidate/import validation passed: 2 allowlisted SVG overlays, exact approved posters, provenance, separate production manifest, byte-identical imports, and SHA-256 bindings.');
   }
 }

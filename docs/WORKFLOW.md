@@ -106,3 +106,8 @@ P01 принят независимым Review на ddb26c055c0ab7c999ab7d9ed333
 
 ## Актуальное состояние Task 002C-B (17.12.2026 UTC)
 Независимый Review принят для двух точных SVG SHA: `ew-0040 clock` — `932e722d3689c5c19fa2256689e7b228ac02f0dd5bc1607a40dfc245dcb2f6e9`; `ew-0133 three` — `b4e2e4aa74302ab995acffdd50167366b2ac1de2b4a86a8dde12889c14631a77`. Candidate SVG, poster, provenance и manifest bindings проверены; Chromium QA и CI успешны. Отдельное решение владельца по каждому SHA до импорта пока отсутствует. Production manifest остаётся 56 approved / 94 planned; B06 v2 не активировать до завершения 002C-B. PR #2 draft, без merge/release/deploy.
+
+
+### 17.12.2026 — SHA-bound animation approval
+
+Оба SVG Task 002C-B (`ew-0040`, `ew-0133`) одобрены владельцем после показа GIF-предпросмотров и импортированы в `app/public/assets/animations/`; отдельный `data/content/animations-v1.json` сохраняет их вне статического manifest. Точные SHA и делегирование ChatGPT самостоятельного Review/согласования следующих animation candidates записаны в `docs/content/ANIMATION_OWNER_DECISION.md`. Повторная CI-проверка post-import выполняется. Runtime карточки пока не подключён; merge/release/deploy/публикация не разрешались.

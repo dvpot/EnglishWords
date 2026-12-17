@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="presentation" aria-hidden="true" focusable="false" class="ew-svg-scene ew-svg-scene--clock" data-scene-id="clock-tick-v2">
+  <style>
+    .ew-clock-hand {
+      opacity: 0;
+    }
+    .ew-svg-scene.is-playing .ew-clock-hand {
+      opacity: 1;
+      transform-box: view-box;
+      transform-origin: 256px 250px;
+      animation: ew-clock-tick 1000ms linear 1 both;
+    }
+    @keyframes ew-clock-tick {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(6deg); }
+    }
+  </style>
+  <g class="ew-clock-hand">
+    <line x1="256" y1="250" x2="256" y2="114" stroke="#D9485F" stroke-width="3.5" stroke-linecap="round" />
+    <circle cx="256" cy="250" r="4" fill="#D9485F" />
+  </g>
+</svg>
