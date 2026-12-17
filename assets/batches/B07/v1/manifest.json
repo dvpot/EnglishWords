@@ -3,7 +3,7 @@
   "batchId": "B07",
   "batchName": "nature-animals",
   "revision": "1",
-  "status": "candidate-pending-independent-review",
+  "status": "candidate-pending-owner-review",
   "generatedOn": "2026-12-18",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -60,11 +60,49 @@
     "outputDirectory": "Источники, masters, статические WebP, SVG-сцены, QA и GIF-предпросмотры находятся вне app/public. Production manifest не менялся."
   },
   "independentReview": {
-    "status": "pending",
+    "status": "accepted",
     "reviewer": "ChatGPT",
-    "reviewedHead": null,
-    "reviewPackage": "docs/content/B07_REVIEW.md",
-    "candidates": []
+    "reviewedHead": "3dc13e9a4683e27ed5c62c420ed059f2818ffdd4",
+    "reviewDocument": "codex/reviews/002b-b07-static-review.md",
+    "reviewedOn": "2026-12-18",
+    "candidates": [
+      {
+        "id": "ew-0061",
+        "webpSha256": "5d73e4fef1b4cd4212937fbf7a427d7e39c148e9a02b5bd0530004c2f336f9fb"
+      },
+      {
+        "id": "ew-0062",
+        "webpSha256": "4c52c1b96047195dfb61c2722d9af4cf6d69e1aab9518c2609a32a504974d177"
+      },
+      {
+        "id": "ew-0063",
+        "webpSha256": "fd7cfb06654935a5e90773ebbe0cccceb88aa0fa67c351b055d203b359507219"
+      },
+      {
+        "id": "ew-0064",
+        "webpSha256": "c7690f65bff52c8e52707e9009a26b1fa4bcb9caf5649c0086e08deb43c2e81e"
+      },
+      {
+        "id": "ew-0065",
+        "webpSha256": "eccb82698adbe75079521dfabaae7969c7a3bc3c00abaeec7fe9b32ed445338b"
+      },
+      {
+        "id": "ew-0066",
+        "webpSha256": "9eb817e3c8bfb5a04b34a24de382b4e988346bcc1506a54d4c61d5ac10258806"
+      },
+      {
+        "id": "ew-0068",
+        "webpSha256": "22e33059419ec53892e8ee93bed8fd272313dd3e62aaf4233ff38e9cb67ba0c4"
+      },
+      {
+        "id": "ew-0069",
+        "webpSha256": "e12cf5eed8ed93b976c096449f46327a4f7625266b2be9abd85155398637ff17"
+      },
+      {
+        "id": "ew-0070",
+        "webpSha256": "9810071b313df6a592f21d426910f5cc8d789ff442fd64a93082f832c1ba1d78"
+      }
+    ]
   },
   "summary": {
     "candidateCount": 9,

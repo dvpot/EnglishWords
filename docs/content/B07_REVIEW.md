@@ -1,6 +1,6 @@
 # B07 — пакет независимого Review статических WebP
 
-Статус: **кандидаты; независимый Review ожидается; SHA-bound утверждение владельца ожидается**. Партия и все девять WebP находятся вне production.
+Статус: **независимый Review ACCEPT на candidate HEAD `3dc13e9a4683e27ed5c62c420ed059f2818ffdd4`; SHA-bound утверждение владельца ожидается**. Решение записано в [codex/reviews/002b-b07-static-review.md](../../codex/reviews/002b-b07-static-review.md). Партия и все девять WebP находятся вне production.
 
 Цель пакета — проверить фактические файлы по каждому SHA, утверждённый Visual Style v1 и смысл каталога. Исходный brief и exact ImageGen prompt/output ID записаны в [batch manifest](../../assets/batches/B07/v1/manifest.json). Мобильные скриншоты и численные результаты Chromium QA находятся в [qa/browser-results.json](../../assets/batches/B07/v1/qa/browser-results.json); скриншоты — в каталоге [qa/captures](../../assets/batches/B07/v1/qa/captures/).
 
