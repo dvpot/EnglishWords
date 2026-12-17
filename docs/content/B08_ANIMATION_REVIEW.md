@@ -10,7 +10,7 @@
 | ew-0072 | come | animation-candidate | Кандидат: человек приближается к ожидающему персонажу, наглядно показывая направление к собеседнику. |
 | ew-0073 | get | animation-candidate | Кандидат: движение конверта к руке получателя показывает получение; сама анимация не разрешает перспективу get без языкового контекста. |
 | ew-0074 | give | animation-candidate | Кандидат: книга движется от дающего к другому человеку, показывая направление передачи; языковой контекст всё ещё нужен для выбора роли. |
-| ew-0075 | take | animation-candidate | Кандидат: чашка отделяется от стола и поднимается в руке; смена положения усиливает смысл take. |
+| ew-0075 | take | animation-candidate | Исправленная сцена v2: кисть и чашка движутся вместе с поворотом от запястья, сохраняя контакт при подъёме. |
 | ew-0076 | make | static-only | Static-only: сборка сэндвича уже читается по статической позе и ингредиентам; добавочное движение мало помогает выбрать именно make. |
 | ew-0077 | do | static-only | Static-only: домашнее задание на столе задаёт контекст для do; универсальный смысл глагола без фразы движение не уточнит. |
 | ew-0078 | see | static-only | Static-only: птица находится в поле зрения персонажа; движение не отделит see от намеренного look. |
@@ -52,7 +52,7 @@ SVG SHA-256: `22cdbdfbf2bf645e59ebfa81413d2388f7c565498b8516c52f358b38da717dec` 
 
 ### ew-0075 — take
 
-SVG SHA-256: `57237d320afd5fe456a88085e59d778f0d3bebb31de5de1bdb7db8c4786f5b9c` · poster SHA-256: `41ae7184fef6701883903e25ab7c6ecac2a0ffc19cc0f69b04b02c69b5396129` · GIF SHA-256: `66d3e1ef21ad7a2a5fc7ddb4b532a62e96a53e3e522b0f6fc23ce416d40e1c38`. 104820 байт, 13 кадров, 2 с постер + 1,5 с движения.
+SVG SHA-256: `61041d37fec6c15b0e8e8acfd8777a271c6f892d2722e9a9ada31d85972361a9` · poster SHA-256: `41ae7184fef6701883903e25ab7c6ecac2a0ffc19cc0f69b04b02c69b5396129` · GIF SHA-256: `cd6fc49bc990797903ddfdcea823d28aa6bedda5f69184aa903ecd7ed9d55b5a`. 99642 байт, 13 кадров, 2 с постер + 1,5 с движения. Версия v2 проходит повторный independent review.
 
 ![ew-0075 take — движущееся GIF-превью](../../assets/batches/B08/v1/preview-gifs/ew-0075-take.gif)
 
@@ -63,4 +63,4 @@ SVG SHA-256: `0146ac63e74d5a48160ab7d6272f9311a26f1e2d5a5c4c044ad97f401e2ddc99` 
 ![ew-0085 write — движущееся GIF-превью](../../assets/batches/B08/v1/preview-gifs/ew-0085-write.gif)
 
 
-Browser QA, responsive samples, reduced-motion checks и кадры записаны в [animation-results.json](../../assets/batches/B08/v1/qa/animation-results.json), GIF checks — в [gif-results.json](../../assets/batches/B08/v1/qa/gif-results.json). Просьба дать независимое решение по exact SVG/poster/GIF SHA каждому из шести кандидатов и отдельно подтвердить/поправить static-only screening. Импорт статических WebP не зависит от анимационного решения, но всё равно требует отдельного решения владельца по каждому точному WebP SHA.
+Browser QA, responsive samples, reduced-motion checks и кадры записаны в [animation-results.json](../../assets/batches/B08/v1/qa/animation-results.json), GIF checks — в [gif-results.json](../../assets/batches/B08/v1/qa/gif-results.json). Первичный independent review на `cecf50f55d68bdd03bb64ad9703391aa31bff7d2` принял пять сцен и static-only screening 9/9; take v1 получил CHANGE REQUEST из-за расхождения кисти и чашки. Take v2 повторно представлен на exact-SHA review. Решения и хэши зафиксированы в [animation-candidate-manifest](../../assets/batches/B08/v1/animation-candidate-manifest.json) и [review log](../../codex/reviews/002b-b08-animation-review.md). Импорт статических WebP не зависит от анимационного решения, но всё равно требует отдельного решения владельца по каждому точному WebP SHA.

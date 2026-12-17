@@ -105,11 +105,62 @@
     ]
   },
   "independentReview": {
-    "status": "pending",
+    "status": "partial",
     "reviewer": "Independent ChatGPT Review",
-    "reviewedHead": null,
-    "reviewDocument": null,
-    "candidates": []
+    "reviewedHead": "cecf50f55d68bdd03bb64ad9703391aa31bff7d2",
+    "reviewDocument": "codex/reviews/002b-b08-animation-review.md",
+    "reviewedOn": "2026-12-18",
+    "candidates": [
+      {
+        "id": "ew-0071",
+        "sceneSha256": "5beb0f40c3a3d04a221ae973e731fcc961ba0c7e69fc37e50bf7ab89fc3388ae",
+        "posterSha256": "202d42c8af615f3719899a9078f3eebd78d560423368428d6cc250381019f202",
+        "previewGifSha256": "b1926ee141c942fcc0bb687a8fdd0e3dc581898d1c2d6c6c8e06231aa2b6413f",
+        "decision": "ACCEPT",
+        "notes": "Сцена поддерживает действие и остаётся однонаправленной."
+      },
+      {
+        "id": "ew-0072",
+        "sceneSha256": "5ac5d6dae2d99e833e3ec6b2467572c70760a27d4734ed1eb9e2bf6a4a4ea026",
+        "posterSha256": "ecac989e6bbdcd676eb7835d3c36b897376dabf7541fc702288a02c2b8287c18",
+        "previewGifSha256": "94b4f30b434d5db9be218977107152bb0962ece1be36aa524d875941a2128e3e",
+        "decision": "ACCEPT",
+        "notes": "Сцена поддерживает действие и остаётся однонаправленной."
+      },
+      {
+        "id": "ew-0073",
+        "sceneSha256": "8281819d1f35a0a9c887575def7f9e9f665ff51c88bf52fc31195b5111d99d4c",
+        "posterSha256": "cc98252e8972742f71188af97675a6069e0d7ad64092256367ca07845e4f1324",
+        "previewGifSha256": "88ae58815ee7f9c49362ff49d84fa2912d6ccc007ad4c1dabe34c3449958178f",
+        "decision": "ACCEPT",
+        "notes": "Сцена поддерживает действие и остаётся однонаправленной."
+      },
+      {
+        "id": "ew-0074",
+        "sceneSha256": "22cdbdfbf2bf645e59ebfa81413d2388f7c565498b8516c52f358b38da717dec",
+        "posterSha256": "248c124a9362d651ceba06ac9dbb86ef7a5d4415b213bc59aafa57f62644af3b",
+        "previewGifSha256": "d3da4ae3bcf282aa8da34faeb094e8c53d5a84fa786bc1aa75b92d09f75e3c56",
+        "decision": "ACCEPT",
+        "notes": "Сцена поддерживает действие и остаётся однонаправленной."
+      },
+      {
+        "id": "ew-0075",
+        "sceneSha256": "57237d320afd5fe456a88085e59d778f0d3bebb31de5de1bdb7db8c4786f5b9c",
+        "posterSha256": "41ae7184fef6701883903e25ab7c6ecac2a0ffc19cc0f69b04b02c69b5396129",
+        "previewGifSha256": "66d3e1ef21ad7a2a5fc7ddb4b532a62e96a53e3e522b0f6fc23ce416d40e1c38",
+        "decision": "CHANGE REQUEST",
+        "notes": "CHANGE REQUEST: cup moved without the hand/forearm, breaking visible contact."
+      },
+      {
+        "id": "ew-0085",
+        "sceneSha256": "0146ac63e74d5a48160ab7d6272f9311a26f1e2d5a5c4c044ad97f401e2ddc99",
+        "posterSha256": "e6df1b3c8ff90f835c7024b43831a5cfe6a08372f9f3cb8eff100ce2b92aa59f",
+        "previewGifSha256": "c6c73cde8c1925c4df19739bef5fcfb6b5976ed68b3eccc10ba8f90512e0493b",
+        "decision": "ACCEPT",
+        "notes": "Сцена поддерживает действие и остаётся однонаправленной."
+      }
+    ],
+    "staticOnlyScreening": "ACCEPT 9/9"
   },
   "qa": {
     "browserResults": "assets/batches/B08/v1/qa/animation-results.json",
@@ -125,7 +176,7 @@
     {
       "id": "ew-0071",
       "lemma": "go",
-      "status": "candidate-pending-independent-review",
+      "status": "independent-review-accepted-not-imported",
       "authoring": {
         "method": "Авторская SVG-сцена Codex с CSS-анимацией в локальном Chromium; не ImageGen.",
         "sourcePath": "assets/batches/B08/v1/animation-candidates/ew-0071-go.svg",
@@ -169,7 +220,7 @@
     {
       "id": "ew-0072",
       "lemma": "come",
-      "status": "candidate-pending-independent-review",
+      "status": "independent-review-accepted-not-imported",
       "authoring": {
         "method": "Авторская SVG-сцена Codex с CSS-анимацией в локальном Chromium; не ImageGen.",
         "sourcePath": "assets/batches/B08/v1/animation-candidates/ew-0072-come.svg",
@@ -213,7 +264,7 @@
     {
       "id": "ew-0073",
       "lemma": "get",
-      "status": "candidate-pending-independent-review",
+      "status": "independent-review-accepted-not-imported",
       "authoring": {
         "method": "Авторская SVG-сцена Codex с CSS-анимацией в локальном Chromium; не ImageGen.",
         "sourcePath": "assets/batches/B08/v1/animation-candidates/ew-0073-get.svg",
@@ -257,7 +308,7 @@
     {
       "id": "ew-0074",
       "lemma": "give",
-      "status": "candidate-pending-independent-review",
+      "status": "independent-review-accepted-not-imported",
       "authoring": {
         "method": "Авторская SVG-сцена Codex с CSS-анимацией в локальном Chromium; не ImageGen.",
         "sourcePath": "assets/batches/B08/v1/animation-candidates/ew-0074-give.svg",
@@ -301,11 +352,11 @@
     {
       "id": "ew-0075",
       "lemma": "take",
-      "status": "candidate-pending-independent-review",
+      "status": "revised-candidate-pending-independent-review",
       "authoring": {
         "method": "Авторская SVG-сцена Codex с CSS-анимацией в локальном Chromium; не ImageGen.",
         "sourcePath": "assets/batches/B08/v1/animation-candidates/ew-0075-take.svg",
-        "sourceSha256": "57237d320afd5fe456a88085e59d778f0d3bebb31de5de1bdb7db8c4786f5b9c",
+        "sourceSha256": "61041d37fec6c15b0e8e8acfd8777a271c6f892d2722e9a9ada31d85972361a9",
         "externalReferences": false,
         "scripts": false
       },
@@ -316,8 +367,8 @@
       },
       "previewGif": {
         "path": "assets/batches/B08/v1/preview-gifs/ew-0075-take.gif",
-        "sha256": "66d3e1ef21ad7a2a5fc7ddb4b532a62e96a53e3e522b0f6fc23ce416d40e1c38",
-        "bytes": 104820,
+        "sha256": "cd6fc49bc990797903ddfdcea823d28aa6bedda5f69184aa903ecd7ed9d55b5a",
+        "bytes": 99642,
         "width": 320,
         "height": 320,
         "frameCount": 13,
@@ -337,7 +388,7 @@
         "reducedMotion": "prefers-reduced-motion выключает движение и оставляет статичную композицию видимой.",
         "runtimeIntegration": "не реализована; локальный кандидат."
       },
-      "rationale": "Кандидат: чашка отделяется от стола и поднимается в руке; смена положения усиливает смысл take.",
+      "rationale": "В новой версии кисть и чашка движутся вместе от запястья; сохраняется контакт руки с чашкой во время подъёма от стола.",
       "ownerReview": {
         "status": "pending"
       }
@@ -345,7 +396,7 @@
     {
       "id": "ew-0085",
       "lemma": "write",
-      "status": "candidate-pending-independent-review",
+      "status": "independent-review-accepted-not-imported",
       "authoring": {
         "method": "Авторская SVG-сцена Codex с CSS-анимацией в локальном Chromium; не ImageGen.",
         "sourcePath": "assets/batches/B08/v1/animation-candidates/ew-0085-write.svg",

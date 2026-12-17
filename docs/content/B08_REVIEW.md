@@ -1,6 +1,6 @@
 # B08 — пакет независимого Review статических WebP
 
-Статус: **ожидает независимого Review**. Кандидаты `ew-0071`–`ew-0085` не импортированы. Пожалуйста, проверьте фактические WebP и точные SHA в таблице; рекомендуйте ACCEPT или конкретные исправления отдельно для каждого ID. Смысл, короткие наблюдения, QA и сравнение пар приведены в [отчёте B08](../../codex/reports/002b-b08.md), provenance — в [batch manifest](../../assets/batches/B08/v1/manifest.json) и [точных prompts/output IDs](../../assets/batches/B08/v1/provenance-prompts.json).
+Статус: **независимый Review ACCEPT 15/15** на candidate HEAD `cecf50f55d68bdd03bb64ad9703391aa31bff7d2`. Решение владельца по exact SHA ожидается; импорт не выполнен. [Результат Review](../../codex/reviews/002b-b08-static-review.md). Кандидаты `ew-0071`–`ew-0085` не импортированы. Пожалуйста, проверьте фактические WebP и точные SHA в таблице; рекомендуйте ACCEPT или конкретные исправления отдельно для каждого ID. Смысл, короткие наблюдения, QA и сравнение пар приведены в [отчёте B08](../../codex/reports/002b-b08.md), provenance — в [batch manifest](../../assets/batches/B08/v1/manifest.json) и [точных prompts/output IDs](../../assets/batches/B08/v1/provenance-prompts.json).
 
 Критерии: совпадение со starter catalog brief и Visual Style v1; ясность при малом размере; отсутствие текста/лишних сюжетов; различимость заданных пар с оговоркой, что картинка не снимает языковую многозначность. В этом пакете рассматривается только статический WebP. Отдельный пакет сцен: [B08_ANIMATION_REVIEW.md](B08_ANIMATION_REVIEW.md).
 

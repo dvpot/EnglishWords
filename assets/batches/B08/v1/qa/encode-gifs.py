@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import hashlib
 import json
+import argparse
 from pathlib import Path
 from PIL import Image
 
@@ -18,9 +19,19 @@ SCENES = {
     'ew-0075': 'take',
     'ew-0085': 'write',
 }
-results = []
+parser = argparse.ArgumentParser()
+parser.add_argument('--only', action='append', choices=SCENES, help='Rebuild selected GIF(s) and preserve other verified result rows.')
+args = parser.parse_args()
+selected_ids = args.only or list(SCENES)
+previous_results = []
+results_by_id = {}
+results_path = QA / 'gif-results.json'
+if args.only and results_path.exists():
+    previous_results = json.loads(results_path.read_text(encoding='utf-8'))
+    results_by_id.update({item['id']: item for item in previous_results if item['id'] not in selected_ids})
 
-for asset_id, scene in SCENES.items():
+for asset_id in selected_ids:
+    scene = SCENES[asset_id]
     paths = [FRAMES / f'{asset_id}-{index:02d}.png' for index in range(15)]
     poster_path = ROOT / 'review-webp' / f'{asset_id}.webp'
     with Image.open(poster_path) as opened:
@@ -48,7 +59,7 @@ for asset_id, scene in SCENES.items():
     if frame_durations[0] != 2000 or abs(sum(frame_durations[1:]) - 1500) > 150:
         raise SystemExit(f'{asset_id}: expected a 2000 ms poster followed by 1500 ms movement, got {frame_durations}')
     data = destination.read_bytes()
-    results.append({
+    results_by_id[asset_id] = {
         'id': asset_id,
         'scene': scene,
         'path': destination.relative_to(ROOT).as_posix(),
@@ -61,7 +72,8 @@ for asset_id, scene in SCENES.items():
         'posterFirstFrameMs': frame_durations[0],
         'motionDurationMs': sum(frame_durations[1:]),
         'motionFrameCount': len(paths),
-    })
+    }
     print(f'{asset_id}: {actual_frames} frames including 2 s poster hold, {actual_duration} ms total, 320x320, {len(data)} bytes')
 
-(QA / 'gif-results.json').write_text(json.dumps(results, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+results = [results_by_id[asset_id] for asset_id in SCENES if asset_id in results_by_id]
+results_path.write_text(json.dumps(results, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
