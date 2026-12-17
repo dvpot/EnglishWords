@@ -17,6 +17,8 @@ GitHub — источник истины. Telegram Serverless — единств
 - [Порядок работы](docs/WORKFLOW.md)
 - [Task 001](codex/tasks/001-serverless-foundation.md)
 - [Активный Task 002](codex/tasks/002-content-production.md)
+- [Решение владельца по анимациям](docs/content/ANIMATION_OWNER_DECISION.md)
+- [Активный Task 002C-B](codex/tasks/002c-b-approved-asset-supplements.md)
 - [Telegram Serverless](docs/TELEGRAM_SERVERLESS.md)
 - [Стратегия контента](docs/content/CONTENT_STRATEGY.md)
 - [Стиль иллюстраций](docs/content/IMAGE_STYLE_GUIDE.md)
