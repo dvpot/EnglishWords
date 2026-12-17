@@ -36,3 +36,8 @@ Browser QA: [browser-qa.json](../../assets/animation-pilot/002c-b/v1/qa/browser-
 ## Последующее решение владельца — 17.12.2026
 
 После показа анимационных GIF-предпросмотров владелец одобрил оба точных SVG SHA из таблицы выше и их импорт. История решения и делегирование последующих SHA-bound animation reviews записаны в [решении владельца](../../docs/content/ANIMATION_OWNER_DECISION.md). Это дополнение не меняет исходный вывод независимого Review и не утверждает merge, release, deploy или публикацию в Telegram.
+
+
+## Движущиеся предпросмотры
+
+Для проверки непосредственно в GitHub добавлены GIF-файлы: [ew-0040 clock](../../assets/animation-pilot/002c-b/v1/preview/gifs/clock.gif) и [ew-0133 three](../../assets/animation-pilot/002c-b/v1/preview/gifs/three.gif). Они визуализируют движение и предназначены только для предпросмотра; Review и approval по-прежнему привязаны к исходным SVG SHA, указанным выше.

@@ -111,3 +111,10 @@ P01 принят независимым Review на ddb26c055c0ab7c999ab7d9ed333
 ### 17.12.2026 — SHA-bound animation approval
 
 Оба SVG Task 002C-B (`ew-0040`, `ew-0133`) одобрены владельцем после показа GIF-предпросмотров и импортированы в `app/public/assets/animations/`; отдельный `data/content/animations-v1.json` сохраняет их вне статического manifest. Точные SHA и делегирование ChatGPT самостоятельного Review/согласования следующих animation candidates записаны в `docs/content/ANIMATION_OWNER_DECISION.md`. Повторная CI-проверка post-import выполняется. Runtime карточки пока не подключён; merge/release/deploy/публикация не разрешались.
+
+
+## Контрольная точка 17.12.2026 — Task 002C-B завершён
+
+Оба одобренных SVG добавлены побайтно в отдельный manifest и в локальную папку приложения; статические poster SHA и состояние 56 approved / 94 planned сохранены. Послеимпортный CI на исходном code HEAD `e33b866aa0fa764ff567cd85eb871e8d9e0b73bf`: push #192 и PR #193 — success; 105/105 тестов, валидация 150 записей/150 статических ресурсов/2 анимаций, browser QA 10 проверок/126 мобильных samples. Подробности и ограничения — [отчёт 002C-B](../codex/reports/002c-b-import.md). GIF-движение доступно непосредственно в [README пилота](../assets/animation-pilot/002c-b/v1/README.md).
+
+Текущий следующий шаг по Roadmap — B06 v2. Причины отказа B06 v1 зафиксированы в [Review](../codex/reviews/002-b06-review.md); новые статические файлы должны быть переданы на отдельный Review. Не переносить делегирование SHA-bound проверки анимаций на статические иллюстрации.
