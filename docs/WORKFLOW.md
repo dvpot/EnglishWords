@@ -9,7 +9,7 @@
 Прочитать AGENTS.md, Roadmap, архитектуру, активное задание и правила публикации. Для работ с контентом дополнительно читать стратегию, style guide, content pipeline, reference prompts и атрибуцию IPA. Одно ограниченное по объёму задание за раз. В codex/reports/ фиксировать SHA, команды, фактические результаты, тесты, ограничения, состояние публикации и следующий шаг. Не выдавать редактирование GitHub за локальную проверку. Не публиковать секреты. После работы Codex запросить Review ChatGPT. После принятия — Merge и переход к следующему заданию по Roadmap.
 
 ## Текущее состояние
-Task 001 принят после исправления R001–R004; PR #1 объединён в main, merge commit 4d507c6bce5b8cd93a6b0cce0f3d032ea6381602. Проверенный head 05198f6bc6b108c2ab735108c2711ad201563554, CI 49294235976. Telegram не менялся. Активен Task 002, task/002-content-production. Первая контрольная точка — редакционная проверка и эталонный комплект, утверждение владельцем до массовой генерации.
+Task 001 принят и объединён в main, merge commit 4d507c6bce5b8cd93a6b0cce0f3d032ea6381602. Активен Task 002 в ветке task/002-content-production, PR #2 open/draft. B06 v2 прошла post-import Review ACCEPT на точном head 728051763b85a97dcac142bcb6e280f94c7a04b6; оба CI успешны, manifest — 66 approved / 84 planned. Текущее задание Codex — B07 nature-animals; static SHA потребуют отдельного решения владельца, а анимации рассматриваются по делегированному процессу. Telegram не менялся.
 
 Review этапа A Task 002 (14.12.2026): подготовительная часть принята; первоначальные A01–A03 отражены в историческом отчёте. A04 — создание/утверждение реальных эталонов. См. codex/reviews/002-stage-a-review.md. PR #2 остаётся draft.
 
@@ -126,3 +126,7 @@ P01 принят независимым Review на ddb26c055c0ab7c999ab7d9ed333
 ## Контрольная точка 17.12.2026 — импорт B06 v2
 
 Владелец утвердил все десять WebP B06 v2 по точным SHA; решение и размеры зафиксированы в [B06_OWNER_DECISION.md](content/B06_OWNER_DECISION.md). Все десять файлов добавлены в production-пути, manifest отражает 66 approved / 84 planned. Независимый pre-import Review принят; ожидаются CI на импортированной ревизии и post-import Review ChatGPT. До этого B07 не активировать. PR #2 остаётся draft; merge/release/deploy/Telegram публикация не разрешены.
+
+## Текущая контрольная точка — B07 активна (17.12.2026 UTC)
+
+B06 v2 post-import Review принят; [заключение](../codex/reviews/002b-b06-v2-import-review.md), [CI push #214](https://github.com/dvpot/EnglishWords/actions/runs/50104596555), [CI PR #215](https://github.com/dvpot/EnglishWords/actions/runs/50104614584). Все 10 approved WebP хэшей и размеров совпали с SHA-bound решением владельца; прежние 56 approved rows не изменились. Production manifest: 66 approved / 84 planned. Активировано [задание B07](../codex/tasks/002b-b07-nature-animals.md), отчёт активации — [002b-b07-activation.md](../codex/reports/002b-b07-activation.md). PR #2 остаётся draft; merge/release/deploy/Telegram публикации нет.
