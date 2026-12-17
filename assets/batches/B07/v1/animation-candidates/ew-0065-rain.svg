@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="presentation" aria-hidden="true" focusable="false" class="ew-svg-scene ew-svg-scene--rain" data-scene-id="ew-0065-rain-v1">
+  <style>
+    .rain-drop { opacity: 1; }
+    .is-playing .rain-drop {
+      animation: ew-rain-fall 1500ms linear 1;
+      animation-delay: var(--delay);
+    }
+    @keyframes ew-rain-fall {
+      0% { opacity: 1; transform: translateY(0); }
+      12% { opacity: 1; }
+      78% { opacity: 1; }
+      100% { opacity: 0; transform: translateY(116px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .is-playing .rain-drop { animation: none !important; opacity: 1; transform: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="rain-cloud" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#e8f1f8" />
+      <stop offset="1" stop-color="#9db9d0" />
+    </linearGradient>
+    <linearGradient id="rain-drop-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9edcf5" />
+      <stop offset="1" stop-color="#278fc5" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#F7F8FA" />
+  <ellipse cx="256" cy="458" rx="133" ry="13" fill="#344054" opacity="0.13" />
+  <path d="M83 226c-22-5-36-23-36-45 0-25 19-45 44-47 7-37 39-64 78-64 22 0 43 9 58 25 15-36 50-61 92-61 52 0 94 38 101 88 28 4 49 28 49 57 0 32-26 58-58 58H93c-4 0-7 0-10-1z" fill="url(#rain-cloud)" stroke="#344054" stroke-width="7" stroke-linejoin="round" />
+  <path d="M100 143c12-31 37-48 69-48 16 0 30 5 41 15" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity="0.38" />
+  <g transform="translate(143 268)"><g class="rain-drop" style="--delay:0ms"><path d="M0-23C-5-12-18 1-18 12a18 18 0 0 0 36 0C18 1 5-12 0-23z" fill="url(#rain-drop-fill)" stroke="#344054" stroke-width="5" stroke-linejoin="round"/><path d="M-7 5c2-5 5-9 8-13" fill="none" stroke="#eaf8ff" stroke-width="4" stroke-linecap="round" opacity=".8"/></g></g>
+  <g transform="translate(199 286)"><g class="rain-drop" style="--delay:-300ms"><path d="M0-23C-5-12-18 1-18 12a18 18 0 0 0 36 0C18 1 5-12 0-23z" fill="url(#rain-drop-fill)" stroke="#344054" stroke-width="5" stroke-linejoin="round"/><path d="M-7 5c2-5 5-9 8-13" fill="none" stroke="#eaf8ff" stroke-width="4" stroke-linecap="round" opacity=".8"/></g></g>
+  <g transform="translate(256 267)"><g class="rain-drop" style="--delay:-600ms"><path d="M0-23C-5-12-18 1-18 12a18 18 0 0 0 36 0C18 1 5-12 0-23z" fill="url(#rain-drop-fill)" stroke="#344054" stroke-width="5" stroke-linejoin="round"/><path d="M-7 5c2-5 5-9 8-13" fill="none" stroke="#eaf8ff" stroke-width="4" stroke-linecap="round" opacity=".8"/></g></g>
+  <g transform="translate(313 286)"><g class="rain-drop" style="--delay:-900ms"><path d="M0-23C-5-12-18 1-18 12a18 18 0 0 0 36 0C18 1 5-12 0-23z" fill="url(#rain-drop-fill)" stroke="#344054" stroke-width="5" stroke-linejoin="round"/><path d="M-7 5c2-5 5-9 8-13" fill="none" stroke="#eaf8ff" stroke-width="4" stroke-linecap="round" opacity=".8"/></g></g>
+  <g transform="translate(369 268)"><g class="rain-drop" style="--delay:-1200ms"><path d="M0-23C-5-12-18 1-18 12a18 18 0 0 0 36 0C18 1 5-12 0-23z" fill="url(#rain-drop-fill)" stroke="#344054" stroke-width="5" stroke-linejoin="round"/><path d="M-7 5c2-5 5-9 8-13" fill="none" stroke="#eaf8ff" stroke-width="4" stroke-linecap="round" opacity=".8"/></g></g>
+</svg>
