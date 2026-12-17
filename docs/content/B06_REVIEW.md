@@ -75,3 +75,7 @@ Source SVG SHA-256, размеры файлов, pipeline encoder, background sa
 
 ## Следующий шаг: B06 v2 (17.12.2026)
 002C-A/B завершены. Активное задание на новую редакцию всех десяти иллюстраций: [codex/tasks/002b-b06-v2.md](../../codex/tasks/002b-b06-v2.md). Все кандидаты v1 остаются историческими и вне production. Для статической партии нужны независимый Review и последующее решение владельца по точным SHA.
+
+## Кандидаты B06 v2 — подготовлены, Review ожидается (17.12.2026)
+
+10 новых статических WebP созданы встроенным image_gen с approved `house` и `cup` как стилевыми референсами. Исходные PNG, мастера, prompts, provenance и SHA сохранены в [`assets/batches/B06/v2/`](../../assets/batches/B06/v2/). Фактические изображения по отдельности показаны в [отчёте](../../codex/reports/002b-b06-v2.md). Browser QA сравнил каждый ID с эталонами и v1 при 160/200/240 и 512 CSS px. B06 v1, production manifest и approved SHA не менялись; кандидаты вне `app/public`; 56 approved / 94 planned. Все десять новых SHA имеют статус pending independent Review и owner approval; ни один файл не импортирован. См. [пакет запроса Review](../../codex/reviews/002b-b06-v2-review-request.md).

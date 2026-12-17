@@ -1,0 +1,167 @@
+{
+  "batch": "B06",
+  "revision": 2,
+  "generator": {
+    "tool": "built-in image_gen.imagegen",
+    "modelVersion": "not exposed by the tool response",
+    "defaultSaveLocation": "$CODEX_HOME/generated_images",
+    "actualOriginalOutputSize": "1254x1254 RGB PNG for all tool calls, despite the requested 1024x1024 output",
+    "usage": "Approved illustrations are used only as style references. Generated subjects are original candidate artwork."
+  },
+  "references": [
+    {
+      "id": "ew-0011",
+      "lemma": "house",
+      "path": "app/public/assets/vocabulary/ew-0011.webp",
+      "sha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
+      "role": "approved style reference only"
+    },
+    {
+      "id": "ew-0036",
+      "lemma": "cup",
+      "path": "app/public/assets/vocabulary/ew-0036.webp",
+      "sha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
+      "role": "approved style reference only"
+    }
+  ],
+  "items": [
+    {
+      "id": "ew-0051",
+      "lemma": "school",
+      "steps": [
+        {
+          "action": "generate",
+          "outputId": "cd229a60-39bc-44be-8acf-1724e9066bac",
+          "path": "source/first-pass/ew-0051.png",
+          "sha256": "a089effc2f7406f621ae68077ad1b2f4b2e187c2a1c5d666914ce88737108767",
+          "status": "superseded-by-edit",
+          "prompt": "Create one entirely new square educational flashcard illustration of a SCHOOL BUILDING, using the two supplied approved EnglishWords illustrations strictly as visual style references. Match their semi-flat editorial painted illustration style: softly modeled volumes, restrained dark slate outlines, coherent three-quarter architectural perspective, warm soft light from upper left, subtle ground shadow, pale neutral #F7F8FA background, quiet warm cream walls with muted terracotta roof accents, large simple readable forms and 10–15% safe margins. Depict a broad low-rise institutional school with a wide symmetrical facade, a clearly recessed central entrance reached by two coherent shallow steps, repeated evenly aligned windows, and a small path leading to the entrance. Give it unmistakable school-scale institutional proportions, visibly wider than a home; keep the entrance and steps central. One building only. No house roof silhouette, no hospital cross, no people, signs, text, letters, logos, flags, vehicles, unrelated buildings, frame or watermark. Make the image readable when displayed at 160 CSS pixels. Output a single 1024x1024 sRGB PNG, not a collage."
+        },
+        {
+          "action": "edit",
+          "outputId": "15c6ac98-b781-4322-8b1f-b1711a14b766",
+          "inputOutputId": "cd229a60-39bc-44be-8acf-1724e9066bac",
+          "path": "source/ew-0051.png",
+          "prompt": "Edit the first supplied image only. Remove the circular upper window with its cross-shaped muntins, and replace it with a plain cream wall area and a subtle shallow rectangular school entry canopy that matches the architectural perspective. Also remove the pitched roof appearance: use a low, broad institutional roofline with simple parapet and keep the facade wide, central double entrance, aligned windows, two entrance steps, lawn edge and path. Preserve the remaining composition and semi-flat editorial painted style of the first image. Use the second and third supplied approved EnglishWords illustrations only as style references: softly modeled volumes, restrained dark slate outlines, gentle upper-left light, subtle grounded shadows and pale #F7F8FA background. No cross, emblem, text, signage, flags, people, unrelated structures, frame or watermark. Output one clean 1024x1024 sRGB PNG."
+        }
+      ]
+    },
+    {
+      "id": "ew-0052",
+      "lemma": "shop",
+      "steps": [
+        {
+          "action": "generate",
+          "outputId": "52108bd9-87b2-448b-a26c-b53a4729a47b",
+          "path": "source/ew-0052.png",
+          "prompt": "Create one new square educational flashcard illustration of a SMALL SHOP storefront. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted look, softly modeled rounded forms, restrained dark slate outlines, consistent three-quarter perspective, warm soft upper-left light, gentle contact shadows, pale neutral #F7F8FA background, muted colors and 10–15% safe margins. Show one compact street-level shop with a visibly projecting striped awning whose underside and side depth can be seen, a large glass display window containing exactly three recognizable simple objects (one loaf of bread, one red apple and one blue vase), and a distinct recessed entrance door beside the window. The awning, window, goods and doorway must share one perspective; goods are arranged on a shelf and not abstract symbols. Keep the storefront as the only focal subject. No words, letters, numbers, price tags, logos, people, other shops, street scene, frame or watermark. Readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage."
+        }
+      ]
+    },
+    {
+      "id": "ew-0053",
+      "lemma": "hospital",
+      "steps": [
+        {
+          "action": "generate",
+          "outputId": "9426d95d-6e40-441a-b444-78e2387271da",
+          "path": "source/ew-0053.png",
+          "prompt": "Create one new square educational flashcard illustration of a HOSPITAL. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted look, softly modeled building volumes, restrained dark slate outlines, coherent three-quarter perspective, warm soft upper-left light, gentle contact shadows, pale neutral #F7F8FA background and 10–15% safe margins. Show one compact modern hospital with a broad but simple facade, evenly aligned windows, a small projecting entrance canopy, and one clear neutral teal medical plus sign mounted above the entrance on a solid wall panel. Keep the plus centered, separated from every window, with clear negative space around it. Make it visibly institutional but not a school. No red cross, no other symbols, text, letters, logos, people, ambulances, unrelated structures, frame or watermark. Readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage."
+        }
+      ]
+    },
+    {
+      "id": "ew-0054",
+      "lemma": "park",
+      "steps": [
+        {
+          "action": "generate",
+          "outputId": "9588628c-fba5-4ef1-9e05-ce039b70d72f",
+          "path": "source/ew-0054.png",
+          "prompt": "Create one new square educational flashcard illustration of a small PARK. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted look, softly modeled rounded forms, restrained dark slate outlines, coherent three-quarter perspective, warm soft upper-left light, gentle contact shadows, pale neutral #F7F8FA background and 10–15% safe margins. Show a compact, calm park vignette on one clearly shared ground plane: one mature tree with its trunk visibly rooted in the grass and a subtle soil/grass contact, one smaller tree also grounded, a gently curving paved path across the foreground, and one wooden bench with all four feet resting on the ground plane beside the path. Keep the relationships natural and the silhouettes separated at small size. No floating objects, playground, people, cars, buildings, text, frame or watermark. Readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage."
+        }
+      ]
+    },
+    {
+      "id": "ew-0055",
+      "lemma": "street",
+      "steps": [
+        {
+          "action": "generate",
+          "outputId": "499600a8-0a01-4208-9976-678566919889",
+          "path": "source/ew-0055.png",
+          "prompt": "Create one new square educational flashcard illustration of a QUIET STREET. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted style, softly modeled architectural volumes, restrained dark slate outlines, coherent three-quarter perspective, gentle upper-left light, contact shadows, pale #F7F8FA background and 10–15% safe margins. Show a single short, quiet paved roadway as the dominant foreground subject, receding clearly toward a single vanishing point. Put low-rise buildings along both sides, each with visible side planes aligned to that same perspective; show continuous raised sidewalks clearly bordering the roadway on both sides. Keep the road and sidewalks visually connected as one scene, with few large simple forms and no skyline panorama. No vehicles, people, signs, trees, text, letters, logos, frame or watermark. Must read as a street rather than a city skyline at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage."
+        }
+      ]
+    },
+    {
+      "id": "ew-0056",
+      "lemma": "car",
+      "steps": [
+        {
+          "action": "generate",
+          "outputId": "39255c03-ff0e-4ce8-b5dd-26f1fc7ab6ad",
+          "path": "source/ew-0056.png",
+          "prompt": "Create one new square educational flashcard illustration of ONE RED PASSENGER CAR. Use the two supplied approved EnglishWords illustrations only as style references. Match their semi-flat editorial painted look, softly modeled rounded bodywork, restrained dark slate outlines, coherent three-quarter side view with the front facing left, warm upper-left light, subtle grounded tire shadow and pale neutral #F7F8FA background; leave 10–15% safe margins. The red car has exactly four correctly placed black tires with visible rims: two near-side wheels clearly visible and the far-side pair subtly aligned behind the body. Align windshield, side windows, headlights, hood, bumper and wheel arches to the same perspective. Keep the entire clean silhouette inside the frame. No extra sketch marks, road, scenery, driver, license text, branding, other vehicles, frame or watermark. Readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage."
+        }
+      ]
+    },
+    {
+      "id": "ew-0057",
+      "lemma": "bus",
+      "steps": [
+        {
+          "action": "generate",
+          "outputId": "c4f8b64b-2c8d-48b7-b782-78b9c0d5f91c",
+          "path": "source/ew-0057.png",
+          "prompt": "Create one new square educational flashcard illustration of ONE CITY BUS. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted look, softly modeled rounded vehicle volumes, restrained dark slate outlines, coherent three-quarter side perspective with front facing left, warm upper-left light, subtle ground shadow and pale neutral #F7F8FA background; leave 10–15% safe margins. Show a single modern city bus with a readable long body, several large aligned passenger windows, one clearly defined closed passenger door with a visible frame, two clean headlights and exactly two near-side wheels with aligned far-side wheels implied correctly. The door and windows follow the body perspective, all lines stop at the bus silhouette, and the blank route display contains no marks. No driver, text, letters, branding, road, people, other vehicles, frame or watermark. Readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage."
+        }
+      ]
+    },
+    {
+      "id": "ew-0058",
+      "lemma": "train",
+      "steps": [
+        {
+          "action": "generate",
+          "outputId": "e8b53f61-e748-4fb3-9a35-2d2e3a41ad4a",
+          "path": "source/ew-0058.png",
+          "prompt": "Create one new square educational flashcard illustration of a PASSENGER TRAIN. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted look, softly modeled train volumes, restrained dark slate outlines, coherent three-quarter rail perspective, warm upper-left light, subtle contact shadows and pale neutral #F7F8FA background; leave 10–15% safe margins. Show a single streamlined passenger locomotive at the front with exactly one attached passenger carriage, both receding along the same two parallel rails toward one vanishing direction. Clearly connect the carriage to the locomotive with one small coupler. The two rails must remain continuous and parallel in perspective, with short evenly spaced wooden sleepers visibly crossing beneath and touching both rails. Show aligned wheel pairs sitting directly on the rails. Keep the entire train, wheels, coupler and short rail segment inside the canvas. No detached sleepers, extra carriages, station, people, smoke, text, logos, frame or watermark. Readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage."
+        }
+      ]
+    },
+    {
+      "id": "ew-0059",
+      "lemma": "bike",
+      "steps": [
+        {
+          "action": "generate",
+          "outputId": "3582544d-c7a3-4ca3-bcbb-73f889d83213",
+          "path": "source/first-pass/ew-0059.png",
+          "sha256": "c9447f7ef7d4f5bed3df8c1e95b7167313670070fb9b0c18f318a95cb2285622",
+          "status": "superseded-by-edit",
+          "prompt": "Create one new square educational flashcard illustration of ONE BICYCLE in side view, front wheel on the right. Use the two supplied approved EnglishWords illustrations only as style references. Match their semi-flat editorial painted style, softly modeled rounded forms, restrained dark slate outlines, gentle upper-left light, grounded subtle shadow and pale #F7F8FA background; leave 10–15% safe margins. Draw exactly two identical full circular wheels with clear hubs. Build a mechanically coherent frame: seat tube connects bottom bracket to a clearly distinct narrow saddle; top tube connects toward the front steering head; handlebars rise above the front fork; the fork connects the front hub to the steering head; show a visible crank, two pedals and chainring around the bottom bracket. Make the front handlebar and rear saddle unmistakably different shapes and positions. No rider, extra wheels, motor, text, logo, scenery, frame or watermark. Keep all parts within the canvas and readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage."
+        },
+        {
+          "action": "edit",
+          "outputId": "ce7cd1dc-cef2-4d3c-a3bf-05fda92ff189",
+          "inputOutputId": "3582544d-c7a3-4ca3-bcbb-73f889d83213",
+          "path": "source/ew-0059.png",
+          "prompt": "Edit the first image, preserving its two wheels, red frame, chain, crank, saddle, lighting and composition. Correct only the handlebar assembly: make one conventional bicycle handlebar mounted on the single front steering stem, with a simple straight horizontal bar and one short grip at each end at the same height. Remove the extra high curved loop and the duplicate lower grip. Keep the handlebar clearly above the front fork, with no branch-like or doubled shapes. Keep the bicycle in clean side view, with exactly two wheels, a distinct low saddle behind the handlebar, mechanically connected fork/frame/pedals, the approved softly modeled semi-flat editorial style, restrained dark outlines, gentle upper-left light and pale #F7F8FA background. No text, rider, extra wheels, additional handlebars, scenery, frame or watermark. Output one 1024x1024 sRGB PNG."
+        }
+      ]
+    },
+    {
+      "id": "ew-0060",
+      "lemma": "city",
+      "steps": [
+        {
+          "action": "generate",
+          "outputId": "09f3b739-deb4-4891-8dfa-b6bb675fc3ad",
+          "path": "source/ew-0060.png",
+          "prompt": "Create one new square educational flashcard illustration of a CITY SKYLINE, not a street. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted look, softly modeled coherent building volumes, restrained dark slate outlines, consistent three-quarter perspective, warm soft upper-left light, subtle depth shadows and pale neutral #F7F8FA background; leave 10–15% safe margins. Show a compact group of four connected but clearly distinct mid-rise buildings of varied heights as one skyline mass, arranged in a shallow arc. Every building has internally consistent floors and aligned window rows; shared wall edges meet cleanly, front and side planes are distinct and obey the same perspective. Include one lower foreground building and taller rear buildings for clear depth, with simple rooftops and no ground-level street, roadway or sidewalks. Keep the skyline as the only subject. No cars, people, trees, text, logos, floating windows, frame or watermark. Must remain a city panorama, not a street scene at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage."
+        }
+      ]
+    }
+  ]
+}

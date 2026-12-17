@@ -1,0 +1,3290 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B06",
+  "batchName": "places-transport",
+  "revision": "2",
+  "status": "candidate-pending-independent-review",
+  "generatedOn": "2026-12-17",
+  "styleVersion": "Visual Style v1",
+  "generator": {
+    "tool": "Built-in image_gen.imagegen",
+    "version": "Version is not exposed by the tool response",
+    "mode": "generate",
+    "model": null
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0011",
+      "lemma": "house",
+      "path": "app/public/assets/vocabulary/ew-0011.webp",
+      "sha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
+      "role": "approved style reference only",
+      "use": "Approved visual style reference only; subject is not copied.",
+      "usedBy": [
+        "ew-0051",
+        "ew-0052",
+        "ew-0053",
+        "ew-0054",
+        "ew-0055",
+        "ew-0056",
+        "ew-0057",
+        "ew-0058",
+        "ew-0059",
+        "ew-0060"
+      ]
+    },
+    {
+      "id": "ew-0036",
+      "lemma": "cup",
+      "path": "app/public/assets/vocabulary/ew-0036.webp",
+      "sha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
+      "role": "approved style reference only",
+      "use": "Approved visual style reference only; subject is not copied.",
+      "usedBy": [
+        "ew-0051",
+        "ew-0052",
+        "ew-0053",
+        "ew-0054",
+        "ew-0055",
+        "ew-0056",
+        "ew-0057",
+        "ew-0058",
+        "ew-0059",
+        "ew-0060"
+      ]
+    }
+  ],
+  "processing": {
+    "source": "Preserved original built-in image_gen RGB PNGs; generated at 1254x1254 despite a 1024x1024 prompt request. Exact prompts and output IDs are in provenance.json.",
+    "master": "Pillow LANCZOS resize to RGB 1024x1024.",
+    "backgroundNormalization": "Per-channel offset from the median of four source-corner pixels followed by a 16x16 flat #F7F8FA patch at each empty corner; final WebP corner pixels measured in Chromium and remain within ±3 RGB.",
+    "webp": "512x512; npm run assets:process; Playwright 1.66.0 / Chromium 160.0.8195.19; quality 0.82; ICC/EXIF/XMP stripped.",
+    "outputDirectory": "Source, master, review WebP, and QA are outside app/public; production manifest is unchanged."
+  },
+  "independentReview": {
+    "status": "pending",
+    "reviewer": "ChatGPT",
+    "reviewedHead": null,
+    "reviewPackage": "docs/content/B06_REVIEW.md",
+    "candidates": []
+  },
+  "summary": {
+    "candidateCount": 10,
+    "productionApproved": 0,
+    "productionPlanned": 94,
+    "previousApprovedUnchanged": 56,
+    "ownerApprovalRequired": true,
+    "ownerApprovalStatus": "pending",
+    "importStatus": "not-started"
+  },
+  "supersededCandidates": [
+    {
+      "id": "ew-0051",
+      "outputId": "cd229a60-39bc-44be-8acf-1724e9066bac",
+      "status": "superseded-before-review",
+      "reason": "ImageGen result retained as the edit input; the final candidate is a separate preserved output.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/first-pass/ew-0051.png",
+          "sha256": "a089effc2f7406f621ae68077ad1b2f4b2e187c2a1c5d666914ce88737108767"
+        }
+      }
+    },
+    {
+      "id": "ew-0059",
+      "outputId": "3582544d-c7a3-4ca3-bcbb-73f889d83213",
+      "status": "superseded-before-review",
+      "reason": "ImageGen result retained as the edit input; the final candidate is a separate preserved output.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/first-pass/ew-0059.png",
+          "sha256": "c9447f7ef7d4f5bed3df8c1e95b7167313670070fb9b0c18f318a95cb2285622"
+        }
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "ew-0051",
+      "lemma": "school",
+      "translation": "школа",
+      "visualBrief": "Recognizable institutional school building without signage",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "15c6ac98-b781-4322-8b1f-b1711a14b766",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "ImageGen generate followed by ImageGen edit"
+      },
+      "prompt": "Edit the first supplied image only. Remove the circular upper window with its cross-shaped muntins, and replace it with a plain cream wall area and a subtle shallow rectangular school entry canopy that matches the architectural perspective. Also remove the pitched roof appearance: use a low, broad institutional roofline with simple parapet and keep the facade wide, central double entrance, aligned windows, two entrance steps, lawn edge and path. Preserve the remaining composition and semi-flat editorial painted style of the first image. Use the second and third supplied approved EnglishWords illustrations only as style references: softly modeled volumes, restrained dark slate outlines, gentle upper-left light, subtle grounded shadows and pale #F7F8FA background. No cross, emblem, text, signage, flags, people, unrelated structures, frame or watermark. Output one clean 1024x1024 sRGB PNG.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/ew-0051.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1437485,
+          "sha256": "a46d35ec12a4a9e57de437c128de6b4acd97843c355f7c879e6a229354efc1a6"
+        },
+        "master": {
+          "path": "assets/batches/B06/v2/master/ew-0051.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 785706,
+          "sha256": "b5e4115b4abdbc9fcca685ed1248b0922db66099c61e2430ff460729356b12ed",
+          "encoder": "Pillow 12.1.1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v2/review-webp/ew-0051.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 11848,
+          "sha256": "d1dfd64144277bce5418ef6f4a0b22d5d635ee4aa06a78b5c1c40b59bc2f0e4a",
+          "budget": "11.57 KiB; under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            248,
+            248,
+            248
+          ],
+          [
+            245,
+            249,
+            250
+          ],
+          [
+            245,
+            249,
+            250
+          ],
+          [
+            245,
+            249,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "Wide institutional facade, centered entrance, coherent steps, and no house-like roof.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0052",
+      "lemma": "shop",
+      "translation": "магазин",
+      "visualBrief": "Small storefront with display window and plain awning",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "52108bd9-87b2-448b-a26c-b53a4729a47b",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "ImageGen generate"
+      },
+      "prompt": "Create one new square educational flashcard illustration of a SMALL SHOP storefront. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted look, softly modeled rounded forms, restrained dark slate outlines, consistent three-quarter perspective, warm soft upper-left light, gentle contact shadows, pale neutral #F7F8FA background, muted colors and 10–15% safe margins. Show one compact street-level shop with a visibly projecting striped awning whose underside and side depth can be seen, a large glass display window containing exactly three recognizable simple objects (one loaf of bread, one red apple and one blue vase), and a distinct recessed entrance door beside the window. The awning, window, goods and doorway must share one perspective; goods are arranged on a shelf and not abstract symbols. Keep the storefront as the only focal subject. No words, letters, numbers, price tags, logos, people, other shops, street scene, frame or watermark. Readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/ew-0052.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1466661,
+          "sha256": "393b7b5c8d51d41b05b697016a6f3dbbfe757dad5722112d19e8ab5d90d6e333"
+        },
+        "master": {
+          "path": "assets/batches/B06/v2/master/ew-0052.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 878498,
+          "sha256": "6a10d777958d23d4fbdd7785b29a57407737bd5a80516cee59c4a538f7b34621",
+          "encoder": "Pillow 12.1.1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v2/review-webp/ew-0052.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 16346,
+          "sha256": "3a636569776e6dec388300acde5a41423a4a8cf796b7e3630f6304cd22d8fe3f",
+          "budget": "15.96 KiB; under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            248,
+            248,
+            248
+          ],
+          [
+            245,
+            249,
+            250
+          ],
+          [
+            245,
+            249,
+            252
+          ],
+          [
+            245,
+            249,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "Projecting awning with depth, shelf goods, glass display window, and separate entrance.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0053",
+      "lemma": "hospital",
+      "translation": "больница",
+      "visualBrief": "Hospital with neutral teal medical plus",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "9426d95d-6e40-441a-b444-78e2387271da",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "ImageGen generate"
+      },
+      "prompt": "Create one new square educational flashcard illustration of a HOSPITAL. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted look, softly modeled building volumes, restrained dark slate outlines, coherent three-quarter perspective, warm soft upper-left light, gentle contact shadows, pale neutral #F7F8FA background and 10–15% safe margins. Show one compact modern hospital with a broad but simple facade, evenly aligned windows, a small projecting entrance canopy, and one clear neutral teal medical plus sign mounted above the entrance on a solid wall panel. Keep the plus centered, separated from every window, with clear negative space around it. Make it visibly institutional but not a school. No red cross, no other symbols, text, letters, logos, people, ambulances, unrelated structures, frame or watermark. Readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/ew-0053.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1279078,
+          "sha256": "9f66a543001813055d2885712217cd2bd2f7758617c772f532686cd3093e44a4"
+        },
+        "master": {
+          "path": "assets/batches/B06/v2/master/ew-0053.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 734069,
+          "sha256": "24f974fac2112a612b2274cb05f0920b6bfe4dd27e628c4107879f8f2a845866",
+          "encoder": "Pillow 12.1.1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v2/review-webp/ew-0053.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 14028,
+          "sha256": "9c4b09e7cc953f59f6b82b4e2a21181341c51ecae1c0dd17febb6dd6b2a47a98",
+          "budget": "13.7 KiB; under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            248,
+            248,
+            248
+          ],
+          [
+            245,
+            249,
+            250
+          ],
+          [
+            246,
+            250,
+            251
+          ],
+          [
+            245,
+            249,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "Plus sign is separated from every window; facade and entrance canopy have coherent volume.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0054",
+      "lemma": "park",
+      "translation": "парк",
+      "visualBrief": "Park with path, grass, trees, and bench",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "9588628c-fba5-4ef1-9e05-ce039b70d72f",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "ImageGen generate"
+      },
+      "prompt": "Create one new square educational flashcard illustration of a small PARK. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted look, softly modeled rounded forms, restrained dark slate outlines, coherent three-quarter perspective, warm soft upper-left light, gentle contact shadows, pale neutral #F7F8FA background and 10–15% safe margins. Show a compact, calm park vignette on one clearly shared ground plane: one mature tree with its trunk visibly rooted in the grass and a subtle soil/grass contact, one smaller tree also grounded, a gently curving paved path across the foreground, and one wooden bench with all four feet resting on the ground plane beside the path. Keep the relationships natural and the silhouettes separated at small size. No floating objects, playground, people, cars, buildings, text, frame or watermark. Readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/ew-0054.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1591458,
+          "sha256": "a47c770a82364781f6152a28edafd0a4a10ac7d404d3d1907150889896b45d6b"
+        },
+        "master": {
+          "path": "assets/batches/B06/v2/master/ew-0054.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 990912,
+          "sha256": "3a90dde5c6961f2ac4a9ed7b9700bd16a237ed1bb19e195ce2cc650d65700ff6",
+          "encoder": "Pillow 12.1.1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v2/review-webp/ew-0054.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 19412,
+          "sha256": "083418c0a67c075af6a46f0835ac94f019ee8599aaff4d89831f8fc63c51183b",
+          "budget": "18.96 KiB; under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            248,
+            250,
+            251
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "Both trees are rooted on shared ground; the path and bench rest naturally on the surface.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0055",
+      "lemma": "street",
+      "translation": "улица",
+      "visualBrief": "Quiet street with paved road and sidewalks",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "499600a8-0a01-4208-9976-678566919889",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "ImageGen generate"
+      },
+      "prompt": "Create one new square educational flashcard illustration of a QUIET STREET. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted style, softly modeled architectural volumes, restrained dark slate outlines, coherent three-quarter perspective, gentle upper-left light, contact shadows, pale #F7F8FA background and 10–15% safe margins. Show a single short, quiet paved roadway as the dominant foreground subject, receding clearly toward a single vanishing point. Put low-rise buildings along both sides, each with visible side planes aligned to that same perspective; show continuous raised sidewalks clearly bordering the roadway on both sides. Keep the road and sidewalks visually connected as one scene, with few large simple forms and no skyline panorama. No vehicles, people, signs, trees, text, letters, logos, frame or watermark. Must read as a street rather than a city skyline at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/ew-0055.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1764311,
+          "sha256": "0c95398e2fb25fcc428263ee769c70f09eb5a8e5ee7fb8a943515b9ec03e60d0"
+        },
+        "master": {
+          "path": "assets/batches/B06/v2/master/ew-0055.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1058734,
+          "sha256": "d4f2f5fd30b5b1a43b52b9d5c846114c3e56305ea09a250caf08d95bd304b6dd",
+          "encoder": "Pillow 12.1.1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v2/review-webp/ew-0055.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 19992,
+          "sha256": "7a18104ac30dace64afdc9be3bcbc7054e259e9d0425b147fdd8b02415cc5a54",
+          "budget": "19.52 KiB; under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            248,
+            248,
+            248
+          ],
+          [
+            245,
+            249,
+            250
+          ],
+          [
+            245,
+            249,
+            250
+          ],
+          [
+            245,
+            249,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "One perspective ties roadway, continuous sidewalks, and building side planes together.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0056",
+      "lemma": "car",
+      "translation": "машина",
+      "visualBrief": "One red passenger car",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "39255c03-ff0e-4ce8-b5dd-26f1fc7ab6ad",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "ImageGen generate"
+      },
+      "prompt": "Create one new square educational flashcard illustration of ONE RED PASSENGER CAR. Use the two supplied approved EnglishWords illustrations only as style references. Match their semi-flat editorial painted look, softly modeled rounded bodywork, restrained dark slate outlines, coherent three-quarter side view with the front facing left, warm upper-left light, subtle grounded tire shadow and pale neutral #F7F8FA background; leave 10–15% safe margins. The red car has exactly four correctly placed black tires with visible rims: two near-side wheels clearly visible and the far-side pair subtly aligned behind the body. Align windshield, side windows, headlights, hood, bumper and wheel arches to the same perspective. Keep the entire clean silhouette inside the frame. No extra sketch marks, road, scenery, driver, license text, branding, other vehicles, frame or watermark. Readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/ew-0056.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 962673,
+          "sha256": "be425393b14e066dc756dc8fc9d2fec5d6ddd03d6081e18d8c93f131d74a6612"
+        },
+        "master": {
+          "path": "assets/batches/B06/v2/master/ew-0056.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 568957,
+          "sha256": "1b773df55d9162ee385b83a078008e3bcd3c4467bc101d281f3d37474913d00b",
+          "encoder": "Pillow 12.1.1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v2/review-webp/ew-0056.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 14398,
+          "sha256": "60be8da68cb9358ca1b238d7a33120821c843671f6c41fac673cc41689b98532",
+          "budget": "14.06 KiB; under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            248,
+            250,
+            251
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            250,
+            253
+          ]
+        ],
+        "backgroundMaxDelta": 3,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "Removed stray mark; body, glazing, lamps, and wheel arches use one three-quarter view.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0057",
+      "lemma": "bus",
+      "translation": "автобус",
+      "visualBrief": "One city bus with blank route display",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "c4f8b64b-2c8d-48b7-b782-78b9c0d5f91c",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "ImageGen generate"
+      },
+      "prompt": "Create one new square educational flashcard illustration of ONE CITY BUS. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted look, softly modeled rounded vehicle volumes, restrained dark slate outlines, coherent three-quarter side perspective with front facing left, warm upper-left light, subtle ground shadow and pale neutral #F7F8FA background; leave 10–15% safe margins. Show a single modern city bus with a readable long body, several large aligned passenger windows, one clearly defined closed passenger door with a visible frame, two clean headlights and exactly two near-side wheels with aligned far-side wheels implied correctly. The door and windows follow the body perspective, all lines stop at the bus silhouette, and the blank route display contains no marks. No driver, text, letters, branding, road, people, other vehicles, frame or watermark. Readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/ew-0057.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1360932,
+          "sha256": "147e736419b046744ed1d74792eb0492cecddcc84bd834d601cafe99cd3be572"
+        },
+        "master": {
+          "path": "assets/batches/B06/v2/master/ew-0057.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 775886,
+          "sha256": "a31c393b6600685a4c39e2b0815761db62961995620cb481eee618adfcfb8c55",
+          "encoder": "Pillow 12.1.1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v2/review-webp/ew-0057.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 13306,
+          "sha256": "803ff08fc32488fe996cd2ebd8665cd611e2d7dabbe582f90a875de9ff3e96af",
+          "budget": "12.99 KiB; under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            248,
+            250,
+            251
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "Integrated windows, closed door, lamps, and body volume; no lines extend beyond silhouette.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0058",
+      "lemma": "train",
+      "translation": "поезд",
+      "visualBrief": "Passenger train with one attached carriage",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "e8b53f61-e748-4fb3-9a35-2d2e3a41ad4a",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "ImageGen generate"
+      },
+      "prompt": "Create one new square educational flashcard illustration of a PASSENGER TRAIN. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted look, softly modeled train volumes, restrained dark slate outlines, coherent three-quarter rail perspective, warm upper-left light, subtle contact shadows and pale neutral #F7F8FA background; leave 10–15% safe margins. Show a single streamlined passenger locomotive at the front with exactly one attached passenger carriage, both receding along the same two parallel rails toward one vanishing direction. Clearly connect the carriage to the locomotive with one small coupler. The two rails must remain continuous and parallel in perspective, with short evenly spaced wooden sleepers visibly crossing beneath and touching both rails. Show aligned wheel pairs sitting directly on the rails. Keep the entire train, wheels, coupler and short rail segment inside the canvas. No detached sleepers, extra carriages, station, people, smoke, text, logos, frame or watermark. Readable at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/ew-0058.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1316875,
+          "sha256": "1314c673ae8236980cc93bd140777c3181e585d50485cf682bb1017b334e3975"
+        },
+        "master": {
+          "path": "assets/batches/B06/v2/master/ew-0058.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 765914,
+          "sha256": "f43b72f30f5aa11716e953186b6da5cd111371487d9bd489ff7d82a1c824ab57",
+          "encoder": "Pillow 12.1.1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v2/review-webp/ew-0058.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 15914,
+          "sha256": "87272da7151049ff9e5580de7dbacc184738107025ca38f065a2adcbec879cb2",
+          "budget": "15.54 KiB; under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            248,
+            248,
+            248
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "Coupled cars, continuous rails, sleepers touching both rails, and wheel pairs on track.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0059",
+      "lemma": "bike",
+      "translation": "велосипед",
+      "visualBrief": "One mechanically coherent bicycle",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "ce7cd1dc-cef2-4d3c-a3bf-05fda92ff189",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "ImageGen generate followed by ImageGen edit"
+      },
+      "prompt": "Edit the first image, preserving its two wheels, red frame, chain, crank, saddle, lighting and composition. Correct only the handlebar assembly: make one conventional bicycle handlebar mounted on the single front steering stem, with a simple straight horizontal bar and one short grip at each end at the same height. Remove the extra high curved loop and the duplicate lower grip. Keep the handlebar clearly above the front fork, with no branch-like or doubled shapes. Keep the bicycle in clean side view, with exactly two wheels, a distinct low saddle behind the handlebar, mechanically connected fork/frame/pedals, the approved softly modeled semi-flat editorial style, restrained dark outlines, gentle upper-left light and pale #F7F8FA background. No text, rider, extra wheels, additional handlebars, scenery, frame or watermark. Output one 1024x1024 sRGB PNG.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/ew-0059.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1654094,
+          "sha256": "f2107297373e408ca8adee5d2986701c520ba8d7c03a7e5a09d29cda85c3fd47"
+        },
+        "master": {
+          "path": "assets/batches/B06/v2/master/ew-0059.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 958223,
+          "sha256": "8a1e9d76bd32e5fca0887b49686bf2ae1737333b6de2056a1609e2bef38b364a",
+          "encoder": "Pillow 12.1.1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v2/review-webp/ew-0059.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 19286,
+          "sha256": "f143ff27e6d4327cb4f0afecbefd42eb6ff84749977cb9e2182cfe6bfe8f814b",
+          "budget": "18.83 KiB; under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            248,
+            248,
+            248
+          ],
+          [
+            246,
+            250,
+            253
+          ],
+          [
+            245,
+            249,
+            250
+          ],
+          [
+            245,
+            249,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 3,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "Distinct handlebar, saddle, frame, fork, two wheels, crank, chain, and pedals.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0060",
+      "lemma": "city",
+      "translation": "город",
+      "visualBrief": "Compact city skyline of several buildings",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "09f3b739-deb4-4891-8dfa-b6bb675fc3ad",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "ImageGen generate"
+      },
+      "prompt": "Create one new square educational flashcard illustration of a CITY SKYLINE, not a street. Use the two supplied approved EnglishWords images only as style references. Match their semi-flat editorial painted look, softly modeled coherent building volumes, restrained dark slate outlines, consistent three-quarter perspective, warm soft upper-left light, subtle depth shadows and pale neutral #F7F8FA background; leave 10–15% safe margins. Show a compact group of four connected but clearly distinct mid-rise buildings of varied heights as one skyline mass, arranged in a shallow arc. Every building has internally consistent floors and aligned window rows; shared wall edges meet cleanly, front and side planes are distinct and obey the same perspective. Include one lower foreground building and taller rear buildings for clear depth, with simple rooftops and no ground-level street, roadway or sidewalks. Keep the skyline as the only subject. No cars, people, trees, text, logos, floating windows, frame or watermark. Must remain a city panorama, not a street scene at 160 CSS px. Output one 1024x1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/ew-0060.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1402374,
+          "sha256": "003697f4ad189905c5efb6c1c5c9bbf2e3e484590003a417bbc793e78ef4a1da"
+        },
+        "master": {
+          "path": "assets/batches/B06/v2/master/ew-0060.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 833228,
+          "sha256": "3c4aeecae2a6dd1deb49ee05f7adf7117d4c1bea3f2a41bc6dc333a5cdf1dfae",
+          "encoder": "Pillow 12.1.1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v2/review-webp/ew-0060.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 18930,
+          "sha256": "119b9dc02cfbdac7a5a4da6db37c337ffee0d8948085c2938e94474581c3d8ba",
+          "budget": "18.49 KiB; under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "Consistent floors and volumes with near/far depth; skyline remains distinct from street.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    }
+  ],
+  "batch": "B06",
+  "revisionNumber": 2,
+  "createdBy": "Codex; Task 002B B06 v2",
+  "reviewState": {
+    "independentReview": "pending",
+    "ownerReview": "pending",
+    "imported": false
+  },
+  "candidateDirectory": "assets/batches/B06/v2",
+  "candidatesUnderAppPublic": false,
+  "productionManifestChanged": false,
+  "productionManifest": {
+    "path": "data/content/assets-v1.json",
+    "sha256": "035d94d51e643487c8c8dab33a2ef41f3a05eb0e254678fc00324da0b1dcd7cc",
+    "approved": 56,
+    "planned": 94
+  },
+  "unchangedApprovedStyleReferences": [
+    {
+      "id": "ew-0011",
+      "lemma": "house",
+      "path": "app/public/assets/vocabulary/ew-0011.webp",
+      "sha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
+      "role": "approved style reference only"
+    },
+    {
+      "id": "ew-0036",
+      "lemma": "cup",
+      "path": "app/public/assets/vocabulary/ew-0036.webp",
+      "sha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
+      "role": "approved style reference only"
+    }
+  ],
+  "provenanceFile": "assets/batches/B06/v2/provenance.json",
+  "masterBuild": {
+    "tool": "Pillow 12.1.1",
+    "script": "assets/batches/B06/v2/prepare-master.py",
+    "method": {
+      "target": "#F7F8FA",
+      "method": "add a deterministic per-channel offset computed from the median of the four source corner pixels; set a 16x16 flat patch at each empty corner to #F7F8FA after resize",
+      "flatCornerPatchPx": 16,
+      "maximumCornerDeviation": 3
+    }
+  },
+  "webpPipeline": {
+    "command": "npm run assets:process -- --input assets/batches/B06/v2/master/<id>.png --output assets/batches/B06/v2/review-webp/<id>.webp --id <id>",
+    "node": "v24.24.0",
+    "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+  },
+  "browserQA": {
+    "script": "assets/batches/B06/v2/qa/browser-qa.mjs",
+    "browser": "Chromium 160.0.8195.19",
+    "playwright": "1.66.0",
+    "checkedSizes": [
+      {
+        "cssSize": 160,
+        "dpr": 1,
+        "viewportWidth": 900,
+        "pageWidth": 900,
+        "pageHeight": 2702,
+        "checkedComparisons": 40,
+        "candidates": 10,
+        "maxWebpCornerRgbDeltaFromF7F8FA": 3,
+        "minimumWebpCornerAlpha": 255,
+        "webpCorners": [
+          {
+            "id": "ew-0051",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0052",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                252,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0053",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                246,
+                250,
+                251,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0054",
+            "corners": [
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                248,
+                250,
+                251,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0055",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0056",
+            "corners": [
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                248,
+                250,
+                251,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                250,
+                253,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0057",
+            "corners": [
+              [
+                248,
+                250,
+                251,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0058",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0059",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                246,
+                250,
+                253,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0060",
+            "corners": [
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ]
+            ]
+          }
+        ],
+        "screenshot": "captures/mobile-160.png"
+      },
+      {
+        "cssSize": 200,
+        "dpr": 1,
+        "viewportWidth": 912,
+        "pageWidth": 912,
+        "pageHeight": 3102,
+        "checkedComparisons": 40,
+        "candidates": 10,
+        "maxWebpCornerRgbDeltaFromF7F8FA": 3,
+        "minimumWebpCornerAlpha": 255,
+        "webpCorners": [
+          {
+            "id": "ew-0051",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0052",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                252,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0053",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                246,
+                250,
+                251,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0054",
+            "corners": [
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                248,
+                250,
+                251,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0055",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0056",
+            "corners": [
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                248,
+                250,
+                251,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                250,
+                253,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0057",
+            "corners": [
+              [
+                248,
+                250,
+                251,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0058",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0059",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                246,
+                250,
+                253,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0060",
+            "corners": [
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ]
+            ]
+          }
+        ],
+        "screenshot": "captures/mobile-200.png"
+      },
+      {
+        "cssSize": 240,
+        "dpr": 1,
+        "viewportWidth": 1072,
+        "pageWidth": 1072,
+        "pageHeight": 3502,
+        "checkedComparisons": 40,
+        "candidates": 10,
+        "maxWebpCornerRgbDeltaFromF7F8FA": 3,
+        "minimumWebpCornerAlpha": 255,
+        "webpCorners": [
+          {
+            "id": "ew-0051",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0052",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                252,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0053",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                246,
+                250,
+                251,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0054",
+            "corners": [
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                248,
+                250,
+                251,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0055",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0056",
+            "corners": [
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                248,
+                250,
+                251,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                250,
+                253,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0057",
+            "corners": [
+              [
+                248,
+                250,
+                251,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0058",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0059",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                246,
+                250,
+                253,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0060",
+            "corners": [
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ]
+            ]
+          }
+        ],
+        "screenshot": "captures/mobile-240.png"
+      },
+      {
+        "cssSize": 512,
+        "dpr": 1,
+        "viewportWidth": 2160,
+        "pageWidth": 2160,
+        "pageHeight": 6222,
+        "checkedComparisons": 40,
+        "candidates": 10,
+        "maxWebpCornerRgbDeltaFromF7F8FA": 3,
+        "minimumWebpCornerAlpha": 255,
+        "webpCorners": [
+          {
+            "id": "ew-0051",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0052",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                252,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0053",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                246,
+                250,
+                251,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0054",
+            "corners": [
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                248,
+                250,
+                251,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0055",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0056",
+            "corners": [
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                248,
+                250,
+                251,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                250,
+                253,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0057",
+            "corners": [
+              [
+                248,
+                250,
+                251,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0058",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0059",
+            "corners": [
+              [
+                248,
+                248,
+                248,
+                255
+              ],
+              [
+                246,
+                250,
+                253,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ],
+              [
+                245,
+                249,
+                250,
+                255
+              ]
+            ]
+          },
+          {
+            "id": "ew-0060",
+            "corners": [
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ],
+              [
+                246,
+                248,
+                250,
+                255
+              ]
+            ]
+          }
+        ],
+        "screenshot": "captures/compare-512.png"
+      }
+    ]
+  },
+  "webpBudget": {
+    "hardMaximumBytes": 102400,
+    "targetRangeKiB": [
+      25,
+      70
+    ],
+    "note": "Все WebP ниже ориентировочного диапазона, но значительно ниже жёсткого лимита; размер искусственно не увеличивался."
+  },
+  "items": [
+    {
+      "id": "ew-0051",
+      "lemma": "school",
+      "v1": {
+        "path": "assets/batches/B06/v1/review-webp/ew-0051.webp",
+        "sha256": "0ca3c667073f998a14017b06ad19be50f675c069e11fd2f0665b4e7b2b4ac8f6"
+      },
+      "source": {
+        "path": "assets/batches/B06/v2/source/ew-0051.png",
+        "sha256": "a46d35ec12a4a9e57de437c128de6b4acd97843c355f7c879e6a229354efc1a6",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "imageGenOutputId": "15c6ac98-b781-4322-8b1f-b1711a14b766"
+      },
+      "master": {
+        "path": "assets/batches/B06/v2/master/ew-0051.png",
+        "sha256": "b5e4115b4abdbc9fcca685ed1248b0922db66099c61e2430ff460729356b12ed",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "normalizationOffsets": [
+          8,
+          6,
+          4
+        ]
+      },
+      "reviewWebp": {
+        "path": "assets/batches/B06/v2/review-webp/ew-0051.webp",
+        "sha256": "d1dfd64144277bce5418ef6f4a0b22d5d635ee4aa06a78b5c1c40b59bc2f0e4a",
+        "width": 512,
+        "height": 512,
+        "bytes": 11848,
+        "kib": 11.57,
+        "quality": 0.82,
+        "metadata": "stripped",
+        "opaque": true,
+        "hardMaximumBytes": 102400,
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "belowTargetRangeByDesign": true,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "reviewFindingAndCorrection": "Школа: v1 выглядел как обычный двухэтажный дом. Новая широкая институциональная композиция подчёркивает центральный вход и согласованные ступени.",
+      "animationDecision": "No separate animation candidate: the static object/place silhouette is the learning target; motion would add no necessary contrast and could imply a different action.",
+      "mobileQA": [
+        {
+          "cssSize": 160,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 200,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 240,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        }
+      ],
+      "approval": {
+        "independentReview": "pending",
+        "ownerReview": "pending; approval must name this exact WebP SHA-256",
+        "productionImport": "not-imported"
+      }
+    },
+    {
+      "id": "ew-0052",
+      "lemma": "shop",
+      "v1": {
+        "path": "assets/batches/B06/v1/review-webp/ew-0052.webp",
+        "sha256": "5748f59d65ed1995d645a021da8ba46c2854b20956820e51c6b3a88107f19a55"
+      },
+      "source": {
+        "path": "assets/batches/B06/v2/source/ew-0052.png",
+        "sha256": "393b7b5c8d51d41b05b697016a6f3dbbfe757dad5722112d19e8ab5d90d6e333",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "imageGenOutputId": "52108bd9-87b2-448b-a26c-b53a4729a47b"
+      },
+      "master": {
+        "path": "assets/batches/B06/v2/master/ew-0052.png",
+        "sha256": "6a10d777958d23d4fbdd7785b29a57407737bd5a80516cee59c4a538f7b34621",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "normalizationOffsets": [
+          6,
+          4,
+          2
+        ]
+      },
+      "reviewWebp": {
+        "path": "assets/batches/B06/v2/review-webp/ew-0052.webp",
+        "sha256": "3a636569776e6dec388300acde5a41423a4a8cf796b7e3630f6304cd22d8fe3f",
+        "width": 512,
+        "height": 512,
+        "bytes": 16346,
+        "kib": 15.96,
+        "quality": 0.82,
+        "metadata": "stripped",
+        "opaque": true,
+        "hardMaximumBytes": 102400,
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "belowTargetRangeByDesign": true,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "reviewFindingAndCorrection": "Магазин: фронтон и условные товары в v1 заменены глубоким тканевым навесом, отдельным входом и витриной с хлебом, яблоком и вазой.",
+      "animationDecision": "No separate animation candidate: the static object/place silhouette is the learning target; motion would add no necessary contrast and could imply a different action.",
+      "mobileQA": [
+        {
+          "cssSize": 160,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 200,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 240,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        }
+      ],
+      "approval": {
+        "independentReview": "pending",
+        "ownerReview": "pending; approval must name this exact WebP SHA-256",
+        "productionImport": "not-imported"
+      }
+    },
+    {
+      "id": "ew-0053",
+      "lemma": "hospital",
+      "v1": {
+        "path": "assets/batches/B06/v1/review-webp/ew-0053.webp",
+        "sha256": "0f266e062a1a96c7290944a209246e600f465338c618aaf4c903fdfc06ce67b6"
+      },
+      "source": {
+        "path": "assets/batches/B06/v2/source/ew-0053.png",
+        "sha256": "9f66a543001813055d2885712217cd2bd2f7758617c772f532686cd3093e44a4",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "imageGenOutputId": "9426d95d-6e40-441a-b444-78e2387271da"
+      },
+      "master": {
+        "path": "assets/batches/B06/v2/master/ew-0053.png",
+        "sha256": "24f974fac2112a612b2274cb05f0920b6bfe4dd27e628c4107879f8f2a845866",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "normalizationOffsets": [
+          6,
+          4,
+          3
+        ]
+      },
+      "reviewWebp": {
+        "path": "assets/batches/B06/v2/review-webp/ew-0053.webp",
+        "sha256": "9c4b09e7cc953f59f6b82b4e2a21181341c51ecae1c0dd17febb6dd6b2a47a98",
+        "width": 512,
+        "height": 512,
+        "bytes": 14028,
+        "kib": 13.7,
+        "quality": 0.82,
+        "metadata": "stripped",
+        "opaque": true,
+        "hardMaximumBytes": 102400,
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "belowTargetRangeByDesign": true,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "reviewFindingAndCorrection": "Больница: плюс v1 пересекался с окном. Новый нейтральный бирюзовый плюс стоит отдельно над входом; фасад и навес имеют объём и общую перспективу.",
+      "animationDecision": "No separate animation candidate: the static object/place silhouette is the learning target; motion would add no necessary contrast and could imply a different action.",
+      "mobileQA": [
+        {
+          "cssSize": 160,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 200,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 240,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        }
+      ],
+      "approval": {
+        "independentReview": "pending",
+        "ownerReview": "pending; approval must name this exact WebP SHA-256",
+        "productionImport": "not-imported"
+      }
+    },
+    {
+      "id": "ew-0054",
+      "lemma": "park",
+      "v1": {
+        "path": "assets/batches/B06/v1/review-webp/ew-0054.webp",
+        "sha256": "c77d4e773235d2b72ed652d71fcedca17b821196b2424e0ace02127614420489"
+      },
+      "source": {
+        "path": "assets/batches/B06/v2/source/ew-0054.png",
+        "sha256": "a47c770a82364781f6152a28edafd0a4a10ac7d404d3d1907150889896b45d6b",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "imageGenOutputId": "9588628c-fba5-4ef1-9e05-ce039b70d72f"
+      },
+      "master": {
+        "path": "assets/batches/B06/v2/master/ew-0054.png",
+        "sha256": "3a90dde5c6961f2ac4a9ed7b9700bd16a237ed1bb19e195ce2cc650d65700ff6",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "normalizationOffsets": [
+          6,
+          5,
+          4
+        ]
+      },
+      "reviewWebp": {
+        "path": "assets/batches/B06/v2/review-webp/ew-0054.webp",
+        "sha256": "083418c0a67c075af6a46f0835ac94f019ee8599aaff4d89831f8fc63c51183b",
+        "width": 512,
+        "height": 512,
+        "bytes": 19412,
+        "kib": 18.96,
+        "quality": 0.82,
+        "metadata": "stripped",
+        "opaque": true,
+        "hardMaximumBytes": 102400,
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "belowTargetRangeByDesign": true,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "reviewFindingAndCorrection": "Парк: висящие стволы, дорожка и скамья v1 заменены цельной поверхностью; оба дерева укоренены, ножки скамьи стоят на земле.",
+      "animationDecision": "No separate animation candidate: the static object/place silhouette is the learning target; motion would add no necessary contrast and could imply a different action.",
+      "mobileQA": [
+        {
+          "cssSize": 160,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 200,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 240,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        }
+      ],
+      "approval": {
+        "independentReview": "pending",
+        "ownerReview": "pending; approval must name this exact WebP SHA-256",
+        "productionImport": "not-imported"
+      }
+    },
+    {
+      "id": "ew-0055",
+      "lemma": "street",
+      "v1": {
+        "path": "assets/batches/B06/v1/review-webp/ew-0055.webp",
+        "sha256": "b29b5c365800545255518c060ea9a8af8d4957e7e25e1ba07dce1b73de19b267"
+      },
+      "source": {
+        "path": "assets/batches/B06/v2/source/ew-0055.png",
+        "sha256": "0c95398e2fb25fcc428263ee769c70f09eb5a8e5ee7fb8a943515b9ec03e60d0",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "imageGenOutputId": "499600a8-0a01-4208-9976-678566919889"
+      },
+      "master": {
+        "path": "assets/batches/B06/v2/master/ew-0055.png",
+        "sha256": "d4f2f5fd30b5b1a43b52b9d5c846114c3e56305ea09a250caf08d95bd304b6dd",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "normalizationOffsets": [
+          7,
+          5,
+          4
+        ]
+      },
+      "reviewWebp": {
+        "path": "assets/batches/B06/v2/review-webp/ew-0055.webp",
+        "sha256": "7a18104ac30dace64afdc9be3bcbc7054e259e9d0425b147fdd8b02415cc5a54",
+        "width": 512,
+        "height": 512,
+        "bytes": 19992,
+        "kib": 19.52,
+        "quality": 0.82,
+        "metadata": "stripped",
+        "opaque": true,
+        "hardMaximumBytes": 102400,
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "belowTargetRangeByDesign": true,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "reviewFindingAndCorrection": "Улица: разрозненные плоскости v1 заменены общей перспективной сценой с дорогой, непрерывными тротуарами и объёмными зданиями.",
+      "animationDecision": "No separate animation candidate: the static object/place silhouette is the learning target; motion would add no necessary contrast and could imply a different action.",
+      "mobileQA": [
+        {
+          "cssSize": 160,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 200,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 240,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        }
+      ],
+      "approval": {
+        "independentReview": "pending",
+        "ownerReview": "pending; approval must name this exact WebP SHA-256",
+        "productionImport": "not-imported"
+      }
+    },
+    {
+      "id": "ew-0056",
+      "lemma": "car",
+      "v1": {
+        "path": "assets/batches/B06/v1/review-webp/ew-0056.webp",
+        "sha256": "b122f9f5ddde27ec0e89befca4328163ac9bd0c3119cf41a5beec8338625ddcf"
+      },
+      "source": {
+        "path": "assets/batches/B06/v2/source/ew-0056.png",
+        "sha256": "be425393b14e066dc756dc8fc9d2fec5d6ddd03d6081e18d8c93f131d74a6612",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "imageGenOutputId": "39255c03-ff0e-4ce8-b5dd-26f1fc7ab6ad"
+      },
+      "master": {
+        "path": "assets/batches/B06/v2/master/ew-0056.png",
+        "sha256": "1b773df55d9162ee385b83a078008e3bcd3c4467bc101d281f3d37474913d00b",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "normalizationOffsets": [
+          6,
+          5,
+          3
+        ]
+      },
+      "reviewWebp": {
+        "path": "assets/batches/B06/v2/review-webp/ew-0056.webp",
+        "sha256": "60be8da68cb9358ca1b238d7a33120821c843671f6c41fac673cc41689b98532",
+        "width": 512,
+        "height": 512,
+        "bytes": 14398,
+        "kib": 14.06,
+        "quality": 0.82,
+        "metadata": "stripped",
+        "opaque": true,
+        "hardMaximumBytes": 102400,
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "belowTargetRangeByDesign": true,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "reviewFindingAndCorrection": "Машина: удалён лишний штрих v1; кузов, остекление, фары и колёсные арки согласованы в одном трёхчетвертном ракурсе.",
+      "animationDecision": "No separate animation candidate: the static object/place silhouette is the learning target; motion would add no necessary contrast and could imply a different action.",
+      "mobileQA": [
+        {
+          "cssSize": 160,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 200,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 240,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        }
+      ],
+      "approval": {
+        "independentReview": "pending",
+        "ownerReview": "pending; approval must name this exact WebP SHA-256",
+        "productionImport": "not-imported"
+      }
+    },
+    {
+      "id": "ew-0057",
+      "lemma": "bus",
+      "v1": {
+        "path": "assets/batches/B06/v1/review-webp/ew-0057.webp",
+        "sha256": "2c2d616a4367cf07a980674d38311d1192a9b01be340db16f84620896279ffa9"
+      },
+      "source": {
+        "path": "assets/batches/B06/v2/source/ew-0057.png",
+        "sha256": "147e736419b046744ed1d74792eb0492cecddcc84bd834d601cafe99cd3be572",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "imageGenOutputId": "c4f8b64b-2c8d-48b7-b782-78b9c0d5f91c"
+      },
+      "master": {
+        "path": "assets/batches/B06/v2/master/ew-0057.png",
+        "sha256": "a31c393b6600685a4c39e2b0815761db62961995620cb481eee618adfcfb8c55",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "normalizationOffsets": [
+          4,
+          4,
+          2
+        ]
+      },
+      "reviewWebp": {
+        "path": "assets/batches/B06/v2/review-webp/ew-0057.webp",
+        "sha256": "803ff08fc32488fe996cd2ebd8665cd611e2d7dabbe582f90a875de9ff3e96af",
+        "width": 512,
+        "height": 512,
+        "bytes": 13306,
+        "kib": 12.99,
+        "quality": 0.82,
+        "metadata": "stripped",
+        "opaque": true,
+        "hardMaximumBytes": 102400,
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "belowTargetRangeByDesign": true,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "reviewFindingAndCorrection": "Автобус: стёкла, дверь и фары встроены в объём кузова; линии заканчиваются внутри силуэта, конфликтующих линий двери нет.",
+      "animationDecision": "No separate animation candidate: the static object/place silhouette is the learning target; motion would add no necessary contrast and could imply a different action.",
+      "mobileQA": [
+        {
+          "cssSize": 160,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 200,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 240,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        }
+      ],
+      "approval": {
+        "independentReview": "pending",
+        "ownerReview": "pending; approval must name this exact WebP SHA-256",
+        "productionImport": "not-imported"
+      }
+    },
+    {
+      "id": "ew-0058",
+      "lemma": "train",
+      "v1": {
+        "path": "assets/batches/B06/v1/review-webp/ew-0058.webp",
+        "sha256": "0ff9b32861ef4891167cde39aea07d3eca5f5af3a4f02f1e0ae8a2b21ea5bea3"
+      },
+      "source": {
+        "path": "assets/batches/B06/v2/source/ew-0058.png",
+        "sha256": "1314c673ae8236980cc93bd140777c3181e585d50485cf682bb1017b334e3975",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "imageGenOutputId": "e8b53f61-e748-4fb3-9a35-2d2e3a41ad4a"
+      },
+      "master": {
+        "path": "assets/batches/B06/v2/master/ew-0058.png",
+        "sha256": "f43b72f30f5aa11716e953186b6da5cd111371487d9bd489ff7d82a1c824ab57",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "normalizationOffsets": [
+          6,
+          5,
+          4
+        ]
+      },
+      "reviewWebp": {
+        "path": "assets/batches/B06/v2/review-webp/ew-0058.webp",
+        "sha256": "87272da7151049ff9e5580de7dbacc184738107025ca38f065a2adcbec879cb2",
+        "width": 512,
+        "height": 512,
+        "bytes": 15914,
+        "kib": 15.54,
+        "quality": 0.82,
+        "metadata": "stripped",
+        "opaque": true,
+        "hardMaximumBytes": 102400,
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "belowTargetRangeByDesign": true,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "reviewFindingAndCorrection": "Поезд: рельсы непрерывны и параллельны в общей перспективе, шпалы касаются обоих рельсов, колёсные пары стоят на рельсах, вагоны сцеплены.",
+      "animationDecision": "No separate animation candidate: the static object/place silhouette is the learning target; motion would add no necessary contrast and could imply a different action.",
+      "mobileQA": [
+        {
+          "cssSize": 160,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 200,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 240,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        }
+      ],
+      "approval": {
+        "independentReview": "pending",
+        "ownerReview": "pending; approval must name this exact WebP SHA-256",
+        "productionImport": "not-imported"
+      }
+    },
+    {
+      "id": "ew-0059",
+      "lemma": "bike",
+      "v1": {
+        "path": "assets/batches/B06/v1/review-webp/ew-0059.webp",
+        "sha256": "27a8a0f78389eda0f27a9c598b42c5f8605581ae064be0cdd4d716bce0df50a5"
+      },
+      "source": {
+        "path": "assets/batches/B06/v2/source/ew-0059.png",
+        "sha256": "f2107297373e408ca8adee5d2986701c520ba8d7c03a7e5a09d29cda85c3fd47",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "imageGenOutputId": "ce7cd1dc-cef2-4d3c-a3bf-05fda92ff189"
+      },
+      "master": {
+        "path": "assets/batches/B06/v2/master/ew-0059.png",
+        "sha256": "8a1e9d76bd32e5fca0887b49686bf2ae1737333b6de2056a1609e2bef38b364a",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "normalizationOffsets": [
+          8,
+          6,
+          3
+        ]
+      },
+      "reviewWebp": {
+        "path": "assets/batches/B06/v2/review-webp/ew-0059.webp",
+        "sha256": "f143ff27e6d4327cb4f0afecbefd42eb6ff84749977cb9e2182cfe6bfe8f814b",
+        "width": 512,
+        "height": 512,
+        "bytes": 19286,
+        "kib": 18.83,
+        "quality": 0.82,
+        "metadata": "stripped",
+        "opaque": true,
+        "hardMaximumBytes": 102400,
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "belowTargetRangeByDesign": true,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "reviewFindingAndCorrection": "Велосипед: различимы два колеса, рама, передняя вилка, заднее седло, обычный прямой руль, каретка, цепь и обе педали.",
+      "animationDecision": "No separate animation candidate: the static object/place silhouette is the learning target; motion would add no necessary contrast and could imply a different action.",
+      "mobileQA": [
+        {
+          "cssSize": 160,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 200,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 240,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        }
+      ],
+      "approval": {
+        "independentReview": "pending",
+        "ownerReview": "pending; approval must name this exact WebP SHA-256",
+        "productionImport": "not-imported"
+      }
+    },
+    {
+      "id": "ew-0060",
+      "lemma": "city",
+      "v1": {
+        "path": "assets/batches/B06/v1/review-webp/ew-0060.webp",
+        "sha256": "2e329f41e5a75c625452a6b26d3e5b1487c8f2299c6ea5ce5602fdb57a261914"
+      },
+      "source": {
+        "path": "assets/batches/B06/v2/source/ew-0060.png",
+        "sha256": "003697f4ad189905c5efb6c1c5c9bbf2e3e484590003a417bbc793e78ef4a1da",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "imageGenOutputId": "09f3b739-deb4-4891-8dfa-b6bb675fc3ad"
+      },
+      "master": {
+        "path": "assets/batches/B06/v2/master/ew-0060.png",
+        "sha256": "3c4aeecae2a6dd1deb49ee05f7adf7117d4c1bea3f2a41bc6dc333a5cdf1dfae",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "normalizationOffsets": [
+          6,
+          5,
+          3
+        ]
+      },
+      "reviewWebp": {
+        "path": "assets/batches/B06/v2/review-webp/ew-0060.webp",
+        "sha256": "119b9dc02cfbdac7a5a4da6db37c337ffee0d8948085c2938e94474581c3d8ba",
+        "width": 512,
+        "height": 512,
+        "bytes": 18930,
+        "kib": 18.49,
+        "quality": 0.82,
+        "metadata": "stripped",
+        "opaque": true,
+        "hardMaximumBytes": 102400,
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "belowTargetRangeByDesign": true,
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "reviewFindingAndCorrection": "Город: окна помещены внутри фасадов с согласованными этажами и объёмами; низкий передний и высокие задние планы образуют панораму без улицы.",
+      "animationDecision": "No separate animation candidate: the static object/place silhouette is the learning target; motion would add no necessary contrast and could imply a different action.",
+      "mobileQA": [
+        {
+          "cssSize": 160,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 200,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        },
+        {
+          "cssSize": 240,
+          "dpr": 1,
+          "verifiedCandidates": 10
+        }
+      ],
+      "approval": {
+        "independentReview": "pending",
+        "ownerReview": "pending; approval must name this exact WebP SHA-256",
+        "productionImport": "not-imported"
+      }
+    }
+  ]
+}
