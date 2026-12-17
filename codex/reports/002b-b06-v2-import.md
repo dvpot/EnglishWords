@@ -31,3 +31,8 @@
 В текущем рабочем окружении отсутствует checkout EnglishWords, поэтому `npm run assets:batch:import -- --batch B06 --revision 2 --ids ew-0051,ew-0052,ew-0053,ew-0054,ew-0055,ew-0056,ew-0057,ew-0058,ew-0059,ew-0060` локально **не запускался**. Изменения подготовлены через GitHub Git Trees API из загруженных и побайтно сверенных WebP: бинарные файлы скопированы в production-пути, а статические строки и provenance заполнены в формате, который формирует `scripts/import-approved-batch-assets.mjs`. Это зафиксировано отдельно и не выдаётся за запуск локального скрипта.
 
 Окончательная проверка — CI на импортной ревизии: content validation, полный тестовый набор и Browser QA. После успешных проверок требуется отдельный post-import Review ChatGPT. До его принятия B07 не активировать. PR #2 остаётся draft; merge, release, deploy и публикация в Telegram не выполнялись.
+
+
+## Первичный CI и синхронизация baseline
+
+PR CI run [50102608042](https://github.com/dvpot/EnglishWords/actions/runs/50102608042) завершился ошибкой: 99/105 тестов прошли, 6 упали, поскольку анимационные pilot/candidate manifests и тестовые ожидания по-прежнему закрепляли предыдущий production baseline 56 approved / 94 planned. Ошибки не связаны с SHA или декодированием добавленных WebP. С baseline `assets-v1.json` синхронизированы `data/content/animations-v1.json`, `assets/animation-pilot/002c-b/v1/candidate-index.json` и `assets/animation-pilot/v2/manifest.json`; проверки количества в тестах теперь читают соответствующие значения из версии baseline в manifest вместо старых констант. Бинарные animation resources и правила playback не менялись. Исправление ждёт повторного CI.

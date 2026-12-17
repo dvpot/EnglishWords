@@ -18,7 +18,7 @@ test('development-only animation manifest validates without extending production
   assert.deepEqual(validateAnimationPilotManifest(manifest, root), []);
   const assets = JSON.parse(readFileSync(join(root, 'data/content/assets-v1.json'), 'utf8'));
   const approved = assets.assets.filter((asset) => asset.status === 'approved');
-  assert.equal(approved.length, 56);
+  assert.equal(approved.length, manifestV2.baseline.approvedStaticCount);
   for (const asset of approved) {
     assert.equal(asset.format, 'webp');
     assert.equal(asset.width, 512);
@@ -83,7 +83,7 @@ test('v2 candidate manifest binds the roster, source meaning, posters, and uncha
   const assets = JSON.parse(readFileSync(join(root, 'data/content/assets-v1.json'), 'utf8'));
   const approved = assets.assets.filter((asset) => asset.status === 'approved');
   assert.equal(approved.length, 56);
-  assert.equal(assets.assets.filter((asset) => asset.status === 'planned').length, 94);
+  assert.equal(assets.assets.filter((asset) => asset.status === 'planned').length, manifestV2.baseline.plannedCount);
   assert.equal(manifestV2.baseline.staticManifestSha256, createHash('sha256').update(readFileSync(join(root, 'data/content/assets-v1.json'))).digest('hex'));
   for (const asset of approved) {
     assert.equal(createHash('sha256').update(readFileSync(join(root, 'app/public', asset.path))).digest('hex'), asset.sha256);
