@@ -1085,62 +1085,110 @@
     {
       "id": "ew-0061",
       "path": "assets/vocabulary/ew-0061.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "5d73e4fef1b4cd4212937fbf7a427d7e39c148e9a02b5bd0530004c2f336f9fb",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-f80f3185-0ce2-40b6-9815-ddd030d81dae",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0061; sha256=d315e14c9515a55e7bff2f19dc6737e4f739f4c4ce911d06619eb81bd10dfc70",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0062",
       "path": "assets/vocabulary/ew-0062.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "4c52c1b96047195dfb61c2722d9af4cf6d69e1aab9518c2609a32a504974d177",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-e1e6aa25-20a6-49b2-9ee4-6644e1826533",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0062; sha256=5cf719227dfa6e26f564fe3fe4e9710b060a6633559a1b6c8402ad5de50d3192",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0063",
       "path": "assets/vocabulary/ew-0063.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "fd7cfb06654935a5e90773ebbe0cccceb88aa0fa67c351b055d203b359507219",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-d2162a44-1c72-46f3-bd8b-7796d7f10ccf",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0063; sha256=2a23b6ae434c9bd808cd0db985c8ab1903192125813959a82a83c47f8f3df75a",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0064",
       "path": "assets/vocabulary/ew-0064.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "c7690f65bff52c8e52707e9009a26b1fa4bcb9caf5649c0086e08deb43c2e81e",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-2dde8a0a-ee56-4af8-99ea-17f7fb2189c8",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0064; sha256=89430b5cceb20164c9a09ff448816d2438682a22876a54d5872eb302344ef66d",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0065",
       "path": "assets/vocabulary/ew-0065.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "eccb82698adbe75079521dfabaae7969c7a3bc3c00abaeec7fe9b32ed445338b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-646807cf-efe4-4f03-8817-e2b180423ccb",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0065; sha256=e5bf61266e8053aa4b0a77853b1a68ff060a2aa3b1ebc9bb052dac08c9c1c784",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0066",
       "path": "assets/vocabulary/ew-0066.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "9eb817e3c8bfb5a04b34a24de382b4e988346bcc1506a54d4c61d5ac10258806",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-797e6d15-45f9-472c-9c3b-742854457cff",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0066; sha256=bf9009fcfa175073cade409c827899949d9ce4592830ec9393a58007ae531298",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0067",
@@ -1163,32 +1211,56 @@
     {
       "id": "ew-0068",
       "path": "assets/vocabulary/ew-0068.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "22e33059419ec53892e8ee93bed8fd272313dd3e62aaf4233ff38e9cb67ba0c4",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-b535b5a5-da02-421f-9da4-c7cb814b718a",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0068; sha256=cb54ed8e913cd338058675659c8a6b95642bd7740a5f96b8bb5d8e995beac526",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0069",
       "path": "assets/vocabulary/ew-0069.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "e12cf5eed8ed93b976c096449f46327a4f7625266b2be9abd85155398637ff17",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-41fb50dd-56cb-4d53-8acf-ca92ab6a4b58",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0069; sha256=9c08fe29f02044361b1d3b2623dd1b91aed249769b727d5bd455f61dfcac3f63",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0070",
       "path": "assets/vocabulary/ew-0070.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "9810071b313df6a592f21d426910f5cc8d789ff442fd64a93082f832c1ba1d78",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-cc93febe-e501-4736-9805-d26c4ab32622",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0070; sha256=d6fa83d67aab5552fc576411ce894e66ca060641d85718b187cc10f988e7c38e",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0071",

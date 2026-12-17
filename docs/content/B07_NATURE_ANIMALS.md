@@ -26,4 +26,4 @@
 
 ## Ограничения статуса
 
-Все файлы остаются кандидатами вне `app/public`. Для импорта каждого WebP нужен отдельный статический Review и SHA-bound утверждение владельца. Текущая версия не меняет production manifest, runtime, release gate, каталог, переводы, примеры или произношение.
+Независимый Review принял все девять WebP. Владелец делегировал ChatGPT самостоятельное согласование следующей статической партии; это решение применено только к B07 v1 и записано в [B07_OWNER_DECISION.md](B07_OWNER_DECISION.md). Все девять точных WebP импортированы в `app/public/assets/vocabulary/`; production manifest — 75 approved / 75 planned. Это не меняет каталог, переводы, примеры или произношение. SVG/GIF остаются review-кандидатами вне production; animation runtime не реализован.

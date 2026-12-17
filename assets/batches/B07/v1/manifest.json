@@ -3,7 +3,7 @@
   "batchId": "B07",
   "batchName": "nature-animals",
   "revision": "1",
-  "status": "candidate-pending-owner-review",
+  "status": "imported-to-production",
   "generatedOn": "2026-12-18",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -106,12 +106,12 @@
   },
   "summary": {
     "candidateCount": 9,
-    "productionApproved": 0,
-    "productionPlanned": 84,
+    "productionApproved": 9,
+    "productionPlanned": 75,
     "previousApprovedUnchanged": 66,
     "ownerApprovalRequired": true,
-    "ownerApprovalStatus": "pending",
-    "importStatus": "not-started"
+    "ownerApprovalStatus": "approved",
+    "importStatus": "imported"
   },
   "candidates": [
     {
@@ -119,7 +119,7 @@
       "lemma": "sun",
       "translation": "солнце",
       "visualBrief": "Yellow sun in a pale sky",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-f80f3185-0ce2-40b6-9815-ddd030d81dae",
         "referenceIds": [
@@ -246,13 +246,13 @@
       ],
       "visualQa": "Один жёлтый диск с лучами на чистом бледном фоне; сразу отличим от серпа луны.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0061.webp",
+        "reviewedFileSha256": "5d73e4fef1b4cd4212937fbf7a427d7e39c148e9a02b5bd0530004c2f336f9fb",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
       }
     },
     {
@@ -260,7 +260,7 @@
       "lemma": "moon",
       "translation": "луна",
       "visualBrief": "One crescent moon on neutral pale sky",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-e1e6aa25-20a6-49b2-9ee4-6644e1826533",
         "referenceIds": [
@@ -387,13 +387,13 @@
       ],
       "visualQa": "Один хорошо очерченный тёплый серп; нейтральный фон помогает отличить его от солнца.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0062.webp",
+        "reviewedFileSha256": "4c52c1b96047195dfb61c2722d9af4cf6d69e1aab9518c2609a32a504974d177",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
       }
     },
     {
@@ -401,7 +401,7 @@
       "lemma": "tree",
       "translation": "дерево",
       "visualBrief": "One leafy tree",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-d2162a44-1c72-46f3-bd8b-7796d7f10ccf",
         "referenceIds": [
@@ -528,13 +528,13 @@
       ],
       "visualQa": "Виден целый силуэт, отдельный ствол и широкая крона.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0063.webp",
+        "reviewedFileSha256": "fd7cfb06654935a5e90773ebbe0cccceb88aa0fa67c351b055d203b359507219",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
       }
     },
     {
@@ -542,7 +542,7 @@
       "lemma": "flower",
       "translation": "цветок",
       "visualBrief": "One flower with stem and leaves",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-2dde8a0a-ee56-4af8-99ea-17f7fb2189c8",
         "referenceIds": [
@@ -669,13 +669,13 @@
       ],
       "visualQa": "Один цветок с пятью крупными лепестками, стеблем и двумя листьями.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0064.webp",
+        "reviewedFileSha256": "c7690f65bff52c8e52707e9009a26b1fa4bcb9caf5649c0086e08deb43c2e81e",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
       }
     },
     {
@@ -683,7 +683,7 @@
       "lemma": "rain",
       "translation": "дождь",
       "visualBrief": "Cloud with falling raindrops",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-646807cf-efe4-4f03-8817-e2b180423ccb",
         "referenceIds": [
@@ -810,13 +810,13 @@
       ],
       "visualQa": "Облако и пять крупных отдельных капель; осадки сразу считываются как дождь.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0065.webp",
+        "reviewedFileSha256": "eccb82698adbe75079521dfabaae7969c7a3bc3c00abaeec7fe9b32ed445338b",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
       }
     },
     {
@@ -824,7 +824,7 @@
       "lemma": "snow",
       "translation": "снег",
       "visualBrief": "Falling snowflakes over a small snowy patch",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-797e6d15-45f9-472c-9c3b-742854457cff",
         "referenceIds": [
@@ -951,13 +951,13 @@
       ],
       "visualQa": "Четыре различимые шестилучевые снежинки над снежным участком; сюжет не смешивается с дождём.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0066.webp",
+        "reviewedFileSha256": "9eb817e3c8bfb5a04b34a24de382b4e988346bcc1506a54d4c61d5ac10258806",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
       }
     },
     {
@@ -965,7 +965,7 @@
       "lemma": "cat",
       "translation": "кошка",
       "visualBrief": "One cat sitting",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-b535b5a5-da02-421f-9da4-c7cb814b718a",
         "referenceIds": [
@@ -1092,13 +1092,13 @@
       ],
       "visualQa": "Сидящая кошка целиком; читаются уши, морда, лапы и хвост.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0068.webp",
+        "reviewedFileSha256": "22e33059419ec53892e8ee93bed8fd272313dd3e62aaf4233ff38e9cb67ba0c4",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
       }
     },
     {
@@ -1106,7 +1106,7 @@
       "lemma": "bird",
       "translation": "птица",
       "visualBrief": "One small bird perched on a twig",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-41fb50dd-56cb-4d53-8acf-ca92ab6a4b58",
         "referenceIds": [
@@ -1233,13 +1233,13 @@
       ],
       "visualQa": "Синяя птица на одной ветке; читаются клюв, сложенное крыло, хвост и лапы.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0069.webp",
+        "reviewedFileSha256": "e12cf5eed8ed93b976c096449f46327a4f7625266b2be9abd85155398637ff17",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
       }
     },
     {
@@ -1247,7 +1247,7 @@
       "lemma": "horse",
       "translation": "лошадь",
       "visualBrief": "One horse standing",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-cc93febe-e501-4736-9805-d26c4ab32622",
         "referenceIds": [
@@ -1374,13 +1374,13 @@
       ],
       "visualQa": "Стоящая лошадь целиком; различимы четыре ноги, грива, хвост и копыта.",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0070.webp",
+        "reviewedFileSha256": "9810071b313df6a592f21d426910f5cc8d789ff442fd64a93082f832c1ba1d78",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
       }
     }
   ]

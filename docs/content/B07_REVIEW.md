@@ -1,6 +1,6 @@
 # B07 — пакет независимого Review статических WebP
 
-Статус: **независимый Review ACCEPT на candidate HEAD `3dc13e9a4683e27ed5c62c420ed059f2818ffdd4`; SHA-bound утверждение владельца ожидается**. Решение записано в [codex/reviews/002b-b07-static-review.md](../../codex/reviews/002b-b07-static-review.md). Партия и все девять WebP находятся вне production.
+Статус: **независимый Review ACCEPT 9/9; делегированное SHA-bound решение и импорт выполнены**. Решение по статике: [B07_OWNER_DECISION.md](B07_OWNER_DECISION.md); независимый Review: [codex/reviews/002b-b07-static-review.md](../../codex/reviews/002b-b07-static-review.md). Кандидаты сохранены в партии, точные WebP побайтно импортированы в production-пути.
 
 Цель пакета — проверить фактические файлы по каждому SHA, утверждённый Visual Style v1 и смысл каталога. Исходный brief и exact ImageGen prompt/output ID записаны в [batch manifest](../../assets/batches/B07/v1/manifest.json). Мобильные скриншоты и численные результаты Chromium QA находятся в [qa/browser-results.json](../../assets/batches/B07/v1/qa/browser-results.json); скриншоты — в каталоге [qa/captures](../../assets/batches/B07/v1/qa/captures/).
 
@@ -85,5 +85,5 @@
 
 - Все WebP 512×512, декодированы Chromium, непрозрачны, без ICC/EXIF/XMP; углы не дальше 1 RGB от `#F7F8FA`; каждый файл ниже жёсткого лимита 100 KiB.
 - Просмотрены фактические WebP при 160, 200, 240 и 512 CSS px. При 240 CSS px проверены DPR 2/3/4. Из-за исходника 512 px при DPR 3/4 видна лёгкая мягкость масштабирования, смысловые силуэты сохраняются.
-- Ни один статический кандидат не включён в `app/public`, `assets-v1.json` или release gate. До отдельного SHA-bound утверждения владельца importer запускать нельзя.
-- Для независимого решения Review должен записать полный 40-символьный reviewed HEAD и каждый WebP SHA. Это не заменяет решение владельца.
+- Все девять утверждённых WebP побайтно включены в `app/public/assets/vocabulary/`; production manifest — 75 approved / 75 planned. SHA предыдущих 66 approved rows сохранены.
+- Независимый Review привязан к exact candidate head и всем девяти WebP SHA; делегированное решение и SHA-bound импорт записаны отдельно.
