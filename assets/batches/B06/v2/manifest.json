@@ -81,7 +81,7 @@
     {
       "id": "ew-0051",
       "outputId": "cd229a60-39bc-44be-8acf-1724e9066bac",
-      "status": "superseded-before-review",
+      "status": "superseded-by-edit",
       "reason": "ImageGen result retained as the edit input; the final candidate is a separate preserved output.",
       "assets": {
         "source": {
@@ -93,12 +93,32 @@
     {
       "id": "ew-0059",
       "outputId": "3582544d-c7a3-4ca3-bcbb-73f889d83213",
-      "status": "superseded-before-review",
+      "status": "superseded-by-edit",
       "reason": "ImageGen result retained as the edit input; the final candidate is a separate preserved output.",
       "assets": {
         "source": {
           "path": "assets/batches/B06/v2/source/first-pass/ew-0059.png",
           "sha256": "c9447f7ef7d4f5bed3df8c1e95b7167313670070fb9b0c18f318a95cb2285622"
+        }
+      }
+    },
+    {
+      "id": "ew-0059",
+      "outputId": "ce7cd1dc-cef2-4d3c-a3bf-05fda92ff189",
+      "status": "superseded-after-independent-review-minor-feedback",
+      "reason": "Review noted that fine spokes and drivetrain details exceeded the approved reference level and became small at 160 CSS px. The revised candidate uses about eight bold spokes per wheel and a simpler chain line.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v2/source/review-iterations/ew-0059-before-simplification.png",
+          "sha256": "f2107297373e408ca8adee5d2986701c520ba8d7c03a7e5a09d29cda85c3fd47"
+        },
+        "master": {
+          "path": "assets/batches/B06/v2/master/review-iterations/ew-0059-before-simplification.png",
+          "sha256": "8a1e9d76bd32e5fca0887b49686bf2ae1737333b6de2056a1609e2bef38b364a"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v2/review-webp/review-iterations/ew-0059-before-simplification.webp",
+          "sha256": "f143ff27e6d4327cb4f0afecbefd42eb6ff84749977cb9e2182cfe6bfe8f814b"
         }
       }
     }
@@ -118,7 +138,7 @@
         ],
         "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
         "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
-        "authoringMethod": "ImageGen generate followed by ImageGen edit"
+        "authoringMethod": "ImageGen generate followed by 1 ImageGen edit(s)"
       },
       "prompt": "Edit the first supplied image only. Remove the circular upper window with its cross-shaped muntins, and replace it with a plain cream wall area and a subtle shallow rectangular school entry canopy that matches the architectural perspective. Also remove the pitched roof appearance: use a low, broad institutional roofline with simple parapet and keep the facade wide, central double entrance, aligned windows, two entrance steps, lawn edge and path. Preserve the remaining composition and semi-flat editorial painted style of the first image. Use the second and third supplied approved EnglishWords illustrations only as style references: softly modeled volumes, restrained dark slate outlines, gentle upper-left light, subtle grounded shadows and pale #F7F8FA background. No cross, emblem, text, signage, flags, people, unrelated structures, frame or watermark. Output one clean 1024x1024 sRGB PNG.",
       "assets": {
@@ -895,39 +915,39 @@
       "visualBrief": "One mechanically coherent bicycle",
       "status": "candidate-pending-owner-review",
       "provenance": {
-        "outputId": "ce7cd1dc-cef2-4d3c-a3bf-05fda92ff189",
+        "outputId": "01a2804f-30c5-7ba0-8173-6ad97680ff18",
         "referenceIds": [
           "ew-0011",
           "ew-0036"
         ],
         "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
         "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
-        "authoringMethod": "ImageGen generate followed by ImageGen edit"
+        "authoringMethod": "ImageGen generate followed by 2 ImageGen edit(s)"
       },
-      "prompt": "Edit the first image, preserving its two wheels, red frame, chain, crank, saddle, lighting and composition. Correct only the handlebar assembly: make one conventional bicycle handlebar mounted on the single front steering stem, with a simple straight horizontal bar and one short grip at each end at the same height. Remove the extra high curved loop and the duplicate lower grip. Keep the handlebar clearly above the front fork, with no branch-like or doubled shapes. Keep the bicycle in clean side view, with exactly two wheels, a distinct low saddle behind the handlebar, mechanically connected fork/frame/pedals, the approved softly modeled semi-flat editorial style, restrained dark outlines, gentle upper-left light and pale #F7F8FA background. No text, rider, extra wheels, additional handlebars, scenery, frame or watermark. Output one 1024x1024 sRGB PNG.",
+      "prompt": "Edit this exact EnglishWords B06 educational bicycle illustration to better match its approved semi-flat editorial reference style. Keep one ordinary orange-red bicycle, side view, centered alone on the same pale neutral #F7F8FA square background, with the same overall silhouette, proportions, soft upper-left light, subtle ground shadow, restrained dark slate outlines and clean rounded forms. Preserve clearly separated two wheels, frame, fork, handlebars, saddle and pedals. Simplify the fine detail: reduce each wheel to a small number of bold, clearly spaced spokes (about 8 per wheel), remove the fine chain-link texture and tiny mechanical marks, keep only a simple clean chain line and readable pedal/crank. Make outlines and bicycle parts robust and legible when rendered at 160 CSS px. Do not add rider, scenery, extra objects, text, logo, watermark, border, or motion. Keep the bicycle geometry accurate and the output as a standalone static illustration, not a collage.",
       "assets": {
         "source": {
           "path": "assets/batches/B06/v2/source/ew-0059.png",
           "width": 1254,
           "height": 1254,
-          "bytes": 1654094,
-          "sha256": "f2107297373e408ca8adee5d2986701c520ba8d7c03a7e5a09d29cda85c3fd47"
+          "bytes": 1352200,
+          "sha256": "683e8b54a835a2db37bac0051e8883dfd3a785ec2a5a0b2fba2754329c74242d"
         },
         "master": {
           "path": "assets/batches/B06/v2/master/ew-0059.png",
           "width": 1024,
           "height": 1024,
-          "bytes": 958223,
-          "sha256": "8a1e9d76bd32e5fca0887b49686bf2ae1737333b6de2056a1609e2bef38b364a",
+          "bytes": 804075,
+          "sha256": "e77957535f3c6830ad9db65a6359df1d9128ea655ccb2055d559fe670fb26944",
           "encoder": "Pillow 12.1.1"
         },
         "reviewWebp": {
           "path": "assets/batches/B06/v2/review-webp/ew-0059.webp",
           "width": 512,
           "height": 512,
-          "bytes": 19286,
-          "sha256": "f143ff27e6d4327cb4f0afecbefd42eb6ff84749977cb9e2182cfe6bfe8f814b",
-          "budget": "18.83 KiB; under 100 KiB hard limit"
+          "bytes": 18108,
+          "sha256": "b2654e8ac43c7599e68217e940367f370585379798ff89628fe7a872676dc373",
+          "budget": "17.68 KiB; under 100 KiB hard limit"
         }
       },
       "checks": {
@@ -943,14 +963,14 @@
             248
           ],
           [
-            246,
-            250,
-            253
+            249,
+            249,
+            251
           ],
           [
-            245,
             249,
-            250
+            249,
+            251
           ],
           [
             245,
@@ -958,7 +978,7 @@
             250
           ]
         ],
-        "backgroundMaxDelta": 3,
+        "backgroundMaxDelta": 2,
         "allHashesUnique": true
       },
       "mobileReadability": [
@@ -975,7 +995,7 @@
           "readable": true
         }
       ],
-      "visualQa": "Distinct handlebar, saddle, frame, fork, two wheels, crank, chain, and pedals.",
+      "visualQa": "Review simplification keeps distinct handlebar, saddle, frame, fork, two wheels, and pedals while reducing spokes to about eight per wheel and simplifying the drivetrain.",
       "ownerReview": {
         "status": "pending",
         "reviewedFilePath": null,
@@ -1392,15 +1412,15 @@
                 255
               ],
               [
-                246,
-                250,
-                253,
+                249,
+                249,
+                251,
                 255
               ],
               [
-                245,
                 249,
-                250,
+                249,
+                251,
                 255
               ],
               [
@@ -1696,15 +1716,15 @@
                 255
               ],
               [
-                246,
-                250,
-                253,
+                249,
+                249,
+                251,
                 255
               ],
               [
-                245,
                 249,
-                250,
+                249,
+                251,
                 255
               ],
               [
@@ -2000,15 +2020,15 @@
                 255
               ],
               [
-                246,
-                250,
-                253,
+                249,
+                249,
+                251,
                 255
               ],
               [
-                245,
                 249,
-                250,
+                249,
+                251,
                 255
               ],
               [
@@ -2304,15 +2324,15 @@
                 255
               ],
               [
-                246,
-                250,
-                253,
+                249,
+                249,
+                251,
                 255
               ],
               [
-                245,
                 249,
-                250,
+                249,
+                251,
                 255
               ],
               [
@@ -3111,15 +3131,15 @@
       },
       "source": {
         "path": "assets/batches/B06/v2/source/ew-0059.png",
-        "sha256": "f2107297373e408ca8adee5d2986701c520ba8d7c03a7e5a09d29cda85c3fd47",
+        "sha256": "683e8b54a835a2db37bac0051e8883dfd3a785ec2a5a0b2fba2754329c74242d",
         "width": 1254,
         "height": 1254,
         "mode": "RGB",
-        "imageGenOutputId": "ce7cd1dc-cef2-4d3c-a3bf-05fda92ff189"
+        "imageGenOutputId": "01a2804f-30c5-7ba0-8173-6ad97680ff18"
       },
       "master": {
         "path": "assets/batches/B06/v2/master/ew-0059.png",
-        "sha256": "8a1e9d76bd32e5fca0887b49686bf2ae1737333b6de2056a1609e2bef38b364a",
+        "sha256": "e77957535f3c6830ad9db65a6359df1d9128ea655ccb2055d559fe670fb26944",
         "width": 1024,
         "height": 1024,
         "mode": "RGB",
@@ -3146,18 +3166,18 @@
           ]
         ],
         "normalizationOffsets": [
-          8,
           6,
+          4,
           3
         ]
       },
       "reviewWebp": {
         "path": "assets/batches/B06/v2/review-webp/ew-0059.webp",
-        "sha256": "f143ff27e6d4327cb4f0afecbefd42eb6ff84749977cb9e2182cfe6bfe8f814b",
+        "sha256": "b2654e8ac43c7599e68217e940367f370585379798ff89628fe7a872676dc373",
         "width": 512,
         "height": 512,
-        "bytes": 19286,
-        "kib": 18.83,
+        "bytes": 18108,
+        "kib": 17.68,
         "quality": 0.82,
         "metadata": "stripped",
         "opaque": true,
@@ -3169,7 +3189,7 @@
         "belowTargetRangeByDesign": true,
         "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
       },
-      "reviewFindingAndCorrection": "Велосипед: различимы два колеса, рама, передняя вилка, заднее седло, обычный прямой руль, каретка, цепь и обе педали.",
+      "reviewFindingAndCorrection": "Велосипед: руль и седло различимы; после замечания Review упрощены спицы до примерно восьми на колесо и привод, при этом рама, вилка, два колеса и педали остаются читаемыми.",
       "animationDecision": "No separate animation candidate: the static object/place silhouette is the learning target; motion would add no necessary contrast and could imply a different action.",
       "mobileQA": [
         {

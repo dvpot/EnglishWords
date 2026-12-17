@@ -146,8 +146,35 @@
           "action": "edit",
           "outputId": "ce7cd1dc-cef2-4d3c-a3bf-05fda92ff189",
           "inputOutputId": "3582544d-c7a3-4ca3-bcbb-73f889d83213",
+          "path": "source/review-iterations/ew-0059-before-simplification.png",
+          "prompt": "Edit the first image, preserving its two wheels, red frame, chain, crank, saddle, lighting and composition. Correct only the handlebar assembly: make one conventional bicycle handlebar mounted on the single front steering stem, with a simple straight horizontal bar and one short grip at each end at the same height. Remove the extra high curved loop and the duplicate lower grip. Keep the handlebar clearly above the front fork, with no branch-like or doubled shapes. Keep the bicycle in clean side view, with exactly two wheels, a distinct low saddle behind the handlebar, mechanically connected fork/frame/pedals, the approved softly modeled semi-flat editorial style, restrained dark outlines, gentle upper-left light and pale #F7F8FA background. No text, rider, extra wheels, additional handlebars, scenery, frame or watermark. Output one 1024x1024 sRGB PNG.",
+          "sha256": "f2107297373e408ca8adee5d2986701c520ba8d7c03a7e5a09d29cda85c3fd47",
+          "status": "superseded-after-independent-review-minor-feedback",
+          "supersededReason": "Review noted that fine spokes and drivetrain details exceeded the approved reference level and became small at 160 CSS px. The revised candidate uses about eight bold spokes per wheel and a simpler chain line.",
+          "supersededAssets": {
+            "master": {
+              "path": "assets/batches/B06/v2/master/review-iterations/ew-0059-before-simplification.png",
+              "sha256": "8a1e9d76bd32e5fca0887b49686bf2ae1737333b6de2056a1609e2bef38b364a"
+            },
+            "reviewWebp": {
+              "path": "assets/batches/B06/v2/review-webp/review-iterations/ew-0059-before-simplification.webp",
+              "sha256": "f143ff27e6d4327cb4f0afecbefd42eb6ff84749977cb9e2182cfe6bfe8f814b"
+            }
+          }
+        },
+        {
+          "action": "edit",
+          "outputId": "01a2804f-30c5-7ba0-8173-6ad97680ff18",
+          "inputOutputId": "ce7cd1dc-cef2-4d3c-a3bf-05fda92ff189",
           "path": "source/ew-0059.png",
-          "prompt": "Edit the first image, preserving its two wheels, red frame, chain, crank, saddle, lighting and composition. Correct only the handlebar assembly: make one conventional bicycle handlebar mounted on the single front steering stem, with a simple straight horizontal bar and one short grip at each end at the same height. Remove the extra high curved loop and the duplicate lower grip. Keep the handlebar clearly above the front fork, with no branch-like or doubled shapes. Keep the bicycle in clean side view, with exactly two wheels, a distinct low saddle behind the handlebar, mechanically connected fork/frame/pedals, the approved softly modeled semi-flat editorial style, restrained dark outlines, gentle upper-left light and pale #F7F8FA background. No text, rider, extra wheels, additional handlebars, scenery, frame or watermark. Output one 1024x1024 sRGB PNG."
+          "sha256": "683e8b54a835a2db37bac0051e8883dfd3a785ec2a5a0b2fba2754329c74242d",
+          "prompt": "Edit this exact EnglishWords B06 educational bicycle illustration to better match its approved semi-flat editorial reference style. Keep one ordinary orange-red bicycle, side view, centered alone on the same pale neutral #F7F8FA square background, with the same overall silhouette, proportions, soft upper-left light, subtle ground shadow, restrained dark slate outlines and clean rounded forms. Preserve clearly separated two wheels, frame, fork, handlebars, saddle and pedals. Simplify the fine detail: reduce each wheel to a small number of bold, clearly spaced spokes (about 8 per wheel), remove the fine chain-link texture and tiny mechanical marks, keep only a simple clean chain line and readable pedal/crank. Make outlines and bicycle parts robust and legible when rendered at 160 CSS px. Do not add rider, scenery, extra objects, text, logo, watermark, border, or motion. Keep the bicycle geometry accurate and the output as a standalone static illustration, not a collage.",
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "mode": "RGB",
+          "metadataKeys": []
         }
       ]
     },

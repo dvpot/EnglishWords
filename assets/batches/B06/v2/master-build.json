@@ -382,7 +382,7 @@
       "id": "ew-0059",
       "source": {
         "path": "source/ew-0059.png",
-        "sha256": "f2107297373e408ca8adee5d2986701c520ba8d7c03a7e5a09d29cda85c3fd47",
+        "sha256": "683e8b54a835a2db37bac0051e8883dfd3a785ec2a5a0b2fba2754329c74242d",
         "width": 1254,
         "height": 1254,
         "mode": "RGB",
@@ -390,13 +390,13 @@
       },
       "master": {
         "path": "master/ew-0059.png",
-        "sha256": "8a1e9d76bd32e5fca0887b49686bf2ae1737333b6de2056a1609e2bef38b364a",
+        "sha256": "e77957535f3c6830ad9db65a6359df1d9128ea655ccb2055d559fe670fb26944",
         "width": 1024,
         "height": 1024,
         "mode": "RGB",
         "channelOffsets": [
-          8,
           6,
+          4,
           3
         ],
         "flatCornerPatchPx": 16,

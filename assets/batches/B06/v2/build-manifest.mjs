@@ -15,7 +15,7 @@ const ids = [
   ['ew-0056', 'car', 'Машина: удалён лишний штрих v1; кузов, остекление, фары и колёсные арки согласованы в одном трёхчетвертном ракурсе.'],
   ['ew-0057', 'bus', 'Автобус: стёкла, дверь и фары встроены в объём кузова; линии заканчиваются внутри силуэта, конфликтующих линий двери нет.'],
   ['ew-0058', 'train', 'Поезд: рельсы непрерывны и параллельны в общей перспективе, шпалы касаются обоих рельсов, колёсные пары стоят на рельсах, вагоны сцеплены.'],
-  ['ew-0059', 'bike', 'Велосипед: различимы два колеса, рама, передняя вилка, заднее седло, обычный прямой руль, каретка, цепь и обе педали.'],
+  ['ew-0059', 'bike', 'Велосипед: руль и седло различимы; после замечания Review упрощены спицы до примерно восьми на колесо и привод, при этом рама, вилка, два колеса и педали остаются читаемыми.'],
   ['ew-0060', 'city', 'Город: окна помещены внутри фасадов с согласованными этажами и объёмами; низкий передний и высокие задние планы образуют панораму без улицы.'],
 ];
 const provenance = JSON.parse(readFileSync(resolve(directory, 'provenance.json'), 'utf8'));
@@ -112,7 +112,7 @@ const candidateNotes = {
   'ew-0056': { translation:'машина', brief:'One red passenger car', v1Fix:'Removed stray mark; body, glazing, lamps, and wheel arches use one three-quarter view.' },
   'ew-0057': { translation:'автобус', brief:'One city bus with blank route display', v1Fix:'Integrated windows, closed door, lamps, and body volume; no lines extend beyond silhouette.' },
   'ew-0058': { translation:'поезд', brief:'Passenger train with one attached carriage', v1Fix:'Coupled cars, continuous rails, sleepers touching both rails, and wheel pairs on track.' },
-  'ew-0059': { translation:'велосипед', brief:'One mechanically coherent bicycle', v1Fix:'Distinct handlebar, saddle, frame, fork, two wheels, crank, chain, and pedals.' },
+  'ew-0059': { translation:'велосипед', brief:'One mechanically coherent bicycle', v1Fix:'Review simplification keeps distinct handlebar, saddle, frame, fork, two wheels, and pedals while reducing spokes to about eight per wheel and simplifying the drivetrain.' },
   'ew-0060': { translation:'город', brief:'Compact city skyline of several buildings', v1Fix:'Consistent floors and volumes with near/far depth; skyline remains distinct from street.' },
 };
 const reviewCorners = new Map(qa.results[0].webpCorners.map((entry) => [entry.id, entry.corners]));
@@ -135,7 +135,7 @@ const candidates = items.map((item) => {
       referenceIds: ['ew-0011', 'ew-0036'],
       promptSource: 'docs/content/B06_PLACES_TRANSPORT.md',
       modelVersion: 'Built-in image_gen; the tool response does not expose model/version',
-      authoringMethod: provenanceItem.steps.length > 1 ? 'ImageGen generate followed by ImageGen edit' : 'ImageGen generate',
+    authoringMethod: provenanceItem.steps.length > 1 ? `ImageGen generate followed by ${provenanceItem.steps.length - 1} ImageGen edit(s)` : 'ImageGen generate',
     },
     prompt: finalStep.prompt,
     assets: {
@@ -182,7 +182,13 @@ const result = {
   },
   independentReview: { status:'pending', reviewer:'ChatGPT', reviewedHead:null, reviewPackage:'docs/content/B06_REVIEW.md', candidates:[] },
   summary: { candidateCount:10, productionApproved:0, productionPlanned:plannedCount, previousApprovedUnchanged:approvedCount, ownerApprovalRequired:true, ownerApprovalStatus:'pending', importStatus:'not-started' },
-  supersededCandidates: provenance.items.flatMap((entry) => entry.steps.filter((step) => step.status === 'superseded-by-edit').map((step) => ({ id:entry.id, outputId:step.outputId, status:'superseded-before-review', reason:'ImageGen result retained as the edit input; the final candidate is a separate preserved output.', assets:{ source:{path:`assets/batches/B06/v2/${step.path}`,sha256:step.sha256} } }))),
+  supersededCandidates: provenance.items.flatMap((entry) => entry.steps.filter((step) => step.status?.startsWith('superseded-')).map((step) => ({
+    id: entry.id,
+    outputId: step.outputId,
+    status: step.status,
+    reason: step.supersededReason ?? 'ImageGen result retained as the edit input; the final candidate is a separate preserved output.',
+    assets: { source: { path:`assets/batches/B06/v2/${step.path}`, sha256:step.sha256 }, ...(step.supersededAssets ?? {}) },
+  }))),
   candidates,
   batch: 'B06',
   revisionNumber: 2,
