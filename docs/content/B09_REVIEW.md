@@ -1,6 +1,6 @@
 # B09 — статические кандидаты на проверку
 
-Партия содержит 14 WebP-кандидатов из утверждённого brief B09. Все файлы находятся вне `app/public`; статус — `pending-owner-review`. Независимый ChatGPT Review принял 14/14 на точном HEAD `b992f2ec7c5726b315e6f3d39412dd329d5f034b`; 18.12.2026 все 14 фактических WebP повторно проверены на HEAD `e1e57297eb2abb3083f1efffc1a5c65192be980f`, SHA-256 совпали 14/14. Отдельное SHA-bound решение владельца ещё не принято. Импорт не выполнялся.
+Партия содержит 14 WebP-кандидатов из утверждённого brief B09. Все файлы находятся вне `app/public`; статус — `pending-owner-review`. Независимый ChatGPT Review принял 14/14 на точном HEAD `b992f2ec7c5726b315e6f3d39412dd329d5f034b`; 18.12.2026 все 14 фактических WebP повторно проверены на HEAD `e1e57297eb2abb3083f1efffc1a5c65192be980f`, SHA-256 совпали 14/14. SHA-bound решение владельца принято; штатный импорт B09 выполнен. Production manifest: 104 approved / 46 planned; ожидаются CI и post-import Review на точном GitHub HEAD.
 
 ## Состав и визуальный QA
 
@@ -108,8 +108,8 @@
 
 ## Независимая проверка
 
-Итог: **ACCEPT 14/14**. Сверены точные SHA, Visual Style v1 и все три пары. Полная оценка reviewer: [codex/reviews/002b-b09-static-review.md](../../codex/reviews/002b-b09-static-review.md). Owner approval остаётся pending.
+Итог: **ACCEPT 14/14**. Сверены точные SHA, Visual Style v1 и все три пары. Полная оценка reviewer: [codex/reviews/002b-b09-static-review.md](../../codex/reviews/002b-b09-static-review.md). Решение владельца записано в [B09_OWNER_DECISION.md](B09_OWNER_DECISION.md); независимый post-import Review будет записан отдельно.
 
 ## Статус решения
 
-Результаты содержат ровно эти candidate SHA-256. Любое изменение WebP изменит SHA и требует повторного review. Отдельное решение владельца должно перечислить точные SHA для утверждения. До этого момента кандидаты не импортируются.
+Результаты содержат ровно эти candidate SHA-256. Любое изменение WebP изменит SHA и требует повторного review. Отдельное решение владельца должно перечислить точные SHA для утверждения. Все 14 утверждённых WebP импортированы в production по неизменённым SHA. Post-import Review и итоговый CI зафиксируются отдельно.

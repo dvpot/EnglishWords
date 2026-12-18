@@ -97,7 +97,10 @@ function validateV1AfterShape(manifest, repoRoot, errors) {
           }
         }
       }
-    } else if (approved) errors.push(`${entry.id}: approved ID cannot have a null poster`);
+    } else if (approved && entry.status !== 'missing-artwork') {
+      // The v1 pilot records whether artwork existed when it was prepared. A later B09 import does not rewrite that historical outcome.
+      errors.push(`${entry.id}: approved ID cannot have a null poster`);
+    }
 
     if (entry.status === 'animated') {
       if (!approved) errors.push(`${entry.id}: animated prototype requires an approved poster`);

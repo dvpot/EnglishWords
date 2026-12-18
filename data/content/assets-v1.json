@@ -1,2226 +1,1 @@
-{
-  "schemaVersion": 1,
-  "styleVersion": "1.0",
-  "assets": [
-    {
-      "id": "ew-0001",
-      "path": "assets/vocabulary/ew-0001.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "f07b66a7d5fba9d394270bdefb7d97515f412c27d11c9c55990835d9386447ff",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-e8ffe14b-2a10-4a7c-995c-f598161674a8.png",
-        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0001; sha256=41585f03631f716852ad5d6facb2b12efd149c98453e91ca98ddd3371be21e80",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T11:36:37Z"
-      }
-    },
-    {
-      "id": "ew-0002",
-      "path": "assets/vocabulary/ew-0002.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "4c8d23d5382cfb27a09395048596b93acdc0abad735650d0af76fe2e5af083a4",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-3d835591-a7fc-49e2-b287-1f56634859f4.png",
-        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0002; sha256=ab6939a3b453ba5dd07dfff956ba256740262c9bfd661285918b8ca13c6f2e4b",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T11:36:37Z"
-      }
-    },
-    {
-      "id": "ew-0003",
-      "path": "assets/vocabulary/ew-0003.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "716be0d267b55ba2bab55ce42e903383c81deea618775c3d496b83d350b0c820",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-c351133a-512a-4a7f-b6cb-6e6e0349e229.png",
-        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0003; sha256=2fd48939a03d5a96276589790c5dfc2c91553b916896f4a3296814efc6b177fb",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T11:36:37Z"
-      }
-    },
-    {
-      "id": "ew-0004",
-      "path": "assets/vocabulary/ew-0004.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "064520ba6809c8ce21f94d55bd6dcd7e1df3d63b6fb841fe4468ff0b49846aa3",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-39686e4a-86fc-42df-9017-a430ae1120ab.png",
-        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0004; sha256=a799c8f20a2b77c4507541c54b6f29f510607a1383bd0b89a3f5c095534fcda3",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T11:36:37Z"
-      }
-    },
-    {
-      "id": "ew-0005",
-      "path": "assets/vocabulary/ew-0005.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "068c365b603ae18d6196248c9d6298945c87d68b81caa348e2ae3635e0b9a6f8",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-c8c4a4f7-27c6-4917-9a51-648584cc59d2.png",
-        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0005; sha256=f63eba641550acb428f478f187bac608f602b093eeb01908c29119e15b07be13",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T11:36:37Z"
-      }
-    },
-    {
-      "id": "ew-0006",
-      "path": "assets/vocabulary/ew-0006.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "996ffbd07f09f1bcb2c41acf79c104d0559f7e01939a35e222e239f9d92be358",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-464ff066-5e70-4f37-aa00-a5902bfdb6a6.png",
-        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0006; sha256=202df9c26efac853979e4d15af2308e5b66ce7188efe8db3aa15b92b41eccfbc",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T11:36:37Z"
-      }
-    },
-    {
-      "id": "ew-0007",
-      "path": "assets/vocabulary/ew-0007.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "845720e8754a16ebc062e743262c41e29b8fd1f204c86ab3940949940aad0839",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-734f7251-ac7a-4899-ab93-6293438c44cf.png",
-        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0007; sha256=6066a28d307421c365d1803c23b5659d8f469c237b8167c7c62defd9c5aee041",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T11:36:37Z"
-      }
-    },
-    {
-      "id": "ew-0008",
-      "path": "assets/vocabulary/ew-0008.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "0fb0903e460e4ed227a52b52b0d4b8617203bd7342173cc79eceb8c731ac2ab0",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-c2fa3d9a-bde1-40ee-8ef3-da23dbac2430.png",
-        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0008; sha256=2d6706e2848412069e246f83b8af4dba4bc92d1205fc80455d39eeb95565a707",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T11:36:37Z"
-      }
-    },
-    {
-      "id": "ew-0009",
-      "path": "assets/vocabulary/ew-0009.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "3338b6c93e1e0a1ce6596f348a17aff4579cbf6e5c4b28f00477b94ead1565bd",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-cb764a4e-c155-4fc5-91f5-49f963c6fb74.png",
-        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0009; sha256=457bd409dffcade7af228e7bda013fba97446e636ae9f2cc20d2d0c1bdbeca3d",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T11:36:37Z"
-      }
-    },
-    {
-      "id": "ew-0010",
-      "path": "assets/vocabulary/ew-0010.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "d700e279b5f83880c0d5ef65134f19fca4bd9f8c56b0b8e4d288dc7a8cf26ac4",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-6989e263-12c0-4d8f-aa9d-91d6dd2ff158.png",
-        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0010; sha256=6702e4fd61249f8c6722c10c80b0e35d18ea7de38b02a5ac1783af6a7aa61538",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T11:36:37Z"
-      }
-    },
-    {
-      "id": "ew-0011",
-      "path": "assets/vocabulary/ew-0011.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-2699b718-b97d-48d1-a04c-370f224b1e51.png",
-        "promptRevision": "docs/content/B02_HOME.md#ew-0011; sha256=1477cd1050b82199fc362cef9c52a6149a355f0b6bb4ba1590d881998e7d89a6",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T15:27:08Z"
-      }
-    },
-    {
-      "id": "ew-0012",
-      "path": "assets/vocabulary/ew-0012.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "49dba6308a4d248ffa86f913d7934a23c730011e78fdb917bdddb15e2bd643cd",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-3798e3a6-de79-4db3-ad69-dce481db46cc.png",
-        "promptRevision": "docs/content/B02_HOME.md#ew-0012; sha256=9434317d8acbe7db87c61c79cde73f47a3025838ad3e46cbf21d1f03b47311b6",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T15:27:08Z"
-      }
-    },
-    {
-      "id": "ew-0013",
-      "path": "assets/vocabulary/ew-0013.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "e1eeb956ef12e5df62e26152588fbce284b2a2032977ae950ea5f4aee5011ced",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-05031378-bdc9-4618-a272-25df8309ab1f.png",
-        "promptRevision": "docs/content/B02_HOME.md#ew-0013; sha256=3f2b6a7582faf0f44b0a601ea75f326d044facec37cb4accc4633e52b22557ff",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T15:27:08Z"
-      }
-    },
-    {
-      "id": "ew-0014",
-      "path": "assets/vocabulary/ew-0014.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "52ad2b86eb3656f5116a22e7eb1a654fb52e61e8350a5e68655779fe10cbb639",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-321c88ac-4256-4075-849a-f8764d32184e.png",
-        "promptRevision": "docs/content/B02_HOME.md#ew-0014; sha256=479e34d81e1148b70abd32906c7b4e04ecd96fa2728b73a2e4a93d89902ba5c8",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T15:27:08Z"
-      }
-    },
-    {
-      "id": "ew-0015",
-      "path": "assets/vocabulary/ew-0015.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "215eee28c33f85efae110a6a8f4470d809c2310a1308429c1ad383eb35b8c84d",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-f1cd3959-f01d-4d09-8f54-45fca3b2f0b8.png",
-        "promptRevision": "docs/content/B02_HOME.md#ew-0015; sha256=d6f217d855440d61588a5361be07d09cc1d630e532187feaf938d414f0f908cc",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T15:27:08Z"
-      }
-    },
-    {
-      "id": "ew-0016",
-      "path": "assets/vocabulary/ew-0016.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "a056ab5515e6758a29e7cfb4a2d501569d825fbbec44553382867dd5d10be8bc",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-f310c016-fbf8-411d-a0bf-2f9b873f6c2c.png",
-        "promptRevision": "docs/content/B02_HOME.md#ew-0016; sha256=c71120a9ce78fe8479ee3b8bb4d088f92fc4596a419e4f1ba534eb444605ac55",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T15:27:08Z"
-      }
-    },
-    {
-      "id": "ew-0017",
-      "path": "assets/vocabulary/ew-0017.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "67eb7e2bbb69de188908a0aaf0345a3696f70e5a307d159a9c9ca974c2673494",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-3041bc0d-b225-42d1-a8e1-1685e6216e21.png",
-        "promptRevision": "docs/content/B02_HOME.md#ew-0017; sha256=6153eb86718169e6a22310b5d8803506e2cdc4171db8ed85976db7cd33e9af51",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T15:27:08Z"
-      }
-    },
-    {
-      "id": "ew-0018",
-      "path": "assets/vocabulary/ew-0018.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "feccde31951ee8fb205dfc4a29cd88c5011251d8b28e1ff1d83d8aa45502f147",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-ee0a673c-bc17-43a1-8ea0-90d69d1b02da.png",
-        "promptRevision": "docs/content/B02_HOME.md#ew-0018; sha256=0c8656f1ca7d5e81321aa1c761e0f10eb85596e8b19a1712be036b6e9bcc3d3b",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T15:27:08Z"
-      }
-    },
-    {
-      "id": "ew-0019",
-      "path": "assets/vocabulary/ew-0019.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "53558ff86eea98356d41ff27b3113870b700f14a1a96ff7a5915a0c7dc2e11c7",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-da262687-f22b-4679-9375-6719bf3a314c.png",
-        "promptRevision": "docs/content/B02_HOME.md#ew-0019; sha256=3b730d952ac7d2ffd63007792520899a2306c4cfa54434142d2daf721ada9577",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T15:27:08Z"
-      }
-    },
-    {
-      "id": "ew-0020",
-      "path": "assets/vocabulary/ew-0020.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "5bbfcc279ff1193bdaef69230c259845dbf7d00d9199ffba8436b3122c3d16db",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-0ef86f9f-fb6f-443e-9cb3-8806c979314a.png",
-        "promptRevision": "docs/content/B02_HOME.md#ew-0020; sha256=2515617d6b6a3783b3873cfe0ff4321709429fb26d6fa74ea3379ba051146e32",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T15:27:08Z"
-      }
-    },
-    {
-      "id": "ew-0021",
-      "path": "assets/vocabulary/ew-0021.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "71a0b64b1282bda7588f6d1bf57c86668223a06a30fb3d8ceab794dfa87c625a",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-123b529d-4846-4361-b3a3-a6dda08d5bc7.png",
-        "promptRevision": "docs/content/B03_FOOD.md#ew-0021; sha256=291b79e0867e0f8eec09f0f13ffc97e521875fd990636632f3a3299e043dee5e",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T17:48:03Z"
-      }
-    },
-    {
-      "id": "ew-0022",
-      "path": "assets/vocabulary/ew-0022.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "69078f89cea9a44e3eaf2626e0578c05398893fd769ddf920f10a98844b8180b",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-76af43db-eff2-419a-9ce9-0ee49cd6c87b.png",
-        "promptRevision": "docs/content/B03_FOOD.md#ew-0022; sha256=aef6a1536272e0c8a7a99bb07d81c0c20b751d6908ab635e17bca77c6806074b",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T17:48:03Z"
-      }
-    },
-    {
-      "id": "ew-0023",
-      "path": "assets/vocabulary/ew-0023.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "a93f0e302fd53fd5d978626a521372b63a5823f8b8423dd563f2900ef4aae504",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-5d5a7012-50df-44b2-969b-05a39ff503fd.png",
-        "promptRevision": "docs/content/B03_FOOD.md#ew-0023; sha256=ab77a7623efba8bb7276292ae944b14161a3d90fd01ebcf21877629fbcd80a2e",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T17:48:03Z"
-      }
-    },
-    {
-      "id": "ew-0024",
-      "path": "assets/vocabulary/ew-0024.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "d310fd380dfd2b504576e215fe3386f1e0570f46042633ea94d26217c551da4a",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-796e5776-120c-40bc-8197-a1bfd376b181.png",
-        "promptRevision": "docs/content/B03_FOOD.md#ew-0024; sha256=2e29d8b243226d56887d9f1a414a3b29a001dbb81e7644e199c8315418f59807",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T17:48:03Z"
-      }
-    },
-    {
-      "id": "ew-0025",
-      "path": "assets/vocabulary/ew-0025.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "008cf889c41ed7f7d1ccf6cefdb4568b2d0ad97d75a2de4fd602702ea1d2c33f",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-0eb6de91-3881-4eb6-9e9d-c33bd7e7ce04.png",
-        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0025; ĞŸÑ€Ğ¾Ğ¼Ğ¿Ñ‚ Ğ¿Ğ¾Ğ´Ğ³Ğ¾Ñ‚Ğ¾Ğ²Ğ»ĞµĞ½ Ğ¿Ğ¾ ÑƒĞºĞ°Ğ·Ğ°Ğ½Ğ½Ğ¾Ğ¼Ñƒ visual brief Ğ¸ Ğ°Ğ´Ğ°Ğ¿Ñ‚Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½ Ğ´Ğ»Ñ ImageGen; Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ°Ñ Ñ„Ğ¾Ñ€Ğ¼ÑƒĞ»Ğ¸Ñ€Ğ¾Ğ²ĞºĞ° Ğ·Ğ°Ğ¿Ñ€Ğ¾ÑĞ° Ğ½Ğµ Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ° Ğ² PNG-Ğ¼ĞµÑ‚Ğ°Ğ´Ğ°Ğ½Ğ½Ñ‹Ğµ.",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T08:44:36Z"
-      }
-    },
-    {
-      "id": "ew-0026",
-      "path": "assets/vocabulary/ew-0026.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "ced9c619fac31a3220dc1c6d1c8413b638f7ffec5182c9958d7b020aef72ed0e",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-2d1a18a2-cf0e-4b81-b088-cb729d15c345.png",
-        "promptRevision": "docs/content/B03_FOOD.md#ew-0026; sha256=098a655a45d2698ef8712bc0229c3b226def86e4267ea7908c927034c2ef494b",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T17:48:03Z"
-      }
-    },
-    {
-      "id": "ew-0027",
-      "path": "assets/vocabulary/ew-0027.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "8cb6b6d2c47abec820f771265c64b71f5bf0bdcd234678bb3f794e7f0b7b234a",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-3d7b5ea4-619f-4b55-8ab5-0ef0cd3fe815.png",
-        "promptRevision": "docs/content/B03_FOOD.md#ew-0027; sha256=0cf54e1fada1e7c3de6fd3a1335c3e0154c4adcef88d79197792f20e931d8f47",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T17:48:03Z"
-      }
-    },
-    {
-      "id": "ew-0028",
-      "path": "assets/vocabulary/ew-0028.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "e8aaaafb4287f0c8d81122dd840112b24dab15ca5919b9ee651308ab37c07635",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-cdd7d663-d7b5-4f81-8173-705e8f5c02fb.png",
-        "promptRevision": "docs/content/B03_FOOD.md#ew-0028; sha256=0e1599f4ae871675700f422aa3a53e5381ee937f4b0e4314182604d13425bcb3",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T17:48:03Z"
-      }
-    },
-    {
-      "id": "ew-0029",
-      "path": "assets/vocabulary/ew-0029.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "e88f93aa69115bd85c78f97bd60b07dfb76b6fc96560144227632b6114bbca55",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-97202f50-a89d-49b4-965b-75caa3a925b7.png",
-        "promptRevision": "docs/content/B03_FOOD.md#ew-0029; sha256=2f516da2fa69444bcc9aad3b13f33ff985c80301f27d50f7043ece4d5528dc41",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T17:48:03Z"
-      }
-    },
-    {
-      "id": "ew-0030",
-      "path": "assets/vocabulary/ew-0030.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "123270cbc768500ff722ef80e0f349acc761ccb1743664c2450364fd9be70d44",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-b4299f47-ccfc-4684-94ff-1d94eaf1364c.png",
-        "promptRevision": "docs/content/B03_FOOD.md#ew-0030; sha256=2cc7358f421e4d4603150fb359bae1c6d652abe9566e757da348c6892c5f59fd",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T17:48:03Z"
-      }
-    },
-    {
-      "id": "ew-0031",
-      "path": "assets/vocabulary/ew-0031.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "aff8296f5fc9c2dfab668ecfdc5700ec46fca5f95be3bd176fdfd736114c21d6",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-9827de9a-676e-450f-a0e1-7843c814c63f.png",
-        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0031; sha256=4010d99097dcdc7b3b65808c638c0e9173b9e2aac77bc4a077b6065109cf7b41",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T08:10:10Z"
-      }
-    },
-    {
-      "id": "ew-0032",
-      "path": "assets/vocabulary/ew-0032.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "cd3683e1d2a46010eb2fd1d06413600d3fd0852ef3e95c466925e41d4751ebc2",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-79ae3626-cc80-4d62-bee1-a41b8f2ac17f.png",
-        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0032; sha256=2f2cdda02cbfcf2c19a64ddf150fb1bbc1a29b52659fc0f81ce415a20b263325",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T08:10:10Z"
-      }
-    },
-    {
-      "id": "ew-0033",
-      "path": "assets/vocabulary/ew-0033.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "7c11a075ec2c0ecc5bef1122383aa4c74c9c4dce703849113e5a96fc7fab1088",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-501ec304-38fa-4e8d-b5f0-7fd7ce415120.png",
-        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0033; ĞŸÑ€Ğ¾Ğ¼Ğ¿Ñ‚ Ğ¿Ğ¾Ğ´Ğ³Ğ¾Ñ‚Ğ¾Ğ²Ğ»ĞµĞ½ Ğ¿Ğ¾ ÑƒĞºĞ°Ğ·Ğ°Ğ½Ğ½Ğ¾Ğ¼Ñƒ visual brief Ğ¸ Ğ°Ğ´Ğ°Ğ¿Ñ‚Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½ Ğ´Ğ»Ñ ImageGen; Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ°Ñ Ñ„Ğ¾Ñ€Ğ¼ÑƒĞ»Ğ¸Ñ€Ğ¾Ğ²ĞºĞ° Ğ·Ğ°Ğ¿Ñ€Ğ¾ÑĞ° Ğ½Ğµ Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ° Ğ² PNG-Ğ¼ĞµÑ‚Ğ°Ğ´Ğ°Ğ½Ğ½Ñ‹Ğµ.",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T08:44:36Z"
-      }
-    },
-    {
-      "id": "ew-0034",
-      "path": "assets/vocabulary/ew-0034.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "7a7fdfe7a7f790eb8968bedafd274dfa42c16a5ea7ee92f306ec7058179597b8",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-6e37656c-2da4-41f4-8f99-373d7894b242.png",
-        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0034; sha256=150f7a5b4ba2c24ed990c09065f5cd36e5fcbcb42a161ffee456fb208fc8ed8b",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T08:10:10Z"
-      }
-    },
-    {
-      "id": "ew-0035",
-      "path": "assets/vocabulary/ew-0035.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "6e5a1945dbb99c69c116ef8c4c64f8aa08405ab78a6d740d880a3ef5194243b3",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-0e57c66a-3e52-4cb1-abeb-a66d67906695.png",
-        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0035; sha256=66242b5da86709e2507c9889873b98f97ebfbfee162c36da2ea32e71ac8e2a80",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T08:10:10Z"
-      }
-    },
-    {
-      "id": "ew-0036",
-      "path": "assets/vocabulary/ew-0036.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-7ebea6c8-fc2c-46a7-858f-32b5f024e17a.png",
-        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0036; sha256=59a1bdb88738b5d5009ea8c7e045a01e1f58175c8f73dd6daf88054d68663302",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T08:10:10Z"
-      }
-    },
-    {
-      "id": "ew-0037",
-      "path": "assets/vocabulary/ew-0037.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "8e2630852321806bad9a68dd7a306304fa0fcb9eb6581ef41456d82b66367cca",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-d6868968-56d7-4c8f-bd43-a318dff5b5f5.png",
-        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0037; sha256=1a1fb61ca52f9dc217d5fc9ea9b5c791d6f8cdd9801f7f0af98eef4ace096fac",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T08:10:10Z"
-      }
-    },
-    {
-      "id": "ew-0038",
-      "path": "assets/vocabulary/ew-0038.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "6c7bc59068535a4d86657d06bf30aaf5b578b54e53b8a0686af0e4de625a3222",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-7f58b241-150d-4f97-b5f4-40012777d9ac.png",
-        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0038; sha256=b2452af2da8001c6d3eb59a39984c5bf6e546677aae3579040a9757c3f33ae96",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T08:10:10Z"
-      }
-    },
-    {
-      "id": "ew-0039",
-      "path": "assets/vocabulary/ew-0039.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "6a534c85c7812250a6930709554ffe5a313de22c467d4120c326fe66caae8ed3",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-01ced8ae-a7fd-4716-a5e1-5efac071c671.png",
-        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0039; sha256=af230d5d7e0b4515e3e6904e43817fe6dcbcbf32c8a89280d267abe29d52794a",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T08:10:10Z"
-      }
-    },
-    {
-      "id": "ew-0040",
-      "path": "assets/vocabulary/ew-0040.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-a9bb2386-f417-4c02-b1c7-2ecaea133938.png",
-        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0040; sha256=90a91a29e1acebd0d44d55116a75943dab39261fade59180a35d0a247d05821a",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T08:10:10Z"
-      }
-    },
-    {
-      "id": "ew-0041",
-      "path": "assets/vocabulary/ew-0041.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "a1b5675927f982e11ccceb036b2265c8130f70fc90ce1729ec2f62b65d902e7b",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-199b7b86-1132-4b85-af67-2318e24d4981.png",
-        "promptRevision": "docs/content/B05_BODY.md#ew-0041; sha256=06c08a67da59d5bcce8522a04ce3f4b424c641f84069688112f33e4075d80c1c",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T11:42:10Z"
-      }
-    },
-    {
-      "id": "ew-0042",
-      "path": "assets/vocabulary/ew-0042.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-6a027a4d-97d4-47a9-b5bf-3d581a32ab2c.png",
-        "promptRevision": "docs/content/B05_BODY.md#ew-0042; sha256=5ad2a38e1439867244818079ff5c8352150a1c8d96be4ab3029950a52f115775",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T11:42:10Z"
-      }
-    },
-    {
-      "id": "ew-0043",
-      "path": "assets/vocabulary/ew-0043.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "40a5087a4a73d9f566f39524f226fbf1d8eeb29dafefc2a5920e2bad47726be3",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-6e02e60a-39a0-4317-a7d9-54fef527452c.png",
-        "promptRevision": "docs/content/B05_BODY.md#ew-0043; sha256=c685733ac7e283e8448a1e3bdacab9661fbaa4fbdeec120056447fba9ffa2e6f",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T11:42:10Z"
-      }
-    },
-    {
-      "id": "ew-0044",
-      "path": "assets/vocabulary/ew-0044.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "183bb825585f515fadf336ef517e2b2abf216290f1e76d295d0addb0d343250f",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-9650f10f-f26c-488a-9b03-4693ffe3b058.png",
-        "promptRevision": "docs/content/B05_BODY.md#ew-0044; sha256=55714bcb6c883f5d90cfc0545104945f3f9fc69d2602e07e1186733e86e31ce6",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T11:42:10Z"
-      }
-    },
-    {
-      "id": "ew-0045",
-      "path": "assets/vocabulary/ew-0045.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "3e5aa9fabd566ec14c0ef026b6107d045d65f921d57ab8825821b5e849ec5435",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-daf418df-c6cc-4424-9f8f-c3e7670663bf.png",
-        "promptRevision": "docs/content/B05_BODY.md#ew-0045; sha256=1b9fa0fa12f3ae2613fc56fee87fef8565cb7e506fe45591d291b0ea5d0a9e5d",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T11:42:10Z"
-      }
-    },
-    {
-      "id": "ew-0046",
-      "path": "assets/vocabulary/ew-0046.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "af8c42420b1aa17b585fb714b26428cff2e4da0b70c162a7acd422ad6d326382",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-7abf141c-a383-43f6-8781-27dbb52b1a68.png",
-        "promptRevision": "docs/content/B05_BODY.md#ew-0046; sha256=5820a460503ff506876bec56b3c3b2de852edba91a5881e2a34956b6c69f4d49",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T11:42:10Z"
-      }
-    },
-    {
-      "id": "ew-0047",
-      "path": "assets/vocabulary/ew-0047.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "b14ae8b71442f6eddb86f224ee40d429064bd132b0fda497f86a1eb423e5c314",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-a34991ef-bebc-4fc9-b05e-864541d776e7.png",
-        "promptRevision": "docs/content/B05_BODY.md#ew-0047; sha256=e262f7a5faba4f360af012b69f1267d14e11de942cb4c753591f8d2ce6b4a025",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T11:42:10Z"
-      }
-    },
-    {
-      "id": "ew-0048",
-      "path": "assets/vocabulary/ew-0048.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "5886f2654a0a815de6e2ad487b1d7358695e20dbc5186c6e402b6dc90cbf149c",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-14347622-eabf-43a4-9b2b-b86bedbdb23b.png",
-        "promptRevision": "docs/content/B05_BODY.md#ew-0048; sha256=53a7db0c6cb8fd1b520ec873e28dcad73b47b8e0b8a375b957703d8e229c37c3",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T11:42:10Z"
-      }
-    },
-    {
-      "id": "ew-0049",
-      "path": "assets/vocabulary/ew-0049.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "22a5a948b0dc0d01187b1730d82361c936ac92315925c84310bf5371912d9268",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-4152fc71-36e4-413f-842d-29afeca9f5a9.png",
-        "promptRevision": "docs/content/B05_BODY.md#ew-0049; sha256=cc476298b3aaae1d84e276d6967dbd8614ecdf1da889ef49ec06198178e0ebb5",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T11:42:10Z"
-      }
-    },
-    {
-      "id": "ew-0050",
-      "path": "assets/vocabulary/ew-0050.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "d118be5983202d86e1e67ea922bfd6610da7bc4c2e290bf287f1c1d607e50639",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-2dd3ae7b-c72d-4c54-8139-257130e2951f.png",
-        "promptRevision": "docs/content/B05_BODY.md#ew-0050; sha256=f92d5adff92b186e48b1e10299165946b587c6559cd7aebc6814b5cd1752680a",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-16T11:42:10Z"
-      }
-    },
-    {
-      "id": "ew-0051",
-      "path": "assets/vocabulary/ew-0051.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "d1dfd64144277bce5418ef6f4a0b22d5d635ee4aa06a78b5c1c40b59bc2f0e4a",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "15c6ac98-b781-4322-8b1f-b1711a14b766",
-        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0051; sha256=90864db4fcf822ecc2eb945c6921bf16910a77d6b3a7037942bc74f967dcafca",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-17T16:31:23.084Z"
-      }
-    },
-    {
-      "id": "ew-0052",
-      "path": "assets/vocabulary/ew-0052.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "3a636569776e6dec388300acde5a41423a4a8cf796b7e3630f6304cd22d8fe3f",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "52108bd9-87b2-448b-a26c-b53a4729a47b",
-        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0052; sha256=183a539b3d81fd6e5af8d740c6cf2f5d40162c25c2b70a4fa30bf65431cfc25c",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-17T16:31:23.084Z"
-      }
-    },
-    {
-      "id": "ew-0053",
-      "path": "assets/vocabulary/ew-0053.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "9c4b09e7cc953f59f6b82b4e2a21181341c51ecae1c0dd17febb6dd6b2a47a98",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "9426d95d-6e40-441a-b444-78e2387271da",
-        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0053; sha256=1bbfb21d6e11282e22605e3c38ab4ab98216179aab965f9e0655346a079dff4f",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-17T16:31:23.084Z"
-      }
-    },
-    {
-      "id": "ew-0054",
-      "path": "assets/vocabulary/ew-0054.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "083418c0a67c075af6a46f0835ac94f019ee8599aaff4d89831f8fc63c51183b",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "9588628c-fba5-4ef1-9e05-ce039b70d72f",
-        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0054; sha256=29959345a8ab2785be20a500aac7bbc5475ae67c0143db0968103d331732d8e2",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-17T16:31:23.084Z"
-      }
-    },
-    {
-      "id": "ew-0055",
-      "path": "assets/vocabulary/ew-0055.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "7a18104ac30dace64afdc9be3bcbc7054e259e9d0425b147fdd8b02415cc5a54",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "499600a8-0a01-4208-9976-678566919889",
-        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0055; sha256=e6d9489935cd3c1244de49a73b95e716e9d4178823384b10c8e57483d1e3bd6f",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-17T16:31:23.084Z"
-      }
-    },
-    {
-      "id": "ew-0056",
-      "path": "assets/vocabulary/ew-0056.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "60be8da68cb9358ca1b238d7a33120821c843671f6c41fac673cc41689b98532",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "39255c03-ff0e-4ce8-b5dd-26f1fc7ab6ad",
-        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0056; sha256=74a9b911b6a52a26cb01031ac72a9d9c971d7c2a0172c838953bfd75f2f88082",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-17T16:31:23.084Z"
-      }
-    },
-    {
-      "id": "ew-0057",
-      "path": "assets/vocabulary/ew-0057.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "803ff08fc32488fe996cd2ebd8665cd611e2d7dabbe582f90a875de9ff3e96af",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "c4f8b64b-2c8d-48b7-b782-78b9c0d5f91c",
-        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0057; sha256=23ee4401356018c74b25e9c8aa6b098d8ea33d70833f57305df836c9fff77459",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-17T16:31:23.084Z"
-      }
-    },
-    {
-      "id": "ew-0058",
-      "path": "assets/vocabulary/ew-0058.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "87272da7151049ff9e5580de7dbacc184738107025ca38f065a2adcbec879cb2",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "e8b53f61-e748-4fb3-9a35-2d2e3a41ad4a",
-        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0058; sha256=f62b1e64322f09efb4aa422f6c1d48de9fca08ea9000881ed310dd34057f115c",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-17T16:31:23.084Z"
-      }
-    },
-    {
-      "id": "ew-0059",
-      "path": "assets/vocabulary/ew-0059.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "b2654e8ac43c7599e68217e940367f370585379798ff89628fe7a872676dc373",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "01a2804f-30c5-7ba0-8173-6ad97680ff18",
-        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0059; sha256=ca07a2747d08edc855de10f7b61293c424f412f148f65de6c2c20071979d9488",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-17T16:31:23.084Z"
-      }
-    },
-    {
-      "id": "ew-0060",
-      "path": "assets/vocabulary/ew-0060.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "119b9dc02cfbdac7a5a4da6db37c337ffee0d8948085c2938e94474581c3d8ba",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "09f3b739-deb4-4891-8dfa-b6bb675fc3ad",
-        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0060; sha256=d2945c208496165489fab6122ca5c6c62fbca2474b7a35d22daefea9506d024c",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-17T16:31:23.084Z"
-      }
-    },
-    {
-      "id": "ew-0061",
-      "path": "assets/vocabulary/ew-0061.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "5d73e4fef1b4cd4212937fbf7a427d7e39c148e9a02b5bd0530004c2f336f9fb",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-f80f3185-0ce2-40b6-9815-ddd030d81dae",
-        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0061; sha256=d315e14c9515a55e7bff2f19dc6737e4f739f4c4ce911d06619eb81bd10dfc70",
-        "reviewer": "ChatGPT (Ğ¿Ğ¾ Ğ´ĞµĞ»ĞµĞ³Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½Ğ¸Ñ Ğ²Ğ»Ğ°Ğ´ĞµĞ»ÑŒÑ†Ğ° Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°)",
-        "reviewedAt": "2026-12-17T19:00:40Z"
-      }
-    },
-    {
-      "id": "ew-0062",
-      "path": "assets/vocabulary/ew-0062.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "4c52c1b96047195dfb61c2722d9af4cf6d69e1aab9518c2609a32a504974d177",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-e1e6aa25-20a6-49b2-9ee4-6644e1826533",
-        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0062; sha256=5cf719227dfa6e26f564fe3fe4e9710b060a6633559a1b6c8402ad5de50d3192",
-        "reviewer": "ChatGPT (Ğ¿Ğ¾ Ğ´ĞµĞ»ĞµĞ³Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½Ğ¸Ñ Ğ²Ğ»Ğ°Ğ´ĞµĞ»ÑŒÑ†Ğ° Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°)",
-        "reviewedAt": "2026-12-17T19:00:40Z"
-      }
-    },
-    {
-      "id": "ew-0063",
-      "path": "assets/vocabulary/ew-0063.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "fd7cfb06654935a5e90773ebbe0cccceb88aa0fa67c351b055d203b359507219",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-d2162a44-1c72-46f3-bd8b-7796d7f10ccf",
-        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0063; sha256=2a23b6ae434c9bd808cd0db985c8ab1903192125813959a82a83c47f8f3df75a",
-        "reviewer": "ChatGPT (Ğ¿Ğ¾ Ğ´ĞµĞ»ĞµĞ³Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½Ğ¸Ñ Ğ²Ğ»Ğ°Ğ´ĞµĞ»ÑŒÑ†Ğ° Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°)",
-        "reviewedAt": "2026-12-17T19:00:40Z"
-      }
-    },
-    {
-      "id": "ew-0064",
-      "path": "assets/vocabulary/ew-0064.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "c7690f65bff52c8e52707e9009a26b1fa4bcb9caf5649c0086e08deb43c2e81e",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-2dde8a0a-ee56-4af8-99ea-17f7fb2189c8",
-        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0064; sha256=89430b5cceb20164c9a09ff448816d2438682a22876a54d5872eb302344ef66d",
-        "reviewer": "ChatGPT (Ğ¿Ğ¾ Ğ´ĞµĞ»ĞµĞ³Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½Ğ¸Ñ Ğ²Ğ»Ğ°Ğ´ĞµĞ»ÑŒÑ†Ğ° Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°)",
-        "reviewedAt": "2026-12-17T19:00:40Z"
-      }
-    },
-    {
-      "id": "ew-0065",
-      "path": "assets/vocabulary/ew-0065.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "eccb82698adbe75079521dfabaae7969c7a3bc3c00abaeec7fe9b32ed445338b",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-646807cf-efe4-4f03-8817-e2b180423ccb",
-        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0065; sha256=e5bf61266e8053aa4b0a77853b1a68ff060a2aa3b1ebc9bb052dac08c9c1c784",
-        "reviewer": "ChatGPT (Ğ¿Ğ¾ Ğ´ĞµĞ»ĞµĞ³Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½Ğ¸Ñ Ğ²Ğ»Ğ°Ğ´ĞµĞ»ÑŒÑ†Ğ° Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°)",
-        "reviewedAt": "2026-12-17T19:00:40Z"
-      }
-    },
-    {
-      "id": "ew-0066",
-      "path": "assets/vocabulary/ew-0066.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "9eb817e3c8bfb5a04b34a24de382b4e988346bcc1506a54d4c61d5ac10258806",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-797e6d15-45f9-472c-9c3b-742854457cff",
-        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0066; sha256=bf9009fcfa175073cade409c827899949d9ce4592830ec9393a58007ae531298",
-        "reviewer": "ChatGPT (Ğ¿Ğ¾ Ğ´ĞµĞ»ĞµĞ³Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½Ğ¸Ñ Ğ²Ğ»Ğ°Ğ´ĞµĞ»ÑŒÑ†Ğ° Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°)",
-        "reviewedAt": "2026-12-17T19:00:40Z"
-      }
-    },
-    {
-      "id": "ew-0067",
-      "path": "assets/vocabulary/ew-0067.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "33dab4cb0ebe413abc92556bbd21166039a2c9dcc20c2c6b29571b495d5e43ae",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-251c0edb-9a2c-4e84-a393-7c47b854da73.png",
-        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0067; ĞŸÑ€Ğ¾Ğ¼Ğ¿Ñ‚ Ğ¿Ğ¾Ğ´Ğ³Ğ¾Ñ‚Ğ¾Ğ²Ğ»ĞµĞ½ Ğ¿Ğ¾ ÑƒĞºĞ°Ğ·Ğ°Ğ½Ğ½Ğ¾Ğ¼Ñƒ visual brief Ğ¸ Ğ°Ğ´Ğ°Ğ¿Ñ‚Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½ Ğ´Ğ»Ñ ImageGen; Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ°Ñ Ñ„Ğ¾Ñ€Ğ¼ÑƒĞ»Ğ¸Ñ€Ğ¾Ğ²ĞºĞ° Ğ·Ğ°Ğ¿Ñ€Ğ¾ÑĞ° Ğ½Ğµ Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ° Ğ² PNG-Ğ¼ĞµÑ‚Ğ°Ğ´Ğ°Ğ½Ğ½Ñ‹Ğµ.",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T08:44:36Z"
-      }
-    },
-    {
-      "id": "ew-0068",
-      "path": "assets/vocabulary/ew-0068.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "22e33059419ec53892e8ee93bed8fd272313dd3e62aaf4233ff38e9cb67ba0c4",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-b535b5a5-da02-421f-9da4-c7cb814b718a",
-        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0068; sha256=cb54ed8e913cd338058675659c8a6b95642bd7740a5f96b8bb5d8e995beac526",
-        "reviewer": "ChatGPT (Ğ¿Ğ¾ Ğ´ĞµĞ»ĞµĞ³Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½Ğ¸Ñ Ğ²Ğ»Ğ°Ğ´ĞµĞ»ÑŒÑ†Ğ° Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°)",
-        "reviewedAt": "2026-12-17T19:00:40Z"
-      }
-    },
-    {
-      "id": "ew-0069",
-      "path": "assets/vocabulary/ew-0069.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "e12cf5eed8ed93b976c096449f46327a4f7625266b2be9abd85155398637ff17",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-41fb50dd-56cb-4d53-8acf-ca92ab6a4b58",
-        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0069; sha256=9c08fe29f02044361b1d3b2623dd1b91aed249769b727d5bd455f61dfcac3f63",
-        "reviewer": "ChatGPT (Ğ¿Ğ¾ Ğ´ĞµĞ»ĞµĞ³Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½Ğ¸Ñ Ğ²Ğ»Ğ°Ğ´ĞµĞ»ÑŒÑ†Ğ° Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°)",
-        "reviewedAt": "2026-12-17T19:00:40Z"
-      }
-    },
-    {
-      "id": "ew-0070",
-      "path": "assets/vocabulary/ew-0070.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "9810071b313df6a592f21d426910f5cc8d789ff442fd64a93082f832c1ba1d78",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-cc93febe-e501-4736-9805-d26c4ab32622",
-        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0070; sha256=d6fa83d67aab5552fc576411ce894e66ca060641d85718b187cc10f988e7c38e",
-        "reviewer": "ChatGPT (Ğ¿Ğ¾ Ğ´ĞµĞ»ĞµĞ³Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½Ğ¸Ñ Ğ²Ğ»Ğ°Ğ´ĞµĞ»ÑŒÑ†Ğ° Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°)",
-        "reviewedAt": "2026-12-17T19:00:40Z"
-      }
-    },
-    {
-      "id": "ew-0071",
-      "path": "assets/vocabulary/ew-0071.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "202d42c8af615f3719899a9078f3eebd78d560423368428d6cc250381019f202",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-0a55c492-6dd9-4cb8-a8c7-1a9c8afe53a5.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0071; sha256=5b00645678115c34744b752d3af7cb5a008b6bd0b653f58ac1d785aaa95c56fa",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0072",
-      "path": "assets/vocabulary/ew-0072.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "ecac989e6bbdcd676eb7835d3c36b897376dabf7541fc702288a02c2b8287c18",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-dbde30be-d733-4694-b4a4-ae009f1ab9cd.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0072; sha256=0262bbe0bcee09a0bec1cb1c8fad6180595aa2913009224d8c9593228e81a9f6",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0073",
-      "path": "assets/vocabulary/ew-0073.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "cc98252e8972742f71188af97675a6069e0d7ad64092256367ca07845e4f1324",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-270e5d88-e488-41c4-bc82-763e7f757c3a.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0073; sha256=2d7039aef4ec7fb3af8c1821b98cae784dc4371577678d19ebf09d57e9703499",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0074",
-      "path": "assets/vocabulary/ew-0074.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "248c124a9362d651ceba06ac9dbb86ef7a5d4415b213bc59aafa57f62644af3b",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-63ba390e-5c9d-4f6d-abbc-384542f620b9.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0074; sha256=d62046c9930676c9acdbdacad92214d4660d7df3c3548966dc02bdc0f0e3f171",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0075",
-      "path": "assets/vocabulary/ew-0075.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "41ae7184fef6701883903e25ab7c6ecac2a0ffc19cc0f69b04b02c69b5396129",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-26da5086-5d8e-4c59-a5e0-d0cb741e0c06.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0075; sha256=819b16d1922c1c46a6254adf5d4a9e43bd858ec86c47c26638e479329ee13efa",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0076",
-      "path": "assets/vocabulary/ew-0076.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "12e16851790fb6094e09cbf0964775661d0526d1ceb785ea7e9afd0b43df66d2",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-5c09df46-482e-410b-9dd9-a44a7a3b02f9.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0076; sha256=e457f3f5913c026b412fe7c97d197c2b8ca71ab399b7310ca3376efefaea94e7",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0077",
-      "path": "assets/vocabulary/ew-0077.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "5fc5896b96f6c253320498e961b755c9a830df4b48dcc0b19802716c31e6aa7a",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-d0887894-2d73-4ce2-8a7a-6affac3750ee.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0077; sha256=94ddbb535614133fd5fe9c4be30c9216df476637f65b7f30c246158d9cd61c55",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0078",
-      "path": "assets/vocabulary/ew-0078.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "9fba7d12a7767d3d3e5af4501aef663707b96ff0218fa722f4ee50b34b9a5e1d",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-ad3de504-d718-471f-b127-26ab69df15d5.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0078; sha256=00e611b60c2c01c688a6f4b5ade49dc8e0b5cc7ea1ff65d0f42d6bf922016333",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0079",
-      "path": "assets/vocabulary/ew-0079.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "f081d9e1d678a0ca980c427f7670a547b1888a96f12f381eb10e87afbfce91ae",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-d344f307-9b8c-4757-bb25-9472e9fafea5.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0079; sha256=f456076ab252401783584afaa89235f58da0aea8a82cd2db65143410567c3a1b",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0080",
-      "path": "assets/vocabulary/ew-0080.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "1d5071c5939c50d295b6735e08c2743a3ff2c4dc2f1937f92735d9026ec27996",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-c3850e99-cb55-48b7-9a87-d835efc2c072.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0080; sha256=8527a403045416cc25befdb65bbe7cbde237af2c7595f5a1496ca7e24b30e7e0",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0081",
-      "path": "assets/vocabulary/ew-0081.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "0ad0a1f44ed18887610308160b55fe1698323913930adca3a9a42a501e768b86",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-6ff1c763-b9ff-4810-b1c2-3602a7cfe994.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0081; sha256=df101a58e1f1ed2f6cd03138bf5dfe2b74e4e5adb76ce067c36f70c5fe0ff33a",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0082",
-      "path": "assets/vocabulary/ew-0082.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "d2111fb1661cb56c634376bb2b00c6cdade9e349f6280f223f397d1bb1d7c324",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-046be347-57a2-49ba-a715-2d63d9496ce5.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0082; sha256=42561d570f20fe4d7183210b96a4b5c603ee3631bf12e2b27e483f0de2734c44",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0083",
-      "path": "assets/vocabulary/ew-0083.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "f1c66c425389933e6aa84398ac7a432bdbb42abcbae167e9b41d660372b475c2",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-00563a84-4f06-4116-a9bb-6c329dae51b1.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0083; sha256=995dbc1d0a463d5f07fa5a462bc0d11d19ed0b969d0e1582ffee2a5852c15d76",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0084",
-      "path": "assets/vocabulary/ew-0084.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "6ab52d7aa274c9e2fd7bc24a0302d7b56bbf312465bccdd14383b82506558f30",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-ecdbca11-1f2d-4b11-b5e0-4bec32026bea.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0084; sha256=d8b5f00053f1b822ec38e70febdba5e4d8a7387eb7f4b233d0218451c2a1ad07",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0085",
-      "path": "assets/vocabulary/ew-0085.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "e6df1b3c8ff90f835c7024b43831a5cfe6a08372f9f3cb8eff100ce2b92aa59f",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "Built-in image_gen.imagegen",
-        "toolVersion": "Version is not exposed by the tool response",
-        "referenceId": "exec-f9f0caa8-b1d3-4f90-9e70-fe0bd3050d39.png",
-        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0085; sha256=9c5990a4f55cc0a69e68aaae514c5c200946a71826991705712f2762f17641d0",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-18T04:50:18Z"
-      }
-    },
-    {
-      "id": "ew-0086",
-      "path": "assets/vocabulary/ew-0086.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0087",
-      "path": "assets/vocabulary/ew-0087.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-58ae22f6-a63e-4189-bab9-b434fbea59ef.png",
-        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0087; ĞŸÑ€Ğ¾Ğ¼Ğ¿Ñ‚ Ğ¿Ğ¾Ğ´Ğ³Ğ¾Ñ‚Ğ¾Ğ²Ğ»ĞµĞ½ Ğ¿Ğ¾ ÑƒĞºĞ°Ğ·Ğ°Ğ½Ğ½Ğ¾Ğ¼Ñƒ visual brief Ğ¸ Ğ°Ğ´Ğ°Ğ¿Ñ‚Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½ Ğ´Ğ»Ñ ImageGen; Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ°Ñ Ñ„Ğ¾Ñ€Ğ¼ÑƒĞ»Ğ¸Ñ€Ğ¾Ğ²ĞºĞ° Ğ·Ğ°Ğ¿Ñ€Ğ¾ÑĞ° Ğ½Ğµ Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ° Ğ² PNG-Ğ¼ĞµÑ‚Ğ°Ğ´Ğ°Ğ½Ğ½Ñ‹Ğµ.",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T08:44:36Z"
-      }
-    },
-    {
-      "id": "ew-0088",
-      "path": "assets/vocabulary/ew-0088.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0089",
-      "path": "assets/vocabulary/ew-0089.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0090",
-      "path": "assets/vocabulary/ew-0090.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0091",
-      "path": "assets/vocabulary/ew-0091.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0092",
-      "path": "assets/vocabulary/ew-0092.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0093",
-      "path": "assets/vocabulary/ew-0093.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0094",
-      "path": "assets/vocabulary/ew-0094.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0095",
-      "path": "assets/vocabulary/ew-0095.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0096",
-      "path": "assets/vocabulary/ew-0096.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0097",
-      "path": "assets/vocabulary/ew-0097.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0098",
-      "path": "assets/vocabulary/ew-0098.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0099",
-      "path": "assets/vocabulary/ew-0099.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0100",
-      "path": "assets/vocabulary/ew-0100.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0101",
-      "path": "assets/vocabulary/ew-0101.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "ce3270d6f6a86dcf0f738b3e7d85eb80eee0f5a847070a40aa617752495fd674",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-dc9e71c6-44d6-49b6-9187-79bb09215a65.png",
-        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0101; ĞŸÑ€Ğ¾Ğ¼Ğ¿Ñ‚ Ğ¿Ğ¾Ğ´Ğ³Ğ¾Ñ‚Ğ¾Ğ²Ğ»ĞµĞ½ Ğ¿Ğ¾ ÑƒĞºĞ°Ğ·Ğ°Ğ½Ğ½Ğ¾Ğ¼Ñƒ visual brief Ğ¸ Ğ°Ğ´Ğ°Ğ¿Ñ‚Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½ Ğ´Ğ»Ñ ImageGen; Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ°Ñ Ñ„Ğ¾Ñ€Ğ¼ÑƒĞ»Ğ¸Ñ€Ğ¾Ğ²ĞºĞ° Ğ·Ğ°Ğ¿Ñ€Ğ¾ÑĞ° Ğ½Ğµ Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ° Ğ² PNG-Ğ¼ĞµÑ‚Ğ°Ğ´Ğ°Ğ½Ğ½Ñ‹Ğµ.",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T08:44:36Z"
-      }
-    },
-    {
-      "id": "ew-0102",
-      "path": "assets/vocabulary/ew-0102.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0103",
-      "path": "assets/vocabulary/ew-0103.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0104",
-      "path": "assets/vocabulary/ew-0104.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0105",
-      "path": "assets/vocabulary/ew-0105.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0106",
-      "path": "assets/vocabulary/ew-0106.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0107",
-      "path": "assets/vocabulary/ew-0107.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0108",
-      "path": "assets/vocabulary/ew-0108.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0109",
-      "path": "assets/vocabulary/ew-0109.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0110",
-      "path": "assets/vocabulary/ew-0110.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0111",
-      "path": "assets/vocabulary/ew-0111.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0112",
-      "path": "assets/vocabulary/ew-0112.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0113",
-      "path": "assets/vocabulary/ew-0113.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0114",
-      "path": "assets/vocabulary/ew-0114.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0115",
-      "path": "assets/vocabulary/ew-0115.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0116",
-      "path": "assets/vocabulary/ew-0116.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0117",
-      "path": "assets/vocabulary/ew-0117.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0118",
-      "path": "assets/vocabulary/ew-0118.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0119",
-      "path": "assets/vocabulary/ew-0119.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0120",
-      "path": "assets/vocabulary/ew-0120.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0121",
-      "path": "assets/vocabulary/ew-0121.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-1014afb1-a80f-4480-a25f-2911012c4397.png",
-        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0121; ĞŸÑ€Ğ¾Ğ¼Ğ¿Ñ‚ Ğ¿Ğ¾Ğ´Ğ³Ğ¾Ñ‚Ğ¾Ğ²Ğ»ĞµĞ½ Ğ¿Ğ¾ ÑƒĞºĞ°Ğ·Ğ°Ğ½Ğ½Ğ¾Ğ¼Ñƒ visual brief Ğ¸ Ğ°Ğ´Ğ°Ğ¿Ñ‚Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½ Ğ´Ğ»Ñ ImageGen; Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ°Ñ Ñ„Ğ¾Ñ€Ğ¼ÑƒĞ»Ğ¸Ñ€Ğ¾Ğ²ĞºĞ° Ğ·Ğ°Ğ¿Ñ€Ğ¾ÑĞ° Ğ½Ğµ Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ° Ğ² PNG-Ğ¼ĞµÑ‚Ğ°Ğ´Ğ°Ğ½Ğ½Ñ‹Ğµ.",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T08:44:36Z"
-      }
-    },
-    {
-      "id": "ew-0122",
-      "path": "assets/vocabulary/ew-0122.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0123",
-      "path": "assets/vocabulary/ew-0123.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0124",
-      "path": "assets/vocabulary/ew-0124.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0125",
-      "path": "assets/vocabulary/ew-0125.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0126",
-      "path": "assets/vocabulary/ew-0126.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0127",
-      "path": "assets/vocabulary/ew-0127.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0128",
-      "path": "assets/vocabulary/ew-0128.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0129",
-      "path": "assets/vocabulary/ew-0129.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0130",
-      "path": "assets/vocabulary/ew-0130.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0131",
-      "path": "assets/vocabulary/ew-0131.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0132",
-      "path": "assets/vocabulary/ew-0132.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0133",
-      "path": "assets/vocabulary/ew-0133.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-00ad0713-c8d2-49fe-875c-5356e0715428.png",
-        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0133; ĞŸÑ€Ğ¾Ğ¼Ğ¿Ñ‚ Ğ¿Ğ¾Ğ´Ğ³Ğ¾Ñ‚Ğ¾Ğ²Ğ»ĞµĞ½ Ğ¿Ğ¾ ÑƒĞºĞ°Ğ·Ğ°Ğ½Ğ½Ğ¾Ğ¼Ñƒ visual brief Ğ¸ Ğ°Ğ´Ğ°Ğ¿Ñ‚Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½ Ğ´Ğ»Ñ ImageGen; Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ°Ñ Ñ„Ğ¾Ñ€Ğ¼ÑƒĞ»Ğ¸Ñ€Ğ¾Ğ²ĞºĞ° Ğ·Ğ°Ğ¿Ñ€Ğ¾ÑĞ° Ğ½Ğµ Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ° Ğ² PNG-Ğ¼ĞµÑ‚Ğ°Ğ´Ğ°Ğ½Ğ½Ñ‹Ğµ.",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T08:44:36Z"
-      }
-    },
-    {
-      "id": "ew-0134",
-      "path": "assets/vocabulary/ew-0134.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0135",
-      "path": "assets/vocabulary/ew-0135.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0136",
-      "path": "assets/vocabulary/ew-0136.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0137",
-      "path": "assets/vocabulary/ew-0137.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0138",
-      "path": "assets/vocabulary/ew-0138.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0139",
-      "path": "assets/vocabulary/ew-0139.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0140",
-      "path": "assets/vocabulary/ew-0140.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0141",
-      "path": "assets/vocabulary/ew-0141.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0142",
-      "path": "assets/vocabulary/ew-0142.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0143",
-      "path": "assets/vocabulary/ew-0143.webp",
-      "status": "approved",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": "7b0a53069999929f5af9c59f5c4847fcf4d51e13d5d829ba0f3cacaf99361d50",
-      "provenance": {
-        "creationMethod": "model",
-        "tool": "OpenAI ImageGen, Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ½Ñ‹Ğ¹ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚ ChatGPT",
-        "toolVersion": "Ğ’ĞµÑ€ÑĞ¸Ñ ÑĞµÑ€Ğ²Ğ¸ÑĞ° Ğ½Ğµ Ğ¿Ñ€ĞµĞ´Ğ¾ÑÑ‚Ğ°Ğ²Ğ»ÑĞµÑ‚ÑÑ Ğ¸Ğ½ÑÑ‚Ñ€ÑƒĞ¼ĞµĞ½Ñ‚Ğ¾Ğ¼",
-        "referenceId": "exec-6d4246cc-77d2-4d49-92ee-2b04521961bc.png",
-        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0143; ĞŸÑ€Ğ¾Ğ¼Ğ¿Ñ‚ Ğ¿Ğ¾Ğ´Ğ³Ğ¾Ñ‚Ğ¾Ğ²Ğ»ĞµĞ½ Ğ¿Ğ¾ ÑƒĞºĞ°Ğ·Ğ°Ğ½Ğ½Ğ¾Ğ¼Ñƒ visual brief Ğ¸ Ğ°Ğ´Ğ°Ğ¿Ñ‚Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½ Ğ´Ğ»Ñ ImageGen; Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ°Ñ Ñ„Ğ¾Ñ€Ğ¼ÑƒĞ»Ğ¸Ñ€Ğ¾Ğ²ĞºĞ° Ğ·Ğ°Ğ¿Ñ€Ğ¾ÑĞ° Ğ½Ğµ Ğ²ÑÑ‚Ñ€Ğ¾ĞµĞ½Ğ° Ğ² PNG-Ğ¼ĞµÑ‚Ğ°Ğ´Ğ°Ğ½Ğ½Ñ‹Ğµ.",
-        "reviewer": "Ğ’Ğ»Ğ°Ğ´ĞµĞ»ĞµÑ† Ğ¿Ñ€Ğ¾ĞµĞºÑ‚Ğ°",
-        "reviewedAt": "2026-12-15T08:44:36Z"
-      }
-    },
-    {
-      "id": "ew-0144",
-      "path": "assets/vocabulary/ew-0144.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0145",
-      "path": "assets/vocabulary/ew-0145.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0146",
-      "path": "assets/vocabulary/ew-0146.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0147",
-      "path": "assets/vocabulary/ew-0147.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0148",
-      "path": "assets/vocabulary/ew-0148.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0149",
-      "path": "assets/vocabulary/ew-0149.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    },
-    {
-      "id": "ew-0150",
-      "path": "assets/vocabulary/ew-0150.webp",
-      "status": "planned",
-      "width": 512,
-      "height": 512,
-      "format": "webp",
-      "sha256": null,
-      "provenance": null
-    }
-  ]
-}
+YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíß^ºé:-jZ.¶›­–)Ş³W°¢'66†VÖfW'6–öâ#¢À¢'7G–ÆUfW'6–öâ#¢#ã"À¢&76WG2#¢°¢°¢&–B#¢&WrÓ"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&cv#cfvCVf&–C3“C#s&FVf#vC“sSVcC&3#vC3–3SS““ƒ3VC“3ƒcCCvfb"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÖS†ffSF"Ó&ÓFv2Ó““V2ÖcS“ƒccsF‚çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#õTõÄRæÖB6WrÓ²6†#ScÓCSƒVc3c3cscƒS&CVCff6#&#&VfCC–3“ƒCS6S“6“†FFC33s&S#Sƒ"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUC£3c£3u¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ""À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ"çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#F3†C#6CS3ƒ&6f##v“3“SCƒS“f#“66F3&Cs3ScSCcsffS&SVcƒ6B"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó6Cƒ3SS“Övf2ÓC–S"Ö##ƒrÓcScc3CƒS–cBçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#õTõÄRæÖB6WrÓ#²6†#ScÖ#c“3–6#CS6&VFCvFffc“Sf&#ScsC#c&3–&fCcc#ƒS“†#†663fc&SF""À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUC£3c£3u¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ2"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ2çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#sf&SC#cv#SV&&&#SV6SC&S“33ƒ63ƒFVVcƒssV36CC“f#ƒ6C3S#3ƒ#"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ö33S36ÓS&ÓFvbÖ#f6"ÓfSfS3C–S##’çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#õTõÄRæÖB6WrÓ3²6†#ScÓ&fCCƒ“3–6CV“c#scSƒ“s“3VFf3&3“SS6#“cƒ“fcF3#“cƒFVf3f#svf""À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUC£3c£3u¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓB"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓBçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#cCS#&cƒ–3†6S#c“FCSV&CfF6CvSFc6Cc6#ff#ƒCfSCCc†fc#C“ƒCf2"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó3“cƒfSFÓƒff2ÓC&FbÓ“rÖC3S#"çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#õTõÄRæÖB6WrÓC²6†#ScÖs“–3†c#&#sv3CSsSC3SF#fc#–cScv3ƒ6&C#ƒ–6cV3“SS3Ff6F2"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUC£3c£3u¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓR"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓRçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#c†33cV#c6S†Cc“c#C†3–Cc#“ƒ“CV3ƒvCc†#ƒ63C†S&S3c3VS#–fc‚"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ö3†3FFcrÓ#v3bÓC“rÓ–SÓcCƒSƒF63S–C"çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#õTõÄRæÖB6WrÓS²6†#ScÖcc6V&cCSS6#C#†cCs†cƒv&3c†cc&#“6VV#“†3#“–SV#v&S2"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUC£3c£3u¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓb"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓbçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#““fff&Cvc–c&6#&3C6cs–3FCSS–cvS“3–3VS##&S#3–c–C“&&S3S‚"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓCcFfccbÓVSsÓFc3rÖÖS“&&fF#fbçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#õTõÄRæÖB6WrÓc²6†#ScÓ#&Fc–3#fVf3ƒS3“s–SFCVc#3†SV#cf6Ssƒ†VfS†F#6V#“&#CV66f&2"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUC£3c£3u¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓr"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓrçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#ƒCSs#SƒsSFfV&3c&SsC3#c&3CS#–#†fCc#F3ƒf#3“C“C““CCƒ3’"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ós3Fcs#SÖ3vÓCƒ“’Ö#“2Óc#“3C3†3CF6bçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#õTõÄRæÖB6WrÓs²6†#ScÓccf#†C3sC#33cVCƒ63#6#ScS–C†cCc–3#3v#ƒcv3v3c&FVfC–3VVSC"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUC£3c£3u¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ‚"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ‚çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#f#“6SCcSFVC##vS&#S&#CF#ƒcs#6&Cs3C#s663s–V6V#†3s33&#"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ö3&f6C–Ö&FSÓCVRÓ†Vc2ÖF#6F&3#C3çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#õTõÄRæÖB6WrÓƒ²6†#ScÓ&CcsfS#ƒCƒC#c–S#Cfcƒ6#†cFF&F&3“&C#Vf3ƒCSVC3–VV#“SScVsr"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUC£3c£3u¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ’"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ’çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#333†#f3“6SS6ScS“fc3C†vfcCSs–6&cfSV3F##†cCsv#“FVCScV&B"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ö6#scFFRÖ3SRÓFf3RÓ“cRÓC–c“c63ff#sBçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#õTõÄRæÖB6WrÓ“²6†#ScÓCSv&CC–Fff6FSvc##†Sv&F6f&“sCCfSc3fS–c&63#C&C3&F&V66B"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUC£3c£3u¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&CsS#s–#Vcƒ3ƒƒ3CVVccS3Fc–f6F&C–c†3Sf##†SFC#ƒ†F3v†6c#f3B"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Óc“ƒ–S#c2Ó&3ÓFC†bÖ–BÓ“CfFC&fcS‚çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#õTõÄRæÖB6WrÓ²6†#ScÓcs&SFfCc#C–c†3cs#&33ƒ#S3VC†VvFS3†#&V3sƒ6cfvcS3‚"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUC£3c£3u¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢##C3&Cƒsc#s3SSSsfSCc“vS6#csvV#&cƒC†cV#6SƒSsfVcf&&""À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó#c“–#s‚Ö#“vBÓC†CÖF2Ó3sc##F#SSçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#%ô„ôÔRæÖB6WrÓ²6†#ScÓCsv6CS#ƒ#“–f33c&6Vc–3S&cC–3SVc#f&#F&S“Cƒƒ““†SvCƒ–b"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCS£#s£…¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ""À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ"çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#C–F&c3†FC#C†ffƒfc“6Cs“3F#63s3Ss†fF#“v&FFF#VS&&CcC66B"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó3s“†S6bÖFSs’ÓFF#2ÖCc’ÖF6SCƒF#Cf62çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#%ô„ôÔRæÖB6WrÓ#²6†#ScÓ“C3C3vC†6&SvF#ƒv3c3s–6FSs6cCv3#Sƒ3†C6SCf6&c#Cc6#Cs3#b"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCS£#s£…¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ2"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ2çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&SVV#“SfVc&SVFcc&S#cS#Sƒ†f&6S#ƒF#&#3#“svS“SVVcFVSS6VB"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓS33s‚Ö&F3’ÓCc‚Ö#s"Ó#VFcƒ3–#bçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#%ô„ôÔRæÖB6WrÓ3²6†#ScÓ6c&#fsSƒ&fccCF#cVsVc3#fCCFf6V33v6#F663Cc36SS&###SSvfb"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCS£#s£…¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓB"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓBçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#S&C&#ƒfV#3cSfcSf#&SvV#cSFf#S&ScSƒ3SVScƒcSSss–fS6&#c3’"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó3#3ƒ†2ÓC#SbÓCsRÓƒC–ÖcƒscFC3#ƒFRçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#%ô„ôÔRæÖB6WrÓC²6†#ScÓCs–S3FCƒSC†#s&C3#“f3v#FSFV6C“ff#s#†#s6&SF“6Cƒ““&&V3‚"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCS£#s£…¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓR"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓRçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢##VVVS#†336cƒVVfSf†cCCsCƒ–3#33ƒC#–3C3ƒ6V#3V#†3ƒFB"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Öc6C3“S’ÖcBÓFC’Ó†cSBÓCVf66#&c#‚çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#%ô„ôÔRæÖB6WrÓS²6†#ScÖCfc#vCƒSSCCCcSƒ†S3c&SvC–63Cc3SS3#ƒvfVc“3†CCFcc“†62"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCS£#s£…¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓb"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓbçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&Sf#SSVScsS†#–Sv6f#F&CSSc–Cƒ#Vf&&V3CCSS33ƒ#ƒcvFCVC&S†&2"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Öc33bÖf&c‚ÓCBÖ&bÓ&c–#ƒs6cf3&2çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#%ô„ôÔRæÖB6WrÓc²6†#ScÖ3s#–6Ss†fSƒCs–VS6#†&#FCƒ†c“&f3CS“fC–SFc&S3FV#CCCcV3SR"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCS£#s£…¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓr"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓrçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#cvV#vS&&&#c–FSƒƒ“†c3CV3c“fcsSV3vCS––3–6“sF3#cs3C“B"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó3C&3BÖ###RÓC&CÖ†SÓcƒVSc#fS#çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#%ô„ôÔRæÖB6WrÓs²6†#ScÓcS6V#ƒcsƒc–Sf##3#VCƒƒ3SfS&6F3CsF#†VCƒS“sfF#v6C36S–cS"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCS£#s£…¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ‚"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ‚çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&fV66FS3“SVS†f##VFf3F#–6Cƒ†3S#SC†##†SfcCƒ6C†CSS&cCr"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÖVScs62Ö&3rÓC6Ó†VÓ“Cc–C#&Fçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#%ô„ôÔRæÖB6WrÓƒ²6†#ScÓ3ƒcSfc6vCVSƒ3#3scScV#ƒSS“fS†#–s&&S3f#fS–&636C6""À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCS£#s£…¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ’"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ’çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#S3SS†fcƒfVV“ƒ3SfCCfc#v#33ƒs#scF“ffcvS“V3vF3&S3r"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÖF#c#cƒrÖc#&"ÓCcs’Ó“3sRÓcs–&c63F2çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#%ô„ôÔRæÖB6WrÓ“²6†#ScÓ6#s3C“S&3vC&ffCc3ss“#S#ƒ“–#3f3F6fSCC3CC&C&Fcs#F“Ssr"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCS£#s£…¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ#"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ#çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#V&&f63#s–fc“6&FVcc“#33#S“ƒCVF&cvCC““–ff&ƒC3f#3#&36CfF""À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓVcƒfc–bÖf#fbÓCC6RÓ–6#2Óƒƒf3“s“3Fçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#%ô„ôÔRæÖB6WrÓ#²6†#ScÓ#SScvCf#f3sƒ6#3ƒs66fSfcC3#s“C#–f##fCffsFV33s–&SCfS3""À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCS£#s£…¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ#"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ#çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#s#cF##ƒ&&FsSƒ†cfC&cSv3ƒcccƒ##6f3f#6C†6V#s“FFfƒv3c#V"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó#6#S#–BÓCƒCbÓC3cÖ#62ÖfFF†CV&3rçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#5ôdôôBæÖB6WrÓ#²6†#ScÓ#“#s–SƒcvSc†VV3–cc6ff3“vSS#ƒsVfC““c3cc3&c63#“–SC6FVSVR"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCs£Cƒ£5¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ#""À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ#"çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#c“s†cƒ–6V–CFS6Vc#c#fSSs†3S3“ƒƒ“6fCsc–FFc“#c“ƒƒCF#ƒƒ""À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓsfcC6F"ÖVfc"ÓC–Ó–6S’ÓVSC–6Cf3ƒv"çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#5ôdôôBæÖB6WrÓ##²6†#ScÖVcfS3c#s&S3†v“–&#vCƒ33##sSCc“†#c3VSv&6sv3cƒcsF""À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCs£Cƒ£5¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ#2"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ#2çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&“6cS3&fCS6fCVC“sƒc#fS#3s&#c6Sƒ#6c†#ƒC#6FCSc6c#“VcFSSB"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓVCVs"ÓSFbÓCF#"Ó“c–"ÓV3–fcS6fBçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#5ôdôôBæÖB6WrÓ#3²6†#ScÖ#svsc#6Vf&†&#s#sc#“&S“CF#Cc6C“fCV&6c#ƒssc#–f&6Cƒ&R"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCs£Cƒ£5¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ#B"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ#BçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&C3fC3ƒFfC&#SCSsfS#VfS33ƒfcSSscCcC#c36V“FC#c#v3SSFF"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ós“fSSssbÓ#2ÓC&2Óƒ“rÖ&fC3sf#ƒçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#5ôdôôBæÖB6WrÓ#C²6†#ScÓ&S#–C†##C3##fCScƒƒvC–cCF6##–F&#ƒSscCFS“–3ƒ3SC†cS“ƒr"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCs£Cƒ£5¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ#R"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ#RçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#†6cƒƒ–3CVCvcvC66cf6VfF#CSc†#&CC“vCsV&FSFfCc#s&VC&336b"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓV#fFS“Ó3ƒƒÓFV#bÓ–S–BÖ336&CvSv6SBçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBõ$TdU$Tä4Uõ$ôÕE2æÖB6WrÓ#S²	ıíÍı"ıíM=í-í-½]Òıâ=­}İİíÍ2f—7VÂ'&–Vb‚Mı-í-ÒM½ò–ÖvTvVã²]íMİòMíÍ=½í-­}ıíİR--í]İ"ärİÍ]-Mİİ½Râ"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCƒ£CC£3e¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ#b"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ#bçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&6VC–3c–f333##F33fC3ƒC6#c3†cvffV3Sƒ&3““S†Cv##Vcs&VCR"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó&C†"Ö6cRÓF#ƒÖ#ƒ‚Ö6#s#–CV33CRçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#5ôdôôBæÖB6WrÓ#c²6†#ScÓ“†cSVCVC#c“†Vcƒs&&3##–36###fFVcƒfSC#cvVs“†3“#s3F3&VcC“F""À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCs£Cƒ£5¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ#r"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ#rçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#†6#f#fC&3Cv&V3ƒ#css#cV3cF#scV&c&F6C#3Ccs†&#6cs“FSvc#v##3F"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó6Cv#VVBÓc–bÓF#SRÓ†#RÓVc6C6fSƒRçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#5ôdôôBæÖB6WrÓ#s²6†#ScÓ6cSFSfFSv36FSffC633V36SSF3FF6Vcƒ†Cs““ss“&c#S“3C†cCr"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCs£Cƒ£5¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ#‚"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ#‚çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&S†f#C#ƒvc3†Cƒ#&FCƒC&##FF#V6S“–#–VScS3†#3v3sc3R"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ö6FCvCcc2ÖCv#RÓFcƒÓƒs2ÓsVS†cV3&f"çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#5ôdôôBæÖB6WrÓ#ƒ²6†#ScÓSS“–cFSƒscsSscC#&6S6SS3ƒVS“3vcF#SC3Cƒ#cFC3C#V&6#2"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCs£Cƒ£5¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ#’"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ#’çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&Sƒ†c“6c“V&CƒV3s†c“v&Cc#vFf#sf#ff3“cScCC##sc3&#cF&&6SR"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó“s#&cSÖƒ–BÓC–#BÓ“cV"ÓsV66“#V#rçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#5ôdôôBæÖB6WrÓ#“²6†#ScÓ&cSfF&fc“CCF&63–C6#6c36fc“ƒV3ƒ3c#vCScsC6V6SFCSS#†F3C"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCs£Cƒ£5¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ3"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ3çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢##3#s6&3scƒSfcs#&VcƒSc3C–63sc66#sC3ccF3#CS3cFfC–&SsCCB"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ö#C#“–cCrÖ66f2ÓCcƒBÓ“FfbÓC“FVc3cF2çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#5ôdôôBæÖB6WrÓ3²6†#ScÓ&63s3S†cC#SFCCc3Sf#3S–&S3fCcS&&S“ScfSsSvF3C†3cƒ“&3VcS–fB"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCs£Cƒ£5¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ3"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ3çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&fcƒ#“fcVf3–3&Ff#cc†V6fF3SsV3Cff6Vc“V&S6&CsffFfCs3cF3#Cb"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó“ƒ#vFS–ÓcsfRÓCSbÖSÓsƒC63ƒF3c6bçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#EôUdU%”D’æÖB6WrÓ3²6†#ScÓCC“““vF6F3v#6#cSƒ†3c3†3S“s6#–S&3sv&3Fsv#ccS–6cv#C"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeCƒ££¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ3""À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ3"çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&6C3cƒ6SC&CcV#&fCCcC3cC6fCƒS&Vc6S“V3Ccc“#VSCCCsSV&3""À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ós–S3c#bÖ63ƒÓFCc"Ö&VSÖC#†c&3vbçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#EôUdU%”D’æÖB6WrÓ3#²6†#ScÓ&c&6FF&6&f6c&3–cFFFcSf#&&3#–#S#cS–f3cƒ6SCV###c33#R"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeCƒ££¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ32"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ32çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#v3sVV3&3V63V&Vc##3ƒ6F3sF3–3FF6Ss3ƒC“6SV“ff3vf#ƒ‚"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓSV33BÓ3†fÓFS†BÖ#VcÓvfCv6SCS#çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBõ$TdU$Tä4Uõ$ôÕE2æÖB6WrÓ33²	ıíÍı"ıíM=í-í-½]Òıâ=­}İİíÍ2f—7VÂ'&–Vb‚Mı-í-ÒM½ò–ÖvTvVã²]íMİòMíÍ=½í-­}ıíİR--í]İ"ärİÍ]-Mİİ½Râ"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓUCƒ£CC£3e¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ3B"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ3BçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#vvfFfSvvcs“V#ƒ“c†&VFfC#sFFfC&3fVVvVS“&c3fV3sSƒs“S“v#‚"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓfS3scSf2Ó&FBÓCcBÓ†c“’Ó3s6Csƒ“F##C"çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#EôUdU%”D’æÖB6WrÓ3C²6†#ScÓScvV#F&&3#FVC““3“cVcV6C3fSVf6&6#C&cffVSCSff##†f3†VC†""À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeCƒ££¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ3R"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ3RçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#fSV“CVF&#“–3c–3fVc†3F3cFc†ƒCV#s†fCsCCƒƒ6VcS“C#C6#2"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓSSv3cfÓ6SS"ÓF6#Ö&V"ÖcfCcs“cc“Rçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#EôUdU%”D’æÖB6WrÓ3S²6†#ScÓcc#C&#VFƒcs–S#Sv3“ƒƒ“ƒs6#“†c“vV&f&fVSc&33fF&V3&Ss3†S&ƒ"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeCƒ££¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ3b"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ3bçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#†F3“FVSf&SFccS–6#s6fFSFSC“†#“S–fc6366Vcc33s&3ƒc†"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓvV&Vf3‚Öf3&2ÓCfrÓƒS†bÓ3&#Vc#FSvçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#EôUdU%”D’æÖB6WrÓ3c²6†#ScÓS–&F#ƒƒs3†#VCS–V†3vSCVScSƒsV3†cs6FCfFcƒƒSFCcƒcc33""À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeCƒ££¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ3r"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ3rçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#†S#c3ƒS#3#ƒf&C–c†FCv3c3Fff6#–V#cSƒVcCCSfCƒ&#cc3cv66"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÖCcƒcƒ“c‚ÓSfCrÓF3†bÖ&CC2Ö3†FfcV#VcRçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#EôUdU%”D’æÖB6WrÓ3s²6†#ScÓf#c6S&c–F3#vCVf3–V–#V3s“Cfc†6FC“ƒcvcc“†VVcF6S“ff2"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeCƒ££¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ3‚"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ3‚çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#f3v&3S“cƒS3VFCƒccSvCf&c3cV#Ss†#SFSS6#†cƒfcSFFSc#V3##""À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓvcS†##CÓSBÓFc“rÖ#VcBÓC#ssvC–2çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#EôUdU%”D’æÖB6WrÓ3ƒ²6†#ScÖ##CS&c&Fƒ3fC6V#S–3““ƒF3V&cfSSCccsvS3Ss“C“sSv36c36S“b"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeCƒ££¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓ3’"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓ3’çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#fS3F3ƒV3sƒ##Sc“3s“SSFffSV36FS#&3CcvCC#33#ffScf6S†VC2"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó6VC†RÖvfBÓCsbÖVSÓVVf3s3csçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#EôUdU%”D’æÖB6WrÓ3“²6†#ScÖc#3CVCvS#CSVS6Sc“FSC3ƒvfSfF6&6&c3&3†ƒ“#ƒC#cv&S#–CS#s“F"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeCƒ££¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓC"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓCçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#–3Ss†3#ƒsfVS&Fc3#“Fcc#S3&63†S3†#S3fc&CcCsFfC“&3†C6Sf""À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ö–&##3ƒbÖcCrÓF3"Ö#3rÓ&V6V33“3‚çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#EôUdU%”D’æÖB6WrÓC²6†#ScÓ““#–S6V&CCCFCSSfsS“C6F#3“#cfFSS“ƒ3VC#CvCSƒ#"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeCƒ££¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓC"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓCçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&#ScsS“#vc“ƒ&S666V#3f###cV3ƒ3csf3“6Ss#–V3&cc&#cVC“&Sv""À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó“–#v#ƒbÓ3"ÓF#ƒRÖccrÓ#3†S#FCC“ƒçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#Uô$ôE’æÖB6WrÓC²6†#ScÓf3†cvFS–CV&66SƒS#&F6S6cF#C#F3cCcƒCc“cƒƒ&c36SCsVCƒ32"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeC£C#£¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓC""À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓC"çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#C6CS3VSv6cs“vƒSSCV&F3V#ƒV66#cV3ƒf&Ss†6S†3ƒ†##FfFFVFC“f#C’"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Óf#vFBÓ“vCBÓCv’Ö#V&bÓ6CSƒ3&#&2çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#Uô$ôE’æÖB6WrÓC#²6†#ScÓVC&3†SC3“ƒcs#CCƒƒs–fcV3ƒ3S#S3†C“f&SF#3#““SS&cSssR"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeC£C#£¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓC2"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓC2çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#CSƒvFs6C–cScfc3“S#Fc##ff&cC†VV##–FfVf3&S“#S&&CCss#f&S2"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓfS&ScÓ3–ÓC3rÖvC’ÓSFfVcS#sCS&2çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#Uô$ôE’æÖB6WrÓC3²6†#ScÖ3cƒSs363vS#ƒ6SƒCC†S6&F6#“ccf&Ff&FVV3#ScCCvf&–ff&Sfb"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeC£C#£¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓCB"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓCBçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#ƒ6&#ƒ#SSƒVcSVfFc33fVcSvS&#&&c#c#“cSsfC#“VCFF#C3C3#Sb"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó“cScbÖc#f2ÓCƒ†Ó–#2ÓCc“6ffS6#S‚çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#Uô$ôE’æÖB6WrÓCC²6†#ScÓSSsF&6#f3ƒƒ6cVC“6f3SCSC“CVc6c–f3c–C#c&SvSƒcs36SƒfS36Sb"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeC£C#£¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓCR"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓCRçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#6SV–f&CScfV3F3Vc#f#cvCCVCcVc“#CSv#ƒƒ#Sƒ##VSƒC–V3SC3R"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÖFcC†FbÖ3f62ÓCC#BÓ–c†bÖ36Sscscc6&bçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#Uô$ôE’æÖB6WrÓCS²6†#ScÓ#–ff&c6S#c6f3SffVSƒvfVcƒScV6#vSSffSCSS“C#“#VVC–SVB"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeC£C#£¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓCb"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓCbçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&c†3C#C##v#SƒVf#sF##cC#†6fc&SFF#s3c&v6CC#&CfC3#c3ƒ""À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Óv&cC2Ö3ƒ2ÓC6cbÓƒsƒÓ#vF&#S&#c‚çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#Uô$ôE’æÖB6WrÓCc²6†#ScÓSƒ#CcS6fcScƒsf&V3Sf#636#&FSƒS&VF&“SƒƒS&3C“Sf#f3c–cFCC’"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeC£C#£¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓCr"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓCrçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&#FS†#sCC&cfVFF#ƒfc##FVSCCC#“cF&C3&#fFC“vcƒfV#C#6SV33B"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ö3C““VbÖ&V&2ÓFf3’Ö#VRÓƒcCSCCssfSrçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#Uô$ôE’æÖB6WrÓCs²6†#ScÖS#c&cvVf&Fc3cc&#c–c#cvCFSFS“C&6#F3sS3S“c†C&6Sf#F#R"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeC£C#£¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓC‚"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓC‚çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#Sƒƒfc#cSFƒVFSfS&CCƒv#Cs3Sƒc“VS#F&3Sƒf3fSC&#fF3“6&cC–2"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓC3Csc#"ÖV&bÓC6BÓ–#&"Ö#ƒf&VF&F##6"çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#Uô$ôE’æÖB6WrÓCƒ²6†#ScÓS6vF#3f6#†fC#S#V3ƒs6S#†F6Cs6#Cv#†S#†3sV#“Sss6C†S##–33v32"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeC£C#£¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓC’"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓC’çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢##&V“C†#F3Cƒv#s3Cƒ#3c3“3f3“#3S“#V3ƒC3&cS3s“&C“#c‚"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2ÓCS&f3sÓ3fSBÓC6bÓƒC&BÓ#–fV6–cV’çær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#Uô$ôE’æÖB6WrÓC“²6†#ScÖ63Csc#“†#6SCƒFS#sfCc“cvF&CƒcFV6FcFƒƒ–VcC–V3c“ƒs†SV&#R"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeC£C#£¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓS"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓSçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&C†&SS“ƒ3#&CƒfSScvV“#&&fCccFv&3F3&S#“&c#ƒvc3CcvSSc3’"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$÷Vä’–ÖvTvVâÂ--í]İİ½’İ-=Í]İ"6†DuB"À¢'FööÅfW'6–öâ#¢-	-]ò]-İRı]Mí--½ı]-òİ-=Í]İ-íÂ"À¢'&VfW&Væ6T–B#¢&W†V2Ó&FC6Sv"Ö3s&BÓF3SBÓƒ3’Ó#Ss3S#“Sbçær"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#Uô$ôE’æÖB6WrÓS²6†#ScÖc“&CVFfc“&#ƒfSC†#S#““cS“Cf#Sƒv3cSS–6CvV&3cƒF#V6CsS#cƒ"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓeC£C#£¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓS"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓSçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢&CFfCcCCC#sv&6SSC†VcfcF##&CVCc3VVSFfs†#V33C#S–&3&cSF"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$'V–ÇBÖ–â–ÖvUövVâæ–ÖvVvVâ"À¢'FööÅfW'6–öâ#¢%fW'6–öâ—2æ÷BW‡÷6VB'’F†RFööÂ&W7öç6R"À¢'&VfW&Væ6T–B#¢#V3f3“‚Ö#sƒÓC3#"Ó†#bÖ#sF#scb"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#eõÄ4U5õE$å5õ%BæÖB6WrÓS²6†#ScÓ“ƒcFF#Ff6cƒ#&V63&V#“CV3c“#&cc“svCf#6s3s“C&&3sFc“cvF6f6"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓuCc£3£#2ãƒE¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓS""À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓS"çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#6c3cSc“ssfSfFV33ƒƒ36FSVCC#6F†6cs“f#vS3c3cc3F6C#&C†fS6b"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$'V–ÇBÖ–â–ÖvUövVâæ–ÖvVvVâ"À¢'FööÅfW'6–öâ#¢%fW'6–öâ—2æ÷BW‡÷6VB'’F†RFööÂ&W7öç6R"À¢'&VfW&Væ6T–B#¢#S#†&C’Óƒv#"ÓCC†"Ö#f2Ö#S6Cs#–Cv""À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#eõÄ4U5õE$å5õ%BæÖB6WrÓS#²6†#ScÓƒ6S3–#6CƒfCfSVc†CsC3f6c&cVCCc&3#V3&#sFf3&ccSC36f3#V2"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓuCc£3£#2ãƒE¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓS2"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓS2çvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#–3F#–Sv63“S6cS–cf#ƒ&#FS&#ƒ3C3SV6S3FCvfV&#fFCf#&Cv“‚"À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$'V–ÇBÖ–â–ÖvUövVâæ–ÖvVvVâ"À¢'FööÅfW'6–öâ#¢%fW'6–öâ—2æ÷BW‡÷6VB'’F†RFööÂ&W7öç6R"À¢'&VfW&Væ6T–B#¢#“C#fC“VBÓfSCÓCCÖ#CCBÓs†S#3ƒs#sF"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#eõÄ4U5õE$å5õ%BæÖB6WrÓS3²6†#ScÓ&&f##CfS#ƒ&S##cVS633†#F#“ƒ#cs–#“cVc–ScSS3Cfs–FfcFb"À¢'&Wf–WvW"#¢-	-½M]½]bıí]­-"À¢'&Wf–WvVDB#¢###bÓ"ÓuCc£3£#2ãƒE¢ ¢Ğ¢ÒÀ¢°¢&–B#¢&WrÓSB"À¢'F‚#¢&76WG2÷fö6'VÆ'’öWrÓSBçvV'"À¢'7FGW2#¢&&÷fVB"À¢'v–GF‚#¢S"À¢&†V–v‡B#¢S"À¢&f÷&ÖB#¢'vV'"À¢'6†#Sb#¢#ƒ3C†3cv3sVcfCfcƒ3V3“Fc–VSƒS“–fcFCƒ“ƒ3c†f3c63Sƒ6""À¢'&÷fVææ6R#¢°¢&7&VF–öäÖWF†öB#¢&ÖöFVÂ"À¢'FööÂ#¢$'V–ÇBÖ–â–ÖvUövVâæ–ÖvVvVâ"À¢'FööÅfW'6–öâ#¢%fW'6–öâ—2æ÷BW‡÷6VB'’F†RFööÂ&W7öç6R"À¢'&VfW&Væ6T–B#¢#“Sƒƒc#†2Öf&RÓFVcÓ–SRÖ6S3–#sCs&b"À¢'&ö×E&Wf—6–öâ#¢&Fö72ö6öçFVçBô#eõÄ4U5õE$å5õ%BæÖB6WrÓSC²6†#ScÓ#““S“3CV†#-zë«h‘éì¶»§q«^t€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œµ˜àÁ˜ÌÄàÔ´Á”È´ĞÁˆØ´äàÄÔµ‘‘ÀÌÁàÅ‘…”ˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àİ}9QUI}9%51L¹µ•Ü´ÀÀØÄìÍ¡„ÈÔØõÌÄÕ”ÄÑŒäÔÄÕ„ÔÕ”İ‰™˜É˜Äå‘ŒØÜÌİ”Ñ˜ÜÌå˜ÑŒÑ”äÄÅÀØØÄå•ˆàÅ‰ÄÁ‘™ŒÜÀˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‰¡…ÑAP€£BÿBøƒBÓB×BïB×BÏBãFBûBËBÃB÷BãF8ƒBËBïBÃBÓB×BïF3FBÀƒBÿFBûB×BëFBÀ¤ˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄİPÄäèÀÀèĞÁhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀØÈˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀØÈ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÑŒÔÉŒÅˆäØÀĞÜÄäÕ‘™ˆØÅŒÈÜÈÉå…˜Ñ˜ÙØå”Å……ˆäÔÄáŒÈØÀå„ÌÉ„ÔÀĞäÜÑÄÜÜˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œµ”Å”Ù…„ÈÔ´ÈÁ„Ø´ĞåˆÈ´å•”Ğ´ØØĞÑ”ÄàÈØÔÌÌˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àİ}9QUI}9%51L¹µ•Ü´ÀÀØÈìÍ¡„ÈÔØôÕ˜ÜÄäÈÈİ‘™„Ù”ÈÙ˜ÔØÑ™”Í™”Ñ”äÜÄÁˆÀØÁ„ØØÌÌÔÔå„ÅˆÙŒàĞÀÉ…Õ‘”ÔÁÌÄäÈˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‰¡…ÑAP€£BÿBøƒBÓB×BïB×BÏBãFBûBËBÃB÷BãF8ƒBËBïBÃBÓB×BïF3FBÀƒBÿFBûB×BëFBÀ¤ˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄİPÄäèÀÀèĞÁhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀØÌˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀØÌ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰™İ™ˆÀØØÔĞäÌÕ„Õ”äÀÜÜÍ•‰‰”Á•ˆàá…„Á™„ØİŒÌÔÅˆÀÔÕÈÀÍˆÌÔäÔÀÜÈÄäˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•ŒµÈÄØÉ„ĞĞ´ÅŒÜÈ´ĞÙ˜Ìµ‰áˆ´ÜÜäÙİ˜ÄÁ˜ˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àİ}9QUI}9%51L¹µ•Ü´ÀÀØÌìÍ¡„ÈÔØôÉ„ÈÍˆÙ…”ĞÌÑŒå‰àÀáÁ‘ˆäàÕŒá…ˆÄäÀÌÄäÈÄÈÔàÄÌäÔå„àÉ„àÍŒĞİ˜á˜Í‘˜ÜÕ„ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‰¡…ÑAP€£BÿBøƒBÓB×BïB×BÏBãFBûBËBÃB÷BãF8ƒBËBïBÃBÓB×BïF3FBÀƒBÿFBûB×BëFBÀ¤ˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄİPÄäèÀÀèĞÁhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀØĞˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀØĞ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰ŒÜØäÁ˜ØÕ‰™˜ÔÉŒá”ÔÈÜÀİ”äÀÀå„ÈÙˆÅ™„Ñ‰ˆå…˜ÔØĞåŒÀÀàÙ”Àá‘•ˆĞÍŒÉ”àÅ”ˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´É‘‘”á„Á„µ•”ÔØ´Ñ…˜à´äå•„´Äİ˜İ™ˆÈÄàåŒàˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àİ}9QUI}9%51L¹µ•Ü´ÀÀØĞìÍ¡„ÈÔØôàäĞÌÁˆÕ•ˆÈÀÄØÑŒå„Àå™˜ĞĞààÄÙÈĞÌàØàÉ„ÈÈàÜÙ„ÔÑÔàÜÉ•ˆÌÀÈÌĞÑ•˜ØÙˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‰¡…ÑAP€£BÿBøƒBÓB×BïB×BÏBãFBûBËBÃB÷BãF8ƒBËBïBÃBÓB×BïF3FBÀƒBÿFBûB×BëFBÀ¤ˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄİPÄäèÀÀèĞÁhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀØÔˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀØÔ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰•ˆàÈØäá…‘‰”ÜÔÀÜäÔÈÅ‘™…‰……”ÜäØåŒİ„Í‰ŒÍŒÀÁ…‰…••Œİ™”åˆÌÉ•ĞĞÔÌÌáˆˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ØĞØàÀİ˜µ•™”Ğ´Ñ˜ÀÌ´ààÄÜµ”ÉˆÄàÀĞÈÍˆˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àİ}9QUI}9%51L¹µ•Ü´ÀÀØÔìÍ¡„ÈÔØõ”Õ‰˜ØÄÈØÙ”àÀÔÍ…„ÑˆÁ„ÜÜàÔÍˆÅ„Øá™˜ÀØÁ„É…„ÍˆÅ•‰Œå‰ˆÀÔÉ‘…ŒÀáŒåŒÅŒÜàĞˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‰¡…ÑAP€£BÿBøƒBÓB×BïB×BÏBãFBûBËBÃB÷BãF8ƒBËBïBÃBÓB×BïF3FBÀƒBÿFBûB×BëFBÀ¤ˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄİPÄäèÀÀèĞÁhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀØØˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀØØ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆå•ˆàÄİ”ÍŒá‰™ˆÕ„ÀÑˆÌÑ„ÈÑ‘”ÌàÉˆÑ”äààÌĞÙ‰ŒÄÔÀÙ„ÔÑÑŒØÅÕ…ŒÄÀÈÔààÀØˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´Üäİ”ÙÄÔ´ĞÕ˜ä´ĞÜÉŒ´åŒÍˆ´ÜĞÈàÔĞĞÔİ™˜ˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àİ}9QUI}9%51L¹µ•Ü´ÀÀØØìÍ¡„ÈÔØõ‰˜äÀÀå™™„ÄÜÔÀÜÍ…‘”ĞÀåŒàÈÜàäääĞåå”ĞÔäÈàÌÁ•ŒäÌäÍ„ÔàÀÀİ…”ÔÌÄÈäàˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‰¡…ÑAP€£BÿBøƒBÓB×BïB×BÏBãFBûBËBÃB÷BãF8ƒBËBïBÃBÓB×BïF3FBÀƒBÿFBûB×BëFBÀ¤ˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄİPÄäèÀÀèĞÁhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀØÜˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀØÜ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÌÍ‘…ˆÑˆÁ•‰”ĞÄÍ…‰ŒäÈÔÔÙ‰‰ÈÄÄØØÀÌå„ÉŒå‘ŒÈÁŒÉŒÙˆÈäÔÜÅˆĞäÕÕ”ĞÍ…”ˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰=Á•¹$%µ…••¸°ƒBËFFFBûB×B÷B÷F/BäƒBãB÷FFFFBóB×B÷F¡…ÑAPˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‹BKB×FFBãF<ƒFB×FBËBãFBÀƒB÷BÔƒBÿFB×BÓBûFFBÃBËBïF?B×FFF<ƒBãB÷FFFFBóB×B÷FBûBğˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ÈÔÅŒÁ•‘ˆ´å„ÉŒ´Ñ”àĞµ„ÌäÌ´İŒĞİˆàÔÑ‘„ÜÌ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½II9}AI=5AQL¹µ•Ü´ÀÀØÜìƒBFBûBóBÿFƒBÿBûBÓBÏBûFBûBËBïB×BôƒBÿBøƒFBëBÃBßBÃB÷B÷BûBóFÙ¥ÍÕ…°‰É¥•˜ƒBàƒBÃBÓBÃBÿFBãFBûBËBÃBôƒBÓBïF<%µ…••¸ìƒBãFFBûBÓB÷BÃF<ƒFBûFBóFBïBãFBûBËBëBÀƒBßBÃBÿFBûFBÀƒB÷BÔƒBËFFFBûB×B÷BÀƒBÈA9·BóB×FBÃBÓBÃB÷B÷F/BÔ¸ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄÕPÀàèĞĞèÌÙhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀØàˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀØà¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÈÉ”ÌÌÀÔäĞÄå•ŒÔÌàäÉ”á•”äÍ‰•á™ÈÜÈÌÄÍ‘Í”ØÉ……˜ĞÈÌÍ™˜Ìá”åˆØİ‰„ÁŒĞˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•ŒµˆÔÌÕˆÕ„Ôµ‘„ÀÈ´ĞÈÅ˜´å‘„ĞµŒİˆàÄÑˆÜÄá„ˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àİ}9QUI}9%51L¹µ•Ü´ÀÀØàìÍ¡„ÈÔØõˆÔÑ•á”äÄÍÌÌàÀÔàØÜÔØÔåŒá„ÙˆäÔØĞÉ‰ÜÜĞÁ„Õ˜äÙˆá‰ˆÕá”ääÕ‰•…ŒÔÈØˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‰¡…ÑAP€£BÿBøƒBÓB×BïB×BÏBãFBûBËBÃB÷BãF8ƒBËBïBÃBÓB×BïF3FBÀƒBÿFBûB×BëFBÀ¤ˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄİPÄäèÀÀèĞÁhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀØäˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀØä¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰”ÄÉ˜Õ••á•äÍˆäÜÙŒÀäØĞĞå˜ĞØÌÈİ„Ñ˜ÜØÈÔÈØÙˆÉ‰”å…‰àÔÄÔÔÌäàØÌİ™˜ÄÜˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ĞÅ™ˆÔÁ‘´ÔÙˆ´ÑÔÌ´á…˜µ„äÉ…ˆÙ„ÑˆÔàˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àİ}9QUI}9%51L¹µ•Ü´ÀÀØäìÍ¡„ÈÔØôåŒÀá™”Èå˜ÀÈÀĞĞÌØÅˆÅÍˆÈØÈÍ‘ÅˆäÅ…•ÈĞäÜØåˆÜÈİÕ‰ĞÔÕ˜ØÅ‘™…ŒÍ˜ØÌˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‰¡…ÑAP€£BÿBøƒBÓB×BïB×BÏBãFBûBËBÃB÷BãF8ƒBËBïBÃBÓB×BïF3FBÀƒBÿFBûB×BëFBÀ¤ˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄİPÄäèÀÀèĞÁhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀÜÀˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀÜÀ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆäàÄÀÀÜÅˆÌÄÍ‘˜Ù„ÔäÉ˜ÈÅĞÈØäÄÁ˜ÕŒáÜàå™˜ĞĞÉ™ØÑ„äÌÀàÉ˜àÌÉŒÅ‰„ÅÜàˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•ŒµŒäÍ™•‰”µ”ÔÀÄ´ĞÜÌØ´äàÀÔµÈÙŒÑ…ˆÌÈØÈÈˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àİ}9QUI}9%51L¹µ•Ü´ÀÀÜÀìÍ¡„ÈÔØõÙ™„àÍØİ……ˆÔÔÔÉ™ŒÔÜØĞÄÅ”àäÑ”ØÙ„ÀØÀØĞÅàÔÜÄáˆÄàİŒÄÁ˜äàá”İŒÌá”ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‰¡…ÑAP€£BÿBøƒBÓB×BïB×BÏBãFBûBËBÃB÷BãF8ƒBËBïBÃBÓB×BïF3FBÀƒBÿFBûB×BëFBÀ¤ˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄİPÄäèÀÀèĞÁhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀÜÄˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀÜÄ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÈÀÉĞÉŒá…˜ØÄÕ˜ÌÜÄäàäå„äÀÜá˜Í••‰ÜáÔØÀĞÈÌÌØàĞÈáÙŒÈÔÀÌàÄÀÄå˜ÈÀÈˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´Á„ÔÕŒĞäÈ´Ù‘ä´Ñˆàµ„áŒÜ´Å„åŒá…™”ÔÍ„Ô¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀÜÄìÍ¡„ÈÔØôÕˆÀÀØĞÔØÜàÄÄÕŒÌĞÜĞÑˆÜÔÉÍ…˜İˆÕ„ÀÀáˆÙ‰ÁˆØÔÍ˜Ôá…ŒÅÜàÕ……„äÕŒÔÙ™„ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀÜÈˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀÜÈ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰•…Œäàå”Ù‰‰‘ØÜÙ•ˆÜàÌÕÍŒÌÙˆàäÜÌÜÙ‘…‰˜ÜÔĞÅ™ŒÜÀÈÈàá„ÀÉŒÉˆàÈàİŒÄàˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œµ‘‰‘”ÌÁ‰”µÜÌÌ´ĞØäĞµˆÑ„Ğµ…”ÀÀå˜Å…ˆå¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀÜÈìÍ¡„ÈÔØôÀÈØÉ‰‰”Á‰•”Àå„Á‰•ŒÅˆÅŒá™…ØÄàÀÔäÕ…„ÈäÄÌÀÀäÈÈÑáŒäÔäÌÈÈá”àÅ„å˜Øˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀÜÌˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀÜÌ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰ŒäàÈÔÉ”àäÜÈÜĞÉ˜ÜÄÄàá…˜äÜØÜÕ„ØÀØå”Áİ…ØĞÀäÈÈÔØÌØİ„ÀÜàĞÕ”Ñ˜ÄÌÈĞˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ÈÜÁ”Õààµ”Ğàà´ĞÅŒĞµ‰ŒàÈ´ÜØÍ”İ˜ÜÔİŒÍ„¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀÜÌìÍ¡„ÈÔØôÉÜÀÌå…•˜Ñ•Œİ™ˆÍ…˜áŒÄàÈÅˆäá…”ÜàÑ‘ŒĞÌÜÄÔÜÜØÜáÄå•‰˜ÀåÔİ”äÜÀÌĞääˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀÜĞˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀÜĞ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÈĞáŒÄÈÑ„äÌØÉØÔÅ•‰„ÀÙ…Œå‘‰ˆàÙ•˜İ„ÕĞĞÄÕˆÈÄÍ‰ŒÔå……™„Ôİ˜ØÈØĞÑ…˜Íˆˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ØÍ‰„ÌäÁ”´ÕŒå´Ñ˜Ùµ…‰‰Œ´ÌàĞÔĞÉ˜ØÈÁˆä¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀÜĞìÍ¡„ÈÔØõØÈÀĞÙŒääÌÀØÜÙŒå…‘‰‘……äÈÈÄÑĞØØÁİ‘˜ÍŒÌÔĞàäØÙ‘ŒÀÉ‰‘ŒÁ˜Á”Í˜ÄÜÄˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀÜÔˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀÜÔ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆĞÅ…”ÜÄàÑ™•˜ØÜÀÄààÌäÀÍ”ÈÕ…ˆİŒÙ•…ŒÉ„Á™™ŒÄåŒÁ˜ØåˆÀÑˆÀÉŒØåˆÔÌäØÄÈäˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ÈÙ‘„ÔÀàØ´Õá”´ÑŒÔäµ„Õ”ÀµÁˆÜĞÅ”ÁŒÀØ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀÜÔìÍ¡„ÈÔØôàÄåˆÄÙÄäÈÉŒÅŒĞÙ„ØÈÔÑ…‘˜ÕÑ„å”ĞÍ‰àÔá•ŒàÙŒĞİŒÈØØÌá”ĞÜäÌÈå•”ÄÍ•™„ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀÜØˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀÜØ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÄÉ”ÄØàÔÄÜäÁ™ˆØÀäÑ”Àå‰˜ÀäØĞÜÜÔØØÅÀÔÈÙÅ•ˆÜàÕ•„İ”å…™ÁˆĞÍ‘˜ØÙÈˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ÕŒÀå‘˜ĞØ´ĞàÉ”´ĞÄÁˆ´å‘äµ„ĞÑ„İ„ÍˆÀÉ˜ä¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀÜØìÍ¡„ÈÔØõ”ĞÔİ˜Í˜ÔäÄÍŒÀÈÙˆĞÄÉ™”İŒäİÄäİŒÉˆá„ÜÅ…ˆÌäåˆÜÌÄÁ„ÌÌÜÙ•™•™…•„äÑ”Üˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀÜÜˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀÜÜ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÕ™ŒÔàäÙˆäÙ˜ÙŒÈÔÌÌÈÀĞäá”äØÅˆÜÔÕŒå„àÌÁ‘˜ÑˆĞá‘ŒÁˆÄäàÀÈÜÄÙŒÌÅ”Ù…„İ„ˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•ŒµÀààÜàäĞ´ÉÜÌ´Ñ”È´á„İ„´Ù…™™…ŒÌÜÔÁ•”¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀÜÜìÍ¡„ÈÔØôäÑ‘‘‰ˆÔÌÔØÄĞÄÌÍ™Õ™”åŒÑ‰”ÌÁŒäÈÄÙ‘˜ĞÜØØÌİ˜ØÕˆİ˜ÌÁŒÈĞØÄÔáåØÅŒÔÔˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀÜàˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀÜà¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆå™‰„İÄÉ„ÜÜØİÍÍ”Õ…˜ĞÔÀÅ…•˜ØØÌÜÀİˆäÙ™˜ÀÈÄá™„ÜÈÉ˜Ñ•”ÔÁˆÌÑˆå„Õ”Åˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œµ…Í‘”ÔÀĞµÜÄà´ĞÜÅ˜µˆÄÈÜ´ÈÙ…ˆØå‘˜ÄÕÔ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀÜàìÍ¡„ÈÔØôÀÁ”ØÄÅˆØÁŒÉŒÀÅŒØàá„Ù˜ÑˆÕ…‘”Ğå‘Œá”ÁˆÕŒİ•„Å™˜ØÕÁ˜ĞÉÙ‰˜äÈÈÀÄØÌÌÌˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀÜäˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀÜä¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰˜ÀàÅå”ÅØÜá„Á„äàÁŒĞÈİ˜ÜØÜÁ„ÔĞİˆÄààá„äÙ˜ÄÉ˜ÌàÅ•ˆÄÁ”àİ…™‰™”äÅ…”ˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•ŒµÌĞÑ˜ÌÀÜ´åˆáŒ´ĞÜÔÜµ‰ˆÈÔ´äĞÜÉ”å™…™•„Ô¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀÜäìÍ¡„ÈÔØõ˜ĞÔØÀÜÙ…ˆÈÔÈĞÀÄÜàÌÔàÑ…™…„àäÈÌÕ˜Ôá‘„Á…•„á„àÉÉ‘ˆØÔÄĞÌĞÄÀÔØİŒÍ„Åˆˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀàÀˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀàÀ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÅÔÀÜÅŒÔäÌåŒÔÁÈäÕˆØÜÌÕ”ÀáŒÈÜĞÍ„Í™˜ÉŒÑ‘ŒÉ˜ÄäÌİ˜äÈÜÌÕäÀÈÙ•ŒÈÜääØˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•ŒµŒÌàÔÁ”ääµˆÔÔ´ĞáˆÜ´å„àÜµàÌÕ•™ŒÉŒÀÜÈ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀàÀìÍ¡„ÈÔØôàÔÈİ„ĞÀÌÀĞÔĞÄÙŒÈÕ‰•™‘ˆØÕ‰‰”İ‰‘”ÈÌİ…˜ÉŒÜÔäÕ˜Õ„ÄĞäÙ„İ”ÈÑˆÌÁ”İ”Àˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀàÄˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀàÄ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÁ…Á„Å˜ĞÑ•ÄàààÜØÄÀÌÀàÄØÁˆÔÕ™”ÄØäàÌÈÌäÄÌäÌÁ…‘„Í„å„ĞÉ„ÔÀÅ”ÜØáˆàØˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´Ù™˜ÅŒÜØÌµˆå™˜´ĞàÄÀµˆÅŒÈ´ÌØÀÉ„İ™”ääĞ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀàÄìÍ¡„ÈÔØõ‘˜ÄÀÅ„Ôá”Å˜Å•É˜ÙÀÌÄÌá‰˜Õ‘™”ÉˆÜÑ”Ñ”Õ…‘ˆÜÙ”ÀØİŒÌÙ˜ÜÁŒÕ™”Á™˜ÌÍ„ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀàÈˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀàÈ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰ÈÄÄÅ™ˆÄØØÅˆÔÙŒØÌĞÌÜÙ‰ˆÉˆÀÁŒÙ‘…‘”å”ÌĞå˜ØÈàÁ˜ÈÈÍ˜ÌäİÅ‰ˆÅİŒÌÈĞˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ÀĞÙ‰”ÌĞÜ´Ôİ„È´Ğå‰„µ„ÜÄÔ´ÉØÍäĞäÙ”Ô¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀàÈìÍ¡„ÈÔØôĞÈÔØÅÔÜÁ˜ÈÁ™”ÑÜÄàÌÈÄÁˆäÙ„ÑˆÕŒØÀÍ•”ÌØÌÅ‰˜ÄÉ”ÉˆÈİ”ĞàÍ˜Á‘”ÈÜÌÑŒĞĞˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀàÌˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀàÌ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰˜ÅŒØÙŒĞÈÔÌàääÌÍ”Ù…„àĞÌäá…Œİ„ĞÌÉ‰‘‰ˆĞÉ…‰‰…”ÄØİ”åˆĞÅØØÀÌÜÉˆĞÜÕŒÈˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ÀÀÔØÍ„àĞ´Ñ˜ÀØ´ĞÄÄØµ„å‰ˆ´ÙŒÌÈå‘…”ÔÅˆÄ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀàÌìÍ¡„ÈÔØôääÕ‘‰ŒÅÁ„ĞØÍÕ˜Àİ™„Õ„ĞØÉ‰ŒÁÄÅÄå•ÁˆäØåÁ”ÄÔàÉ™™•”É„ÔàÔÉŒÄÕÜØˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀàĞˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀàĞ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÙ…ˆÔÉİ…„ÈÜÑŒå”É™İ‰ŒÈÑ„ÀÌÀÉİˆÔÙ‰‰˜ÌÄÈĞØÕ‰‘ÄĞÌàÍˆàÈÔÀØÔÔá˜ÌÀˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œµ•‘‰„ÄÄ´Å˜É´ÑˆÄÄµˆÕ”À´Ñ‰•ŒÌÈÀÈÙ‰•„¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀàĞìÍ¡„ÈÔØõáˆÕ˜ÀÀÀÔÍ˜ÅˆàÈÉ•ŒÌá”ÜÁ™•‰‘‰„Õ”Ñá„ÜÌàİ•ˆİ˜ÑˆÈÌÍÀÈÄàĞÔÅŒÉ„Å…ÀÜˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀàÔˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀàÔ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰”Ù‘˜ÅˆÍŒá™˜äÁ˜àÌÕŒÜÀÈÑˆĞÌàÌÅ„Õ™”Ù„ÀàÌÜÉ˜å˜Íˆá•™˜ÄÀÁ”ÉˆäÉ…„Ôå˜ˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œµ˜å˜Á…„àµˆÅÌ´Ñ˜äÀ´å”ÜÀµ™”Á‰ÌÀÔÁÌä¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àá}Q%=9L¹µ•Ü´ÀÀàÔìÍ¡„ÈÔØôåŒÔääÁ„Ñ˜ÔÕŒÁ„Øå”Øá………”ÔÄÑŒÕŒÈÀÀäĞÙ„ÜÄàÈØääÄÜÀÔÜÄÉ˜ÈÜØÉ˜ÄÜØĞÅÀˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÀĞèÔÀèÄáhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀàØˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀàØ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆĞààÑ‰……„ÌÉˆĞÈÜå˜Í”ÌÉ˜ÄØÀÈÍ•…”ÔÜÔäå™ÔàØäÜİŒÔÔÔÌÌàÄÙŒÜÔØÄÄÔĞÉˆÀˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œµ…ˆÅ…ˆÈÉ˜µ™ÉŒ´ĞÑ„Ä´àÌÔØµ„ÄÈá…˜ÜÁŒÈØ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀàØìÍ¡„ÈÔØôÙŒÈÈĞääÄÈÕ˜ØÄØÌÄáŒÜÉ”ÔÜÀÀÜàÉ„ÍĞàÅäá‰ÌĞÄÌĞĞÑˆàÍÅ„ĞÕÌÜİá„ÀÔØˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀàÜˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀàÜ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰˜ÌÕ…É•ŒÉ™äÄäÌÔÈåŒÔÔÈÈå™…ÕˆÅ”ĞÌÁÀÈØÑˆÔåŒäÌäÍŒäØáÉ™™™„ÔÈÈÙ‰‘˜ˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰=Á•¹$%µ…••¸°ƒBËFFFBûB×B÷B÷F/BäƒBãB÷FFFFBóB×B÷F¡…ÑAPˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‹BKB×FFBãF<ƒFB×FBËBãFBÀƒB÷BÔƒBÿFB×BÓBûFFBÃBËBïF?B×FFF<ƒBãB÷FFFFBóB×B÷FBûBğˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´Ôá…”ÈÉ˜Øµ„ØÍ”´ĞÄàäµ‰…ˆäµˆĞÌÑ™‰•„Ôå•˜¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½II9}AI=5AQL¹µ•Ü´ÀÀàÜìƒBFBûBóBÿFƒBÿBûBÓBÏBûFBûBËBïB×BôƒBÿBøƒFBëBÃBßBÃB÷B÷BûBóFÙ¥ÍÕ…°‰É¥•˜ƒBàƒBÃBÓBÃBÿFBãFBûBËBÃBôƒBÓBïF<%µ…••¸ìƒBãFFBûBÓB÷BÃF<ƒFBûFBóFBïBãFBûBËBëBÀƒBßBÃBÿFBûFBÀƒB÷BÔƒBËFFFBûB×B÷BÀƒBÈA9·BóB×FBÃBÓBÃB÷B÷F/BÔ¸ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄÕPÀàèĞĞèÌÙhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀààˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀàà¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆİ˜á„àÀÁ„äÁ‰ŒÔØàİ‘•™‘•„àÙÍ•„Å‘ˆÄĞàĞÌÀÈÌààÁˆå…„ÜÍ…„ÄÜÑ”ÜÜĞàĞÉ„äÔˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´Í‘ŒÑ‰”àÀµ‰‰È´ĞÀÕˆ´åˆİ”´àààÑ˜Ñ•àÙŒä¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀààìÍ¡„ÈÔØôäàÈÈÄÔá”ÈäØÈÄÕ„àÄÔÁŒàÉ„ÍˆÄÀàÅˆİ…‰˜Ìá˜Ğå˜ÕŒĞÕŒÑ˜ÉÌÀáˆÜÌäá”Ù™‘ˆÌˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀàäˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀàä¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰ÈÅ™„ÄàääàÈÄÕŒÜİàÜá˜ÈàÜØÁˆÁ˜É‘•…ˆØÉ‘”å…”ÜÍŒØá•ŒÈÍŒÑ„ØÈÀÔÈØäĞÑŒˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•ŒµŒàÕÅ˜ÌÈ´äÀØÄ´ĞÅ´áˆÉ”µ•ŒÔÔÔÔá‰„å•Œ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀàäìÍ¡„ÈÔØõŒĞÕ•„àåŒÁˆÌÌÁ‘…ŒĞÈĞÁˆÉ„ÔàÜÕŒÙˆÁ…”ÙÍØÉŒÈÀÄØÅ™•”É‘˜ÔÁ˜äİ„ääàÜÔÔˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀäÀˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀäÀ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆØÌäÉ„Á…ˆåˆÁ”ØĞÁ•‰‰…„á„ÁˆÜá„Í……”ÔÁ…™Œİ”ÜäĞÑ‰™„ÉˆÀäØÄİ‰ˆÈÈØĞÔÔĞØĞˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´àÕŒÕ„ØĞĞ´ÙÅ”´ĞÑ˜ä´äÈÜÈµ‘„äÙ‘‰ŒÀÔ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀäÀìÍ¡„ÈÔØõ„ÈÅŒÄØÅŒÑ”äÙ˜ÌÑ„ÑŒØÈÈÜÉ‰™ŒÀĞØÑˆÍÄÁ˜ÀÌÌàÅ™‰™•ŒÀäĞÙ™•”É˜Å˜ÔäÌÄˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀäÄˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀäÄ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰ˆÜÌÄá˜ÜÙ…”Á„ÈÀäå•™ŒÔÀàÜÕŒØÑŒá”İ„ÑŒÜİ‰…ŒÉ˜ÈàÑ„ØÀá…ŒÍ‰•ˆÀÜÜåÅ•˜ˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´É˜å…™„à´ÁÌĞ´Ñ”Ğàµ……˜Ô´İÈÜÀÅˆØØÍ˜Ğ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀäÄìÍ¡„ÈÔØôÜÑ˜Í‘™…„Á”ÈÉ‰‘ÄäÕ•ˆääÀĞá„å˜äÁÄÕ˜ØÕàäÄÍˆÀàÔÀäÄàäØÀÉ™•˜åŒàÅ”Åˆˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀäÈˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀäÈ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰”äåˆØÄØå™”á˜Ñ•ŒÀÙ™˜äÍ‘”äÌÜÉ”äÄàääØİˆÔààĞäàÕ™ŒÁ™˜ÌÙ„ÔÉ…„ÈÔÙˆÅ‘Œˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œµ„İŒáˆÔÔØµŒÜÕ´ĞÈÅ´á™”àµ”É•‘”àÕ•ĞäÄ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀäÈìÍ¡„ÈÔØôĞÁĞÈÁ„Èİ™”ÔÔİŒÀääá„àÉŒÕ˜àÄØäàäáàÌÌÅ„ÌàÄàáŒÍ˜É‰˜Ù•ÔÌİˆÀäÜÜÀˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀäÌˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀäÌ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÈÄÅŒĞÔäààÔÜØÁ•‘ŒÍ™‰™„ÄÁŒÌÁ”ÙŒÔÅ…ˆäÄÅ”Üå„Õ‘™…™„Ôİ˜ĞÄÄÁ‘ŒÌäÌÄÕ˜ˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´äÙ„Í”ÔäÜ´ÌÉ”Ğ´Ñ„å˜µ……‰„´á”Ù˜ÜÀå™™ŒÜ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀäÌìÍ¡„ÈÔØôÙ…ˆÔÑÜİŒÁ”İ”É™ŒÈÜäÔÙ‰ŒääÜØäĞÌÌĞÈÄÙˆÈĞÙ‘ŒÀÙ˜ÈàĞÑŒàÔÉ˜İ™ˆÁ•ˆĞˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀäĞˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀäĞ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÉ”á‰ŒÌÈÕˆÄÍ˜Ù‰ŒäĞÙ„Ñ‰˜ÄĞĞÀÕ•˜ÄÅ„ĞÄå˜ÁŒİ„Õ‘‘•„àİˆÈÍ‘ˆÌäàäÀäØÕ‘˜ˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ÄàĞäĞĞÙ´ÜÙ…ˆ´Ñ•ŒØ´àÈÜä´äİ™•„ÀÑ••”Ô¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀäĞìÍ¡„ÈÔØôİŒÅˆÙ‘ˆĞĞåŒÌÍŒå‘ÈÍ‘ŒäÙŒá‰”äÄĞÄàÑäÁŒÈààÀÜäÈÙ˜àÕ„Èå…•ààÀÙŒáˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀäÔˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀäÔ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÈÍŒÙ…ŒÉ„ØÑ•…™‰ØÈÅ˜ÔÌĞÄÈÄÔÁ•…ˆÜİŒäÍŒØÁ‘”ÀÔÔÄäàá”ÉÕ˜àÉ•‰ÙÜÌÌˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´Õ„ĞäÜÅÀ´àÍ„À´ĞàÌÌ´àÔÉ„µŒØàÙ™‰„å”ÀÌ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀäÔìÍ¡„ÈÔØôáˆÁÜİŒÙŒĞÈØİŒÜĞàÄÁ…ŒÄÄå‰ˆÔÄÅ‰™™‰”Å˜àÄÄÍˆÑ•„ÌÌÌÌÅ™„ÜÜÜÜØÁ”á‘ÔÉ„ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀäØˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀäØ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÈÙ‘‘˜Ìàäá‰”ÈĞá„ÈàĞÔÄÄĞÕÔÌÜåˆàĞÍ„Õ‰™…ˆàÙˆääÄÉ˜ÔÈØØÉÈÅ‰™ˆØÌÈÍˆˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œµ”Í…”ÁÅ”´Í™”Ğ´ÑÜÌµˆĞĞä´ÍÄÔĞåˆÕˆØÈ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀäØìÍ¡„ÈÔØõÉ„ÄÅŒÄÕ…•…àÜÔÀäÉ™…ŒÌÌÄÜÄĞàå”ÔØÁ…ˆÉÍ˜äÀàĞÍ”ÜÌØĞÄÀÅ”ØÌÔÜÜÍ‘„ÔÔÄˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀäÜˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀäÜ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÍŒÑŒÈÈĞÄá”É”Øİ„ÌÍ‰ˆàĞÌàĞÜÀÉ…„å‘˜ØÈÉÔÌÉ„ÑˆØÌÜäĞÉÅŒÁ•”ÍˆĞÌÑ•Èˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•ŒµˆÁŒäÌÁ…´ÄÍ˜Ü´ÑŒİˆ´å•ŒĞ´Èİ”ÜÄàäÔÍ”ØÜ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀäÜìÍ¡„ÈÔØôá‘”Ù……Í˜Å˜ÄĞÌäÔĞØĞÌäØÔÑ˜ÕŒÅ„İÙ…ŒÅ”ÄĞÈáŒÄĞÙ”ÑŒÔåŒÌÄØÈÙ„ÌÁ„Ôäˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀäàˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀäà¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÜäİ‰…”áÙ•ŒÙ˜ÀÑ”Å˜ääĞäÌÀİŒİˆÁ•˜ÄÜÑàäÑ‰™ˆĞÀÁˆÜÍŒÉ‰•Øäå”ÄäØÑ‘”Ôˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œµ”äØÀÍ‰˜µ•˜Ñ„´ĞàäÀ´á”ĞÀµˆÈÄÄàäÕ•ŒÅ”Ô¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀäàìÍ¡„ÈÔØõˆÈÍ”ÕÜÌàÀÕ”İŒÄÔÉ„ÄàáŒÅ”ÜÕÄäá‰”Å‰”İ˜ÑˆÔÈÉåÔÜÑ‰ˆàÙŒàÔĞÄØØİ‰˜ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÀääˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÀää¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰ˆÄäàÀÜÕ”ÉŒÍ„ÈàÁ‰Ñ…˜ÕĞÜàå•Àåá˜ĞØÀÍ‰„äÍ‰™”ÄØÙˆÉ˜ÌÈĞå”Õ‘ˆÉ•„Áˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´Á‰‘ŒÜØÌ´ÈĞÕŒ´ĞÅ™Œ´á˜Å´Èå…„ÀÙ˜ÈØÕ”Ô¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÀääìÍ¡„ÈÔØôØå”ØäÌäàÍ‰‰™ŒàÄàÔäØÀĞÁ„ØĞäÄĞàå„ÄÁ‘˜ÙŒÍ…‰™ˆààÍˆå˜äå”Ù•˜ÌáÔÉ„Ñˆˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÀÀˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÀÀ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÅ‰”Í˜ÀØàØÔàÄÅ‰„ÁˆÁ”ÌÕˆá•„ÌàĞÄÑ‰„É™…ŒÜÉŒØàÔİ‰•˜àÔÄÅÈÜÜĞÉÁˆÈÜĞÀàˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰	Õ¥±Ğµ¥¸¥µ…•}•¸¹¥µ…••¸ˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‰Y•ÉÍ¥½¸¥Ì¹½Ğ•áÁ½Í•‰äÑ¡”Ñ½½°É•ÍÁ½¹Í”ˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´äÅŒààÑ„Ø´ÕÈÌ´ĞÅ˜Ì´å„ÑŒ´ÜàÍ”Ñ˜á™”àá˜¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½Àå}Q%=9L¹µ•Ü´ÀÄÀÀìÍ¡„ÈÔØôÙ„ÌäÁ…„Åˆäİ˜ĞĞĞÀÅ”Ñ„ÉÔÍ™ŒÜàİ‘ŒÜàäÔØÄÌØá”ØÑ„äÍ˜ÄØÉ„ÄÙ”àÍ”Àİ”ääàˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄáPÄÀèÄÄèĞÑhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÀÄˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÀÄ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€‰”ÌÈÜÁÙ˜Ù„àÙ‘˜Á˜ÜÌáˆÍ”İàÕ•ˆàÁ••”Á˜Õ„àĞÜÀÜÁ„ĞÁ…„ØÄÜÜÔÈĞäÕ™ØÜĞˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰=Á•¹$%µ…••¸°ƒBËFFFBûB×B÷B÷F/BäƒBãB÷FFFFBóB×B÷F¡…ÑAPˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‹BKB×FFBãF<ƒFB×FBËBãFBÀƒB÷BÔƒBÿFB×BÓBûFFBÃBËBïF?B×FFF<ƒBãB÷FFFFBóB×B÷FBûBğˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œµ‘Œå”ÜÅŒØ´ĞÑØ´ĞåˆØ´äÄàÜ´Üå‰ˆÀäÈÄÕ„ØÔ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½II9}AI=5AQL¹µ•Ü´ÀÄÀÄìƒBFBûBóBÿFƒBÿBûBÓBÏBûFBûBËBïB×BôƒBÿBøƒFBëBÃBßBÃB÷B÷BûBóFÙ¥ÍÕ…°‰É¥•˜ƒBàƒBÃBÓBÃBÿFBãFBûBËBÃBôƒBÓBïF<%µ…••¸ìƒBãFFBûBÓB÷BÃF<ƒFBûFBóFBïBãFBûBËBëBÀƒBßBÃBÿFBûFBÀƒB÷BÔƒBËFFFBûB×B÷BÀƒBÈA9·BóB×FBÃBÓBÃB÷B÷F/BÔ¸ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄÕPÀàèĞĞèÌÙhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÀÈˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÀÈ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÀÌˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÀÌ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÀĞˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÀĞ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÀÔˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÀÔ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÀØˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÀØ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÀÜˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÀÜ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÀàˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÀà¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÀäˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÀä¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÄÀˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÄÀ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÄÄˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÄÄ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÄÈˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÄÈ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÄÌˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÄÌ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÄĞˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÄĞ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÄÔˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÄÔ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÄØˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÄØ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÄÜˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÄÜ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÄàˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÄà¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÄäˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÄä¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÈÀˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÈÀ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÈÄˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÈÄ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆÑ™„Å™‘”åˆààİ‰…ÈÀÜÍ„ÄäàÀÔÕ•„å˜àääØÔÌå‘”İ˜àÄÑŒÔÄá‘„Á˜Ñ…ˆÀàØäÕÌàˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰=Á•¹$%µ…••¸°ƒBËFFFBûB×B÷B÷F/BäƒBãB÷FFFFBóB×B÷F¡…ÑAPˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‹BKB×FFBãF<ƒFB×FBËBãFBÀƒB÷BÔƒBÿFB×BÓBûFFBÃBËBïF?B×FFF<ƒBãB÷FFFFBóB×B÷FBûBğˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ÄÀÄÑ…™ˆÄµ„àÁ˜´ĞĞàÀµ„ÈÕ˜´ÈäÄÄÀÄÉŒĞÌäÜ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½II9}AI=5AQL¹µ•Ü´ÀÄÈÄìƒBFBûBóBÿFƒBÿBûBÓBÏBûFBûBËBïB×BôƒBÿBøƒFBëBÃBßBÃB÷B÷BûBóFÙ¥ÍÕ…°‰É¥•˜ƒBàƒBÃBÓBÃBÿFBãFBûBËBÃBôƒBÓBïF<%µ…••¸ìƒBãFFBûBÓB÷BÃF<ƒFBûFBóFBïBãFBûBËBëBÀƒBßBÃBÿFBûFBÀƒB÷BÔƒBËFFFBûB×B÷BÀƒBÈA9·BóB×FBÃBÓBÃB÷B÷F/BÔ¸ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄÕPÀàèĞĞèÌÙhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÈÈˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÈÈ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÈÌˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÈÌ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÈĞˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÈĞ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÈÔˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÈÔ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÈØˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÈØ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÈÜˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÈÜ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÈàˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÈà¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÈäˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÈä¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÌÀˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÌÀ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÌÄˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÌÄ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÌÈˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÌÈ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÌÌˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÌÌ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆá…”Í•”Õ‰‰Œá˜Í•…ŒÈĞÌÅ„Å”ÜÌĞÀÕˆå˜ÅˆÍ˜ØÔĞÌØå•ˆÁˆÈÄÑ‘„Å•ŒÄÉ‰•˜ÈÉˆÅ”ˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰=Á•¹$%µ…••¸°ƒBËFFFBûB×B÷B÷F/BäƒBãB÷FFFFBóB×B÷F¡…ÑAPˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‹BKB×FFBãF<ƒFB×FBËBãFBÀƒB÷BÔƒBÿFB×BÓBûFFBÃBËBïF?B×FFF<ƒBãB÷FFFFBóB×B÷FBûBğˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ÀÁ…ÀÜÄÌµŒáÈ´Ğå™”´àÜÕŒ´ÔÌÔÙ”ÀÜÄÔĞÈà¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½II9}AI=5AQL¹µ•Ü´ÀÄÌÌìƒBFBûBóBÿFƒBÿBûBÓBÏBûFBûBËBïB×BôƒBÿBøƒFBëBÃBßBÃB÷B÷BûBóFÙ¥ÍÕ…°‰É¥•˜ƒBàƒBÃBÓBÃBÿFBãFBûBËBÃBôƒBÓBïF<%µ…••¸ìƒBãFFBûBÓB÷BÃF<ƒFBûFBóFBïBãFBûBËBëBÀƒBßBÃBÿFBûFBÀƒB÷BÔƒBËFFFBûB×B÷BÀƒBÈA9·BóB×FBÃBÓBÃB÷B÷F/BÔ¸ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄÕPÀàèĞĞèÌÙhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÌĞˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÌĞ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÌÔˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÌÔ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÌØˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÌØ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÌÜˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÌÜ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÌàˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÌà¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÌäˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÌä¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄĞÀˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄĞÀ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄĞÄˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄĞÄ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄĞÈˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄĞÈ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄĞÌˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄĞÌ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰…ÁÁÉ½Ù•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè€ˆİˆÁ„ÔÌÀØäääääÈå˜Õ…˜åŒÔå˜ÕŒĞàĞİ™˜ÑÔÅ”ÄÍÕàÈå‰„Á˜Í……˜ääÌØÅÔÀˆ°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆèì(€€€€€€€€‰É•…Ñ¥½¹5•Ñ¡½ˆè€‰µ½‘•°ˆ°(€€€€€€€€‰Ñ½½°ˆè€‰=Á•¹$%µ…••¸°ƒBËFFFBûB×B÷B÷F/BäƒBãB÷FFFFBóB×B÷F¡…ÑAPˆ°(€€€€€€€€‰Ñ½½±Y•ÉÍ¥½¸ˆè€‹BKB×FFBãF<ƒFB×FBËBãFBÀƒB÷BÔƒBÿFB×BÓBûFFBÃBËBïF?B×FFF<ƒBãB÷FFFFBóB×B÷FBûBğˆ°(€€€€€€€€‰É•™•É•¹•%ˆè€‰•á•Œ´ÙĞÈĞÙŒ´ÜİÈ´ÑĞä´äÉ•”´ÉˆÀĞÔÈÄäØÅ‰Œ¹Á¹œˆ°(€€€€€€€€‰ÁÉ½µÁÑI•Ù¥Í¥½¸ˆè€‰‘½Ì½½¹Ñ•¹Ğ½II9}AI=5AQL¹µ•Ü´ÀÄĞÌìƒBFBûBóBÿFƒBÿBûBÓBÏBûFBûBËBïB×BôƒBÿBøƒFBëBÃBßBÃB÷B÷BûBóFÙ¥ÍÕ…°‰É¥•˜ƒBàƒBÃBÓBÃBÿFBãFBûBËBÃBôƒBÓBïF<%µ…••¸ìƒBãFFBûBÓB÷BÃF<ƒFBûFBóFBïBãFBûBËBëBÀƒBßBÃBÿFBûFBÀƒB÷BÔƒBËFFFBûB×B÷BÀƒBÈA9·BóB×FBÃBÓBÃB÷B÷F/BÔ¸ˆ°(€€€€€€€€‰É•Ù¥•İ•Èˆè€‹BKBïBÃBÓB×BïB×FƒBÿFBûB×BëFBÀˆ°(€€€€€€€€‰É•Ù¥•İ•‘Ğˆè€ˆÈÀÈØ´ÄÈ´ÄÕPÀàèĞĞèÌÙhˆ(€€€€€ô(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄĞĞˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄĞĞ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄĞÔˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄĞÔ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄĞØˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄĞØ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄĞÜˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄĞÜ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄĞàˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄĞà¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄĞäˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄĞä¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô°(€€€ì(€€€€€€‰¥ˆè€‰•Ü´ÀÄÔÀˆ°(€€€€€€‰Á…Ñ ˆè€‰…ÍÍ•ÑÌ½Ù½…‰Õ±…Éä½•Ü´ÀÄÔÀ¹İ•‰Àˆ°(€€€€€€‰ÍÑ…ÑÕÌˆè€‰Á±…¹¹•ˆ°(€€€€€€‰İ¥‘Ñ ˆè€ÔÄÈ°(€€€€€€‰¡•¥¡Ğˆè€ÔÄÈ°(€€€€€€‰™½Éµ…Ğˆè€‰İ•‰Àˆ°(€€€€€€‰Í¡„ÈÔØˆè¹Õ±°°(€€€€€€‰ÁÉ½Ù•¹…¹”ˆè¹Õ±°(€€€ô(€t)ô(

@@ -1,27 +1,30 @@
 # Task 002B-B09 — действия
 
-**Статус: активен после post-import Review B08. Исполнитель: Codex.** Рабочая ветка `task/002-content-production`, PR #2 остаётся open/draft. Источник истины — GitHub.
+**Статус: активен; SHA-bound решение B09 принято и штатный импорт выполнен, ожидается post-import Review. Исполнитель: Codex.** Рабочая ветка `task/002-content-production`, PR #2 остаётся open/draft. Источник истины — GitHub.
 
-## Цель
+## Текущая цель
 
-Подготовить партию B09: 14 оригинальных статических иллюстраций `ew-0086`, `ew-0088`–`ew-0100` согласно [brief B09](../../docs/content/B09_ACTIONS.md), утверждённому Visual Style v1 и принятым правилам контента. Не изменять поля каталога. Файлы остаются кандидатами вне `app/public`; `data/content/assets-v1.json` не менять до отдельного SHA-bound решения владельца.
+Завершить B09 после импорта: проверить production bytes, manifest, сохранность прежних 90 approved rows, активные animation baselines и GitHub CI; затем оформить post-import Review на точном HEAD. Кандидаты подготовлены и прошли независимый Review; владелец утвердил все 14 точных SHA; официальный importer завершился для 14/14. Production manifest: 104 approved / 46 planned. Состав B09 — `ew-0086`, `ew-0088`–`ew-0100`; `ew-0087 drink` уже был approved и в B09 не входит.
 
-## Работа
+## Уже выполнено
 
-1. Перед началом сверить GitHub main, PR #2, текущий HEAD, AGENTS.md, WORKFLOW, ROADMAP, Architecture, Data Migration, Telegram Serverless, Content Strategy, Image Style Guide, Content Pipeline, Reference Prompts, IPA attribution, animation policy и B09 brief.
-2. Перепроверить состав B09 по production plan и машинной проекции; не добавлять `ew-0087 drink`, который уже approved в B06 v2, и не менять ID, перевод, IPA, example или brief.
-3. Создать 14 отдельных оригинальных кандидатов. Использовать встроенный генератор и утверждённые style references; не применять внешние стоки, старые JPEG, программно нарисованные замены или contact sheet как исходник. Сохранить PNG, master 1024×1024 и WebP 512×512 отдельно для каждого ID.
-4. Проверить утверждённый фон `#F7F8FA` в пределах ±3 RGB, sRGB, непрозрачность, отсутствие ICC/EXIF/XMP, формат и декодирование, размеры, уникальность, SHA-256 и предел 100 KiB. Проверить отображение каждого фактического WebP при 160/200/240/512 CSS px и DPR 2/3/4. Отдельно визуально проверить согласованные пары `walk/run`, `sit/stand`, `open/close`.
-5. Сохранить источники, masters, review WebP, prompts, output IDs, референсы, provenance, manifest, QA и результаты в `assets/batches/B09/v1/`, вне `app/public`. Добавить прямую Markdown-ссылку и inline preview каждого WebP; не подменять изображения скриншотами.
-6. Для каждого из 14 слов записать независимую оценку полезности движения. Из карты кандидатов не выводить автоматическое одобрение. Существующие dev-кандидаты `ew-0089 walk` и `ew-0093 open` сначала сверить с новыми static WebP: не менять утверждённые SHA, не подключать их к runtime и не оставлять активные manifest с устаревшим постером. После будущего SHA-bound approval/import либо синхронизировать poster path/SHA/bytes только после проверки непрерывности сцены, либо явно перевести несовместимый прототип в superseded/static-only и обновить QA. Для иных сцен создавать только изолированные кандидаты вне `app/public`; GIF — только preview.
-7. После подготовки запустить штатные `npm run check`, проверки партии и CI на точной ревизии; проверить итоговый diff. В отчёте зафиксировать фактически запущенные команды, CI links, ограничения и статус релиза.
-8. Передать все 14 WebP на независимый ChatGPT Review с точным HEAD и SHA. Не импортировать статику до отдельного решения владельца по точным SHA. Отдельный animation Review выполнять в рамках делегированного решения владельца с точными path/SHA; любое изменение файла требует повторной проверки.
-9. Не выполнять merge, release, deploy или публикацию в Telegram.
+1. Подготовлены отдельные оригинальные статические WebP, PNG и masters; выполнены визуальная проверка, проверка формата, размеров, фона, metadata и мобильных размеров. Пакет Review содержит inline previews и SHA.
+2. Полезность движения оценена отдельно от статики. Старые прототипы `ew-0089 walk` и `ew-0093 open` переведены в superseded; новые анимации B09 не создавались.
+3. Независимый Review принял 14/14 по точным SHA. Владелец утвердил B09 v1 целиком по SHA из Review; решение записано в `docs/content/B09_OWNER_DECISION.md` и batch manifest.
+4. Официальный importer: dry-run и импорт прошли для 14/14. Файлы добавлены в `app/public/assets/vocabulary/`, а три активные static-manifest baselines синхронизированы с production manifest SHA.
+
+## Оставшиеся действия
+
+1. Сверить GitHub branch/PR #2 и зафиксировать подготовленный import diff без перезаписи чужих изменений.
+2. Запустить и проверить Push CI и PR CI на точном импортном HEAD. Не заявлять об успешной проверке до фактического завершения workflow.
+3. После CI получить все 14 production WebP с GitHub и повторно проверить SHA-256, размеры и декодирование против решения владельца, batch manifest и production manifest. Подтвердить, что предыдущие 90 approved строк и бинарные файлы не изменились.
+4. Сохранить результат в `codex/reviews/002b-b09-import-review.md`, обновить галерею/отчёт, AGENTS, WORKFLOW, ROADMAP и production plan. Не активировать следующую статическую партию до закрытия post-import Review.
+5. Не выполнять merge, release, deploy или публикацию в Telegram.
 
 ## Критерии завершения
 
-- 14/14 отдельных WebP-кандидатов существуют, декодируются и сопровождаются provenance и SHA-256.
-- Brief, каталог и визуальные композиции сверены; пары `walk/run`, `sit/stand`, `open/close` последовательно читаются.
-- Анимационные решения записаны отдельно от статического approval; новые анимации остаются вне production.
-- Отчёт и Review-пакет содержат изображения, ссылки, QA и ограничения; GitHub CI прошёл на точном candidate HEAD.
-- Следующий шаг после независимого Review — SHA-bound решение владельца по статическому набору; затем штатный импорт и post-import Review.
+- GitHub CI успешно прошёл на точном import HEAD.
+- 14/14 байтов production WebP совпадают с owner-approved SHA и manifest; все файлы декодируются.
+- 90 ранее approved строк и их production assets не изменены; counts — 104 approved / 46 planned; активные animation baselines используют SHA manifest `0ce0bbb24a31e9a00fef6def462df62b58da563f4f801fab4195764813b41e23` и counts 104/46.
+- Post-import Review содержит фактический HEAD, ссылки на CI, проверенные SHA/размеры и итог ACCEPT либо конкретные блокеры.
+- PR #2 остаётся open/draft; без merge, release, deploy и Telegram publication.
