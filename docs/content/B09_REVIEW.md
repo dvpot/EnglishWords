@@ -1,6 +1,6 @@
 # B09 — статические кандидаты на проверку
 
-Партия содержит 14 WebP-кандидатов из утверждённого brief B09. Все файлы находятся вне `app/public`; статус — `pending-owner-review`. Независимый ChatGPT Review принял 14/14 на точном HEAD `b992f2ec7c5726b315e6f3d39412dd329d5f034b`; 18.12.2026 все 14 фактических WebP повторно проверены на HEAD `e1e57297eb2abb3083f1efffc1a5c65192be980f`, SHA-256 совпали 14/14. SHA-bound решение владельца принято; штатный импорт B09 выполнен. Production manifest: 104 approved / 46 planned; ожидаются CI и post-import Review на точном GitHub HEAD.
+Партия содержит 14 WebP-кандидатов из утверждённого brief B09. Все файлы находятся вне `app/public`; статус — `pending-owner-review`. Независимый ChatGPT Review принял 14/14 на точном HEAD `b992f2ec7c5726b315e6f3d39412dd329d5f034b`; 18.12.2026 все 14 фактических WebP повторно проверены на HEAD `e1e57297eb2abb3083f1efffc1a5c65192be980f`, SHA-256 совпали 14/14. SHA-bound решение владельца принято; штатный импорт B09 выполнен. Production manifest: 104 approved / 46 planned; post-import Review — [ACCEPT 14/14](../../codex/reviews/002b-b09-import-review.md) на `de0a5065c4ce3f1a47f60063954d92a4a19f075e`; Push/PR CI успешны.
 
 ## Состав и визуальный QA
 

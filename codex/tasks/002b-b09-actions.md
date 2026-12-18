@@ -1,10 +1,10 @@
 # Task 002B-B09 — действия
 
-**Статус: активен; SHA-bound решение B09 принято и штатный импорт выполнен, ожидается post-import Review. Исполнитель: Codex.** Рабочая ветка `task/002-content-production`, PR #2 остаётся open/draft. Источник истины — GitHub.
+**Статус: завершён; post-import Review ACCEPT 14/14 на точном HEAD `de0a5065c4ce3f1a47f60063954d92a4a19f075e`. Исполнитель: Codex.** Рабочая ветка `task/002-content-production`, PR #2 остаётся open/draft. Источник истины — GitHub.
 
-## Текущая цель
+## Результат
 
-Завершить B09 после импорта: проверить production bytes, manifest, сохранность прежних 90 approved rows, активные animation baselines и GitHub CI; затем оформить post-import Review на точном HEAD. Кандидаты подготовлены и прошли независимый Review; владелец утвердил все 14 точных SHA; официальный importer завершился для 14/14. Production manifest: 104 approved / 46 planned. Состав B09 — `ew-0086`, `ew-0088`–`ew-0100`; `ew-0087 drink` уже был approved и в B09 не входит.
+B09 полностью завершена после импорта: production bytes, manifest, сохранность прежних 90 approved rows, active animation baselines и GitHub CI проверены; post-import Review — ACCEPT 14/14. Кандидаты подготовлены и прошли независимый Review; владелец утвердил все 14 точных SHA; официальный importer завершился для 14/14. Production manifest: 104 approved / 46 planned. Состав B09 — `ew-0086`, `ew-0088`–`ew-0100`; `ew-0087 drink` уже был approved и в B09 не входит.
 
 ## Уже выполнено
 
@@ -13,18 +13,18 @@
 3. Независимый Review принял 14/14 по точным SHA. Владелец утвердил B09 v1 целиком по SHA из Review; решение записано в `docs/content/B09_OWNER_DECISION.md` и batch manifest.
 4. Официальный importer: dry-run и импорт прошли для 14/14. Файлы добавлены в `app/public/assets/vocabulary/`, а три активные static-manifest baselines синхронизированы с production manifest SHA.
 
-## Оставшиеся действия
+## Выполненные действия
 
-1. Сверить GitHub branch/PR #2 и зафиксировать подготовленный import diff без перезаписи чужих изменений.
-2. Запустить и проверить Push CI и PR CI на точном импортном HEAD. Не заявлять об успешной проверке до фактического завершения workflow.
-3. После CI получить все 14 production WebP с GitHub и повторно проверить SHA-256, размеры и декодирование против решения владельца, batch manifest и production manifest. Подтвердить, что предыдущие 90 approved строк и бинарные файлы не изменились.
-4. Сохранить результат в `codex/reviews/002b-b09-import-review.md`, обновить галерею/отчёт, AGENTS, WORKFLOW, ROADMAP и production plan. Не активировать следующую статическую партию до закрытия post-import Review.
-5. Не выполнять merge, release, deploy или публикацию в Telegram.
+1. Сверены GitHub branch и PR #2; изменения записаны fast-forward коммитами без перезаписи чужой работы.
+2. Push CI и PR CI завершились успешно на точном import HEAD; оба подтвердили 105/105 тестов и Browser QA на Chromium 160.
+3. Production bytes, manifest и owner SHA сверены 14/14. Все 90 прежних approved строк и соответствующие файлы остались неизменными.
+4. Результат сохранён в [post-import Review](../reviews/002b-b09-import-review.md), отчёте, галерее, AGENTS, WORKFLOW, ROADMAP и production plan. После принятия B09 активировано следующее задание B10.
+5. Merge, release, deploy и публикация в Telegram не выполнялись.
 
-## Критерии завершения
+## Критерии завершения (выполнены)
 
 - GitHub CI успешно прошёл на точном import HEAD.
 - 14/14 байтов production WebP совпадают с owner-approved SHA и manifest; все файлы декодируются.
-- 90 ранее approved строк и их production assets не изменены; counts — 104 approved / 46 planned; активные animation baselines используют SHA manifest `0ce0bbb24a31e9a00fef6def462df62b58da563f4f801fab4195764813b41e23` и counts 104/46.
+- 90 ранее approved строк и их production assets не изменены; counts — 104 approved / 46 planned; все три active animation baselines используют SHA manifest `0ce0bbb24a31e9a00fef6def462df62b58da563f4f801fab4195764813b41e23`; два dev manifests показывают counts 104/46.
 - Post-import Review содержит фактический HEAD, ссылки на CI, проверенные SHA/размеры и итог ACCEPT либо конкретные блокеры.
-- PR #2 остаётся open/draft; без merge, release, deploy и Telegram publication.
+- PR #2 остаётся open/draft; merge, release, deploy и Telegram publication не выполнялись. Следующее задание — [B10 qualities](002b-b10-qualities.md).

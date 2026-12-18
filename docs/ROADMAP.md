@@ -1,7 +1,7 @@
 # План развития
 
 1. **Task 001 — завершён.** Фундамент Telegram Serverless, PR #1 объединён в main (4d507c6bce5b8cd93a6b0cce0f3d032ea6381602).
-2. **Task 002 — активен; B08 принята, импорт B09 завершён, post-import Review ожидается.** Task 002A принят: 150 карточек, 150 IPA и атрибуция CMUdict. Visual Style v1 и восемь эталонов утверждены; P01–P03, B01–B08 и Task 002C-A/B приняты. B08: 15 статических WebP одобрены владельцем по SHA, импортированы и приняты post-import Review 15/15 на точной проверенной ревизии; Push/PR CI успешны, 105/105 тестов. Production manifest после импорта B09 — 104 approved / 46 planned; прежние 90 approved rows сохранены. Текущее задание — [B09 post-import verification](../codex/tasks/002b-b09-actions.md), 14 слов. B08 SVG/GIF остаются preview-only. Финальный критерий — 150/150 статических ресурсов, согласованный динамический набор, валидные manifest, успешная release-сборка и проверка payload. Публикация только по отдельному разрешению владельца.
+2. **Task 002 — активен; B08 и B09 приняты, B10 активна.** Task 002A принят: 150 карточек, 150 IPA и атрибуция CMUdict. Visual Style v1 и восемь эталонов утверждены; P01–P03, B01–B08 и Task 002C-A/B приняты. B08: 15 статических WebP одобрены владельцем по SHA, импортированы и приняты post-import Review 15/15 на точной проверенной ревизии; Push/PR CI успешны, 105/105 тестов. Production manifest после импорта B09 — 104 approved / 46 planned; прежние 90 approved rows сохранены. B09 принята post-import Review ACCEPT 14/14 на `de0a5065c4ce3f1a47f60063954d92a4a19f075e`; Push/PR CI успешны, 105/105 тестов. Текущее задание — [B10 qualities](../codex/tasks/002b-b10-qualities.md), 15 слов. B08 SVG/GIF остаются preview-only. Финальный критерий — 150/150 статических ресурсов, согласованный динамический набор, валидные manifest, успешная release-сборка и проверка payload. Публикация только по отдельному разрешению владельца.
 3. **Task 003 — ожидает.** Telegram bot /start, адаптер платформы, проверенные endpoints, SQLite, согласованность прогресса, сброс и удаление данных.
 4. **Task 004 — ожидает.** Режимы обучения, тематические и смешанные занятия, повторение, прогресс, SRS. Напоминания только по отдельному продуктовому решению.
 5. **Task 005 — ожидает.** Staging, QA на устройствах, проверка App ID, воспроизводимое развёртывание и откат. Публикация только после всех критериев и разрешения владельца.
@@ -82,15 +82,15 @@ Push CI [#50231096134](https://github.com/dvpot/EnglishWords/actions/runs/502310
 Активное задание Codex — [B09 actions](../codex/tasks/002b-b09-actions.md), brief — [B09_ACTIONS.md](content/B09_ACTIONS.md), 14 static candidates. B08 SVG/GIF не импортированы. PR #2 остаётся draft; main, merge, release, deploy и публикация в Telegram не менялись.
 
 
-## Контрольная точка 18.12.2026 — B09 Review принят, ожидается SHA-bound решение владельца
+## Историческая контрольная точка 18.12.2026 — B09 Review до owner approval и импорта
 
 B09 подготовлена: 14 статических WebP `ew-0086`, `ew-0088`–`ew-0100`. Независимый Review ACCEPT 14/14; SHA-256 фактических WebP совпали 14/14. Production manifest остаётся 90 approved / 60 planned; все B09 статусы остаются planned, кандидатные ресурсы вне app/public. Владелец должен принять отдельное решение по точным SHA из [Review-пакета](content/B09_REVIEW.md); импорт не выполнен.
 
 Предыдущие animation prototypes `ew-0089 walk` и `ew-0093 open` помечены superseded из-за несовпадения сцены с новой статикой. Новые animation assets B09 не создавались. Следующий шаг — решение владельца, штатный импорт и post-import Review; B10 не активировать до завершения этого цикла. PR #2 остаётся open/draft; merge/release/deploy/Telegram publication не выполнялись.
 
 
-## Текущая контрольная точка — B09 импортирована, post-import Review ожидается (18.12.2026)
+## Текущая контрольная точка — B09 принята, B10 активна (18.12.2026)
 
 Владелец утвердил все 14 WebP по SHA из [Review](content/B09_REVIEW.md); решение сохранено в [B09_OWNER_DECISION.md](content/B09_OWNER_DECISION.md). Штатные dry-run и импорт завершились успешно для 14/14. Production manifest: 104 approved / 46 planned; прежние 90 approved rows сохранены. Его SHA-256 — `0ce0bbb24a31e9a00fef6def462df62b58da563f4f801fab4195764813b41e23`; активные animation baselines синхронизированы.
 
-Текущий шаг — проверить точный GitHub HEAD, Push/PR CI и production bytes, затем записать [post-import Review](../codex/tasks/002b-b09-actions.md). B10 не активировать до его принятия. PR #2 остаётся open/draft; merge, release, deploy и публикация в Telegram не выполнялись.
+Post-import Review — [ACCEPT 14/14](../codex/reviews/002b-b09-import-review.md) на `de0a5065c4ce3f1a47f60063954d92a4a19f075e`; Push CI [#50276330747](https://github.com/dvpot/EnglishWords/actions/runs/50276330747) и PR CI [#50276342220](https://github.com/dvpot/EnglishWords/actions/runs/50276342220) успешны. Следующее исполнительское задание — [B10 qualities](../codex/tasks/002b-b10-qualities.md), brief: [B10_QUALITIES.md](content/B10_QUALITIES.md). PR #2 остаётся open/draft; merge, release, deploy и публикация в Telegram не выполнялись.
