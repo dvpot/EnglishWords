@@ -464,7 +464,7 @@ try {
     ariaLabel: select.getAttribute('aria-label'), options: [...select.options].map((option) => option.textContent).join(' '),
   }));
   assert.equal(selectEvidence.ariaLabel, 'Выбрать карточку');
-  assert.ok(!/up|давать/i.test(selectEvidence.options), 'quiz selector must not name the answer');
+  assert.ok(!/up|вверх/i.test(selectEvidence.options), 'quiz selector must not name the answer');
   assert.equal(selectedAnimationUrls(quizRequests).length, 0, 'quiz mode must not preload before revealing the answer');
   assert.equal(await quizPage.locator('#replay').isDisabled(), true);
   await quizPage.locator('#reveal-answer').click();
