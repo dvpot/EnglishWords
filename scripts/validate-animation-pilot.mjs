@@ -219,7 +219,7 @@ function validateV2AfterShape(manifest, repoRoot, errors) {
     ['ew-0040', 'candidate-animation'], ['ew-0042', 'rejected-static-only'],
     ['ew-0074', 'superseded-candidate'], ['ew-0087', 'static-only'],
     ['ew-0089', 'superseded-candidate'], ['ew-0093', 'superseded-candidate'],
-    ['ew-0119', 'candidate-static-only'], ['ew-0133', 'candidate-animation'],
+    ['ew-0119', 'superseded-static-candidate'], ['ew-0133', 'candidate-animation'],
     ['ew-0149', 'candidate-animation'],
   ]);
   const expectedRasterSizes = new Map([
@@ -264,7 +264,7 @@ function validateV2AfterShape(manifest, repoRoot, errors) {
     } else if (entry.sourceArtworkSha256 !== null) errors.push(`${entry.id}: null source artwork path must have null SHA`);
 
     const approved = approvedById.get(entry.id);
-    const supersededHistoricalCandidate = entry.status === 'superseded-candidate';
+    const supersededHistoricalCandidate = ['superseded-candidate', 'superseded-static-candidate'].includes(entry.status);
     if (approved && !supersededHistoricalCandidate) {
       const expectedPath = `app/public/${approved.path}`;
       if (entry.poster?.authority !== 'approved-production') errors.push(`${entry.id}: approved poster authority changed`);
@@ -321,6 +321,10 @@ function validateV2AfterShape(manifest, repoRoot, errors) {
       if (bytes && (bytes.subarray(0, 8).toString('hex') !== '89504e470d0a1a0a' || frame.width !== 512 || frame.height !== 512)) errors.push(`${entry.id}: frame source is not a 512px PNG`);
     }
 
+    if (entry.status === 'superseded-static-candidate') {
+      if (entry.prototypes !== null) errors.push(`${entry.id}: superseded static candidate must not contain animation prototypes`);
+      continue;
+    }
     if (!['candidate-animation', 'superseded-candidate'].includes(entry.status)) {
       if (entry.prototypes !== null) errors.push(`${entry.id}: static-only decision must not contain animation prototypes`);
       continue;

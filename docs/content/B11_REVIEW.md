@@ -1,6 +1,6 @@
 # B11 — кандидаты на независимый Review
 
-Пакет содержит четыре статических WebP `ew-0117`–`ew-0120` и два отдельных motion-кандидата для `fast` и `slow`. Все файлы находятся вне `app/public`; production manifest, каталог и 119 ранее утверждённых файлов не менялись. Независимый static Review принял 4/4 на HEAD `ac2c13eb991cdae6b504b9b0aa30a12cd527a012`; делегированный animation Review отдельно принял 2/2 на том же HEAD. SHA-bound owner decision по четырём статическим WebP ожидается; animation import заблокирован отсутствием owner approval poster SHA.
+Пакет содержит четыре статических WebP `ew-0117`–`ew-0120` и два отдельных motion-кандидата для `fast` и `slow`. Статические WebP утверждены владельцем по четырём точным SHA и импортированы побайтно; production manifest теперь содержит 123 approved / 27 planned. Независимый static Review принял 4/4, делегированный animation Review — 2/2 на candidate HEAD `ac2c13eb991cdae6b504b9b0aa30a12cd527a012`. Animated WebP остаются вне `app/public`: текущая production schema и валидатор принимают для анимаций только SVG; поддержка этого формата требует отдельной разработки.
 
 ## Статические кандидаты
 
@@ -64,8 +64,8 @@ GIF ниже — только движущиеся review-превью. Канд
 
 ### Разделение gates и ограничения
 
-- **Статика:** независимый Review ожидается. Только после него владелец может утвердить или отклонить каждый WebP по SHA. Импорт всех четырёх сейчас запрещён; статический manifest сохраняет `planned` для этих ID.
-- **Анимация:** отдельный ChatGPT Review должен дать решение по каждому из двух motion-кандидатов, включая движение, смысл, таймлайн, мобильный масштаб, poster binding и fallback. Одобрение анимации не утверждает статический poster. Импорт не выполняется без одобренного постера и прохождения import gate.
+- **Статика:** owner decision по точным SHA сохранён в [B11_OWNER_DECISION.md](B11_OWNER_DECISION.md). Штатный importer успешно проверил и импортировал все четыре WebP; повторный запуск подтвердил идемпотентность. Post-import Review отдельно сверяет production-копии с кандидатами.
+- **Анимация:** независимый ChatGPT Review принял оба motion-кандидата; статические posters утверждены и импортированы. Animated WebP пока не подключаются к production: `data/content/animations-v1.schema.json` допускает SVG, а runtime не поддерживает проверенный путь импорта для Animated WebP. Сами кандидаты остаются вне `app/public`, пока отдельное задание не добавит формат, fail-closed валидацию и runtime QA.
 - `full` и `empty` остаются static-only; анимационные файлы для них не создавались.
 - Chromium 160.0.8195.19 / Playwright 1.66.0 проверили preview-контроллер, poster-first задержку 400 ms, Stop/Replay, reduced motion, скрытую вкладку, quiz/reveal, fallback, выбор 512/768/1024 и максимум одну активную сцену. Это development-only browser QA, не интеграция приложения.
 - Физические iOS/Android устройства и Telegram WebView не проверялись.

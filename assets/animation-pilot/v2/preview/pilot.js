@@ -268,7 +268,7 @@ function loadEntry(id, { userSelected = false } = {}) {
     if (!callbackIsCurrent(expectedGeneration, id)) return;
     posterReady = true;
     if (activeEntry.status === 'static-only' || activeEntry.status === 'rejected-static-only'
-        || activeEntry.status === 'candidate-static-only') {
+        || activeEntry.status === 'candidate-static-only' || activeEntry.status === 'superseded-static-candidate') {
       status.textContent = activeEntry.status === 'rejected-static-only'
         ? 'Для этой карточки показан статический постер.'
         : 'Дополнительная динамика в этом пилоте не используется.';

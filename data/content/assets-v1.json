@@ -2093,42 +2093,74 @@
     {
       "id": "ew-0117",
       "path": "assets/vocabulary/ew-0117.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-c4ca121c-bab6-4ee8-83f0-31d53f2c8746.png",
+        "promptRevision": "docs/content/B11_QUALITIES.md#ew-0117; sha256=4d60737b4bfaceadfddb55d82511382859f0f311df5769e8d2bfb127450fe373",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T17:52:08Z"
+      }
     },
     {
       "id": "ew-0118",
       "path": "assets/vocabulary/ew-0118.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-64532d9a-20c7-48ba-a734-74112738bc7d.png",
+        "promptRevision": "docs/content/B11_QUALITIES.md#ew-0118; sha256=18b82607cc7f9946f28da43e0e5b7c2594595b2a75173be82edd537bc9cd740c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T17:52:08Z"
+      }
     },
     {
       "id": "ew-0119",
       "path": "assets/vocabulary/ew-0119.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "aded5b19598cb5a8e8c65f20b8b319104b7f2cec02ea2e218934d60031cc2e0d",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-0ed8d3d9-2d04-4a84-af88-e461ef15882f.png",
+        "promptRevision": "docs/content/B11_QUALITIES.md#ew-0119; sha256=138642eac1c3b33078fcd335c354d99edf6dc7fd7b59efb91a6bf6d48acd5ff9",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T17:52:08Z"
+      }
     },
     {
       "id": "ew-0120",
       "path": "assets/vocabulary/ew-0120.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "bc05d09ee568f97a966c1bd9151eb6a3a54c7621008f278f7a1a0f0b9a40bf24",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-742b4350-9312-4684-8e6c-2c73b0c228b7.png",
+        "promptRevision": "docs/content/B11_QUALITIES.md#ew-0120; sha256=2fa5e21743875ca06b12dfc954618adf9a736c1e64950030c1f9535a5b24e87c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T17:52:08Z"
+      }
     },
     {
       "id": "ew-0121",

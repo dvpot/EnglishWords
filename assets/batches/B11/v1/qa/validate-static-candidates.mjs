@@ -22,11 +22,21 @@ assert.deepEqual(preparation.candidates.map(({ id }) => id), ids, 'static prepar
 assert.deepEqual(provenance.entries.map(({ id }) => id), ids, 'provenance must match the planned roster');
 assert.equal(manifest.candidates.length, 4);
 assert.equal(manifest.independentReview.status, 'accepted', 'static independent Review is recorded separately');
-assert.equal(manifest.staticOwnerDecision.status, 'pending', 'static SHA-bound owner approval remains pending');
+assert.equal(manifest.staticOwnerDecision.status, 'approved', 'static SHA-bound owner approval is recorded');
 assert.equal(manifest.motionReview.status, 'separate-candidate-gate', 'motion has its own gate');
-assert.equal(production.assets.filter((asset) => asset.status === 'approved').length, 119);
-assert.equal(production.assets.filter((asset) => asset.status === 'planned').length, 31);
-assert.deepEqual(production.assets.filter((asset) => ids.includes(asset.id)).map(({ status }) => status), ['planned', 'planned', 'planned', 'planned']);
+assert.equal(production.assets.filter((asset) => asset.status === 'approved').length, 123);
+assert.equal(production.assets.filter((asset) => asset.status === 'planned').length, 27);
+assert.deepEqual(production.assets.filter((asset) => ids.includes(asset.id)).map(({ status }) => status), ['approved', 'approved', 'approved', 'approved']);
+for (const candidate of manifest.candidates) {
+  const asset = production.assets.find(({ id }) => id === candidate.id);
+  const productionBytes = bytes(`app/public/${asset.path}`);
+  const candidateBytes = bytes(candidate.webp.output);
+  assert.equal(candidate.status, 'approved-by-owner');
+  assert.equal(candidate.ownerReview.status, 'approved');
+  assert.equal(sha256(productionBytes), candidate.webp.sha256, `${candidate.id}: imported production SHA`);
+  assert.deepEqual(productionBytes, candidateBytes, `${candidate.id}: imported production bytes`);
+  assert.equal(asset.sha256, candidate.webp.sha256, `${candidate.id}: production manifest SHA`);
+}
 
 const promptHashes = new Map(provenance.entries.map((entry) => [entry.id, sha256(entry.finalPrompt)]));
 for (const reference of provenance.styleReferences) {
@@ -37,9 +47,10 @@ for (const candidate of manifest.candidates) {
   const prepared = preparation.candidates.find((item) => item.id === candidate.id);
   const sourceInfo = provenance.entries.find((item) => item.id === candidate.id);
   assert.ok(prepared && sourceInfo, `${candidate.id}: preparation and provenance exist`);
-  assert.equal(candidate.status, 'candidate-static');
-  assert.equal(candidate.ownerReview.status, 'pending');
-  assert.equal(candidate.ownerReview.reviewedFilePath, null);
+  assert.equal(candidate.status, 'approved-by-owner');
+  assert.equal(candidate.ownerReview.status, 'approved');
+  assert.equal(candidate.ownerReview.reviewedFilePath, candidate.webp.output);
+  assert.equal(candidate.ownerReview.reviewedFileSha256, candidate.webp.sha256);
   assert.equal(candidate.promptSha256, promptHashes.get(candidate.id), `${candidate.id}: exact final prompt hash`);
   assert.equal(candidate.outputId, sourceInfo.outputId, `${candidate.id}: ImageGen output ID`);
   for (const item of ['source', 'master']) {
@@ -73,6 +84,8 @@ const empty = provenance.entries.find((entry) => entry.id === 'ew-0120');
 assert.equal(sha256(bytes(empty.inputImage.sourcePath)), empty.inputImage.sha256, 'empty edit input is the matching full-glass source');
 assert.equal(animationManifest.entries.length, 2, 'only fast and slow have animation candidates');
 assert.ok(!animationManifest.entries.some((entry) => ['ew-0119', 'ew-0120'].includes(entry.id)), 'full/empty remain static-only');
+assert.equal(animationManifest.staticGate.imported, true, 'approved static posters are imported');
+assert.equal(animationManifest.motionGate.imported, false, 'Animated WebP stays outside production');
 
 const browserResults = readJson('assets/batches/B11/v1/qa/browser-results.json');
 assert.equal(browserResults.candidateCount, 4);
@@ -83,7 +96,7 @@ console.log(JSON.stringify({
   batchId: 'B11',
   staticCandidates: 4,
   ownerReview: manifest.staticOwnerDecision.status,
-  production: { approved: 119, planned: 31 },
-  staticGate: 'not imported',
+  production: { approved: 123, planned: 27 },
+  staticGate: 'imported; production bytes match all four approved candidates',
   pairComparisons: browserResults.pairComparisons.map(({ ids: pair, cssSize }) => ({ pair, cssSize })),
 }, null, 2));

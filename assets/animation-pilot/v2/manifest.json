@@ -5,10 +5,10 @@
   "generatedAt": "2026-12-17T00:00:00Z",
   "lifecycle": "Только dev; не утверждено для production; все кандидаты вне app/public.",
   "baseline": {
-    "approvedStaticCount": 119,
-    "plannedCount": 31,
+    "approvedStaticCount": 123,
+    "plannedCount": 27,
     "pilotRosterCount": 9,
-    "staticManifestSha256": "0600044fb8feed84a5ad6f39b346c44d398b8de611746f5778c25407be3fd792",
+    "staticManifestSha256": "886276b5ebff32236fc3dc5f68aa08b494a918e48d274e7a2270c4c9d53a3eba",
     "approvedStaticResourcesUnchanged": true
   },
   "budgets": {
@@ -690,8 +690,8 @@
       "id": "ew-0119",
       "lemma": "full",
       "meaningRu": "полный",
-      "status": "candidate-static-only",
-      "reason": "Статический кандидат. Во всех исходных кадрах стакан уже полный; слабая рябь не усиливает значение full.",
+      "status": "superseded-static-candidate",
+      "reason": "Исторический статический poster dev-only пилота 002C-A заменён утверждённой иллюстрацией B11. Исходная сцена не дала полезной анимации; этот постер остаётся только в историческом benchmark.",
       "poster": {
         "authority": "generated-candidate",
         "path": "assets/animation-pilot/v2/posters/ew-0119.webp",

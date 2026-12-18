@@ -40,8 +40,8 @@ const staticCandidates = new Map(staticCandidateManifest.candidates.map((candida
 const productionAnimation = readJson('data/content/animations-v1.json');
 assert.equal(sha256(productionStaticBytes), manifest.baseline.staticManifestSha256, 'production static baseline SHA');
 assert.equal(sha256(staticCandidateManifestBytes), manifest.baseline.staticCandidateManifestSha256, 'static candidate manifest SHA');
-assert.equal(productionStatic.assets.filter((asset) => asset.status === 'approved').length, 119, 'approved production count is unchanged');
-assert.equal(productionStatic.assets.filter((asset) => asset.status === 'planned').length, 31, 'planned production count is unchanged');
+assert.equal(productionStatic.assets.filter((asset) => asset.status === 'approved').length, 123, 'approved production count includes the four imported B11 posters');
+assert.equal(productionStatic.assets.filter((asset) => asset.status === 'planned').length, 27, 'planned production count is unchanged outside B11');
 assert.ok(!productionAnimation.entries.some((entry) => expectedIds.includes(entry.candidateId)), 'B11 candidates are not imported into production animation manifest');
 assert.deepEqual(manifest.entries.flatMap((entry) => entry.prototypes.raster.map((variant) => variant.width)), [512, 768, 1024, 512, 768, 1024]);
 
@@ -56,8 +56,8 @@ const allVariantHashes = [];
 const allFrameHashes = [];
 
 assert.equal(staticCandidateManifest.independentReview.status, 'accepted', 'static independent Review is complete');
-assert.equal(staticCandidateManifest.staticOwnerDecision.status, 'pending', 'static owner SHA approval remains separate');
-assert.equal(manifest.staticGate.status, 'pending-owner-SHA-approval', 'poster owner approval gates import');
+assert.equal(staticCandidateManifest.staticOwnerDecision.status, 'approved', 'static owner SHA approval is recorded');
+assert.equal(manifest.staticGate.status, 'approved-static-poster-imported', 'approved static posters were imported');
 assert.equal(manifest.motionGate.status, 'accepted', 'delegated motion Review is complete');
 assert.equal(manifest.motionGate.reviewer, motionReview.reviewer);
 assert.equal(manifest.motionGate.reviewedHead, motionReview.reviewedHead);
@@ -70,7 +70,7 @@ for (const entry of manifest.entries) {
   const candidate = staticCandidates.get(entry.id);
   const staticResult = staticResultById.get(entry.id);
   assert.ok(candidate && staticResult, `${entry.id}: static poster candidate exists`);
-  assert.equal(candidate.ownerReview.status, 'pending', `${entry.id}: separate static owner gate remains pending`);
+  assert.equal(candidate.ownerReview.status, 'approved', `${entry.id}: exact static poster SHA is owner-approved`);
   assert.equal(entry.poster.authority, 'generated-candidate');
   assert.equal(entry.poster.path, candidate.webp.output, `${entry.id}: motion poster path binds exact static candidate`);
   assert.equal(entry.poster.sha256, candidate.webp.sha256, `${entry.id}: motion poster SHA binds exact static candidate`);
@@ -128,15 +128,17 @@ for (const entry of manifest.entries) {
 
 assert.equal(new Set(allVariantHashes).size, allVariantHashes.length, 'all animation WebP SHAs are unique');
 assert.equal(new Set(allFrameHashes).size, allFrameHashes.length, 'all source frame SHAs are unique');
-assert.equal(manifest.staticGate.imported, false, 'static import is blocked pending its separate approval');
-assert.equal(manifest.motionGate.imported, false, 'animation import is blocked pending poster owner approval and import gate');
+assert.equal(manifest.staticGate.imported, true, 'approved static posters are imported');
+assert.equal(manifest.motionGate.imported, false, 'Animated WebP remains outside production pending format support');
 assert.equal(manifest.motionGate.productionRuntimeIntegrated, false, 'no runtime integration');
+assert.match(manifest.motionGate.importBlocker, /Animated WebP is not supported/u, 'format blocker is documented');
 console.log(JSON.stringify({
   manifest: manifestPath,
   schema: 'B11 manifest schema plus shared v2 entry schema',
   ids: expectedIds,
   rasterVariants: allVariantHashes.length,
   sourceFrames: allFrameHashes.length,
-  productionBaseline: { approved: 119, planned: 31, staticManifestSha256: manifest.baseline.staticManifestSha256 },
-  imported: false,
+  productionBaseline: { approved: 123, planned: 27, staticManifestSha256: manifest.baseline.staticManifestSha256 },
+  staticPostersImported: true,
+  animatedWebpImported: false,
 }, null, 2));

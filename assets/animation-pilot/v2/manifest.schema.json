@@ -601,7 +601,8 @@
             "static-only",
             "rejected-static-only",
             "candidate-static-only",
-            "superseded-candidate"
+            "superseded-candidate",
+            "superseded-static-candidate"
           ]
         },
         "reason": {
@@ -701,7 +702,8 @@
                 "enum": [
                   "static-only",
                   "rejected-static-only",
-                  "candidate-static-only"
+                  "candidate-static-only",
+                  "superseded-static-candidate"
                 ]
               }
             },

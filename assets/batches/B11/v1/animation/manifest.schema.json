@@ -27,8 +27,8 @@
       "additionalProperties": false,
       "required": ["approvedStaticCount", "plannedCount", "pilotRosterCount", "staticManifestSha256", "staticCandidateManifestSha256", "approvedStaticResourcesUnchanged"],
       "properties": {
-        "approvedStaticCount": { "const": 119 },
-        "plannedCount": { "const": 31 },
+        "approvedStaticCount": { "const": 123 },
+        "plannedCount": { "const": 27 },
         "pilotRosterCount": { "const": 9 },
         "staticManifestSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
         "staticCandidateManifestSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
@@ -72,8 +72,8 @@
       "additionalProperties": false,
       "required": ["status", "imported"],
       "properties": {
-        "status": { "enum": ["pending-independent-review-and-owner-SHA-approval", "pending-owner-SHA-approval"] },
-        "imported": { "const": false }
+        "status": { "enum": ["pending-independent-review-and-owner-SHA-approval", "pending-owner-SHA-approval", "approved-static-poster-imported"] },
+        "imported": { "type": "boolean" }
       }
     },
     "motionGate": {
@@ -85,6 +85,7 @@
         "delegatedScope": { "const": "docs/content/ANIMATION_OWNER_DECISION.md" },
         "imported": { "const": false },
         "productionRuntimeIntegrated": { "const": false },
+        "importBlocker": { "type": "string", "minLength": 1 },
         "reviewer": { "type": "string", "minLength": 1 },
         "reviewedHead": { "type": "string", "pattern": "^[a-f0-9]{40}$" },
         "reviewDocument": { "type": "string", "pattern": "^codex/reviews/[^/]+\\.md$" }

@@ -1,6 +1,6 @@
 # Task 002B-B11 — качества и движение
 
-**Статус: independent static Review ACCEPT 4/4, animation Review ACCEPT 2/2; ожидается static SHA-bound owner decision. Исполнитель: Codex.** Ветка `task/002-content-production`, PR #2 open/draft. Источник истины — GitHub.
+**Статус: владелец утвердил 4/4 статических SHA; штатный импорт выполнен, ожидается post-import Review и CI. Animation Review ACCEPT 2/2; Animated WebP оставлены вне production из-за отсутствия поддержки в текущей схеме. Исполнитель: Codex.** Ветка `task/002-content-production`, PR #2 open/draft. Источник истины — GitHub.
 
 ## Цель
 
@@ -36,4 +36,4 @@
 
 ## Текущий статус
 
-Кандидаты и QA-пакет сохранены в [B11 Review](../../docs/content/B11_REVIEW.md). Static Review ACCEPT 4/4 и делегированный motion Review ACCEPT 2/2 записаны раздельно в [static Review](../reviews/002b-b11-static-review.md) и [animation Review](../reviews/002b-b11-animation-review.md). Все четыре статики остаются вне production до SHA-bound решения владельца. Animation import также ожидает approval статических poster SHA и import gate; `full/empty` motion не создавались. Решение владельца — [B11_OWNER_DECISION.md](../../docs/content/B11_OWNER_DECISION.md); проверки и CI — в [отчёте B11](../reports/002b-b11.md). PR #2 остаётся draft.
+Кандидаты и QA-пакет сохранены в [B11 Review](../../docs/content/B11_REVIEW.md). Static Review ACCEPT 4/4 и делегированный motion Review ACCEPT 2/2 записаны раздельно в [static Review](../reviews/002b-b11-static-review.md) и [animation Review](../reviews/002b-b11-animation-review.md). Все четыре статики утверждены по SHA и импортированы. Motion Review принят для fast/slow, но Animated WebP не импортированы: production animation schema/runtime поддерживают только SVG. `full/empty` motion не создавались; до отдельного изменения формата и runtime новые motion-файлы остаются вне `app/public`. Решение владельца — [B11_OWNER_DECISION.md](../../docs/content/B11_OWNER_DECISION.md); проверки и CI — в [отчёте B11](../reports/002b-b11.md). PR #2 остаётся draft.
