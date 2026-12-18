@@ -8,7 +8,7 @@
 
 Решение относится только к статическим постерам. Кандидаты Animated WebP для fast/slow этой записью владельца не утверждаются; их отдельный ChatGPT Review записан в [B11 animation Review](../../codex/reviews/002b-b11-animation-review.md).
 
-Независимый static Review проверил файлы на candidate HEAD ac2c13eb991cdae6b504b9b0aa30a12cd527a012. На HEAD b0ce70b8b309acda3c9068ebff23d58ee75ce051 все четыре файла повторно сверены по фактическим байтам; SHA совпали с Review. Перед импортом штатный pipeline повторно проверит байты, provenance, production rows и SHA.
+Независимый static Review проверил файлы на candidate HEAD ac2c13eb991cdae6b504b9b0aa30a12cd527a012. На HEAD `b0ce70b8b309acda3c9068ebff23d58ee75ce051` все четыре файла повторно сверены по фактическим байтам; SHA совпали с Review. Штатный dry-run, import и повторный идемпотентный запуск завершены успешно на import HEAD `aaeafdb87b2d7c346dd973810b3e33c2a3170287`; post-import Review принял 4/4, Push/PR CI успешны.
 
 ## Утверждённые SHA-256
 

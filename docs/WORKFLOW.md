@@ -10,9 +10,9 @@
 
 ## Текущее состояние
 
-18.12.2026: B10 v1 завершена. Владелец утвердил 15 статических WebP `ew-0102`–`ew-0116` по точным SHA из Review; официальный importer добавил их в production. Post-import Review ACCEPT 15/15 на HEAD `ca0825aab1cfd6f431f420e2991f414c9d046a2e`: все 15 candidate/production копий побайтно совпадают; manifest — 119 approved / 31 planned, прежние 104 approved rows не изменены. Push CI [run 50298215761](https://github.com/dvpot/EnglishWords/actions/runs/50298215761) и PR CI [run 50298227265](https://github.com/dvpot/EnglishWords/actions/runs/50298227265) успешны, оба — 105/105 тестов.
+18.12.2026: B11 v1 завершена. Владелец утвердил четыре статических WebP `ew-0117`–`ew-0120` по точным SHA; официальный importer добавил 4/4. Post-import Review ACCEPT 4/4 на HEAD `aaeafdb87b2d7c346dd973810b3e33c2a3170287`: production-копии побайтно совпали с кандидатами; manifest — 123 approved / 27 planned, все прежние 119 approved rows неизменны. Push CI [#50358017112](https://github.com/dvpot/EnglishWords/actions/runs/50358017112) и PR CI [#50358032643](https://github.com/dvpot/EnglishWords/actions/runs/50358032643) успешны, оба — 105/105 тестов и полный content/build/browser QA.
 
-Task 001 принят и объединён в main. Task 002 активен в PR #2. Следующее активное задание Codex — [B11 qualities](../codex/tasks/002b-b11-qualities.md), четыре ID `ew-0117`–`ew-0120`; brief — [B11_QUALITIES.md](content/B11_QUALITIES.md). Для fast/slow подготовить motion candidates в рамках делегированного решения [ANIMATION_OWNER_DECISION.md](content/ANIMATION_OWNER_DECISION.md); статические candidates ждут SHA-bound решения владельца. PR #2 остаётся open/draft; merge, release, deploy и Telegram publication не выполнялись.
+Task 001 принят и объединён в main. Task 002 активен в PR #2. Следующее активное задание Codex — [B12 colors](../codex/tasks/002b-b12-colors.md): `ew-0122`–`ew-0130`; brief — [B12_COLORS.md](content/B12_COLORS.md). Использовать неизменяемый утверждённый `ew-0121 red` как образец единой серии. Цвета static-only; motion не создавать. PR #2 остаётся open/draft; merge, release, deploy и Telegram publication не выполнялись.
 
 Review этапа A Task 002 (14.12.2026): подготовительная часть принята; первоначальные A01–A03 отражены в историческом отчёте. A04 — создание/утверждение реальных эталонов. См. codex/reviews/002-stage-a-review.md. PR #2 остаётся draft.
 
@@ -157,8 +157,13 @@ B08 импортирована коммитом `d4163325dd145cfeffd173f8894763e
 
 Следующий шаг — отдельное решение владельца по точным SHA из Review-пакета. После него Codex выполняет штатный импорт; ChatGPT проводит post-import Review. B10 не активировать до завершения этой последовательности. PR #2 остаётся open/draft; merge, release, deploy и публикация в Telegram не выполняются.
 
-## Контрольная точка 18.12.2026 — B11 Review принят
+## Историческая контрольная точка 18.12.2026 — B11 candidate Review до owner decision
 
-B11 содержит четыре static WebP `ew-0117`–`ew-0120` и два отдельных Animated WebP candidate для `fast/slow`; все файлы вне `app/public`. Независимый static Review — ACCEPT 4/4 и делегированный motion Review — ACCEPT 2/2 на candidate HEAD `ac2c13eb991cdae6b504b9b0aa30a12cd527a012`; точные SHA и выводы записаны в [static Review](../codex/reviews/002b-b11-static-review.md) и [animation Review](../codex/reviews/002b-b11-animation-review.md). Push CI [run #50310696076](https://github.com/dvpot/EnglishWords/actions/runs/50310696076) и PR CI [run #50310708724](https://github.com/dvpot/EnglishWords/actions/runs/50310708724) успешны на этом HEAD: 105/105 тестов, content validation, validators и Browser QA.
+На этом этапе B11 содержала четыре static WebP `ew-0117`–`ew-0120` и два отдельных Animated WebP candidate для `fast/slow`; все файлы вне `app/public`. Независимый static Review — ACCEPT 4/4 и делегированный motion Review — ACCEPT 2/2 на candidate HEAD `ac2c13eb991cdae6b504b9b0aa30a12cd527a012`; точные SHA и выводы записаны в [static Review](../codex/reviews/002b-b11-static-review.md) и [animation Review](../codex/reviews/002b-b11-animation-review.md). Push CI [run #50310696076](https://github.com/dvpot/EnglishWords/actions/runs/50310696076) и PR CI [run #50310708724](https://github.com/dvpot/EnglishWords/actions/runs/50310708724) успешны на этом HEAD: 105/105 тестов, content validation, validators и Browser QA.
 
 Static SHA-bound owner decision ожидается в [B11_OWNER_DECISION.md](content/B11_OWNER_DECISION.md). Animation Review не утверждает poster: motion import ожидает owner approval конкретного poster SHA и прохождения import gate. `full/empty` motion отсутствуют. Production manifest сохраняет 119 approved / 31 planned; catalog и B01–B10 approved bytes не менялись. Текущее [задание](../codex/tasks/002b-b11-qualities.md), [Review gallery](content/B11_REVIEW.md) и [отчёт](../codex/reports/002b-b11.md). PR #2 open/draft; merge, release, deploy и Telegram publication не выполнялись.
+
+
+## Текущая контрольная точка 18.12.2026 — B11 завершена, B12 активна
+
+B11 static post-import Review ACCEPT 4/4, CI Push/PR #50358017112 / #50358032643 успешны; manifest 123 approved / 27 planned. B11 Animated WebP candidates `fast/slow` не импортированы и не подключены: production schema/runtime поддерживают SVG. Следующее задание — [B12 colors](../codex/tasks/002b-b12-colors.md), brief [B12_COLORS.md](content/B12_COLORS.md). PR #2 open/draft; merge/release/deploy и Telegram publication не выполнялись.

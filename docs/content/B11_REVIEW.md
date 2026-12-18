@@ -1,4 +1,4 @@
-# B11 — кандидаты на независимый Review
+# B11 — Review, решение и импорт
 
 Пакет содержит четыре статических WebP `ew-0117`–`ew-0120` и два отдельных motion-кандидата для `fast` и `slow`. Статические WebP утверждены владельцем по четырём точным SHA и импортированы побайтно; production manifest теперь содержит 123 approved / 27 planned. Независимый static Review принял 4/4, делегированный animation Review — 2/2 на candidate HEAD `ac2c13eb991cdae6b504b9b0aa30a12cd527a012`. Animated WebP остаются вне `app/public`: текущая production schema и валидатор принимают для анимаций только SVG; поддержка этого формата требует отдельной разработки.
 
