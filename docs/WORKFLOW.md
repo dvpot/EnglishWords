@@ -142,3 +142,14 @@ B06 v2 post-import Review принят; [заключение](../codex/reviews/
 B08 импортирована коммитом `d4163325dd145cfeffd173f8894763ed1ad511c6`; post-import Review — [ACCEPT 15/15](../codex/reviews/002b-b08-import-review.md) на проверенной ревизии `38db49c5b67fc0ec75bb21d7b5839def347d43b7`. Production manifest: 90 approved / 60 planned, предыдущие 75 approved rows неизменны. Push CI [#50231096134](https://github.com/dvpot/EnglishWords/actions/runs/50231096134) и PR CI [#50231105327](https://github.com/dvpot/EnglishWords/actions/runs/50231105327) успешны: 105/105 тестов, Browser QA и воспроизводимая draft-сборка.
 
 Следующее исполнительское задание — [B09 actions](../codex/tasks/002b-b09-actions.md), brief: [B09_ACTIONS.md](content/B09_ACTIONS.md). B08 animation previews не импортированы. PR #2 остаётся draft; main, Telegram и production deployment не менялись.
+
+## Текущая контрольная точка — B09 Review принят, ожидается решение владельца (18.12.2026)
+
+Для B09 подготовлены 14 статических WebP-кандидатов: `ew-0086`, `ew-0088`–`ew-0100`. Независимый ChatGPT Review — ACCEPT 14/14; фактические SHA-256 повторно пересчитаны и совпали с manifest. Проверены пары `walk/run`, `sit/stand`, `open/close`. Review относится к тем же неизменённым WebP на candidate HEAD `e1e57297eb2abb3083f1efffc1a5c65192be980f`; фиксация исправленного review-status находится на HEAD `2376d114abdc3313612410c9ff2feb9e354a1f2f`.
+
+- [Галерея B09](content/B09_REVIEW.md), [точные SHA и независимый Review](../codex/reviews/002b-b09-static-review.md), [отчёт](../codex/reports/002b-b09.md), [отдельная оценка анимации](content/B09_ANIMATION_REVIEW.md).
+- Candidate assets остаются вне `app/public`; B09 строки в production manifest остаются `planned`. Итог production manifest: 90 approved / 60 planned. Владелец ещё не дал SHA-bound решение; импорт не запускался.
+- `ew-0089 walk` и `ew-0093 open` прежние dev-анимации помечены superseded из-за несовместимости сюжета с новой статикой; новые анимации B09 не созданы.
+- Push CI [#50268867567](https://github.com/dvpot/EnglishWords/actions/runs/50268867567) и PR CI [#50268880845](https://github.com/dvpot/EnglishWords/actions/runs/50268880845) успешны на HEAD `2376d114abdc3313612410c9ff2feb9e354a1f2f`.
+
+Следующий шаг — отдельное решение владельца по точным SHA из Review-пакета. После него Codex выполняет штатный импорт; ChatGPT проводит post-import Review. B10 не активировать до завершения этой последовательности. PR #2 остаётся open/draft; merge, release, deploy и публикация в Telegram не выполняются.
