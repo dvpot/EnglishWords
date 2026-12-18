@@ -382,8 +382,8 @@
       "id": "ew-0089",
       "lemma": "walk",
       "meaningRu": "ходить пешком",
-      "status": "candidate-animation",
-      "reason": "Кандидат: четыре различимых фазы ходьбы; цикл замыкается в близкой походке.",
+      "status": "superseded-candidate",
+      "reason": "Dev-прототип оставлен только для исторического QA: poster B09 ew-0089 показывает взрослого в голубой рубашке на пустом фоне, а новый static candidate использует бирюзовую одежду и сцену парка. Переход между ними визуально не непрерывен; этот прототип нельзя связывать с B09.",
       "poster": {
         "authority": "generated-candidate",
         "path": "assets/animation-pilot/v2/posters/ew-0089.webp",
@@ -536,8 +536,8 @@
       "id": "ew-0093",
       "lemma": "open",
       "meaningRu": "открывать",
-      "status": "candidate-animation",
-      "reason": "Кандидат изменения состояния: та же дверь из закрытого положения открывается и остаётся открытой.",
+      "status": "superseded-candidate",
+      "reason": "Dev-прототип оставлен только для исторического QA: он открывает дверь, тогда как новый static candidate B09 ew-0093 показывает руки, открывающие коробку. Предмет и сюжет не совпадают; этот прототип нельзя связывать с B09.",
       "poster": {
         "authority": "generated-candidate",
         "path": "assets/animation-pilot/v2/posters/ew-0093.webp",

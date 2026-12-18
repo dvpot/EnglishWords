@@ -230,15 +230,27 @@ try {
   await page.locator('#mode-select').selectOption('animated-webp');
   const sceneChecks = [];
   for (const [id, expectedState, expectedVariantName] of [
-    ['ew-0093', 'animated-webp', 'ew-0093-512-q82-one-shot.webp'],
-    ['ew-0089', 'animated-webp', 'ew-0089-512-q82-loop.webp'],
+    ['ew-0093', 'poster', 'ew-0093-512-q82-one-shot.webp'],
+    ['ew-0089', 'poster', 'ew-0089-512-q82-loop.webp'],
     ['ew-0149', 'animated-webp', 'ew-0149-512-q82-one-shot.webp'],
   ]) {
     await page.locator('#word-select').selectOption(id);
+    const entry = entryById.get(id);
+    if (entry.status === 'superseded-candidate') {
+      await page.waitForFunction((expectedId) => window.__animationPilot.id === expectedId
+        && window.__animationPilot.state === 'poster'
+        && document.querySelector('#poster')?.complete
+        && document.querySelector('#poster')?.naturalWidth > 0, id, { timeout: 5000 });
+      assert.equal(await page.locator('#mode-select').isDisabled(), true, `${id} superseded prototype must not be selectable for playback`);
+      await page.waitForTimeout(600);
+      assert.ok(!selectedAnimationUrls(requests).some((url) => url.includes(expectedVariantName)),
+        `${id} superseded prototype must not load an animation resource`);
+      sceneChecks.push({ id, status: entry.status, motionSuppressed: true, staleAnimationNotRequested: true });
+      continue;
+    }
     await page.waitForFunction((state) => window.__animationPilot.state === state, expectedState, { timeout: 5000 });
     assert.ok(selectedAnimationUrls(requests).some((url) => url.includes(expectedVariantName)), `${id} expected motion resource`);
     if (id !== 'ew-0089') {
-      const entry = entryById.get(id);
       const initial = await screenshotSha(page);
       await page.waitForTimeout(entry.prototypes.raster[0].durationMs + 100);
       const end1 = await screenshotSha(page);

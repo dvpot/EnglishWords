@@ -1,0 +1,2004 @@
+[
+  {
+    "id": "ew-0086",
+    "source": {
+      "path": "assets/batches/B09/v1/source/ew-0086.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1205628,
+      "sha256": "76f5fbbc8b7b7dd03697ddaa97d39d2f08fff57fd449608c7e9380612eaa3504"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0086.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 738028,
+      "sha256": "e92157378ba7660723c906fd5fb0043699fc211b44afee2e55b3de26ee0bdd21",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0086",
+      "source": "assets/batches/B09/v1/master/ew-0086.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0086.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 14624,
+      "kib": 14.28,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "4884baaa32b4279f3e32cf16023eae57599cfd586977c55533816c75611542b0",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 551688
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0088",
+    "source": {
+      "path": "assets/batches/B09/v1/source/ew-0088.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1120403,
+      "sha256": "8d460d347954e6ffd8101e723a753544aac9d97d09ca7b351620381db4e83d9f"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0088.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 685521,
+      "sha256": "1f93fcffe4da3a870bbad401c921c2a53ab8a8aeb4a7c4be6f0d6cb09a0809b9",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0088",
+      "source": "assets/batches/B09/v1/master/ew-0088.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0088.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 13866,
+      "kib": 13.54,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "7f8a800a90bc5687defdea86d3ea1db14843023880b9aca73aa174e774842a95",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 558468
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0089",
+    "source": {
+      "path": "assets/batches/B09/v1/source/revisions/ew-0089-v2.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 817504,
+      "sha256": "203794fe671997a3ba4d4f90959a3feedf8987e66bc94c8adfd2f03da48b7273"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0089.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 364237,
+      "sha256": "362d73548b5970daeb9164324affb3ef9134a505a807486f4719112507811ac1",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0089",
+      "source": "assets/batches/B09/v1/master/ew-0089.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0089.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 8894,
+      "kib": 8.69,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "d21fa18998215c77d878f28760b0f2deab62de9ae73c68ec23cc4a620526944c",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 822167
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0090",
+    "source": {
+      "path": "assets/batches/B09/v1/source/revisions/ew-0090-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 842180,
+      "sha256": "7f31f69e8c426ab57e00a6515b50a330277c53f53570c84877c934d6c73d1022"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0090.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 381757,
+      "sha256": "498c6fd22356562559faa7bf954e03530bd27bb3bedd1cd86f5043826b1cadd0",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0090",
+      "source": "assets/batches/B09/v1/master/ew-0090.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0090.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 9724,
+      "kib": 9.5,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "6392a0ab9b0e640ebbaa8a0b78a3aae50acfc7e7944bfa2b09617bb226455464",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 799351
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0091",
+    "source": {
+      "path": "assets/batches/B09/v1/source/revisions/ew-0091-v2.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 907069,
+      "sha256": "86ed89fc8b9d2b690202c430345adf6efeccd82e4682b7215f0e827f6aca1c24"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0091.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 359484,
+      "sha256": "371cf978a2b9d2cee0e5a16298c6f7044964a9fb4a20cd9a256d9fe6489e5e8f",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0091",
+      "source": "assets/batches/B09/v1/master/ew-0091.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0091.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 10704,
+      "kib": 10.45,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "b7318f76ae0a2099efc50875c64c8e7a4c77bac2f284a608ac3cbeb0779cd1ef",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 829199
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0092",
+    "source": {
+      "path": "assets/batches/B09/v1/source/revisions/ew-0092-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 973275,
+      "sha256": "23d6e4087abb9db2a517b29f3f95887da5ef4b113a8b98a90a84d3ccd21b357b"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0092.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 394954,
+      "sha256": "cd2a268cb73be7e31a5b75210099457d982739632c7bb9612c427a418293454a",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0092",
+      "source": "assets/batches/B09/v1/master/ew-0092.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0092.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 11876,
+      "kib": 11.6,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "e99b6169cfe8f4ec06ff93de9372e9189967b5884985fc0ff36ca52aa256b1dc",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 803205
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0093",
+    "source": {
+      "path": "assets/batches/B09/v1/source/revisions/ew-0093-v2.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 824205,
+      "sha256": "649ae9f45faf2c006a27e00f391c46e0aa44d96809379926c6cb49a67f3dcb9e"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0093.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 362727,
+      "sha256": "a6ebfdca89b8a32c383d2a7f78699a1bbdbdb25a9712154a27c60e17bb6fd2ac",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0093",
+      "source": "assets/batches/B09/v1/master/ew-0093.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0093.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 8348,
+      "kib": 8.15,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "211c459885760edc3fbfa10c30e6c51cab911ce79a5dfafa57f4110dcc39315f",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 837969
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0094",
+    "source": {
+      "path": "assets/batches/B09/v1/source/revisions/ew-0094-v2.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 738561,
+      "sha256": "bd8d29fd04c94c167a9641a8ca1c28f192ef18307039e8c2f636836a98430c26"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0094.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 299241,
+      "sha256": "4bc4d116a2a067d961257312bcf47259c79ec672b86f7bc1f97485aa04c02e3b",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0094",
+      "source": "assets/batches/B09/v1/master/ew-0094.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0094.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 6738,
+      "kib": 6.58,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "2e8bc325b13f6bc946ca4bf14405ef11a419f0c7a5ddea87b23dcb39890965df",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 866610
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0095",
+    "source": {
+      "path": "assets/batches/B09/v1/source/revisions/ew-0095-v2.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 893019,
+      "sha256": "a771e13cd596121d9ce02e9ced201fc645e0164334d74c18384e8ee2a50e82e6"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0095.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 384210,
+      "sha256": "58b7cd2abdc1af03dc3b67b468f833133ebe3dff19c98c540a683e15ccbf158c",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0095",
+      "source": "assets/batches/B09/v1/master/ew-0095.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0095.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 11858,
+      "kib": 11.58,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "23c6ac2a64ecafbcd621f53412150eab77c93c60de0551988e2d5f82ebd6d733",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 833640
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0096",
+    "source": {
+      "path": "assets/batches/B09/v1/source/ew-0096.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1297004,
+      "sha256": "85badeb9fd249dc0d4588d7fcbc165723a188838e1e287346cdb68ec4c177d15"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0096.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 694997,
+      "sha256": "b28d96a6ec5a5afa5b927476214bcbe1f8f50398166c4b4839affa783b18afb3",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0096",
+      "source": "assets/batches/B09/v1/master/ew-0096.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0096.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 18110,
+      "kib": 17.69,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "26ddf3898be248a28451145d5379b843a5bfcab86b9912f52662cd21bfb6323b",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 595831
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0097",
+    "source": {
+      "path": "assets/batches/B09/v1/source/revisions/ew-0097-v2.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 904517,
+      "sha256": "acdd8c96e8be68824c814c287d84fbe5e45fbcc59cebf5f319451ca70d4e3902"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0097.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 424548,
+      "sha256": "b256b0828b2baf057f0c58f175efafaa79e0bf3aa6ee7945b135bbbca86d5379",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0097",
+      "source": "assets/batches/B09/v1/master/ew-0097.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0097.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 12582,
+      "kib": 12.29,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "3c4c22418e2e67a33bb84384702caa9df622d532a4b637942d1c0ee3cb434ed2",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 772733
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0098",
+    "source": {
+      "path": "assets/batches/B09/v1/source/ew-0098.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1100543,
+      "sha256": "8d42b9694a0a47fbc571c25a6e9ecaf9f92113107bbf53b5c7206249c90dd17f"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0098.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 661733,
+      "sha256": "41a9a88db0f68d9687035cd155bc31fa53ac7a944b9a762eb270da099c15dba5",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0098",
+      "source": "assets/batches/B09/v1/master/ew-0098.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0098.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 19386,
+      "kib": 18.93,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "797bae8d6ec6f04e1f9949307c7b0ef174d894bcfb400b73c2bed699e1964de5",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 642478
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0099",
+    "source": {
+      "path": "assets/batches/B09/v1/source/revisions/ew-0099-v2.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 839335,
+      "sha256": "99b2acf187a1137860ab204bcbb5f2886eb25f18ff808ee8645b2a7a00a54e73"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0099.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 407681,
+      "sha256": "0e21992e0694f622c77f469166dcf576ccf785fe7f3e87bbbb278c10453f96c8",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0099",
+      "source": "assets/batches/B09/v1/master/ew-0099.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0099.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 10704,
+      "kib": 10.45,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "b198075e2cc3a280bd4af5d4789ed09d8f4603ba93bfe166b2f3249e5db2ea0d",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 794803
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  },
+  {
+    "id": "ew-0100",
+    "source": {
+      "path": "assets/batches/B09/v1/source/ew-0100.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1119365,
+      "sha256": "f6a1592820a3f68825dd1f76af5924a8922216d93cdef85605fb62588461059b"
+    },
+    "master": {
+      "path": "assets/batches/B09/v1/master/ew-0100.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 640530,
+      "sha256": "3e2db51dff6c194a5d8c9648a9efa6976f2fdec2e14e6acd1813c8387d2f442d",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+    },
+    "webp": {
+      "id": "ew-0100",
+      "source": "assets/batches/B09/v1/master/ew-0100.png",
+      "output": "assets/batches/B09/v1/review-webp/ew-0100.webp",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "width": 512,
+      "height": 512,
+      "format": "webp",
+      "colorSpace": "sRGB",
+      "metadata": "stripped",
+      "bytes": 16066,
+      "kib": 15.69,
+      "budget": "below-target",
+      "targetRangeKib": [
+        25,
+        70
+      ],
+      "hardMaximumBytes": 102400,
+      "sha256": "1be3f06865811ba0b0e35b8ea38414ba2fac72c6857bef8511d27742d0b27408",
+      "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19",
+      "pathNote": "Paths name the retained batch artifacts; temporary encoding-stage paths are omitted."
+    },
+    "background": {
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            247,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 0,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "normalization": {
+        "method": "edge-connected flood fill in sRGB canvas",
+        "targetHex": "#F7F8FA",
+        "maxChannelTolerance": 12,
+        "normalizedPixels": 611363
+      }
+    },
+    "webpBackground": {
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true
+    }
+  }
+]

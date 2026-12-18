@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B09",
+  "revision": "v1",
+  "generatedOn": "2026-12-18",
+  "note": "Промпты ниже сохранены из запросов image_gen. Для ew-0086 первая запись восстановлена по исходному запросу из рабочей сессии, поскольку исходный prompt metadata недоступен в ответе генератора; output ID и файл сохранены.",
+  "styleReferences": [
+    {
+      "id": "ew-0011",
+      "path": "app/public/assets/vocabulary/ew-0011.webp",
+      "sha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
+      "role": "approved style reference only"
+    },
+    {
+      "id": "ew-0036",
+      "path": "app/public/assets/vocabulary/ew-0036.webp",
+      "sha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
+      "role": "approved style reference only"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "ew-0086",
+      "sourcePath": "assets/batches/B09/v1/source/ew-0086.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-ab1ab22f-fd2c-44a1-8356-ca128af70c26.png",
+          "sourcePath": "assets/batches/B09/v1/source/ew-0086.png",
+          "selected": true,
+          "promptRecordStatus": "reconstructed-from-generation-request",
+          "prompt": "Create one original square sRGB illustration for EnglishWords card ew-0086, “eat” — есть. Depict one person eating an apple, with the bite and apple clearly visible. Match the two supplied approved Visual Style v1 references (house and cup) in their semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shading, and clean pale #F7F8FA background; do not copy their subjects. Center the person and apple with 10–15% safe margins, readable at 160 CSS px. No other people, extra actions, arrows, text, letters, numbers, labels, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original square image."
+        }
+      ]
+    },
+    {
+      "id": "ew-0088",
+      "sourcePath": "assets/batches/B09/v1/source/ew-0088.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-3dc4be80-bbd2-405b-9b7e-8884f4ed86c9.png",
+          "sourcePath": "assets/batches/B09/v1/source/ew-0088.png",
+          "selected": true,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for an EnglishWords vocabulary flashcard.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup); use only to match their semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shading, and pale neutral background. Do not copy their subjects.\nStyle/medium: approved Visual Style v1, friendly for a broad audience, semi-flat editorial illustration, clean rounded forms, restrained #344054 outlines, flat pale background #F7F8FA, natural muted palette, subtle ground shadows.\nComposition/framing: centered action, square crop, main action about 65–80% of frame, 10–15% safe margins, readable at 160 CSS px.\nConstraints: one original image only; no collage, text, letters, numbers, labels, logos, watermark, frame, photo-realism, decorative clutter, or pseudo-writing. No important object may touch an edge.\nPrimary request: Depict the exact catalog brief for “sleep”: one fully clothed adult asleep in a simple bed under a blanket. The person's eyes are gently closed and posture relaxed. A small crescent moon is visible outside one simple window, making nighttime clear without adding stars or other distractions.\nScene/backdrop: pale neutral background, minimal bed and one window.\nSubject: one sleeping adult, one bed, one small moon outside the window.\nSpecific constraints: blanket covers the body modestly; keep face, pillow, blanket, and moon clear. No second person, pets, bedside clutter, clock, text, or extra celestial objects."
+        }
+      ]
+    },
+    {
+      "id": "ew-0089",
+      "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0089-v2.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-47484e91-7fbf-4f85-8a75-4a3c0f8023c1.png",
+          "sourcePath": "assets/batches/B09/v1/source/ew-0089.png",
+          "selected": false,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for an EnglishWords vocabulary flashcard.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup); use only to match their semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shading, and pale neutral background. Do not copy their subjects.\nStyle/medium: approved Visual Style v1, friendly for a broad audience, semi-flat editorial illustration, clean rounded forms, restrained #344054 outlines, flat pale background #F7F8FA, natural muted palette, subtle ground shadows.\nComposition/framing: centered action, square crop, main action about 65–80% of frame, 10–15% safe margins, readable at 160 CSS px.\nConstraints: one original image only; no collage, text, letters, numbers, labels, logos, watermark, frame, photo-realism, decorative clutter, or pseudo-writing. No important object may touch an edge.\nPrimary request: Depict the exact catalog brief for “walk”: one adult walking at an ordinary, relaxed pace in a park. This will be paired with a “run” image; keep the character design, clothing, camera angle, ground plane, and park context easy to match later. Show the same neutral adult type intended for the counterpart: short brown hair, muted teal long-sleeve top, navy trousers, light neutral shoes. Side three-quarter view; one foot on the ground and the other taking a modest step, upright torso and relaxed arm swing.\nScene/backdrop: minimal park path on pale neutral field, one small rounded green shrub in the distance.\nSubject: one adult walking; no other person or animal.\nSpecific constraints: relaxed walking stride, no airborne feet, no speed lines, no running pose, no extra props."
+        },
+        {
+          "revision": 2,
+          "outputId": "exec-c85d1f32-9061-41cd-8b2e-ec55558ba9ec.png",
+          "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0089-v2.png",
+          "selected": true,
+          "prompt": "Edit Image 1 only. It is the “walk” card. Preserve the same adult with brown hair, muted teal top, navy trousers, light shoes, ordinary relaxed walking stride, side three-quarter direction, simple park path and rounded shrub. Keep the approved Visual Style v1 seen in Images 2–3: semi-flat editorial illustration, rounded shapes, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shadows, pale #F7F8FA background. Recompose by zooming out so the entire person and the small park scene occupy the central 65–75% of the square. Keep all hair, feet, shrub, and path fully inside a clear 10–15% pale neutral margin on every side; make the path and grass end before the image edges, leaving all four corners #F7F8FA. Do not change the character or walking meaning. No speed lines, running pose, extra people or objects, text, letters, logos, watermark, frame, or collage. Output one square sRGB PNG."
+        }
+      ]
+    },
+    {
+      "id": "ew-0090",
+      "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0090-v1.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-85c5a644-6d1e-44f9-9272-da96dbcccc05.png",
+          "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0090-v1.png",
+          "selected": true,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for the coordinated EnglishWords “run” flashcard.\nInput images: Images 1–2 are approved Visual Style v1 references (house and cup), used only for semi-flat editorial rendering, rounded shapes, restrained dark-slate outlines, muted colors, gentle upper-left light, and pale background. Image 3 is the B09 “walk” counterpart. Match Image 3's adult character design (short brown hair, muted teal long-sleeve top, navy trousers, light shoes), overall scale, side three-quarter view, park path, small rounded shrub, ground plane, palette, and line weight.\nPrimary request: Show that same adult running in the same minimal park. Contrast the walk image with a clear running posture: torso leaning slightly forward, both elbows bent, one knee raised high and one foot visibly airborne, a longer dynamic stride. Make the person running, not walking.\nScene/backdrop: same simple contained park patch and shrub as Image 3, surrounded by clean #F7F8FA.\nSubject: exactly one adult running; no other people or animals.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, natural muted colors, soft rounded forms, restrained #344054 outline, subtle shadows.\nComposition/framing: match Image 3's square composition and subject size; keep all body parts and park details in the central 70–75%, with pale neutral 10–15% margins on every side and clean pale corners.\nConstraints: no speed lines, extra objects, text, letters, logos, watermark, border, collage, photorealism, or edge-cropped body parts. Output one original image only."
+        }
+      ]
+    },
+    {
+      "id": "ew-0091",
+      "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0091-v2.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-1e824321-d7e4-459b-a716-5caa32fe35ea.png",
+          "sourcePath": "assets/batches/B09/v1/source/ew-0091.png",
+          "selected": false,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for an EnglishWords vocabulary flashcard.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup); use only to match their semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shading, and pale neutral background. Do not copy their subjects.\nStyle/medium: approved Visual Style v1, friendly for a broad audience, semi-flat editorial illustration, clean rounded forms, restrained #344054 outlines, flat pale background #F7F8FA, natural muted palette, subtle ground shadows.\nComposition/framing: centered action, square crop, main action about 65–80% of frame, 10–15% safe margins, readable at 160 CSS px.\nConstraints: one original image only; no collage, text, letters, numbers, labels, logos, watermark, frame, photo-realism, decorative clutter, or pseudo-writing. No important object may touch an edge.\nPrimary request: Depict the exact catalog brief for “sit”: one adult seated naturally on a simple chair. This will be paired with “stand”; choose a plain light-wood chair, muted blue shirt, navy trousers, and a side three-quarter view that can be repeated consistently in the counterpart. The seated person is upright but relaxed, hips clearly on the chair seat, knees bent, both feet grounded.\nScene/backdrop: clean pale neutral field with only the chair and subtle floor shadow.\nSubject: one seated adult and one plain chair.\nSpecific constraints: no desk, table, laptop, or extra people; make contact between body and chair unmistakable."
+        },
+        {
+          "revision": 2,
+          "outputId": "exec-2cf9afa8-0d34-4e48-aaf5-7d2701b663f4.png",
+          "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0091-v2.png",
+          "selected": true,
+          "prompt": "Edit Image 1 only. It is the “sit” card. Preserve the same seated adult, muted blue shirt, navy trousers, plain light-wood chair, side three-quarter view, relaxed upright posture, hips clearly resting on the chair, bent knees, and both feet on the floor. Keep the approved Visual Style v1 from Images 2–3: semi-flat editorial illustration, rounded shapes, restrained dark-slate outlines, natural muted colors, gentle upper-left light and subtle shadows. Recompose by zooming out about 15–20% and centering the same person and chair. Keep the complete hair, chair, feet, and subtle floor shadow inside a clear pale #F7F8FA margin of at least 10% on all sides. Make sure no object touches an image edge. Do not add props or change the action. No text, letters, logos, watermark, frame, or collage. Output one square sRGB PNG."
+        }
+      ]
+    },
+    {
+      "id": "ew-0092",
+      "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0092-v1.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-a7c8b556-c75d-421d-8fe8-e2ede85ed491.png",
+          "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0092-v1.png",
+          "selected": true,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for the coordinated EnglishWords “stand” flashcard.\nInput images: Images 1–2 are approved Visual Style v1 references (house and cup), used only for semi-flat editorial rendering, rounded forms, restrained dark-slate outlines, muted colors, gentle upper-left light, and pale background. Image 3 is the B09 “sit” counterpart. Match the same adult character with brown hair, muted blue shirt, navy trousers, the same simple light-wood chair, side three-quarter camera, subject scale, palette, line weight, floor shadow, and clean pale background.\nPrimary request: Show the same adult standing upright beside the now-empty chair. Both feet are flat on the floor, legs straight but relaxed, shoulders level, arms resting naturally at the sides. Place the empty chair close beside the person so the contrast with sitting is easy to see.\nScene/backdrop: minimal #F7F8FA background and subtle floor shadow only.\nSubject: one standing adult and the same one empty chair.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded shapes, restrained #344054 outline, soft upper-left light, natural muted colors, subtle shadows.\nComposition/framing: match Image 3's square composition and scale; fit the whole person and full chair within the central 70–75%, with pale 10–15% margins on all sides and clean corners.\nConstraints: no sitting, bending, walking, or extra props; no text, logos, watermark, frame, collage, photorealism, or cropping. Output one original image only."
+        }
+      ]
+    },
+    {
+      "id": "ew-0093",
+      "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0093-v2.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-df62b670-69c3-4fdd-87de-bff4a09f3404.png",
+          "sourcePath": "assets/batches/B09/v1/source/ew-0093.png",
+          "selected": false,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for an EnglishWords vocabulary flashcard.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup); use only to match their semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shading, and pale neutral background. Do not copy their subjects.\nStyle/medium: approved Visual Style v1, friendly for a broad audience, semi-flat editorial illustration, clean rounded forms, restrained #344054 outlines, flat pale background #F7F8FA, natural muted palette, subtle ground shadows.\nComposition/framing: centered action, square crop, main action about 65–80% of frame, 10–15% safe margins, readable at 160 CSS px.\nConstraints: one original image only; no collage, text, letters, numbers, labels, logos, watermark, frame, photo-realism, decorative clutter, or pseudo-writing. No important object may touch an edge.\nPrimary request: Depict the exact catalog brief for “open”: close view of two fully clothed adult hands lifting the lid of a simple plain cardboard box. This will pair with “close”; use a warm tan box with a muted blue lid edge, centered on a pale neutral surface. Both hands grip the lid from its sides and raise it clearly above the box, revealing an empty interior.\nScene/backdrop: minimal pale neutral field and simple ground shadow.\nSubject: two hands actively lifting one box lid; one empty box.\nSpecific constraints: no contents, no labels, no writing, no ribbon, no extra objects. Make the lid visibly separated from the box and moving upward in the still pose."
+        },
+        {
+          "revision": 2,
+          "outputId": "exec-96a3e597-32e4-4a9f-aaba-8e6f709ffcc7.png",
+          "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0093-v2.png",
+          "selected": true,
+          "prompt": "Edit Image 1 only. It is the “open” card. Preserve the exact concept and visual elements: two adult hands in muted green cuffs lifting the muted blue-edged lid of one warm tan cardboard box; the lid is clearly separated and raised above the empty box. Keep the approved Visual Style v1 from Images 2–3: semi-flat editorial illustration, rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shadow, pale #F7F8FA background. Recompose by zooming out significantly so both complete hands and cuffs, the entire lid, and the entire box fit inside the central 70% of the square. Add visible 10–15% pale neutral background margins on all four sides; no hand, sleeve, lid, box, or shadow may touch an edge. Keep the action immediately clear at small mobile size. Do not add objects or contents. No labels, writing, logos, watermark, frame, or collage. Output one square sRGB PNG."
+        }
+      ]
+    },
+    {
+      "id": "ew-0094",
+      "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0094-v2.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-5e4d0155-f6e3-49d5-9491-99a4d579b631.png",
+          "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0094-v1.png",
+          "selected": false,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for the coordinated EnglishWords “close” flashcard.\nInput images: Images 1–2 are approved Visual Style v1 references (house and cup), used only for semi-flat editorial rendering, rounded forms, restrained dark-slate outlines, muted colors, gentle upper-left light, and pale background. Image 3 is the B09 “open” counterpart. Match the same hands with muted green cuffs, warm tan cardboard box, muted blue-edged lid, camera angle, object scale, palette, line weight, centered composition, subtle shadow, and #F7F8FA background.\nPrimary request: Show the same two hands actively lowering the lid onto the box. The lid is angled downward and just above or lightly touching the box rim; hands press it down from both sides so the closing action is unmistakable. Keep the box otherwise empty and plain.\nScene/backdrop: minimal pale neutral field and subtle ground shadow.\nSubject: two hands lowering one lid onto one cardboard box; exactly the same simple object pair as Image 3.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outline, soft upper-left light, natural muted colors, subtle shading.\nComposition/framing: match Image 3's square composition and scale; fit complete hands, cuffs, lid, box, and shadow inside the central 70–75%, with pale 10–15% margins on every side and clean corners.\nConstraints: lid must be descending/closing, not being lifted; no contents, labels, writing, logos, watermark, frame, collage, photorealism, or cropped parts. Output one original image only."
+        },
+        {
+          "revision": 2,
+          "outputId": "exec-1849446d-76ab-4ec6-8279-97feca04eee5.png",
+          "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0094-v2.png",
+          "selected": true,
+          "prompt": "Edit Image 1 only. This is the coordinated “close” counterpart to the “open” card. Remove both blue downward arrows completely. Preserve everything else as closely as possible: the same two hands with muted green cuffs, the blue-edged lid lowered onto the warm tan cardboard box, the closing hand action, object positions, approved Visual Style v1, restrained dark-slate outlines, pale #F7F8FA background, safe margins, and subtle ground shadow. Do not add any new motion symbols, arrows, lines, text, labels, contents, or other objects. Output one square sRGB PNG."
+        }
+      ]
+    },
+    {
+      "id": "ew-0095",
+      "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0095-v2.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-cdf5ff0e-85ff-4c77-ab21-682e1f2c873c.png",
+          "sourcePath": "assets/batches/B09/v1/source/ew-0095.png",
+          "selected": false,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for an EnglishWords vocabulary flashcard.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup); use only to match their semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shading, and pale neutral background. Do not copy their subjects.\nStyle/medium: approved Visual Style v1, friendly for a broad audience, semi-flat editorial illustration, clean rounded forms, restrained #344054 outlines, flat pale background #F7F8FA, natural muted palette, subtle ground shadows.\nComposition/framing: centered action, square crop, main action about 65–80% of frame, 10–15% safe margins, readable at 160 CSS px.\nConstraints: one original image only; no collage, text, letters, numbers, labels, logos, watermark, frame, photo-realism, decorative clutter, or pseudo-writing. No important object may touch an edge.\nPrimary request: Depict the exact catalog brief for “buy”: a customer exchanging neutral money for a loaf of bread at a counter. Show a small portion of two adults on opposite sides of a simple counter; the customer's hand offers one plain round coin while the shopkeeper's hand passes one fresh loaf toward the customer. Keep the exchange central and clear.\nScene/backdrop: pale neutral field, minimal warm wooden counter, no storefront details.\nSubject: one customer, one shopkeeper's hands, one plain coin, one loaf of bread.\nSpecific constraints: coin has no currency symbol or marking; no extra food, till, shopping bags, logos, text, or price tags."
+        },
+        {
+          "revision": 2,
+          "outputId": "exec-5a4971d0-83a0-4833-852a-c686fcba9e03.png",
+          "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0095-v2.png",
+          "selected": true,
+          "prompt": "Edit Image 1 only. It is the “buy” card. Preserve the clear exchange: one customer offers a plain unmarked coin while one shopkeeper passes one loaf of bread across a simple counter. Keep both people, the same green customer clothing, brown apron, bread and coin; preserve the approved Visual Style v1 from Images 2–3: semi-flat editorial illustration, rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shadows, pale #F7F8FA background. Recompose by zooming out and reducing the scene so both people, their hands, bread, coin, and the counter are fully contained within the central 70–75% of the square. Leave at least 10% empty pale background on every side and visible blank space below the counter. Keep all objects away from image edges and preserve a clean pale background in all four corners. Do not change the exchange or add objects. No currency symbols, labels, text, logo, watermark, frame, or collage. Output one square sRGB PNG."
+        }
+      ]
+    },
+    {
+      "id": "ew-0096",
+      "sourcePath": "assets/batches/B09/v1/source/ew-0096.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-e3ae0d1e-3fe4-4d73-b449-3d1549cb5b62.png",
+          "sourcePath": "assets/batches/B09/v1/source/ew-0096.png",
+          "selected": true,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for an EnglishWords vocabulary flashcard.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup); use only to match their semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shading, and pale neutral background. Do not copy their subjects.\nStyle/medium: approved Visual Style v1, friendly for a broad audience, semi-flat editorial illustration, clean rounded forms, restrained #344054 outlines, flat pale background #F7F8FA, natural muted palette, subtle ground shadows.\nComposition/framing: centered action, square crop, main action about 65–80% of frame, 10–15% safe margins, readable at 160 CSS px.\nConstraints: one original image only; no collage, text, letters, numbers, labels, logos, watermark, frame, photo-realism, decorative clutter, or pseudo-writing. No important object may touch an edge.\nPrimary request: Depict the exact catalog brief for “help”: one adult assisting another adult in carrying a small plain cardboard box. Show two fully clothed adults walking together; one person supports one side of the box while the other carries the opposite side and receives help. Use a calm, collaborative posture and a clear shared load.\nScene/backdrop: pale neutral field with a minimal floor line and soft shadow.\nSubject: exactly two adults carrying one small box together; helper visibly supports the load.\nSpecific constraints: no struggle or injury, no extra people, no labels or text on box, no other objects."
+        }
+      ]
+    },
+    {
+      "id": "ew-0097",
+      "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0097-v2.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-c47d1b61-3562-488b-ba9a-1ffd829a858d.png",
+          "sourcePath": "assets/batches/B09/v1/source/ew-0097.png",
+          "selected": false,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for an EnglishWords vocabulary flashcard.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup); use only to match their semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shading, and pale neutral background. Do not copy their subjects.\nStyle/medium: approved Visual Style v1, friendly for a broad audience, semi-flat editorial illustration, clean rounded forms, restrained #344054 outlines, flat pale background #F7F8FA, natural muted palette, subtle ground shadows.\nComposition/framing: centered action, square crop, main action about 65–80% of frame, 10–15% safe margins, readable at 160 CSS px.\nConstraints: one original image only; no collage, text, letters, numbers, labels, logos, watermark, frame, photo-realism, decorative clutter, or pseudo-writing. No important object may touch an edge.\nPrimary request: Depict the exact catalog brief for “work”: one fully clothed adult working at a simple desk with an open laptop. The adult is seated and focused, hands resting on the keyboard as if typing. The laptop screen is plain blank pale blue, with no interface or marks.\nScene/backdrop: pale neutral field, simple desk and chair only.\nSubject: one adult, one desk, one open laptop.\nSpecific constraints: blank screen, no paper, books, phone, coffee, readable or pseudo-readable text, logos, clutter, or other people."
+        },
+        {
+          "revision": 2,
+          "outputId": "exec-b0c930ad-13f7-4c7b-9ec4-27e718953e67.png",
+          "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0097-v2.png",
+          "selected": true,
+          "prompt": "Edit Image 1 only. It is the “work” card. Preserve the same fully clothed adult typing at a simple desk with one open laptop and a blank pale blue screen. Keep the approved Visual Style v1 from Images 2–3: semi-flat editorial illustration, rounded shapes, restrained dark-slate outlines, natural muted palette, gentle upper-left light and subtle shadows. Recompose by zooming out and centering the adult, chair, desk, and laptop so the full chair and desk legs fit comfortably inside the frame, with 10–15% pale #F7F8FA margin on all sides and no object touching an edge. Preserve the blank laptop screen and clear typing posture. Do not add paper, books, phone, coffee, or decor. No text, pseudo-writing, logos, watermark, frame, or collage. Output one square sRGB PNG."
+        }
+      ]
+    },
+    {
+      "id": "ew-0098",
+      "sourcePath": "assets/batches/B09/v1/source/ew-0098.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-e9603cbf-ef4a-4890-8e40-b211895ec1e5.png",
+          "sourcePath": "assets/batches/B09/v1/source/ew-0098.png",
+          "selected": true,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for an EnglishWords vocabulary flashcard.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup); use only to match their semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shading, and pale neutral background. Do not copy their subjects.\nStyle/medium: approved Visual Style v1, friendly for a broad audience, semi-flat editorial illustration, clean rounded forms, restrained #344054 outlines, flat pale background #F7F8FA, natural muted palette, subtle ground shadows.\nComposition/framing: centered action, square crop, main action about 65–80% of frame, 10–15% safe margins, readable at 160 CSS px.\nConstraints: one original image only; no collage, text, letters, numbers, labels, logos, watermark, frame, photo-realism, decorative clutter, or pseudo-writing. No important object may touch an edge.\nPrimary request: Depict the exact catalog brief for “play”: two fully clothed people joyfully playing with one simple ball in a park. Show one person lightly tossing the ball and the other reaching to catch it; both look engaged in a relaxed recreational game.\nScene/backdrop: minimal pale neutral field with a small green lawn patch and one simple rounded shrub.\nSubject: exactly two people, one ball, one shared playful activity.\nSpecific constraints: no sports uniforms, equipment, competition, score, additional people, or other toys; keep both faces, hands, and ball visible."
+        }
+      ]
+    },
+    {
+      "id": "ew-0099",
+      "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0099-v2.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-08527ee7-b359-4afe-a67e-04cb180c9e77.png",
+          "sourcePath": "assets/batches/B09/v1/source/ew-0099.png",
+          "selected": false,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for an EnglishWords vocabulary flashcard.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup); use only to match their semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shading, and pale neutral background. Do not copy their subjects.\nStyle/medium: approved Visual Style v1, friendly for a broad audience, semi-flat editorial illustration, clean rounded forms, restrained #344054 outlines, flat pale background #F7F8FA, natural muted palette, subtle ground shadows.\nComposition/framing: centered action, square crop, main action about 65–80% of frame, 10–15% safe margins, readable at 160 CSS px.\nConstraints: one original image only; no collage, text, letters, numbers, labels, logos, watermark, frame, photo-realism, decorative clutter, or pseudo-writing. No important object may touch an edge.\nPrimary request: Depict the exact catalog brief for “wash”: close view of two adult hands being washed under a running tap, with a few small soap bubbles. Show the hands rubbing palm-to-palm under a clear stream from a simple chrome faucet above a plain white basin.\nScene/backdrop: pale neutral field; only faucet, hands, water stream, and basin edge.\nSubject: two hands, one running tap, several small soap bubbles.\nSpecific constraints: no face, body, soap bottle, labels, words, extra objects, or excessive splashing. Make the water stream and washing action immediately clear."
+        },
+        {
+          "revision": 2,
+          "outputId": "exec-0cbdc763-245c-41fc-8f1d-29aa06f265e5.png",
+          "sourcePath": "assets/batches/B09/v1/source/revisions/ew-0099-v2.png",
+          "selected": true,
+          "prompt": "Edit Image 1 only. It is the “wash” card. Preserve the close view of two hands being washed palm-to-palm under a clear running stream from one simple chrome faucet above a plain white basin, with a few small soap bubbles. Keep the approved Visual Style v1 from Images 2–3: semi-flat editorial illustration, rounded shapes, restrained dark-slate outlines, natural muted palette, gentle upper-left light and subtle shadows. Recompose by zooming out moderately so the whole faucet spout and handle, both hands, the basin rim, and both forearms with green cuffs are visible within the central 70–75% of the square. Leave a continuous pale #F7F8FA margin of at least 10% on all sides and clean pale corners. Keep the washing action clear at small size. Do not add a soap bottle or other objects. No text, logos, watermark, frame, or collage. Output one square sRGB PNG."
+        }
+      ]
+    },
+    {
+      "id": "ew-0100",
+      "sourcePath": "assets/batches/B09/v1/source/ew-0100.png",
+      "generator": "Built-in image_gen.imagegen",
+      "styleReferenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "generationHistory": [
+        {
+          "revision": 1,
+          "outputId": "exec-91c884a6-5d23-41f3-9a4c-783e4f8fe88f.png",
+          "sourcePath": "assets/batches/B09/v1/source/ew-0100.png",
+          "selected": true,
+          "prompt": "Use case: illustration-story\nAsset type: original square 1024x1024 sRGB source illustration for an EnglishWords vocabulary flashcard.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup); use only to match their semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, natural muted colors, gentle upper-left light, subtle shading, and pale neutral background. Do not copy their subjects.\nStyle/medium: approved Visual Style v1, friendly for a broad audience, semi-flat editorial illustration, clean rounded forms, restrained #344054 outlines, flat pale background #F7F8FA, natural muted palette, subtle ground shadows.\nComposition/framing: centered action, square crop, main action about 65–80% of frame, 10–15% safe margins, readable at 160 CSS px.\nConstraints: one original image only; no collage, text, letters, numbers, labels, logos, watermark, frame, photo-realism, decorative clutter, or pseudo-writing. No important object may touch an edge.\nPrimary request: Depict the exact catalog brief for “want”: one adult looking with a clear interested, wanting expression toward a small thought bubble. The thought bubble contains only one simple ripe yellow banana, with no word or symbol. The adult's gaze is directed at the banana image; use a subtle hopeful expression and a small lifted hand, without depicting the banana as physically present in the scene.\nScene/backdrop: pale neutral field with one subtle ground shadow.\nSubject: one adult and one small thought bubble containing a single banana.\nSpecific constraints: banana appears only inside the thought bubble; no other food, no speech bubble, no text, symbols, letters, or additional thought images."
+        }
+      ]
+    }
+  ]
+}

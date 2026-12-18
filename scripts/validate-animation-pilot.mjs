@@ -215,7 +215,7 @@ function validateV2AfterShape(manifest, repoRoot, errors) {
   const expectedStatuses = new Map([
     ['ew-0040', 'candidate-animation'], ['ew-0042', 'rejected-static-only'],
     ['ew-0074', 'superseded-candidate'], ['ew-0087', 'static-only'],
-    ['ew-0089', 'candidate-animation'], ['ew-0093', 'candidate-animation'],
+    ['ew-0089', 'superseded-candidate'], ['ew-0093', 'superseded-candidate'],
     ['ew-0119', 'candidate-static-only'], ['ew-0133', 'candidate-animation'],
     ['ew-0149', 'candidate-animation'],
   ]);

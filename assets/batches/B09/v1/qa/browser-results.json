@@ -1,0 +1,1436 @@
+{
+  "generatedAt": "2026-12-18T08:55:54.465Z",
+  "browser": "Chromium 160.0.8195.19",
+  "playwright": "1.66.0",
+  "candidateCount": 14,
+  "uniqueSourceMasterWebpHashes": true,
+  "imageIntegrity": [
+    {
+      "id": "ew-0086",
+      "lemma": "eat",
+      "meaning": "есть",
+      "visualBrief": "Person eating an apple",
+      "source": {
+        "path": "assets/batches/B09/v1/source/ew-0086.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 1205628,
+        "sha256": "76f5fbbc8b7b7dd03697ddaa97d39d2f08fff57fd449608c7e9380612eaa3504"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0086.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 738028,
+        "sha256": "e92157378ba7660723c906fd5fb0043699fc211b44afee2e55b3de26ee0bdd21"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0086.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 14624,
+        "kib": 14.28,
+        "sha256": "4884baaa32b4279f3e32cf16023eae57599cfd586977c55533816c75611542b0",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0088",
+      "lemma": "sleep",
+      "meaning": "спать",
+      "visualBrief": "Person asleep in bed under a blanket, with a small moon visible through a window",
+      "source": {
+        "path": "assets/batches/B09/v1/source/ew-0088.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 1120403,
+        "sha256": "8d460d347954e6ffd8101e723a753544aac9d97d09ca7b351620381db4e83d9f"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0088.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 685521,
+        "sha256": "1f93fcffe4da3a870bbad401c921c2a53ab8a8aeb4a7c4be6f0d6cb09a0809b9"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0088.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 13866,
+        "kib": 13.54,
+        "sha256": "7f8a800a90bc5687defdea86d3ea1db14843023880b9aca73aa174e774842a95",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0089",
+      "lemma": "walk",
+      "meaning": "ходить пешком",
+      "visualBrief": "Person walking at an ordinary pace",
+      "source": {
+        "path": "assets/batches/B09/v1/source/revisions/ew-0089-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 817504,
+        "sha256": "203794fe671997a3ba4d4f90959a3feedf8987e66bc94c8adfd2f03da48b7273"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0089.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 364237,
+        "sha256": "362d73548b5970daeb9164324affb3ef9134a505a807486f4719112507811ac1"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0089.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 8894,
+        "kib": 8.69,
+        "sha256": "d21fa18998215c77d878f28760b0f2deab62de9ae73c68ec23cc4a620526944c",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0090",
+      "lemma": "run",
+      "meaning": "бежать",
+      "visualBrief": "Person running in a park",
+      "source": {
+        "path": "assets/batches/B09/v1/source/revisions/ew-0090-v1.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 842180,
+        "sha256": "7f31f69e8c426ab57e00a6515b50a330277c53f53570c84877c934d6c73d1022"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0090.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 381757,
+        "sha256": "498c6fd22356562559faa7bf954e03530bd27bb3bedd1cd86f5043826b1cadd0"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0090.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 9724,
+        "kib": 9.5,
+        "sha256": "6392a0ab9b0e640ebbaa8a0b78a3aae50acfc7e7944bfa2b09617bb226455464",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0091",
+      "lemma": "sit",
+      "meaning": "сидеть",
+      "visualBrief": "Person seated on a chair",
+      "source": {
+        "path": "assets/batches/B09/v1/source/revisions/ew-0091-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 907069,
+        "sha256": "86ed89fc8b9d2b690202c430345adf6efeccd82e4682b7215f0e827f6aca1c24"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0091.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 359484,
+        "sha256": "371cf978a2b9d2cee0e5a16298c6f7044964a9fb4a20cd9a256d9fe6489e5e8f"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0091.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 10704,
+        "kib": 10.45,
+        "sha256": "b7318f76ae0a2099efc50875c64c8e7a4c77bac2f284a608ac3cbeb0779cd1ef",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0092",
+      "lemma": "stand",
+      "meaning": "стоять",
+      "visualBrief": "Person standing upright next to a chair",
+      "source": {
+        "path": "assets/batches/B09/v1/source/revisions/ew-0092-v1.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 973275,
+        "sha256": "23d6e4087abb9db2a517b29f3f95887da5ef4b113a8b98a90a84d3ccd21b357b"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0092.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 394954,
+        "sha256": "cd2a268cb73be7e31a5b75210099457d982739632c7bb9612c427a418293454a"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0092.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 11876,
+        "kib": 11.6,
+        "sha256": "e99b6169cfe8f4ec06ff93de9372e9189967b5884985fc0ff36ca52aa256b1dc",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0093",
+      "lemma": "open",
+      "meaning": "открывать",
+      "visualBrief": "Hands lifting lid of a box",
+      "source": {
+        "path": "assets/batches/B09/v1/source/revisions/ew-0093-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 824205,
+        "sha256": "649ae9f45faf2c006a27e00f391c46e0aa44d96809379926c6cb49a67f3dcb9e"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0093.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 362727,
+        "sha256": "a6ebfdca89b8a32c383d2a7f78699a1bbdbdb25a9712154a27c60e17bb6fd2ac"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0093.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 8348,
+        "kib": 8.15,
+        "sha256": "211c459885760edc3fbfa10c30e6c51cab911ce79a5dfafa57f4110dcc39315f",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0094",
+      "lemma": "close",
+      "meaning": "закрывать",
+      "visualBrief": "Hands lowering lid of a box",
+      "source": {
+        "path": "assets/batches/B09/v1/source/revisions/ew-0094-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 738561,
+        "sha256": "bd8d29fd04c94c167a9641a8ca1c28f192ef18307039e8c2f636836a98430c26"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0094.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 299241,
+        "sha256": "4bc4d116a2a067d961257312bcf47259c79ec672b86f7bc1f97485aa04c02e3b"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0094.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 6738,
+        "kib": 6.58,
+        "sha256": "2e8bc325b13f6bc946ca4bf14405ef11a419f0c7a5ddea87b23dcb39890965df",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0095",
+      "lemma": "buy",
+      "meaning": "покупать",
+      "visualBrief": "Customer exchanging money for bread at counter",
+      "source": {
+        "path": "assets/batches/B09/v1/source/revisions/ew-0095-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 893019,
+        "sha256": "a771e13cd596121d9ce02e9ced201fc645e0164334d74c18384e8ee2a50e82e6"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0095.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 384210,
+        "sha256": "58b7cd2abdc1af03dc3b67b468f833133ebe3dff19c98c540a683e15ccbf158c"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0095.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 11858,
+        "kib": 11.58,
+        "sha256": "23c6ac2a64ecafbcd621f53412150eab77c93c60de0551988e2d5f82ebd6d733",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0096",
+      "lemma": "help",
+      "meaning": "помогать",
+      "visualBrief": "Person assisting another in carrying a small box",
+      "source": {
+        "path": "assets/batches/B09/v1/source/ew-0096.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 1297004,
+        "sha256": "85badeb9fd249dc0d4588d7fcbc165723a188838e1e287346cdb68ec4c177d15"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0096.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 694997,
+        "sha256": "b28d96a6ec5a5afa5b927476214bcbe1f8f50398166c4b4839affa783b18afb3"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0096.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 18110,
+        "kib": 17.69,
+        "sha256": "26ddf3898be248a28451145d5379b843a5bfcab86b9912f52662cd21bfb6323b",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0097",
+      "lemma": "work",
+      "meaning": "работать",
+      "visualBrief": "Adult working at a desk with laptop",
+      "source": {
+        "path": "assets/batches/B09/v1/source/revisions/ew-0097-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 904517,
+        "sha256": "acdd8c96e8be68824c814c287d84fbe5e45fbcc59cebf5f319451ca70d4e3902"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0097.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 424548,
+        "sha256": "b256b0828b2baf057f0c58f175efafaa79e0bf3aa6ee7945b135bbbca86d5379"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0097.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 12582,
+        "kib": 12.29,
+        "sha256": "3c4c22418e2e67a33bb84384702caa9df622d532a4b637942d1c0ee3cb434ed2",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0098",
+      "lemma": "play",
+      "meaning": "играть",
+      "visualBrief": "Two people playing with a ball",
+      "source": {
+        "path": "assets/batches/B09/v1/source/ew-0098.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 1100543,
+        "sha256": "8d42b9694a0a47fbc571c25a6e9ecaf9f92113107bbf53b5c7206249c90dd17f"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0098.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 661733,
+        "sha256": "41a9a88db0f68d9687035cd155bc31fa53ac7a944b9a762eb270da099c15dba5"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0098.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 19386,
+        "kib": 18.93,
+        "sha256": "797bae8d6ec6f04e1f9949307c7b0ef174d894bcfb400b73c2bed699e1964de5",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0099",
+      "lemma": "wash",
+      "meaning": "мыть",
+      "visualBrief": "Hands under running tap with soap bubbles",
+      "source": {
+        "path": "assets/batches/B09/v1/source/revisions/ew-0099-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 839335,
+        "sha256": "99b2acf187a1137860ab204bcbb5f2886eb25f18ff808ee8645b2a7a00a54e73"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0099.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 407681,
+        "sha256": "0e21992e0694f622c77f469166dcf576ccf785fe7f3e87bbbb278c10453f96c8"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0099.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 10704,
+        "kib": 10.45,
+        "sha256": "b198075e2cc3a280bd4af5d4789ed09d8f4603ba93bfe166b2f3249e5db2ea0d",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    },
+    {
+      "id": "ew-0100",
+      "lemma": "want",
+      "meaning": "хотеть",
+      "visualBrief": "Person looking at a banana depicted in a small thought bubble",
+      "source": {
+        "path": "assets/batches/B09/v1/source/ew-0100.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": "RGB",
+        "bytes": 1119365,
+        "sha256": "f6a1592820a3f68825dd1f76af5924a8922216d93cdef85605fb62588461059b"
+      },
+      "master": {
+        "path": "assets/batches/B09/v1/master/ew-0100.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "bytes": 640530,
+        "sha256": "3e2db51dff6c194a5d8c9648a9efa6976f2fdec2e14e6acd1813c8387d2f442d"
+      },
+      "webp": {
+        "path": "assets/batches/B09/v1/review-webp/ew-0100.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 16066,
+        "kib": 15.69,
+        "sha256": "1be3f06865811ba0b0e35b8ea38414ba2fac72c6857bef8511d27742d0b27408",
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "metadataStripped": true,
+        "static": true,
+        "targetBudget": "below-target-no-padding",
+        "underHardLimit": true
+      },
+      "hashesUnique": true
+    }
+  ],
+  "background": [
+    {
+      "id": "ew-0086",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0088",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0089",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0090",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0091",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0092",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0093",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0094",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0095",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0096",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0097",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0098",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0099",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    },
+    {
+      "id": "ew-0100",
+      "width": 512,
+      "height": 512,
+      "opaque": true,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true
+    }
+  ],
+  "viewports": [
+    {
+      "cssSize": 160,
+      "dpr": 1,
+      "candidateCount": 14,
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "referenceImagesDecoded": true,
+      "horizontalOverflow": false,
+      "screenshot": "captures/mobile-160.png"
+    },
+    {
+      "cssSize": 200,
+      "dpr": 1,
+      "candidateCount": 14,
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "referenceImagesDecoded": true,
+      "horizontalOverflow": false,
+      "screenshot": "captures/mobile-200.png"
+    },
+    {
+      "cssSize": 240,
+      "dpr": 1,
+      "candidateCount": 14,
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "referenceImagesDecoded": true,
+      "horizontalOverflow": false,
+      "screenshot": "captures/mobile-240.png"
+    },
+    {
+      "cssSize": 512,
+      "dpr": 1,
+      "candidateCount": 14,
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "referenceImagesDecoded": true,
+      "horizontalOverflow": false,
+      "screenshot": "captures/mobile-512.png"
+    }
+  ],
+  "dpr": [
+    {
+      "cssSize": 240,
+      "dpr": 2,
+      "physicalDisplaySizePx": 480,
+      "sourceSizePx": 512,
+      "candidateCount": 14,
+      "horizontalOverflow": false,
+      "screenshot": "captures/dpr-2-240.png"
+    },
+    {
+      "cssSize": 240,
+      "dpr": 3,
+      "physicalDisplaySizePx": 720,
+      "sourceSizePx": 512,
+      "candidateCount": 14,
+      "horizontalOverflow": false,
+      "screenshot": "captures/dpr-3-240.png"
+    },
+    {
+      "cssSize": 240,
+      "dpr": 4,
+      "physicalDisplaySizePx": 960,
+      "sourceSizePx": 512,
+      "candidateCount": 14,
+      "horizontalOverflow": false,
+      "screenshot": "captures/dpr-4-240.png"
+    }
+  ],
+  "subjectiveReadability": {
+    "ew-0086": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0088": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0089": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0090": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0091": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0092": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0093": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0094": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0095": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0096": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0097": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0098": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0099": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    },
+    "ew-0100": {
+      "cssPx": [
+        160,
+        200,
+        240,
+        512
+      ],
+      "readable": true,
+      "note": "Смысловой силуэт и ключевое действие различимы при фактическом просмотре; см. docs/content/B09_REVIEW.md."
+    }
+  }
+}
