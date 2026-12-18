@@ -3,7 +3,7 @@
   "batchId": "B12",
   "batchName": "colors",
   "revision": "1",
-  "status": "candidate-owner-approval-pending",
+  "status": "imported-to-production",
   "generatedOn": "2026-12-19",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -83,17 +83,79 @@
     "reviewPackage": "docs/content/B12_REVIEW.md"
   },
   "staticOwnerDecision": {
-    "status": "pending-sha-bound-decision",
-    "decisionDocument": "docs/content/B12_OWNER_DECISION.md"
+    "status": "approved",
+    "reviewer": "Владелец проекта",
+    "approvedAt": "2026-12-18T19:41:47Z",
+    "approvedHead": "0598cc37f513398e4cd402945c9734a5217f8565",
+    "decisionDocument": "docs/content/B12_OWNER_DECISION.md",
+    "approvedCandidateCount": 9,
+    "candidates": [
+      {
+        "id": "ew-0122",
+        "path": "assets/batches/B12/v1/review-webp/ew-0122.webp",
+        "sha256": "afff93d10c03598a0a0c708ed9280dc02d2e904e6cbac2daa513a7cb64c69ee0",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0123",
+        "path": "assets/batches/B12/v1/review-webp/ew-0123.webp",
+        "sha256": "d352b2dd6b5e592204c28729d4ca8561301c9562ad31e1cd941183a95cd18afd",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0124",
+        "path": "assets/batches/B12/v1/review-webp/ew-0124.webp",
+        "sha256": "4a89ade5deddf11e3f6f926a1ded871ef7dff9a6d3e868f9c5e0a3f5a4fb53a4",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0125",
+        "path": "assets/batches/B12/v1/review-webp/ew-0125.webp",
+        "sha256": "88ea07ef173623a509015791ba35dc1a6ba2ce0bf5592a922e8c0a49a9796107",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0126",
+        "path": "assets/batches/B12/v1/review-webp/ew-0126.webp",
+        "sha256": "116deacf40993e3a1bc57ed190d6841822a18c949af381ebd4596a7c5874e4f5",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0127",
+        "path": "assets/batches/B12/v1/review-webp/ew-0127.webp",
+        "sha256": "9688c7ac6a2245fed34661f8f2b73a9ec9847f20b29372c337338ed54e5e046b",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0128",
+        "path": "assets/batches/B12/v1/review-webp/ew-0128.webp",
+        "sha256": "34d8a914122f3961f38d87ba1f1a560ade3e18cc5815c85c71e87ddaff9c9d39",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0129",
+        "path": "assets/batches/B12/v1/review-webp/ew-0129.webp",
+        "sha256": "a6aebc90597ef30971152e353f21298bc4a0cdf3631ffc2e2ed006ac3c44341e",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0130",
+        "path": "assets/batches/B12/v1/review-webp/ew-0130.webp",
+        "sha256": "a526cec51008fd30c7daec4821379d3b2c395e855203ed29317db4a7e8ca7a5c",
+        "decision": "ACCEPT"
+      }
+    ]
   },
   "summary": {
     "candidateCount": 9,
     "independentReview": "accepted-9-of-9",
-    "productionApproved": 123,
-    "productionPlanned": 27,
+    "productionApproved": 132,
+    "productionPlanned": 18,
+    "newlyApproved": 9,
+    "previousApprovedUnchanged": 123,
     "ownerApprovalRequired": true,
-    "ownerApprovalStatus": "pending-sha-bound-decision",
-    "importStatus": "not-imported",
+    "ownerApprovalStatus": "approved",
+    "importStatus": "imported",
     "animationCandidates": 0
   },
   "qa": {
@@ -135,7 +197,7 @@
       "exampleEn": "The ball is blue.",
       "visualBrief": "Plain blue sphere, neutral background",
       "targetHue": "#2563EB",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "prompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “blue”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched blue version for ew-0122. Change only the sphere’s main color to a clear, vivid, unmistakably blue target hue near #2563EB. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the blue sphere immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference.\nConstraints: retain the original image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square 1024×1024 sRGB PNG.\nAvoid: any change except sphere hue; purple or cyan cast; hue gradients that obscure the main blue color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
       "promptSha256": "d79599f845eeaa7bd5e91b87450d7e05b7bc747dcc90c62d66d09cbc3f0467f6",
       "provenance": {
@@ -312,12 +374,13 @@
         "uniformWithinTolerance": true
       },
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B12/v1/review-webp/ew-0122.webp",
         "reviewedFileSha256": "afff93d10c03598a0a0c708ed9280dc02d2e904e6cbac2daa513a7cb64c69ee0",
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z",
+        "decisionDocument": "docs/content/B12_OWNER_DECISION.md",
+        "notes": "Владелец утвердил B12 v1 целиком по SHA из Review на HEAD 0598cc37f513398e4cd402945c9734a5217f8565; решение относится только к статическим WebP."
       }
     },
     {
@@ -328,7 +391,7 @@
       "exampleEn": "The ball is green.",
       "visualBrief": "Plain green sphere, neutral background",
       "targetHue": "#249B50",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "prompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “green”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched green version for ew-0123. Change only the sphere’s main color to a clear, unmistakable green target hue near #249B50. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere clearly green, not teal or olive.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main green color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
       "promptSha256": "1b28193a3cc0479d3940d76fe59f4ee148b5a84413c1e16146b0dc1faeff3918",
       "provenance": {
@@ -505,12 +568,13 @@
         "uniformWithinTolerance": true
       },
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B12/v1/review-webp/ew-0123.webp",
         "reviewedFileSha256": "d352b2dd6b5e592204c28729d4ca8561301c9562ad31e1cd941183a95cd18afd",
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z",
+        "decisionDocument": "docs/content/B12_OWNER_DECISION.md",
+        "notes": "Владелец утвердил B12 v1 целиком по SHA из Review на HEAD 0598cc37f513398e4cd402945c9734a5217f8565; решение относится только к статическим WebP."
       }
     },
     {
@@ -521,7 +585,7 @@
       "exampleEn": "The ball is yellow.",
       "visualBrief": "Plain yellow sphere, neutral background",
       "targetHue": "#FACC15",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "prompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “yellow”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched yellow version for ew-0124. Change only the sphere’s main color to a clear, unmistakable yellow target hue near #FACC15. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere clearly yellow, not pale cream.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main yellow color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
       "promptSha256": "4b7211163e5da46ca71b20943ec14de4a4c82411b8ee4fb648e96849bbf29bf7",
       "provenance": {
@@ -698,12 +762,13 @@
         "uniformWithinTolerance": true
       },
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B12/v1/review-webp/ew-0124.webp",
         "reviewedFileSha256": "4a89ade5deddf11e3f6f926a1ded871ef7dff9a6d3e868f9c5e0a3f5a4fb53a4",
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z",
+        "decisionDocument": "docs/content/B12_OWNER_DECISION.md",
+        "notes": "Владелец утвердил B12 v1 целиком по SHA из Review на HEAD 0598cc37f513398e4cd402945c9734a5217f8565; решение относится только к статическим WebP."
       }
     },
     {
@@ -714,7 +779,7 @@
       "exampleEn": "The ball is black.",
       "visualBrief": "Plain black sphere, neutral background",
       "targetHue": "#202124",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "prompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “black”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched black version for ew-0125. Change only the sphere’s main color to a clear, unmistakable black target hue near #202124. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere near #202124 without a brown cast; preserve a crisp silhouette against the pale background.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main black color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
       "promptSha256": "53ce0f1a7866e11ca76d238191626ccbe9e3588c49f8601d75628d86583802f6",
       "provenance": {
@@ -891,12 +956,13 @@
         "uniformWithinTolerance": true
       },
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B12/v1/review-webp/ew-0125.webp",
         "reviewedFileSha256": "88ea07ef173623a509015791ba35dc1a6ba2ce0bf5592a922e8c0a49a9796107",
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z",
+        "decisionDocument": "docs/content/B12_OWNER_DECISION.md",
+        "notes": "Владелец утвердил B12 v1 целиком по SHA из Review на HEAD 0598cc37f513398e4cd402945c9734a5217f8565; решение относится только к статическим WebP."
       }
     },
     {
@@ -907,7 +973,7 @@
       "exampleEn": "The ball is white.",
       "visualBrief": "Plain white sphere with clearly visible outline, neutral background",
       "targetHue": "#FFFFFF",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "prompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “white”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched white version for ew-0126. Change only the sphere’s main color to a clear, unmistakable white target hue near #FFFFFF. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere surface bright white near #FFFFFF, not gray; retain a clearly visible dark outline and only the reference’s subtle modeling.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main white color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
       "promptSha256": "35018018e41b24ef64dfe24c0c70812d5677d75eebb7c254b2328fc6f5a86e77",
       "provenance": {
@@ -1084,12 +1150,13 @@
         "uniformWithinTolerance": true
       },
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B12/v1/review-webp/ew-0126.webp",
         "reviewedFileSha256": "116deacf40993e3a1bc57ed190d6841822a18c949af381ebd4596a7c5874e4f5",
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z",
+        "decisionDocument": "docs/content/B12_OWNER_DECISION.md",
+        "notes": "Владелец утвердил B12 v1 целиком по SHA из Review на HEAD 0598cc37f513398e4cd402945c9734a5217f8565; решение относится только к статическим WebP."
       }
     },
     {
@@ -1100,7 +1167,7 @@
       "exampleEn": "The ball is brown.",
       "visualBrief": "Plain brown sphere, neutral background",
       "targetHue": "#795548",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "prompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “brown”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched brown version for ew-0127. Change only the sphere’s main color to a clear, unmistakable brown target hue near #795548. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere distinctly warm brown, clearly separate from near-black.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main brown color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
       "promptSha256": "33bb7e325a756a93587b5a24468e7d1473134e786576b3e719cf9284ece83d66",
       "provenance": {
@@ -1277,12 +1344,13 @@
         "uniformWithinTolerance": true
       },
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B12/v1/review-webp/ew-0127.webp",
         "reviewedFileSha256": "9688c7ac6a2245fed34661f8f2b73a9ec9847f20b29372c337338ed54e5e046b",
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z",
+        "decisionDocument": "docs/content/B12_OWNER_DECISION.md",
+        "notes": "Владелец утвердил B12 v1 целиком по SHA из Review на HEAD 0598cc37f513398e4cd402945c9734a5217f8565; решение относится только к статическим WebP."
       }
     },
     {
@@ -1293,7 +1361,7 @@
       "exampleEn": "The ball is pink.",
       "visualBrief": "Plain pink sphere, neutral background",
       "targetHue": "#EC77AE",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "prompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “pink”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched pink version for ew-0128. Change only the sphere’s main color to a clear, unmistakable pink target hue near #EC77AE. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere clearly pink, not red or peach.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main pink color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
       "promptSha256": "c4209f91fa9ee44ab448d4ecdaff244d827ca83af8a7db5874cabec36276dcad",
       "provenance": {
@@ -1470,12 +1538,13 @@
         "uniformWithinTolerance": true
       },
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B12/v1/review-webp/ew-0128.webp",
         "reviewedFileSha256": "34d8a914122f3961f38d87ba1f1a560ade3e18cc5815c85c71e87ddaff9c9d39",
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z",
+        "decisionDocument": "docs/content/B12_OWNER_DECISION.md",
+        "notes": "Владелец утвердил B12 v1 целиком по SHA из Review на HEAD 0598cc37f513398e4cd402945c9734a5217f8565; решение относится только к статическим WebP."
       }
     },
     {
@@ -1486,7 +1555,7 @@
       "exampleEn": "The ball is orange.",
       "visualBrief": "Plain orange sphere, neutral background",
       "targetHue": "#F28C28",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "prompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “orange”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched orange version for ew-0129. Change only the sphere’s main color to a clear, unmistakable orange target hue near #F28C28. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere orange, clearly separate from yellow.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main orange color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
       "promptSha256": "ef222c40665be57190a716da1d1a23a80183b29b79553433627cf1a3afac1448",
       "provenance": {
@@ -1663,12 +1732,13 @@
         "uniformWithinTolerance": true
       },
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B12/v1/review-webp/ew-0129.webp",
         "reviewedFileSha256": "a6aebc90597ef30971152e353f21298bc4a0cdf3631ffc2e2ed006ac3c44341e",
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z",
+        "decisionDocument": "docs/content/B12_OWNER_DECISION.md",
+        "notes": "Владелец утвердил B12 v1 целиком по SHA из Review на HEAD 0598cc37f513398e4cd402945c9734a5217f8565; решение относится только к статическим WebP."
       }
     },
     {
@@ -1679,7 +1749,7 @@
       "exampleEn": "The ball is purple.",
       "visualBrief": "Plain purple sphere, neutral background",
       "targetHue": "#8446B8",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "prompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “purple”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched purple version for ew-0130. Change only the sphere’s main color to a clear, unmistakable purple target hue near #8446B8. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere distinctly violet-purple, not blue.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main purple color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
       "promptSha256": "68bd4bbd85b36143e27ba4691709e689172438c886f393f77f42f92aa8833680",
       "provenance": {
@@ -1856,12 +1926,13 @@
         "uniformWithinTolerance": true
       },
       "ownerReview": {
-        "status": "pending",
+        "status": "approved",
         "reviewedFilePath": "assets/batches/B12/v1/review-webp/ew-0130.webp",
         "reviewedFileSha256": "a526cec51008fd30c7daec4821379d3b2c395e855203ed29317db4a7e8ca7a5c",
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z",
+        "decisionDocument": "docs/content/B12_OWNER_DECISION.md",
+        "notes": "Владелец утвердил B12 v1 целиком по SHA из Review на HEAD 0598cc37f513398e4cd402945c9734a5217f8565; решение относится только к статическим WebP."
       }
     }
   ],
@@ -1873,5 +1944,21 @@
     "productionApproved": 123,
     "productionPlanned": 27,
     "unchanged": true
+  },
+  "productionImport": {
+    "status": "imported",
+    "ids": [
+      "ew-0122",
+      "ew-0123",
+      "ew-0124",
+      "ew-0125",
+      "ew-0126",
+      "ew-0127",
+      "ew-0128",
+      "ew-0129",
+      "ew-0130"
+    ],
+    "productionManifestPath": "data/content/assets-v1.json",
+    "staticManifestSha256": "94261ca5c9a8fb4e94cdcb7b22a5c6b15455c03480f178a167ad86240a3f1f89"
   }
 }
