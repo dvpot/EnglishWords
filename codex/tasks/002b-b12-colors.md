@@ -1,6 +1,6 @@
 # Task 002B-B12 — цвета
 
-**Статус: импорт B12 v1 завершён; ожидается независимый post-import Review ChatGPT.** Владелец утвердил 9/9 WebP по точным SHA из Review на HEAD `0598cc37f513398e4cd402945c9734a5217f8565`; решение записано в [B12_OWNER_DECISION.md](../../docs/content/B12_OWNER_DECISION.md). Штатный importer добавил 9/9; production manifest — 132 approved / 18 planned. Полный локальный `npm run check` прошёл (105/105 тестов), Push CI [#312](https://github.com/dvpot/EnglishWords/actions/runs/50375503832) и PR CI [#313](https://github.com/dvpot/EnglishWords/actions/runs/50375521683) успешны на import HEAD `f74accfcc52f50768e02f0447dda85bd03fc83dc`. Пакет Review: [отчёт импорта B12](../reports/002b-b12-import.md). B13 не активировать до завершения Review. PR #2 open/draft; merge/release/deploy и Telegram publication не выполнялись.
+**Статус: B12 v1 завершена, импортирована и принята после независимого post-import Review ACCEPT 9/9.** Решение владельца закрыть B12 и активировать B13 записано в [PR #2 comment 7852097881](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7852097881). Production manifest — 132 approved / 18 planned. См. [отчёт импорта B12](../reports/002b-b12-import.md) и [задание B13](002b-b13-numbers.md). PR #2 остаётся open/draft; merge/release/deploy и Telegram publication не выполнялись.
 
 ## Цель
 

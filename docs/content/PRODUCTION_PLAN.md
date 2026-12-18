@@ -53,3 +53,8 @@ B08: owner SHA approval, импорт 15/15, post-import Review ACCEPT 15/15, pr
 B10 v1 импортирована целиком после owner SHA approval; независимый post-import Review ACCEPT 15/15 подтвердил побайтное совпадение candidate и production WebP, manifest 119 approved / 31 planned и сохранность прежних 104 approved rows. Push/PR CI на import HEAD успешны: 105/105 тестов, 150/150 catalog entries/static assets, Browser QA. См. [post-import Review](../../codex/reviews/002b-b10-import-review.md) и [отчёт](../../codex/reports/002b-b10.md).
 
 Следующий ограниченный этап — [B11](../../codex/tasks/002b-b11-qualities.md): четыре качества `fast/slow/full/empty`. Для fast/slow задание также предусматривает animation candidates; full/empty остаются static-only. Статика ждёт отдельного owner SHA approval, animations проходят независимый ChatGPT Review в рамках делегированного решения. PR #2 остаётся draft, release gate закрыт; без merge, deploy и публикации.
+
+
+## Текущая контрольная точка — B12 закрыта, B13 Numbers активна (19.12.2026)
+
+B12 v1 импортирована и прошла независимый post-import Review ACCEPT 9/9; решение владельца активировать B13 записано в [PR #2 comment 7852097881](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7852097881). B13 включает девять новых статических числовых карточек `ew-0131`, `ew-0132`, `ew-0134`–`ew-0140`; утверждённые `ew-0133 three` и его SVG-анимация неизменны. Кандидаты B13 и QA подготовлены вне `app/public`; ожидаются полный CI и независимый Review. Production manifest сохраняется на 132 approved / 18 planned. Следующий шаг — [B13 task](../../codex/tasks/002b-b13-numbers.md) и [Review package](B13_REVIEW.md).

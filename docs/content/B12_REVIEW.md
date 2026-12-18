@@ -85,6 +85,12 @@
 - Static Review: ACCEPT 9/9 по каждому точному SHA; см. Review выше.
 - SHA-bound решение владельца: принято для всех девяти WebP; [таблица решения](B12_OWNER_DECISION.md).
 - Импорт: 9/9. Файлы в `app/public/assets/vocabulary/` побайтно совпадают с reviewed WebP. Production manifest: 132 approved / 18 planned; прежние 123 approved rows и файлы сохранены.
-- Независимый post-import Review ChatGPT: ожидается; доказательства собраны в [отчёте импорта B12](../../codex/reports/002b-b12-import.md).
+- Независимый post-import Review ChatGPT: **ACCEPT 9/9**, зарегистрирован в [PR #2 comment 7852097881](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7852097881) и дополнен [отчётом импорта B12](../../codex/reports/002b-b12-import.md).
 - Animation gate: для B12 статический набор; animation candidates: **0**.
-- B13 не активирована до завершения post-import Review.
+- B13 Numbers активирована владельцем; её новые кандидаты остаются вне production до отдельного Review и решения владельца. См. [B13 Review package](B13_REVIEW.md).
+
+## Post-import Review — ACCEPT 9/9
+
+18.12.2026 UTC. Владелец записал независимый ChatGPT post-import Review в [PR #2 comment 7852097881](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7852097881), проверенный HEAD `ef6319f70c7937316ace9ef7a79c9593e77237c9`. Все девять candidate/production пар получены через GitHub base64 и совпали побайтно. При сравнении с pre-import HEAD `0598cc37f513398e4cd402945c9734a5217f8565` изменились только строки `ew-0122`–`ew-0130`; все 123 прежние approved rows остались без изменений, manifest — 132 approved / 18 planned. На проверенном HEAD успешны Push CI `50376449526` и PR CI `50376461772`.
+
+Review использовал ранее проверенные candidate SHA, Git diff и равенство base64; SHA-256 бинарных файлов повторно не вычислялся, локальный `npm run check` на этой проверке не запускался. Физические устройства не тестировались. Это не меняет принятие B12 или её точных SHA. Владелец разрешил закрыть B12 в документации и активировать B13 Numbers; новые изображения B13 требуют собственного Review и отдельного SHA-bound решения владельца.

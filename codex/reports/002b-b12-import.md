@@ -58,3 +58,8 @@ Review относится к import HEAD `f74accfcc52f50768e02f0447dda85bd03fc83
 ## Ограничения и следующий gate
 
 Мобильная матрица B12 моделировалась в headless Chromium; физические устройства и Telegram WebView не проверялись. `npm run validate:release` не запускался. B12 animations не создавались, анимированные файлы B11 остаются вне production. PR #2 остаётся open/draft. Merge, release, deploy и Telegram publication не выполнялись. **B13 не активирована и не должна активироваться до принятия независимого post-import Review B12.**
+
+
+## Закрытие B12 — независимый post-import Review
+
+После подготовки пакета владелец записал в PR #2 comment [7852097881](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7852097881): **ACCEPT 9/9**. Review ChatGPT проверил импортированные B12 пары и подтвердил сохранение 123 прежних approved rows, manifest 132 approved / 18 planned, соответствие статических SHA решению владельца и успешные Push/PR CI. Этим закрыт B12 gate; владелец отдельно разрешил активировать B13 Numbers. Анимации B12 не создавались.
