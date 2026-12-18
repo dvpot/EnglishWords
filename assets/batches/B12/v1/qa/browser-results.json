@@ -1,0 +1,2773 @@
+{
+  "generatedAt": "2026-12-18T18:51:32.650Z",
+  "batchId": "B12",
+  "browser": "Chromium 160.0.8195.19",
+  "playwright": "1.66.0",
+  "candidateCount": 9,
+  "comparator": {
+    "id": "ew-0121",
+    "lemma": "red",
+    "path": "app/public/assets/vocabulary/ew-0121.webp",
+    "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38",
+    "staticWebp": true
+  },
+  "uniqueSourceMasterWebpHashes": true,
+  "imageIntegrity": [
+    {
+      "id": "ew-0122",
+      "lemma": "blue",
+      "targetHue": "#2563EB",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0122.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "caBX",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 946215,
+        "sha256": "9c6e84dce3fd52e710a91e503c71c53b507ca976d1525bc74431a091d51d8620",
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0122.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 488859,
+        "sha256": "f6a1fce4d8cc78bafe2d316ae29b5b80509069f233b4ed6b7d67d3d12b436aa9",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B12/v1/review-webp/ew-0122.webp",
+        "width": 512,
+        "height": 512,
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "bytes": 5998,
+        "kib": 5.86,
+        "sha256": "afff93d10c03598a0a0c708ed9280dc02d2e904e6cbac2daa513a7cb64c69ee0",
+        "metadataFree": true,
+        "static": true,
+        "opaque": true,
+        "underHardLimit": true
+      }
+    },
+    {
+      "id": "ew-0123",
+      "lemma": "green",
+      "targetHue": "#249B50",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0123.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "caBX",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 910494,
+        "sha256": "a140d484aca3327cf14bae31e98367dc64f144b64e46158376b27133fb123c1a",
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0123.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 480033,
+        "sha256": "9bee1d2e4d1b17a6d1b5b854dcccb49d6d29e6f86ec516c07da8b7fad5f59406",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B12/v1/review-webp/ew-0123.webp",
+        "width": 512,
+        "height": 512,
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "bytes": 6014,
+        "kib": 5.87,
+        "sha256": "d352b2dd6b5e592204c28729d4ca8561301c9562ad31e1cd941183a95cd18afd",
+        "metadataFree": true,
+        "static": true,
+        "opaque": true,
+        "underHardLimit": true
+      }
+    },
+    {
+      "id": "ew-0124",
+      "lemma": "yellow",
+      "targetHue": "#FACC15",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0124.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "caBX",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 883520,
+        "sha256": "a897d3ff3052d466d6c5333288ae141f8dcb42ca29b857d1a86b63b2c827f018",
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0124.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 458316,
+        "sha256": "c4b355d441ecfa494b34bfe6d87c5d00ff7c544d8970617bb66352294401b6f1",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B12/v1/review-webp/ew-0124.webp",
+        "width": 512,
+        "height": 512,
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "bytes": 7532,
+        "kib": 7.36,
+        "sha256": "4a89ade5deddf11e3f6f926a1ded871ef7dff9a6d3e868f9c5e0a3f5a4fb53a4",
+        "metadataFree": true,
+        "static": true,
+        "opaque": true,
+        "underHardLimit": true
+      }
+    },
+    {
+      "id": "ew-0125",
+      "lemma": "black",
+      "targetHue": "#202124",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0125.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "caBX",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 761163,
+        "sha256": "bc19055c73bc67dfe45525fae14c4258019955103f16bf020997033967cf298f",
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0125.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 373112,
+        "sha256": "b42a3f8ee5ae62120825900b7e0b409b9263929247751fe93e0bc053c13df968",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B12/v1/review-webp/ew-0125.webp",
+        "width": 512,
+        "height": 512,
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "bytes": 4948,
+        "kib": 4.83,
+        "sha256": "88ea07ef173623a509015791ba35dc1a6ba2ce0bf5592a922e8c0a49a9796107",
+        "metadataFree": true,
+        "static": true,
+        "opaque": true,
+        "underHardLimit": true
+      }
+    },
+    {
+      "id": "ew-0126",
+      "lemma": "white",
+      "targetHue": "#FFFFFF",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0126.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "caBX",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 677169,
+        "sha256": "80d477285c432c269f1d67da22a0f385006b2da686a61a78d50449c03f83e8f1",
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0126.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 288066,
+        "sha256": "00c35db5fbbdd398d82ebaf461af162f2f1aaf0f2102941a38ade108d0cdde2c",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B12/v1/review-webp/ew-0126.webp",
+        "width": 512,
+        "height": 512,
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "bytes": 5500,
+        "kib": 5.37,
+        "sha256": "116deacf40993e3a1bc57ed190d6841822a18c949af381ebd4596a7c5874e4f5",
+        "metadataFree": true,
+        "static": true,
+        "opaque": true,
+        "underHardLimit": true
+      }
+    },
+    {
+      "id": "ew-0127",
+      "lemma": "brown",
+      "targetHue": "#795548",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0127.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "caBX",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 893189,
+        "sha256": "e32823c2af22967adae0bc53cf03003d5c5a4cb3849a35fe0c806a9506c0efa8",
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0127.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 435004,
+        "sha256": "9217e9b18074a1fec7eab315e1aa10f78225136a7fdcf6b93c9bd172224a4f31",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B12/v1/review-webp/ew-0127.webp",
+        "width": 512,
+        "height": 512,
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "bytes": 5286,
+        "kib": 5.16,
+        "sha256": "9688c7ac6a2245fed34661f8f2b73a9ec9847f20b29372c337338ed54e5e046b",
+        "metadataFree": true,
+        "static": true,
+        "opaque": true,
+        "underHardLimit": true
+      }
+    },
+    {
+      "id": "ew-0128",
+      "lemma": "pink",
+      "targetHue": "#EC77AE",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0128.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "caBX",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 873648,
+        "sha256": "f789118335aaca7144a7ce748c93a9eadcf034ff49d8a49a3d76037e1d5e3564",
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0128.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 488226,
+        "sha256": "2649aa19159a2a98fc518b2506013c19047d4bb5f896d82a6634208cc33a7c10",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B12/v1/review-webp/ew-0128.webp",
+        "width": 512,
+        "height": 512,
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "bytes": 6178,
+        "kib": 6.03,
+        "sha256": "34d8a914122f3961f38d87ba1f1a560ade3e18cc5815c85c71e87ddaff9c9d39",
+        "metadataFree": true,
+        "static": true,
+        "opaque": true,
+        "underHardLimit": true
+      }
+    },
+    {
+      "id": "ew-0129",
+      "lemma": "orange",
+      "targetHue": "#F28C28",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0129.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "caBX",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 874837,
+        "sha256": "8a3e9740fb17a38b4ecb56076a6879140f1b49a00ac4d7308d08236de216d9ad",
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0129.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 462999,
+        "sha256": "caf01e4df9fbe712df59357d01523c24f40a11336bd5c200b124747707e9dedb",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B12/v1/review-webp/ew-0129.webp",
+        "width": 512,
+        "height": 512,
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "bytes": 7142,
+        "kib": 6.97,
+        "sha256": "a6aebc90597ef30971152e353f21298bc4a0cdf3631ffc2e2ed006ac3c44341e",
+        "metadataFree": true,
+        "static": true,
+        "opaque": true,
+        "underHardLimit": true
+      }
+    },
+    {
+      "id": "ew-0130",
+      "lemma": "purple",
+      "targetHue": "#8446B8",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0130.png",
+        "width": 1254,
+        "height": 1254,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "caBX",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 919834,
+        "sha256": "5301960a8f3f95307b6f46ccb8a99cfa19263ddb88eb57a49551f436f310a741",
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0130.png",
+        "width": 1024,
+        "height": 1024,
+        "colorType": 2,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 487917,
+        "sha256": "c3e2652033ed82be5b9d43e636cd7ccea5401ae9a02f90a5669eee6063e80e68",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B12/v1/review-webp/ew-0130.webp",
+        "width": 512,
+        "height": 512,
+        "chunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "bytes": 5664,
+        "kib": 5.53,
+        "sha256": "a526cec51008fd30c7daec4821379d3b2c395e855203ed29317db4a7e8ca7a5c",
+        "metadataFree": true,
+        "static": true,
+        "opaque": true,
+        "underHardLimit": true
+      }
+    }
+  ],
+  "background": [
+    {
+      "id": "ew-0122",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            252
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 2,
+      "cornerChannelRanges": [
+        0,
+        0,
+        2
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "chromiumDecodedOpaque": true,
+      "outlineAt": {
+        "x": 70,
+        "rgb": [
+          54,
+          67,
+          83
+        ]
+      },
+      "outlineContrastDeltaE76": 70.23
+    },
+    {
+      "id": "ew-0123",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "chromiumDecodedOpaque": true,
+      "outlineAt": {
+        "x": 74,
+        "rgb": [
+          50,
+          76,
+          81
+        ]
+      },
+      "outlineContrastDeltaE76": 67.65
+    },
+    {
+      "id": "ew-0124",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            252
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 2,
+      "cornerChannelRanges": [
+        0,
+        0,
+        2
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "chromiumDecodedOpaque": true,
+      "outlineAt": {
+        "x": 74,
+        "rgb": [
+          84,
+          85,
+          39
+        ]
+      },
+      "outlineContrastDeltaE76": 69.15
+    },
+    {
+      "id": "ew-0125",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            252
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 2,
+      "cornerChannelRanges": [
+        0,
+        0,
+        2
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "chromiumDecodedOpaque": true,
+      "outlineAt": {
+        "x": 82,
+        "rgb": [
+          30,
+          30,
+          32
+        ]
+      },
+      "outlineContrastDeltaE76": 86.2
+    },
+    {
+      "id": "ew-0126",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            252
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 2,
+      "cornerChannelRanges": [
+        0,
+        0,
+        2
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "chromiumDecodedOpaque": true,
+      "outlineAt": {
+        "x": 69,
+        "rgb": [
+          53,
+          62,
+          75
+        ]
+      },
+      "outlineContrastDeltaE76": 71.98
+    },
+    {
+      "id": "ew-0127",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            252
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 2,
+      "cornerChannelRanges": [
+        0,
+        0,
+        2
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "chromiumDecodedOpaque": true,
+      "outlineAt": {
+        "x": 74,
+        "rgb": [
+          61,
+          62,
+          71
+        ]
+      },
+      "outlineContrastDeltaE76": 71.21
+    },
+    {
+      "id": "ew-0128",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "chromiumDecodedOpaque": true,
+      "outlineAt": {
+        "x": 69,
+        "rgb": [
+          56,
+          67,
+          81
+        ]
+      },
+      "outlineContrastDeltaE76": 70.05
+    },
+    {
+      "id": "ew-0129",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 1,
+      "cornerChannelRanges": [
+        0,
+        0,
+        0
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "chromiumDecodedOpaque": true,
+      "outlineAt": {
+        "x": 74,
+        "rgb": [
+          66,
+          67,
+          64
+        ]
+      },
+      "outlineContrastDeltaE76": 69.32
+    },
+    {
+      "id": "ew-0130",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "targetHex": "#F7F8FA",
+      "insetPx": 2,
+      "samples": [
+        {
+          "position": "top-left",
+          "rgb": [
+            246,
+            248,
+            252
+          ]
+        },
+        {
+          "position": "top-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-left",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        },
+        {
+          "position": "bottom-right",
+          "rgb": [
+            246,
+            248,
+            250
+          ]
+        }
+      ],
+      "maxChannelDeltaFromTarget": 2,
+      "cornerChannelRanges": [
+        0,
+        0,
+        2
+      ],
+      "withinTargetTolerance": true,
+      "uniformWithinTolerance": true,
+      "chromiumDecodedOpaque": true,
+      "outlineAt": {
+        "x": 71,
+        "rgb": [
+          61,
+          74,
+          90
+        ]
+      },
+      "outlineContrastDeltaE76": 67.2
+    }
+  ],
+  "colorSamples": [
+    {
+      "id": "ew-0121",
+      "lemma": "red",
+      "centerRgb": [
+        226,
+        57,
+        45
+      ],
+      "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38",
+      "role": "approved comparator"
+    },
+    {
+      "id": "ew-0122",
+      "lemma": "blue",
+      "targetHue": "#2563EB",
+      "centerRgb": [
+        24,
+        95,
+        235
+      ],
+      "sha256": "afff93d10c03598a0a0c708ed9280dc02d2e904e6cbac2daa513a7cb64c69ee0"
+    },
+    {
+      "id": "ew-0123",
+      "lemma": "green",
+      "targetHue": "#249B50",
+      "centerRgb": [
+        26,
+        160,
+        78
+      ],
+      "sha256": "d352b2dd6b5e592204c28729d4ca8561301c9562ad31e1cd941183a95cd18afd"
+    },
+    {
+      "id": "ew-0124",
+      "lemma": "yellow",
+      "targetHue": "#FACC15",
+      "centerRgb": [
+        254,
+        206,
+        12
+      ],
+      "sha256": "4a89ade5deddf11e3f6f926a1ded871ef7dff9a6d3e868f9c5e0a3f5a4fb53a4"
+    },
+    {
+      "id": "ew-0125",
+      "lemma": "black",
+      "targetHue": "#202124",
+      "centerRgb": [
+        30,
+        30,
+        32
+      ],
+      "sha256": "88ea07ef173623a509015791ba35dc1a6ba2ce0bf5592a922e8c0a49a9796107"
+    },
+    {
+      "id": "ew-0126",
+      "lemma": "white",
+      "targetHue": "#FFFFFF",
+      "centerRgb": [
+        254,
+        254,
+        254
+      ],
+      "sha256": "116deacf40993e3a1bc57ed190d6841822a18c949af381ebd4596a7c5874e4f5"
+    },
+    {
+      "id": "ew-0127",
+      "lemma": "brown",
+      "targetHue": "#795548",
+      "centerRgb": [
+        126,
+        84,
+        66
+      ],
+      "sha256": "9688c7ac6a2245fed34661f8f2b73a9ec9847f20b29372c337338ed54e5e046b"
+    },
+    {
+      "id": "ew-0128",
+      "lemma": "pink",
+      "targetHue": "#EC77AE",
+      "centerRgb": [
+        242,
+        112,
+        167
+      ],
+      "sha256": "34d8a914122f3961f38d87ba1f1a560ade3e18cc5815c85c71e87ddaff9c9d39"
+    },
+    {
+      "id": "ew-0129",
+      "lemma": "orange",
+      "targetHue": "#F28C28",
+      "centerRgb": [
+        243,
+        133,
+        27
+      ],
+      "sha256": "a6aebc90597ef30971152e353f21298bc4a0cdf3631ffc2e2ed006ac3c44341e"
+    },
+    {
+      "id": "ew-0130",
+      "lemma": "purple",
+      "targetHue": "#8446B8",
+      "centerRgb": [
+        135,
+        69,
+        182
+      ],
+      "sha256": "a526cec51008fd30c7daec4821379d3b2c395e855203ed29317db4a7e8ca7a5c"
+    }
+  ],
+  "pairwiseColorDistance": [
+    {
+      "pair": "blue / purple",
+      "leftRgb": [
+        24,
+        95,
+        235
+      ],
+      "rightRgb": [
+        135,
+        69,
+        182
+      ],
+      "centerDeltaE76": 31.25
+    },
+    {
+      "pair": "pink / approved red",
+      "leftRgb": [
+        242,
+        112,
+        167
+      ],
+      "rightRgb": [
+        226,
+        57,
+        45
+      ],
+      "centerDeltaE76": 54.06
+    },
+    {
+      "pair": "orange / yellow",
+      "leftRgb": [
+        243,
+        133,
+        27
+      ],
+      "rightRgb": [
+        254,
+        206,
+        12
+      ],
+      "centerDeltaE76": 41.55
+    },
+    {
+      "pair": "black / brown",
+      "leftRgb": [
+        30,
+        30,
+        32
+      ],
+      "rightRgb": [
+        126,
+        84,
+        66
+      ],
+      "centerDeltaE76": 37.28
+    },
+    {
+      "pair": "white / light background",
+      "leftRgb": [
+        254,
+        254,
+        254
+      ],
+      "rightRgb": [
+        247,
+        248,
+        250
+      ],
+      "centerDeltaE76": 2.36
+    }
+  ],
+  "responsiveComparisons": [
+    {
+      "cssSize": 160,
+      "dpr": 2,
+      "physicalDisplaySizePx": 320,
+      "sourceSizePx": 512,
+      "candidateCount": 9,
+      "approvedComparatorCount": 1,
+      "paletteSamples": [
+        {
+          "id": "ew-0121",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0122",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0123",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0124",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0125",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0126",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0127",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0128",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0129",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0130",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        }
+      ],
+      "horizontalOverflow": false,
+      "pairPage": {
+        "cssImageSize": 160,
+        "dpr": 2,
+        "physicalDisplaySizePx": 320,
+        "viewportWidthCssPx": 390,
+        "documentWidthCssPx": 390,
+        "pairCount": 5,
+        "screenshots": [
+          "assets/batches/B12/v1/qa/pairs-160-dpr2.png"
+        ]
+      },
+      "comparisons": [
+        {
+          "pair": "blue / purple",
+          "leftRgb": [
+            24,
+            95,
+            235
+          ],
+          "rightRgb": [
+            135,
+            69,
+            182
+          ],
+          "centerDeltaE76": 31.25
+        },
+        {
+          "pair": "pink / approved red",
+          "leftRgb": [
+            242,
+            112,
+            167
+          ],
+          "rightRgb": [
+            226,
+            57,
+            45
+          ],
+          "centerDeltaE76": 54.06
+        },
+        {
+          "pair": "orange / yellow",
+          "leftRgb": [
+            243,
+            133,
+            27
+          ],
+          "rightRgb": [
+            254,
+            206,
+            12
+          ],
+          "centerDeltaE76": 41.55
+        },
+        {
+          "pair": "black / brown",
+          "leftRgb": [
+            30,
+            30,
+            32
+          ],
+          "rightRgb": [
+            126,
+            84,
+            66
+          ],
+          "centerDeltaE76": 37.28
+        },
+        {
+          "pair": "white / light background",
+          "leftRgb": [
+            254,
+            254,
+            254
+          ],
+          "rightRgb": [
+            247,
+            248,
+            250
+          ],
+          "centerDeltaE76": 2.36
+        }
+      ]
+    },
+    {
+      "cssSize": 160,
+      "dpr": 3,
+      "physicalDisplaySizePx": 480,
+      "sourceSizePx": 512,
+      "candidateCount": 9,
+      "approvedComparatorCount": 1,
+      "paletteSamples": [
+        {
+          "id": "ew-0121",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0122",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0123",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0124",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0125",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0126",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0127",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0128",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0129",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0130",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        }
+      ],
+      "horizontalOverflow": false,
+      "pairPage": {
+        "cssImageSize": 160,
+        "dpr": 3,
+        "physicalDisplaySizePx": 480,
+        "viewportWidthCssPx": 390,
+        "documentWidthCssPx": 390,
+        "pairCount": 5,
+        "screenshots": [
+          "assets/batches/B12/v1/qa/pairs-160-dpr3.png"
+        ]
+      },
+      "comparisons": [
+        {
+          "pair": "blue / purple",
+          "leftRgb": [
+            24,
+            95,
+            235
+          ],
+          "rightRgb": [
+            135,
+            69,
+            182
+          ],
+          "centerDeltaE76": 31.25
+        },
+        {
+          "pair": "pink / approved red",
+          "leftRgb": [
+            242,
+            112,
+            167
+          ],
+          "rightRgb": [
+            226,
+            57,
+            45
+          ],
+          "centerDeltaE76": 54.06
+        },
+        {
+          "pair": "orange / yellow",
+          "leftRgb": [
+            243,
+            133,
+            27
+          ],
+          "rightRgb": [
+            254,
+            206,
+            12
+          ],
+          "centerDeltaE76": 41.55
+        },
+        {
+          "pair": "black / brown",
+          "leftRgb": [
+            30,
+            30,
+            32
+          ],
+          "rightRgb": [
+            126,
+            84,
+            66
+          ],
+          "centerDeltaE76": 37.28
+        },
+        {
+          "pair": "white / light background",
+          "leftRgb": [
+            254,
+            254,
+            254
+          ],
+          "rightRgb": [
+            247,
+            248,
+            250
+          ],
+          "centerDeltaE76": 2.36
+        }
+      ]
+    },
+    {
+      "cssSize": 160,
+      "dpr": 4,
+      "physicalDisplaySizePx": 640,
+      "sourceSizePx": 512,
+      "candidateCount": 9,
+      "approvedComparatorCount": 1,
+      "paletteSamples": [
+        {
+          "id": "ew-0121",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0122",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0123",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0124",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0125",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0126",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0127",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0128",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0129",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        },
+        {
+          "id": "ew-0130",
+          "cssWidth": 160,
+          "cssHeight": 160,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "complete": true
+        }
+      ],
+      "horizontalOverflow": false,
+      "pairPage": {
+        "cssImageSize": 160,
+        "dpr": 4,
+        "physicalDisplaySizePx": 640,
+        "viewportWidthCssPx": 390,
+        "documentWidthCssPx": 390,
+        "pairCount": 5,
+        "screenshots": [
+          "assets/batches/B12/v1/qa/pairs-160-dpr4.png"
+        ]
+      },
+      "comparisons": [
+        {
+          "pair": "blue / purple",
+          "leftRgb": [
+            24,
+            95,
+            235
+          ],
+          "rightRgb": [
+            135,
+            69,
+            182
+          ],
+          "centerDeltaE76": 31.25
+        },
+        {
+          "pair": "pink / approved red",
+          "leftRgb": [
+            242,
+            112,
+            167
+          ],
+          "rightRgb": [
+            226,
+            57,
+            45
+          ],
+          "centerDeltaE76": 54.06
+        },
+        {
+          "pair": "orange / yellow",
+          "leftRgb": [
+            243,
+            133,
+            27
+          ],
+          "rightRgb": [
+            254,
+            206,
+            12
+          ],
+          "centerDeltaE76": 41.55
+        },
+        {
+          "pair": "black / brown",
+          "leftRgb": [
+            30,
+            30,
+            32
+          ],
+          "rightRgb": [
+            126,
+            84,
+            66
+          ],
+          "centerDeltaE76": 37.28
+        },
+        {
+          "pair": "white / light background",
+          "leftRgb": [
+            254,
+            254,
+            254
+          ],
+          "rightRgb": [
+            247,
+            248,
+            250
+          ],
+          "centerDeltaE76": 2.36
+        }
+      ]
+    }
+  ],
+  "screenshotResults": [
+    {
+      "kind": "palette",
+      "cssImageSize": 160,
+      "dpr": 2,
+      "file": "assets/batches/B12/v1/qa/palette-160-dpr2.png",
+      "widthPx": 1800,
+      "heightPx": 1108,
+      "sha256": "88921e3afdc31a8ad763f6e90356794793e0f5420020d32523e221bbb9f174d0"
+    },
+    {
+      "kind": "required-pairs",
+      "cssImageSize": 160,
+      "dpr": 2,
+      "file": "assets/batches/B12/v1/qa/pairs-160-dpr2.png",
+      "widthPx": 780,
+      "heightPx": 2800,
+      "sha256": "5457bbc8df1d90f54e129df31c4b87ec3afab5cd4d7e80367c39035295f8c742"
+    },
+    {
+      "kind": "palette",
+      "cssImageSize": 160,
+      "dpr": 3,
+      "file": "assets/batches/B12/v1/qa/palette-160-dpr3.png",
+      "widthPx": 2700,
+      "heightPx": 1662,
+      "sha256": "9f09ab71ce227bc91acf5c05b899dff03e6685c22882f2a6cf9a64f35f93500d"
+    },
+    {
+      "kind": "required-pairs",
+      "cssImageSize": 160,
+      "dpr": 3,
+      "file": "assets/batches/B12/v1/qa/pairs-160-dpr3.png",
+      "widthPx": 1170,
+      "heightPx": 4200,
+      "sha256": "0fb51534bc44299077d6c4f79514985972a248d04f90790791f4356c091b0467"
+    },
+    {
+      "kind": "palette",
+      "cssImageSize": 160,
+      "dpr": 4,
+      "file": "assets/batches/B12/v1/qa/palette-160-dpr4.png",
+      "widthPx": 3600,
+      "heightPx": 2216,
+      "sha256": "d19691c854c23a999fe1a8f9b07f2f743d6d2b8e3d20fc17a9cf59e512bf3ba7"
+    },
+    {
+      "kind": "required-pairs",
+      "cssImageSize": 160,
+      "dpr": 4,
+      "file": "assets/batches/B12/v1/qa/pairs-160-dpr4.png",
+      "widthPx": 1560,
+      "heightPx": 5600,
+      "sha256": "9b941c291b9f5ceebf94ea064a7beaff6eca7f8ee35d0b6992d9d6d33f06d153"
+    }
+  ],
+  "pairReadabilityReviewed": [
+    {
+      "pair": "blue / purple",
+      "result": "blue and violet-purple remain visually distinct at 160 CSS px in all tested DPRs."
+    },
+    {
+      "pair": "pink / approved red",
+      "result": "pink and red remain visually distinct at 160 CSS px in all tested DPRs."
+    },
+    {
+      "pair": "orange / yellow",
+      "result": "orange and yellow remain visually distinct at 160 CSS px in all tested DPRs."
+    },
+    {
+      "pair": "black / brown",
+      "result": "black retains a clean silhouette and remains distinct from brown at 160 CSS px in all tested DPRs."
+    },
+    {
+      "pair": "white / light background",
+      "result": "white stays bright; the #344054 outline keeps the ball silhouette distinct against #F7F8FA at 160 CSS px in all tested DPRs."
+    }
+  ],
+  "animationCandidates": 0,
+  "productionImport": "not performed; pending a separate SHA-bound owner decision"
+}
