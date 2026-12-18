@@ -3,7 +3,7 @@
   "batchId": "B08",
   "batchName": "actions",
   "revision": "1",
-  "status": "static-review-accepted-owner-approval-pending",
+  "status": "imported-to-production",
   "generatedOn": "2026-12-18",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -158,12 +158,12 @@
   },
   "summary": {
     "candidateCount": 15,
-    "productionApproved": 0,
-    "productionPlanned": 75,
+    "productionApproved": 15,
+    "productionPlanned": 60,
     "previousApprovedUnchanged": 75,
     "ownerApprovalRequired": true,
-    "ownerApprovalStatus": "pending",
-    "importStatus": "not-imported"
+    "ownerApprovalStatus": "approved",
+    "importStatus": "imported"
   },
   "qa": {
     "staticBrowserResults": "assets/batches/B08/v1/qa/browser-results.json",
@@ -177,7 +177,7 @@
       "lemma": "go",
       "translation": "идти, направляться",
       "visualBrief": "Person walking away from a house toward a school, directional cue",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-0a55c492-6dd9-4cb8-a8c7-1a9c8afe53a5.png",
         "referenceIds": [
@@ -318,7 +318,13 @@
       ],
       "visualQa": "Дом слева, школа справа, фигура идёт по дорожке к школе; направление читается без стрелок.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0071.webp",
+        "reviewedFileSha256": "202d42c8af615f3719899a9078f3eebd78d560423368428d6cc250381019f202",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -327,7 +333,7 @@
       "lemma": "come",
       "translation": "приходить",
       "visualBrief": "Person approaching a waiting person, directional cue",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-dbde30be-d733-4694-b4a4-ae009f1ab9cd.png",
         "referenceIds": [
@@ -469,7 +475,13 @@
       ],
       "visualQa": "Тот же путник приближается к ожидающему человеку; поза и адресат ясны.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0072.webp",
+        "reviewedFileSha256": "ecac989e6bbdcd676eb7835d3c36b897376dabf7541fc702288a02c2b8287c18",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -478,7 +490,7 @@
       "lemma": "get",
       "translation": "получать",
       "visualBrief": "Recipient taking a letter from a delivery person",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-270e5d88-e488-41c4-bc82-763e7f757c3a.png",
         "referenceIds": [
@@ -619,7 +631,13 @@
       ],
       "visualQa": "Получатель справа берёт конверт у доставщика; роль получателя заметна по хвату предмета.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0073.webp",
+        "reviewedFileSha256": "cc98252e8972742f71188af97675a6069e0d7ad64092256367ca07845e4f1324",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -628,7 +646,7 @@
       "lemma": "give",
       "translation": "давать",
       "visualBrief": "Giver extending a book toward another person",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-63ba390e-5c9d-4f6d-abbc-384542f620b9.png",
         "referenceIds": [
@@ -770,7 +788,13 @@
       ],
       "visualQa": "Отправитель слева протягивает пустую книгу; получатель тянется к ней.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0074.webp",
+        "reviewedFileSha256": "248c124a9362d651ceba06ac9dbb86ef7a5d4415b213bc59aafa57f62644af3b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -779,7 +803,7 @@
       "lemma": "take",
       "translation": "брать",
       "visualBrief": "Hand picking up a cup from a table",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-26da5086-5d8e-4c59-a5e0-d0cb741e0c06.png",
         "referenceIds": [
@@ -929,7 +953,13 @@
       ],
       "visualQa": "Рука поднимает чашку над столом; зазор и тень отделяют её от поверхности.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0075.webp",
+        "reviewedFileSha256": "41ae7184fef6701883903e25ab7c6ecac2a0ffc19cc0f69b04b02c69b5396129",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -938,7 +968,7 @@
       "lemma": "make",
       "translation": "готовить (еду)",
       "visualBrief": "Person assembling a sandwich",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-5c09df46-482e-410b-9dd9-a44a7a3b02f9.png",
         "referenceIds": [
@@ -1079,7 +1109,13 @@
       ],
       "visualQa": "Человек собирает сэндвич, укладывая верхний ломтик; смысл приготовления читается.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0076.webp",
+        "reviewedFileSha256": "12e16851790fb6094e09cbf0964775661d0526d1ceb785ea7e9afd0b43df66d2",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -1088,7 +1124,7 @@
       "lemma": "do",
       "translation": "делать",
       "visualBrief": "Person completing homework at a desk, paper without legible text",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-d0887894-2d73-4ce2-8a7a-6affac3750ee.png",
         "referenceIds": [
@@ -1229,7 +1265,13 @@
       ],
       "visualQa": "Человек выполняет домашнее задание за столом с книгой и листом без текста; do остаётся контекстным значением.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0077.webp",
+        "reviewedFileSha256": "5fc5896b96f6c253320498e961b755c9a830df4b48dcc0b19802716c31e6aa7a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -1238,7 +1280,7 @@
       "lemma": "see",
       "translation": "видеть",
       "visualBrief": "Person noticing a bird within line of sight",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-ad3de504-d718-471f-b127-26ab69df15d5.png",
         "referenceIds": [
@@ -1379,7 +1421,13 @@
       ],
       "visualQa": "Человек замечает птицу в прямом поле зрения; птица небольшая, но различима при 160 CSS px.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0078.webp",
+        "reviewedFileSha256": "9fba7d12a7767d3d3e5af4501aef663707b96ff0218fa722f4ee50b34b9a5e1d",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -1388,7 +1436,7 @@
       "lemma": "look",
       "translation": "смотреть",
       "visualBrief": "Person intentionally looking toward a tree",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-d344f307-9b8c-4757-bb25-9472e9fafea5.png",
         "referenceIds": [
@@ -1530,7 +1578,13 @@
       ],
       "visualQa": "Тот же персонаж намеренно смотрит на дерево и прикрывает глаза ладонью.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0079.webp",
+        "reviewedFileSha256": "f081d9e1d678a0ca980c427f7670a547b1888a96f12f381eb10e87afbfce91ae",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -1539,7 +1593,7 @@
       "lemma": "hear",
       "translation": "слышать",
       "visualBrief": "Person noticing a bird sound, simple sound arcs",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-c3850e99-cb55-48b7-9a87-d835efc2c072.png",
         "referenceIds": [
@@ -1681,7 +1735,13 @@
       ],
       "visualQa": "Дуги от птицы к уху однозначно обозначают слышимый звук.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0080.webp",
+        "reviewedFileSha256": "1d5071c5939c50d295b6735e08c2743a3ff2c4dc2f1937f92735d9026ec27996",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -1690,7 +1750,7 @@
       "lemma": "listen",
       "translation": "слушать",
       "visualBrief": "Person attentively listening to headphones",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-6ff1c763-b9ff-4810-b1c2-3602a7cfe994.png",
         "referenceIds": [
@@ -1831,7 +1891,13 @@
       ],
       "visualQa": "Наушники и внимательная поза показывают активное слушание.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0081.webp",
+        "reviewedFileSha256": "0ad0a1f44ed18887610308160b55fe1698323913930adca3a9a42a501e768b86",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -1840,7 +1906,7 @@
       "lemma": "say",
       "translation": "говорить, произносить",
       "visualBrief": "Person briefly greeting another person with a raised hand and a small empty speech bubble",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-046be347-57a2-49ba-a715-2d63d9496ce5.png",
         "referenceIds": [
@@ -1982,7 +2048,13 @@
       ],
       "visualQa": "Короткое приветствие: поднятая рука и одно пустое облачко без символов.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0082.webp",
+        "reviewedFileSha256": "d2111fb1661cb56c634376bb2b00c6cdade9e349f6280f223f397d1bb1d7c324",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -1991,7 +2063,7 @@
       "lemma": "speak",
       "translation": "говорить, разговаривать",
       "visualBrief": "Two people in conversation, facing one another with natural speaking and listening gestures; no text or speech bubbles",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-00563a84-4f06-4116-a9bb-6c329dae51b1.png",
         "referenceIds": [
@@ -2133,7 +2205,13 @@
       ],
       "visualQa": "Те же два персонажа обмениваются репликами жестами; текстовых облачков нет.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0083.webp",
+        "reviewedFileSha256": "f1c66c425389933e6aa84398ac7a432bdbb42abcbae167e9b41d660372b475c2",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -2142,7 +2220,7 @@
       "lemma": "read",
       "translation": "читать",
       "visualBrief": "Person reading an open book",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-ecdbca11-1f2d-4b11-b5e0-4bec32026bea.png",
         "referenceIds": [
@@ -2283,7 +2361,13 @@
       ],
       "visualQa": "Человек смотрит в открытую книгу; на страницах только короткие абстрактные штрихи.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0084.webp",
+        "reviewedFileSha256": "6ab52d7aa274c9e2fd7bc24a0302d7b56bbf312465bccdd14383b82506558f30",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     },
@@ -2292,7 +2376,7 @@
       "lemma": "write",
       "translation": "писать",
       "visualBrief": "Hand writing on blank paper with non-letter strokes",
-      "status": "candidate-pending-owner-review",
+      "status": "approved-by-owner",
       "provenance": {
         "outputId": "exec-f9f0caa8-b1d3-4f90-9e70-fe0bd3050d39.png",
         "referenceIds": [
@@ -2452,7 +2536,13 @@
       ],
       "visualQa": "Рука держит карандаш у трёх отдельных прямых штрихов; знаков и псевдотекста нет.",
       "ownerReview": {
-        "status": "pending"
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0085.webp",
+        "reviewedFileSha256": "e6df1b3c8ff90f835c7024b43831a5cfe6a08372f9f3cb8eff100ce2b92aa59f",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
       },
       "independentReview": "accepted"
     }

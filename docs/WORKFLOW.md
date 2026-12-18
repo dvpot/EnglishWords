@@ -9,7 +9,7 @@
 Прочитать AGENTS.md, Roadmap, архитектуру, активное задание и правила публикации. Для работ с контентом дополнительно читать стратегию, style guide, content pipeline, reference prompts и атрибуцию IPA. Одно ограниченное по объёму задание за раз. В codex/reports/ фиксировать SHA, команды, фактические результаты, тесты, ограничения, состояние публикации и следующий шаг. Не выдавать редактирование GitHub за локальную проверку. Не публиковать секреты. После работы Codex запросить Review ChatGPT. После принятия — Merge и переход к следующему заданию по Roadmap.
 
 ## Текущее состояние
-Task 001 принят и объединён в main, merge commit 4d507c6bce5b8cd93a6b0cce0f3d032ea6381602. Активен Task 002 в ветке task/002-content-production, PR #2 open/draft. B07 прошла post-import Review ACCEPT 9/9 на head 40da0b63cfbc3e90e0023fa076e8f6dc44e665b1; оба CI успешны, manifest — 75 approved / 75 planned. Текущее задание Codex — B08 actions. Для B07 статическое SHA-bound решение было разово делегировано ChatGPT владельцем; следующие статические партии остаются под обычным owner approval. Анимации проверяются по отдельному делегированному процессу. Telegram не менялся.
+Task 001 принят и объединён в main, merge commit 4d507c6bce5b8cd93a6b0cce0f3d032ea6381602. Активен Task 002 в ветке task/002-content-production, PR #2 open/draft. B07 принята после post-import Review; в production остаются 75 утверждённых статических ресурсов. B08: владелец одобрил 15 точных WebP по SHA, решение записано в `docs/content/B08_OWNER_DECISION.md`; статический импорт выполнен, manifest — 90 approved / 60 planned. Ожидаются post-import Review и CI. Шесть SVG-анимаций и GIF-превью B08 остаются вне app/public и не добавлены в production. Merge, release, deploy и публикация в Telegram не выполнялись.
 
 Review этапа A Task 002 (14.12.2026): подготовительная часть принята; первоначальные A01–A03 отражены в историческом отчёте. A04 — создание/утверждение реальных эталонов. См. codex/reviews/002-stage-a-review.md. PR #2 остаётся draft.
 
@@ -130,3 +130,9 @@ P01 принят независимым Review на ddb26c055c0ab7c999ab7d9ed333
 ## Текущая контрольная точка — B07 активна (17.12.2026 UTC)
 
 B06 v2 post-import Review принят; [заключение](../codex/reviews/002b-b06-v2-import-review.md), [CI push #214](https://github.com/dvpot/EnglishWords/actions/runs/50104596555), [CI PR #215](https://github.com/dvpot/EnglishWords/actions/runs/50104614584). Все 10 approved WebP хэшей и размеров совпали с SHA-bound решением владельца; прежние 56 approved rows не изменились. Production manifest: 66 approved / 84 planned. Активировано [задание B07](../codex/tasks/002b-b07-nature-animals.md), отчёт активации — [002b-b07-activation.md](../codex/reports/002b-b07-activation.md). PR #2 остаётся draft; merge/release/deploy/Telegram публикации нет.
+
+## Текущая контрольная точка — импорт B08 (18.12.2026 UTC)
+
+Владелец подтвердил «ОК» для всех 15 статических WebP B08 по точным SHA на pre-import HEAD `4812869c842e2497ad248fbdce40b3c2cf1ab966`; решение — [B08_OWNER_DECISION.md](content/B08_OWNER_DECISION.md). Файлы добавлены в `app/public/assets/vocabulary/`, production manifest показывает 90 approved / 60 planned. Существующие 75 approved строк и их бинарные файлы не изменялись. Три animation baseline manifests синхронизированы с новым static manifest SHA `528d9c5c8f952f81e04462104d79631695d81c89d057f029a48b1e75aac1c548` и счётчиками 90/60.
+
+На импортном HEAD ожидаются GitHub Actions и post-import Review. Локальный CLI importer не запускался: в рабочей папке нет checkout репозитория; импорт выполняется через GitHub Git Data API. Анимационные SVG/GIF B08 не импортированы, Telegram runtime не менялся. PR #2 остаётся draft; merge/release/deploy/публикации нет.
