@@ -3,7 +3,7 @@
   "batchId": "B12",
   "batchName": "colors",
   "revision": "1",
-  "status": "candidate-review-pending-owner-approval",
+  "status": "candidate-owner-approval-pending",
   "generatedOn": "2026-12-19",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -28,11 +28,59 @@
     "outputDirectory": "All B12 source, master, review WebP, prompts, provenance, and QA are under assets/batches/B12/v1, outside app/public. No production manifest or catalog row was changed."
   },
   "independentReview": {
-    "status": "pending",
-    "reviewer": "Независимый ChatGPT Review",
-    "reviewedHead": null,
-    "reviewPackage": "docs/content/B12_REVIEW.md",
-    "candidates": []
+    "status": "accepted",
+    "reviewer": "Независимый ChatGPT static Review",
+    "reviewedHead": "1920462ac71bcd20db1a82b2778716c11830b3bc",
+    "reviewDocument": "codex/reviews/002b-b12-static-review.md",
+    "reviewedAt": "2026-12-18T19:06:54.790Z",
+    "candidates": [
+      {
+        "id": "ew-0122",
+        "webpSha256": "afff93d10c03598a0a0c708ed9280dc02d2e904e6cbac2daa513a7cb64c69ee0",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0123",
+        "webpSha256": "d352b2dd6b5e592204c28729d4ca8561301c9562ad31e1cd941183a95cd18afd",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0124",
+        "webpSha256": "4a89ade5deddf11e3f6f926a1ded871ef7dff9a6d3e868f9c5e0a3f5a4fb53a4",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0125",
+        "webpSha256": "88ea07ef173623a509015791ba35dc1a6ba2ce0bf5592a922e8c0a49a9796107",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0126",
+        "webpSha256": "116deacf40993e3a1bc57ed190d6841822a18c949af381ebd4596a7c5874e4f5",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0127",
+        "webpSha256": "9688c7ac6a2245fed34661f8f2b73a9ec9847f20b29372c337338ed54e5e046b",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0128",
+        "webpSha256": "34d8a914122f3961f38d87ba1f1a560ade3e18cc5815c85c71e87ddaff9c9d39",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0129",
+        "webpSha256": "a6aebc90597ef30971152e353f21298bc4a0cdf3631ffc2e2ed006ac3c44341e",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0130",
+        "webpSha256": "a526cec51008fd30c7daec4821379d3b2c395e855203ed29317db4a7e8ca7a5c",
+        "decision": "ACCEPT"
+      }
+    ],
+    "reviewPackage": "docs/content/B12_REVIEW.md"
   },
   "staticOwnerDecision": {
     "status": "pending-sha-bound-decision",
@@ -40,8 +88,11 @@
   },
   "summary": {
     "candidateCount": 9,
+    "independentReview": "accepted-9-of-9",
     "productionApproved": 123,
     "productionPlanned": 27,
+    "ownerApprovalRequired": true,
+    "ownerApprovalStatus": "pending-sha-bound-decision",
     "importStatus": "not-imported",
     "animationCandidates": 0
   },
@@ -49,7 +100,30 @@
     "preparationResults": "assets/batches/B12/v1/qa/preparation-results.json",
     "staticBrowserResults": "assets/batches/B12/v1/qa/browser-results.json",
     "playwright": "1.66.0",
-    "browser": "Chromium 160.0.8195.19"
+    "browser": "Chromium 160.0.8195.19",
+    "ci": {
+      "schemaVersion": 1,
+      "candidateHead": "1920462ac71bcd20db1a82b2778716c11830b3bc",
+      "push": {
+        "runNumber": 306,
+        "runId": 50366316326,
+        "status": "success",
+        "url": "https://github.com/dvpot/EnglishWords/actions/runs/50366316326"
+      },
+      "pullRequest": {
+        "number": 2,
+        "runNumber": 307,
+        "runId": 50366332644,
+        "status": "success",
+        "url": "https://github.com/dvpot/EnglishWords/actions/runs/50366332644"
+      },
+      "verified": {
+        "tests": "105/105",
+        "contentValidation": "150 entries; 150 static assets; 2 approved animations",
+        "browserQa": "passed",
+        "releasePayload": "reproducible draft payload validated"
+      }
+    }
   },
   "provenance": "assets/batches/B12/v1/provenance-prompts.json",
   "candidates": [
@@ -1790,5 +1864,14 @@
         "decisionDocument": null
       }
     }
-  ]
+  ],
+  "candidateHead": "1920462ac71bcd20db1a82b2778716c11830b3bc",
+  "baseline": {
+    "commit": "73203d5dee886610510d908ddd1e2aa65380542e",
+    "productionManifestPath": "data/content/assets-v1.json",
+    "productionManifestSha256": "886276b5ebff32236fc3dc5f68aa08b494a918e48d274e7a2270c4c9d53a3eba",
+    "productionApproved": 123,
+    "productionPlanned": 27,
+    "unchanged": true
+  }
 }

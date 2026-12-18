@@ -1,6 +1,6 @@
 # Task 002B-B12 — цвета
 
-**Статус: активно. Исполнитель: Codex.** Ветка `task/002-content-production`, PR #2 open/draft. Источник истины — GitHub.
+**Статус: кандидатный этап завершён; SHA-bound решение владельца ожидается. Исполнитель следующего шага: владелец.** Review ACCEPT 9/9 и CI зафиксированы в [галерее](../../docs/content/B12_REVIEW.md), [Review](../reviews/002b-b12-static-review.md) и [отчёте](../reports/002b-b12.md). Кандидаты остаются вне `app/public`; импорта нет. После отдельного решения владельца Codex выполняет штатный импорт, CI и post-import Review. Ветка `task/002-content-production`, PR #2 open/draft. Источник истины — GitHub.
 
 ## Цель
 

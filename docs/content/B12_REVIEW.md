@@ -1,16 +1,20 @@
 # B12 — галерея статических иллюстраций
 
-Ожидается независимый Review и отдельное SHA-bound решение владельца. Все девять WebP — кандидаты вне `app/public`; SHA-bound импорт не выполнялся. Production manifest остаётся **123 approved / 27 planned**. Для B12 анимации не создавались.
+Независимый Review принят; решение владельца по точным SHA ожидается. [Review](../../codex/reviews/002b-b12-static-review.md) на HEAD `1920462ac71bcd20db1a82b2778716c11830b3bc`. Все девять WebP — кандидаты вне `app/public`; SHA-bound импорт не выполнялся. Production manifest остаётся **123 approved / 27 planned**. Для B12 анимации не создавались.
 
 - Задание: [Task 002B-B12](../../codex/tasks/002b-b12-colors.md).
 - Brief: [B12_COLORS.md](B12_COLORS.md).
 - Утверждённый неизменяемый эталон: [ew-0121 red](../../app/public/assets/vocabulary/ew-0121.webp), SHA-256 `4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38`.
 - [Полные prompt/output provenance](../../assets/batches/B12/v1/provenance-prompts.json), [batch manifest](../../assets/batches/B12/v1/manifest.json), [SHA256SUMS](../../assets/batches/B12/v1/qa/SHA256SUMS).
-- Candidate HEAD: `будет зафиксирован после независимого Review`.
+- Candidate HEAD: `1920462ac71bcd20db1a82b2778716c11830b3bc`.
 
 ## Палитра при 160 CSS px
 
 ![ew-0121 red и девять кандидатов B12 при 160 CSS px, Chromium DPR 2](../../assets/batches/B12/v1/qa/palette-160-dpr2.png)
+
+![ew-0121 red и девять кандидатов B12 при 160 CSS px, Chromium DPR 3](../../assets/batches/B12/v1/qa/palette-160-dpr3.png)
+
+![ew-0121 red и девять кандидатов B12 при 160 CSS px, Chromium DPR 4](../../assets/batches/B12/v1/qa/palette-160-dpr4.png)
 
 ## Пять обязательных сравнений при 160 CSS px
 
@@ -73,11 +77,11 @@
 | 3 | 480×480 | 10 | 5 | нет |
 | 4 | 640×640 | 10 | 5 | нет |
 
-Проверка моделирует device pixel ratio в Chromium на статических WebP. Физические iOS/Android/Desktop устройства и Telegram WebView не тестировались. CI — [Push](CI_PUSH_URL) и [PR #2](CI_PR_URL); проверенные workflow runs относятся к candidate HEAD `будет зафиксирован после независимого Review`.
+Проверка моделирует device pixel ratio в Chromium на статических WebP. Физические iOS/Android/Desktop устройства и Telegram WebView не тестировались. GitHub CI: [Push #306](https://github.com/dvpot/EnglishWords/actions/runs/50366316326) и [PR #307](https://github.com/dvpot/EnglishWords/actions/runs/50366332644) — оба success на candidate HEAD `1920462ac71bcd20db1a82b2778716c11830b3bc`.
 
 ## Gate
 
-- Static Review: ожидается.
+- Static Review: принят по каждому SHA; см. Review выше.
 - Решение владельца по каждому точному WebP SHA: **ожидается**; [таблица решения](B12_OWNER_DECISION.md).
 - Импорт: **не выполнялся**. `data/content/assets-v1.json`, каталог, IPA, examples, `ew-0121` и production runtime не изменялись.
 - Animation gate: для B12 статический набор; animation candidates: **0**.

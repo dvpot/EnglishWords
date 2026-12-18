@@ -6,6 +6,7 @@ const rootDir = resolve(fileURLToPath(new URL('../../../../../', import.meta.url
 const batchDir = resolve(rootDir, 'assets/batches/B12/v1');
 const manifest = JSON.parse(readFileSync(resolve(batchDir, 'manifest.json'), 'utf8'));
 const qa = JSON.parse(readFileSync(resolve(batchDir, 'qa/browser-results.json'), 'utf8'));
+const ci = JSON.parse(readFileSync(resolve(batchDir, 'qa/ci-results.json'), 'utf8'));
 const candidates = manifest.candidates;
 const integrity = new Map(qa.imageIntegrity.map((item) => [item.id, item]));
 const dpr = new Map(qa.responsiveComparisons.map((item) => [item.dpr, item]));
@@ -17,6 +18,7 @@ const galleryCells = candidates.map((item) => {
 const galleryRows = [];
 for (let index = 0; index < galleryCells.length; index += 3) galleryRows.push(`<tr>${galleryCells.slice(index, index + 3).join('\n')}</tr>`);
 const pairLinks = [2, 3, 4].map((value) => `![B12 сравнительные пары, 160 CSS px, DPR ${value}](../../assets/batches/B12/v1/qa/pairs-160-dpr${value}.png)`).join('\n\n');
+const paletteLinks = [2, 3, 4].map((value) => `![ew-0121 red и девять кандидатов B12 при 160 CSS px, Chromium DPR ${value}](../../assets/batches/B12/v1/qa/palette-160-dpr${value}.png)`).join('\n\n');
 const pairRows = qa.pairwiseColorDistance.map((item) => `| ${item.pair} | [${item.leftRgb.join(', ')}] / [${item.rightRgb.join(', ')}] | ${item.centerDeltaE76} |`).join('\n');
 const dprRows = [2, 3, 4].map((value) => {
   const result = dpr.get(value);
@@ -40,7 +42,7 @@ const document = [
   '',
   '## Палитра при 160 CSS px',
   '',
-  '![ew-0121 red и девять кандидатов B12 при 160 CSS px, Chromium DPR 2](../../assets/batches/B12/v1/qa/palette-160-dpr2.png)',
+  paletteLinks,
   '',
   '## Пять обязательных сравнений при 160 CSS px',
   '',
@@ -77,7 +79,7 @@ const document = [
   '|---:|---:|---:|---:|---|',
   dprRows,
   '',
-  `Проверка моделирует device pixel ratio в Chromium на статических WebP. Физические iOS/Android/Desktop устройства и Telegram WebView не тестировались. CI — [Push](CI_PUSH_URL) и [PR #2](CI_PR_URL); проверенные workflow runs относятся к candidate HEAD \`${reviewHead}\`.`,
+  `Проверка моделирует device pixel ratio в Chromium на статических WebP. Физические iOS/Android/Desktop устройства и Telegram WebView не тестировались. GitHub CI: [Push #${ci.push.runNumber}](${ci.push.url}) и [PR #${ci.pullRequest.runNumber}](${ci.pullRequest.url}) — оба success на candidate HEAD \`${ci.candidateHead}\`.`,
   '',
   '## Gate',
   '',
