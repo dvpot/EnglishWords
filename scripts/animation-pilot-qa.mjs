@@ -111,9 +111,12 @@ try {
   assert.equal(await page.locator('#replay').isDisabled(), true, 'static-only drink must not expose active motion controls');
   const beforeDrinkRequestCount = animationRequests(requests).length;
   await page.locator('#word-select').selectOption('ew-0074');
-  assert.equal(await page.locator('#artwork-placeholder').isVisible(), true);
-  assert.equal(animationRequests(requests).length, beforeDrinkRequestCount, 'missing artwork candidate must not request animation');
-  checks.push({ name: 'static-only-and-missing-artwork-fallback', passed: true });
+  await page.waitForFunction(() => document.querySelector('#poster').naturalWidth === 512);
+  assert.equal(await page.evaluate(() => window.__animationPilot.id), 'ew-0074');
+  assert.equal(await page.evaluate(() => window.__animationPilot.state), 'poster');
+  assert.equal(await page.locator('#replay').isDisabled(), true, 'static-only give must not expose active motion controls');
+  assert.equal(animationRequests(requests).length, beforeDrinkRequestCount, 'static-only give must not request animation');
+  checks.push({ name: 'static-only-production-poster-and-no-animation-request', passed: true });
 
   await page.locator('#mode-select').selectOption('animated-webp');
   await page.locator('#word-select').selectOption('ew-0040');
