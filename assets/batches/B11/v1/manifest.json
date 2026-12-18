@@ -3,7 +3,7 @@
   "batchId": "B11",
   "batchName": "qualities",
   "revision": "1",
-  "status": "candidate-review-pending",
+  "status": "candidate-pending-owner-review",
   "generatedOn": "2026-12-18",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -33,20 +33,43 @@
     "outputDirectory": "All candidate files and QA remain under assets/batches/B11/v1, outside app/public."
   },
   "independentReview": {
-    "status": "pending",
-    "reviewer": "ChatGPT",
-    "reviewedHead": null,
-    "reviewPackage": "docs/content/B11_REVIEW.md",
-    "candidates": []
+    "status": "accepted",
+    "reviewer": "Independent ChatGPT Review",
+    "reviewedHead": "ac2c13eb991cdae6b504b9b0aa30a12cd527a012",
+    "reviewDocument": "codex/reviews/002b-b11-static-review.md",
+    "reviewedOn": "2026-12-18",
+    "candidates": [
+      {
+        "id": "ew-0117",
+        "webpSha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0118",
+        "webpSha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0119",
+        "webpSha256": "aded5b19598cb5a8e8c65f20b8b319104b7f2cec02ea2e218934d60031cc2e0d",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0120",
+        "webpSha256": "bc05d09ee568f97a966c1bd9151eb6a3a54c7621008f278f7a1a0f0b9a40bf24",
+        "decision": "ACCEPT"
+      }
+    ],
+    "reviewPackage": "docs/content/B11_REVIEW.md"
   },
   "staticOwnerDecision": {
     "status": "pending",
-    "decisionDocument": null
+    "decisionDocument": "docs/content/B11_OWNER_DECISION.md"
   },
   "motionReview": {
     "status": "separate-candidate-gate",
     "candidatesPath": "assets/batches/B11/v1/animation/manifest.json",
-    "statusDetail": "pending independent ChatGPT Review"
+    "statusDetail": "Independent motion Review ACCEPT 2/2; not imported pending static poster owner approval and import gate."
   },
   "candidates": [
     {

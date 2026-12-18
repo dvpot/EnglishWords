@@ -3,13 +3,13 @@
   "task": "Task 002B-B11",
   "revision": "v1",
   "generatedAt": "2026-12-18T13:38:20.196756Z",
-  "lifecycle": "Development-only animation candidates; not approved, not imported, and not integrated with application runtime.",
+  "lifecycle": "Development-only animation candidates; not imported or integrated with application runtime.",
   "baseline": {
     "approvedStaticCount": 119,
     "plannedCount": 31,
     "pilotRosterCount": 9,
     "staticManifestSha256": "0600044fb8feed84a5ad6f39b346c44d398b8de611746f5778c25407be3fd792",
-    "staticCandidateManifestSha256": "e14a2569e24d1499ea4c7de16505b380fd2e0f52135f6772ed97c250152e1c0f",
+    "staticCandidateManifestSha256": "05435df3aaa965914c58ed46ca60e6b23195f4ea3cf013f417c10779a4418517",
     "approvedStaticResourcesUnchanged": true
   },
   "quality": {
@@ -44,14 +44,17 @@
     "maxConcurrentScenes": 1
   },
   "staticGate": {
-    "status": "pending-independent-review-and-owner-SHA-approval",
+    "status": "pending-owner-SHA-approval",
     "imported": false
   },
   "motionGate": {
-    "status": "pending-independent-ChatGPT-review",
+    "status": "accepted",
     "delegatedScope": "docs/content/ANIMATION_OWNER_DECISION.md",
     "imported": false,
-    "productionRuntimeIntegrated": false
+    "productionRuntimeIntegrated": false,
+    "reviewer": "Independent ChatGPT Review",
+    "reviewedHead": "ac2c13eb991cdae6b504b9b0aa30a12cd527a012",
+    "reviewDocument": "codex/reviews/002b-b11-animation-review.md"
   },
   "entries": [
     {

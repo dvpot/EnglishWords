@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -13,6 +13,10 @@ const staticCandidateManifestBytes = readFileSync(resolve(batchDir, 'manifest.js
 const staticCandidateManifest = JSON.parse(staticCandidateManifestBytes.toString('utf8'));
 const staticResults = JSON.parse(readFileSync(resolve(batchDir, 'qa/preparation-results.json'), 'utf8'));
 const motionResults = JSON.parse(readFileSync(resolve(batchDir, 'qa/motion-results.json'), 'utf8'));
+const reviewDecisionPath = resolve(animationDir, 'review-decision.json');
+const reviewDecision = existsSync(reviewDecisionPath)
+  ? JSON.parse(readFileSync(reviewDecisionPath, 'utf8'))
+  : { status: 'pending' };
 const configPath = 'assets/batches/B11/v1/animation/scene-config.json';
 const configBytes = readFileSync(resolve(rootDir, configPath));
 const config = JSON.parse(configBytes.toString('utf8'));
@@ -64,6 +68,17 @@ const entries = scenes.map((scene) => {
   };
 });
 
+if (reviewDecision.status === 'accepted') {
+  if (reviewDecision.entries.length !== entries.length
+    || reviewDecision.entries.some((decision, index) => decision.id !== entries[index].id
+      || decision.decision !== 'ACCEPT'
+      || decision.posterSha256 !== entries[index].poster.sha256
+      || decision.sceneConfigSha256 !== entries[index].sceneConfigSha256
+      || JSON.stringify(decision.rasterSha256s) !== JSON.stringify(entries[index].prototypes.raster.map(({ sha256 }) => sha256)))) {
+    throw new Error('motion review decisions do not bind the exact B11 poster, scene, and raster candidates');
+  }
+}
+
 const productionCounts = {
   approvedStaticCount: staticManifest.assets.filter((asset) => asset.status === 'approved').length,
   plannedCount: staticManifest.assets.filter((asset) => asset.status === 'planned').length,
@@ -78,7 +93,7 @@ const manifest = {
   task: 'Task 002B-B11',
   revision: 'v1',
   generatedAt: motionResults.generatedAt,
-  lifecycle: 'Development-only animation candidates; not approved, not imported, and not integrated with application runtime.',
+  lifecycle: 'Development-only animation candidates; not imported or integrated with application runtime.',
   baseline: productionCounts,
   quality: {
     webpQuality: 0.82,
@@ -103,14 +118,21 @@ const manifest = {
     maxConcurrentScenes: 1,
   },
   staticGate: {
-    status: 'pending-independent-review-and-owner-SHA-approval',
+    status: staticCandidateManifest.independentReview.status === 'accepted'
+      ? 'pending-owner-SHA-approval'
+      : 'pending-independent-review-and-owner-SHA-approval',
     imported: false,
   },
   motionGate: {
-    status: 'pending-independent-ChatGPT-review',
+    status: reviewDecision.status === 'accepted' ? 'accepted' : 'pending-independent-ChatGPT-review',
     delegatedScope: 'docs/content/ANIMATION_OWNER_DECISION.md',
     imported: false,
     productionRuntimeIntegrated: false,
+    ...(reviewDecision.status === 'accepted' ? {
+      reviewer: reviewDecision.reviewer,
+      reviewedHead: reviewDecision.reviewedHead,
+      reviewDocument: reviewDecision.reviewDocument,
+    } : {}),
   },
   entries,
 };

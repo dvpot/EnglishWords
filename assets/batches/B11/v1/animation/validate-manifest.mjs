@@ -49,9 +49,22 @@ const configBytes = bytes('assets/batches/B11/v1/animation/scene-config.json');
 const config = JSON.parse(configBytes.toString('utf8'));
 assert.equal(config.scenes.length, 2, 'only fast and slow scene config entries');
 const staticResults = readJson('assets/batches/B11/v1/qa/preparation-results.json');
+const motionReview = readJson('assets/batches/B11/v1/animation/review-decision.json');
 const staticResultById = new Map(staticResults.candidates.map((candidate) => [candidate.id, candidate]));
+const motionReviewById = new Map(motionReview.entries.map((decision) => [decision.id, decision]));
 const allVariantHashes = [];
 const allFrameHashes = [];
+
+assert.equal(staticCandidateManifest.independentReview.status, 'accepted', 'static independent Review is complete');
+assert.equal(staticCandidateManifest.staticOwnerDecision.status, 'pending', 'static owner SHA approval remains separate');
+assert.equal(manifest.staticGate.status, 'pending-owner-SHA-approval', 'poster owner approval gates import');
+assert.equal(manifest.motionGate.status, 'accepted', 'delegated motion Review is complete');
+assert.equal(manifest.motionGate.reviewer, motionReview.reviewer);
+assert.equal(manifest.motionGate.reviewedHead, motionReview.reviewedHead);
+assert.equal(manifest.motionGate.reviewDocument, motionReview.reviewDocument);
+assert.equal(motionReview.status, 'accepted');
+assert.equal(motionReview.entries.length, 2, 'motion review covers exactly fast and slow');
+const motionReviewDocument = readFileSync(resolve(rootDir, motionReview.reviewDocument), 'utf8');
 
 for (const entry of manifest.entries) {
   const candidate = staticCandidates.get(entry.id);
@@ -67,6 +80,16 @@ for (const entry of manifest.entries) {
   assert.equal(entry.sourceArtworkSha256, candidate.master.sha256, `${entry.id}: master SHA binding`);
   assert.equal(entry.sceneConfigPath, 'assets/batches/B11/v1/animation/scene-config.json');
   assert.equal(entry.sceneConfigSha256, sha256(configBytes), `${entry.id}: scene config SHA`);
+  const decision = motionReviewById.get(entry.id);
+  assert.ok(decision, `${entry.id}: separate motion decision exists`);
+  assert.equal(decision.decision, 'ACCEPT', `${entry.id}: delegated motion Review decision`);
+  assert.equal(decision.posterSha256, entry.poster.sha256, `${entry.id}: decision binds exact poster SHA`);
+  assert.equal(decision.previewSha256, sha256(bytes(decision.previewPath)), `${entry.id}: review preview SHA`);
+  assert.equal(decision.sceneConfigSha256, entry.sceneConfigSha256, `${entry.id}: decision binds scene config SHA`);
+  assert.deepEqual(decision.rasterSha256s, entry.prototypes.raster.map(({ sha256 }) => sha256), `${entry.id}: decision binds all raster variants`);
+  for (const hash of [decision.posterSha256, decision.previewSha256, decision.sceneConfigSha256, ...decision.rasterSha256s]) {
+    assert.ok(motionReviewDocument.includes(`\`${hash}\``), `${entry.id}: review document records exact SHA ${hash}`);
+  }
   assert.ok(!entry.poster.path.startsWith('app/public/'), `${entry.id}: candidate poster remains outside production`);
   assert.ok(!entry.prototypes.raster.some(({ path }) => path.startsWith('app/public/')), `${entry.id}: motion files remain outside production`);
   assert.deepEqual(entry.prototypes.raster.map(({ width }) => width), [512, 768, 1024], `${entry.id}: selected sizes`);
@@ -106,7 +129,7 @@ for (const entry of manifest.entries) {
 assert.equal(new Set(allVariantHashes).size, allVariantHashes.length, 'all animation WebP SHAs are unique');
 assert.equal(new Set(allFrameHashes).size, allFrameHashes.length, 'all source frame SHAs are unique');
 assert.equal(manifest.staticGate.imported, false, 'static import is blocked pending its separate approval');
-assert.equal(manifest.motionGate.imported, false, 'animation import is blocked pending independent Review');
+assert.equal(manifest.motionGate.imported, false, 'animation import is blocked pending poster owner approval and import gate');
 assert.equal(manifest.motionGate.productionRuntimeIntegrated, false, 'no runtime integration');
 console.log(JSON.stringify({
   manifest: manifestPath,

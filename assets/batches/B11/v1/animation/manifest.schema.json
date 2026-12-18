@@ -21,7 +21,7 @@
     "task": { "const": "Task 002B-B11" },
     "revision": { "const": "v1" },
     "generatedAt": { "type": "string", "format": "date-time" },
-    "lifecycle": { "const": "Development-only animation candidates; not approved, not imported, and not integrated with application runtime." },
+    "lifecycle": { "const": "Development-only animation candidates; not imported or integrated with application runtime." },
     "baseline": {
       "type": "object",
       "additionalProperties": false,
@@ -72,7 +72,7 @@
       "additionalProperties": false,
       "required": ["status", "imported"],
       "properties": {
-        "status": { "const": "pending-independent-review-and-owner-SHA-approval" },
+        "status": { "enum": ["pending-independent-review-and-owner-SHA-approval", "pending-owner-SHA-approval"] },
         "imported": { "const": false }
       }
     },
@@ -81,11 +81,20 @@
       "additionalProperties": false,
       "required": ["status", "delegatedScope", "imported", "productionRuntimeIntegrated"],
       "properties": {
-        "status": { "const": "pending-independent-ChatGPT-review" },
+        "status": { "enum": ["pending-independent-ChatGPT-review", "accepted"] },
         "delegatedScope": { "const": "docs/content/ANIMATION_OWNER_DECISION.md" },
         "imported": { "const": false },
-        "productionRuntimeIntegrated": { "const": false }
-      }
+        "productionRuntimeIntegrated": { "const": false },
+        "reviewer": { "type": "string", "minLength": 1 },
+        "reviewedHead": { "type": "string", "pattern": "^[a-f0-9]{40}$" },
+        "reviewDocument": { "type": "string", "pattern": "^codex/reviews/[^/]+\\.md$" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "accepted" } }, "required": ["status"] },
+          "then": { "required": ["reviewer", "reviewedHead", "reviewDocument"] }
+        }
+      ]
     },
     "entries": {
       "type": "array",

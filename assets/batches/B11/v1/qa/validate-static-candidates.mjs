@@ -21,7 +21,7 @@ assert.deepEqual(manifest.candidates.map(({ id }) => id), ids, 'B11 static candi
 assert.deepEqual(preparation.candidates.map(({ id }) => id), ids, 'static preparation must match the planned roster');
 assert.deepEqual(provenance.entries.map(({ id }) => id), ids, 'provenance must match the planned roster');
 assert.equal(manifest.candidates.length, 4);
-assert.equal(manifest.independentReview.status, 'pending', 'static Review is a separate pending gate');
+assert.equal(manifest.independentReview.status, 'accepted', 'static independent Review is recorded separately');
 assert.equal(manifest.staticOwnerDecision.status, 'pending', 'static SHA-bound owner approval remains pending');
 assert.equal(manifest.motionReview.status, 'separate-candidate-gate', 'motion has its own gate');
 assert.equal(production.assets.filter((asset) => asset.status === 'approved').length, 119);
@@ -58,6 +58,8 @@ for (const candidate of manifest.candidates) {
   assert.ok(candidate.webpBackground.withinTargetTolerance && candidate.webpBackground.uniformWithinTolerance, `${candidate.id}: WebP background within tolerance`);
   assert.equal(candidate.master.width, 1024);
   assert.equal(candidate.master.height, 1024);
+  const decision = manifest.independentReview.candidates.find((item) => item.id === candidate.id);
+  assert.deepEqual(decision, { id: candidate.id, webpSha256: candidate.webp.sha256, decision: 'ACCEPT' }, `${candidate.id}: independent Review is bound to exact WebP SHA`);
 }
 
 for (const id of ['ew-0117', 'ew-0118']) {

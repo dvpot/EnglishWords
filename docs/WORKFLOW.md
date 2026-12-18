@@ -156,3 +156,9 @@ B08 импортирована коммитом `d4163325dd145cfeffd173f8894763e
 - Push CI [#50268867567](https://github.com/dvpot/EnglishWords/actions/runs/50268867567) и PR CI [#50268880845](https://github.com/dvpot/EnglishWords/actions/runs/50268880845) успешны на HEAD `2376d114abdc3313612410c9ff2feb9e354a1f2f`.
 
 Следующий шаг — отдельное решение владельца по точным SHA из Review-пакета. После него Codex выполняет штатный импорт; ChatGPT проводит post-import Review. B10 не активировать до завершения этой последовательности. PR #2 остаётся open/draft; merge, release, deploy и публикация в Telegram не выполняются.
+
+## Контрольная точка 18.12.2026 — B11 Review принят
+
+B11 содержит четыре static WebP `ew-0117`–`ew-0120` и два отдельных Animated WebP candidate для `fast/slow`; все файлы вне `app/public`. Независимый static Review — ACCEPT 4/4 и делегированный motion Review — ACCEPT 2/2 на candidate HEAD `ac2c13eb991cdae6b504b9b0aa30a12cd527a012`; точные SHA и выводы записаны в [static Review](../codex/reviews/002b-b11-static-review.md) и [animation Review](../codex/reviews/002b-b11-animation-review.md). Push CI [run #50310696076](https://github.com/dvpot/EnglishWords/actions/runs/50310696076) и PR CI [run #50310708724](https://github.com/dvpot/EnglishWords/actions/runs/50310708724) успешны на этом HEAD: 105/105 тестов, content validation, validators и Browser QA.
+
+Static SHA-bound owner decision ожидается в [B11_OWNER_DECISION.md](content/B11_OWNER_DECISION.md). Animation Review не утверждает poster: motion import ожидает owner approval конкретного poster SHA и прохождения import gate. `full/empty` motion отсутствуют. Production manifest сохраняет 119 approved / 31 planned; catalog и B01–B10 approved bytes не менялись. Текущее [задание](../codex/tasks/002b-b11-qualities.md), [Review gallery](content/B11_REVIEW.md) и [отчёт](../codex/reports/002b-b11.md). PR #2 open/draft; merge, release, deploy и Telegram publication не выполнялись.

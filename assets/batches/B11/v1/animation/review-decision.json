@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "status": "accepted",
+  "reviewer": "Independent ChatGPT Review",
+  "reviewedHead": "ac2c13eb991cdae6b504b9b0aa30a12cd527a012",
+  "reviewDocument": "codex/reviews/002b-b11-animation-review.md",
+  "reviewedOn": "2026-12-18",
+  "entries": [
+    {
+      "id": "ew-0117",
+      "decision": "ACCEPT",
+      "posterSha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95",
+      "previewPath": "assets/batches/B11/v1/animation/preview/ew-0117-fast.gif",
+      "previewSha256": "0b4e91a1d9901d555c1f2069f04eb7996baa4d6b94d997af391be40d1485cbc8",
+      "sceneConfigSha256": "6e129b082cc9e1b9cd88880e86a23bb5fa0b53bd6aa73b002fa966707930ab05",
+      "rasterSha256s": [
+        "2c375b10724142fbf866a237b1b56c953ff43427b48042813a304af9394c668f",
+        "90e1107ab3be490b927c1539087efad6b9a99032707dbd6a5124f7a61e8cdefa",
+        "4c993f272375d0218c2f31ea9e2de8021b8affbdac7f7fd8892bd65b4183395b"
+      ]
+    },
+    {
+      "id": "ew-0118",
+      "decision": "ACCEPT",
+      "posterSha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a",
+      "previewPath": "assets/batches/B11/v1/animation/preview/ew-0118-slow.gif",
+      "previewSha256": "6898165baefd0c4fbdd2f7784650a97d9dac1a905370771ed0a8e033cf6fc791",
+      "sceneConfigSha256": "6e129b082cc9e1b9cd88880e86a23bb5fa0b53bd6aa73b002fa966707930ab05",
+      "rasterSha256s": [
+        "6a6651b99f1931be51f038586f92525e2acf2d41b40af433ebab9505f7c7ea48",
+        "d93304dc7b597d936d5ecadef54d2d0965a583ad128413de01c7dfa3e684c830",
+        "5dff99444d050f23c76dce6c5121136fbe73bf0eb4aba39fc0c02fc23b13bcec"
+      ]
+    }
+  ]
+}

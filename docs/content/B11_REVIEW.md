@@ -1,6 +1,6 @@
 # B11 — кандидаты на независимый Review
 
-Пакет содержит четыре статических WebP `ew-0117`–`ew-0120` и два отдельных motion-кандидата для `fast` и `slow`. Все файлы находятся вне `app/public`; production manifest, каталог и 119 ранее утверждённых файлов не менялись. На этой стадии независимый Review ожидается. Static owner decision по точным SHA также ожидает; animation candidates проходят отдельный Review по делегированию из [решения владельца](ANIMATION_OWNER_DECISION.md).
+Пакет содержит четыре статических WebP `ew-0117`–`ew-0120` и два отдельных motion-кандидата для `fast` и `slow`. Все файлы находятся вне `app/public`; production manifest, каталог и 119 ранее утверждённых файлов не менялись. Независимый static Review принял 4/4 на HEAD `ac2c13eb991cdae6b504b9b0aa30a12cd527a012`; делегированный animation Review отдельно принял 2/2 на том же HEAD. SHA-bound owner decision по четырём статическим WebP ожидается; animation import заблокирован отсутствием owner approval poster SHA.
 
 ## Статические кандидаты
 
@@ -70,4 +70,4 @@ GIF ниже — только движущиеся review-превью. Канд
 - Chromium 160.0.8195.19 / Playwright 1.66.0 проверили preview-контроллер, poster-first задержку 400 ms, Stop/Replay, reduced motion, скрытую вкладку, quiz/reveal, fallback, выбор 512/768/1024 и максимум одну активную сцену. Это development-only browser QA, не интеграция приложения.
 - Физические iOS/Android устройства и Telegram WebView не проверялись.
 
-Полная provenance, manifest, воспроизводимые QA-скрипты, screenshots и результаты находятся в [`assets/batches/B11/v1/`](../../assets/batches/B11/v1/). Статические решения записываются в [B11_OWNER_DECISION.md](B11_OWNER_DECISION.md); motion verdict и его SHA — отдельно в анимационном manifest и Review-отчёте.
+Полная provenance, manifest, воспроизводимые QA-скрипты, screenshots и результаты находятся в [`assets/batches/B11/v1/`](../../assets/batches/B11/v1/). Static verdict по точным SHA: [B11 static Review](../../codex/reviews/002b-b11-static-review.md); отдельный motion verdict и SHA: [B11 animation Review](../../codex/reviews/002b-b11-animation-review.md). Static owner decision записывается в [B11_OWNER_DECISION.md](B11_OWNER_DECISION.md).
