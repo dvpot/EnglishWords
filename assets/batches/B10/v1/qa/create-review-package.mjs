@@ -119,7 +119,7 @@ const candidates = preparation.candidates.map((prepared) => {
       uniqueHashes: true,
     },
     visualQa: {
-      reviewStatus: 'candidate review recorded; owner SHA-bound decision pending',
+      reviewStatus: 'independent ChatGPT Review ACCEPT; owner SHA-bound decision pending',
       notes: reviewNotes[prepared.id],
       readableCssPx: [160, 200, 240, 512],
       dprChecks: [2, 3, 4].map((dpr) => ({ cssPx: 240, dpr, displayPixels: 240 * dpr })),
@@ -169,11 +169,12 @@ const manifest = {
     outputDirectory: 'All candidate source, master, review WebP, prompts, provenance and QA remain under assets/batches/B10/v1, outside app/public. No production catalog or manifest was changed.',
   },
   independentReview: {
-    status: 'pending',
-    reviewer: 'Independent ChatGPT Review',
-    reviewedHead: null,
-    reviewPackage: 'docs/content/B10_REVIEW.md',
-    candidates: [],
+    status: 'accepted',
+    reviewer: 'ChatGPT Review (визуальная оценка отдельным этапом)',
+    reviewedHead: 'e7588a021340241c1d795826c442e939a7c8e7de',
+    reviewDocument: 'codex/reviews/002b-b10-static-review.md',
+    reviewedOn: '2026-12-18',
+    candidates: candidates.map((candidate) => ({ id: candidate.id, webpSha256: candidate.assets.reviewWebp.sha256, decision: 'ACCEPT' })),
   },
   summary: {
     candidateCount: candidates.length,
@@ -259,5 +260,28 @@ const animationDoc = [
   'Пар и выражения лица теоретически могут двигаться, но статические кадры уже передают значения; создание прототипов не оправдано. Если анимация понадобится позже, для неё потребуется отдельное решение и отдельный Review.',
 ].join('\n');
 writeFileSync(resolve(rootDir, 'docs/content/B10_ANIMATION_REVIEW.md'), `${animationDoc}\n`);
+
+const independentReview = [
+  '# B10 — независимый ChatGPT Review статических кандидатов',
+  '',
+  `Ревьюер: ChatGPT Review (отдельный визуальный этап). Кандидаты просмотрены на ревизии \`${manifest.independentReview.reviewedHead}\`; решения относятся к точным WebP SHA ниже и допускают их к отдельному решению владельца. Это не owner approval и не разрешение на импорт.`,
+  '',
+  '## Решения',
+  '',
+  '| ID | Review WebP SHA-256 | Решение |',
+  '|---|---|---|',
+  ...candidates.map((candidate) => `| ${candidate.id} | \`${candidate.assets.reviewWebp.sha256}\` | ACCEPT |`),
+  '',
+  '## Замечания',
+  '',
+  '- Все семь пар из brief различимы и согласованы по типу предмета, композиции или персонажу. `ew-0102 small` отдельно сравнена с утверждённым `ew-0101 big` при 160 CSS px: та же модель шара, масштабная разница читается.',
+  '- У `ew-0106 old` признаки возраста намеренно умеренные, но заметные; книга остаётся целой и чистой.',
+  '- У `ew-0114 dirty` выбран усиленный третий вариант: следы еды читаются при малом размере и остаются неотталкивающими.',
+  '- У остальных кандидатов блокирующих визуальных замечаний нет. Технические и мобильные измерения перечислены в галерее и batch manifest.',
+  '- Полезность анимации оценена отдельно; анимации не создавались. Движение пара у hot имеет ограниченный потенциальный эффект, но статический знак уже ясен.',
+  '',
+  '**Следующий gate:** владелец отдельно принимает или отклоняет каждый точный SHA. До этого production manifest не меняется и import не выполняется.',
+].join('\n');
+writeFileSync(resolve(rootDir, 'codex/reviews/002b-b10-static-review.md'), `${independentReview}\n`);
 
 console.log(JSON.stringify({ manifest: 'assets/batches/B10/v1/manifest.json', gallery: 'docs/content/B10_REVIEW.md', animation: 'docs/content/B10_ANIMATION_REVIEW.md', candidates: candidates.length }, null, 2));

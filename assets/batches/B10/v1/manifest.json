@@ -39,11 +39,88 @@
     "outputDirectory": "All candidate source, master, review WebP, prompts, provenance and QA remain under assets/batches/B10/v1, outside app/public. No production catalog or manifest was changed."
   },
   "independentReview": {
-    "status": "pending",
-    "reviewer": "Independent ChatGPT Review",
-    "reviewedHead": null,
-    "reviewPackage": "docs/content/B10_REVIEW.md",
-    "candidates": []
+    "status": "accepted",
+    "reviewer": "ChatGPT Review (визуальная оценка отдельным этапом)",
+    "reviewedHead": "e7588a021340241c1d795826c442e939a7c8e7de",
+    "reviewDocument": "codex/reviews/002b-b10-static-review.md",
+    "reviewedOn": "2026-12-18",
+    "candidates": [
+      {
+        "id": "ew-0102",
+        "webpSha256": "974316ebd1f983dc45110fe1e59e44f762fd02893b244df15072c07d18667e27",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0103",
+        "webpSha256": "7861403feb566cea3078cda8d68d2443819e153e623a592752c24d3f6145c77f",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0104",
+        "webpSha256": "ff9f4950e8d4f3ab684de62f929c239b5f600ec4dc5cd9caeabeaa45d597bd5b",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0105",
+        "webpSha256": "de6e89d29be00d8bf18ed3fa9c213ebb1092ec5de91839a0ce6e71dfe3df6f18",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0106",
+        "webpSha256": "01a630027844e05fb09abede26f640c8262dd3859713eb15b6a240110ae19377",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0107",
+        "webpSha256": "9f12d830ef38008e350b0c240b35005df19c0ce9b0cd26bf59a6d3e3fc65921b",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0108",
+        "webpSha256": "bc5b86618ff27d0977b36c4a286a4a9a33d3419692a3ce77669d9cadc27b9d88",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0109",
+        "webpSha256": "a4754e3d8b532af33c18c51a932f99e1054ee3fc76df8a6da32e81eed34fc403",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0110",
+        "webpSha256": "6febebc53f8df6d31206d5170ab2dc063c39fb867954658c361fb431c313a4b9",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0111",
+        "webpSha256": "e773027b739e5c944173300414b038393dc1cd2942a5f4c7918dfe6095b67e77",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0112",
+        "webpSha256": "2b206fe7571610705b10c83e69a5160d41cf410950c4905e280080fee0a85016",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0113",
+        "webpSha256": "b0339d1d09af0174052680edf0b0463b758b76da47dc01b904eb7c0959d87827",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0114",
+        "webpSha256": "930736df8fff7c6f137a12ed02ab20e782602b99ac4d656ecb56167ec4f44ef3",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0115",
+        "webpSha256": "4796f5794a1d5aeaef086f2ecdc3092decf190b9d50e1bcbd2e9d279acf32ae5",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0116",
+        "webpSha256": "5e913a24e87612d7a93c4497e57cac70c960ea95b1f88e23ad03ec4963159236",
+        "decision": "ACCEPT"
+      }
+    ]
   },
   "summary": {
     "candidateCount": 15,
@@ -112,7 +189,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Красная модель мяча согласуется с утверждённым ew-0101. Ближний маленький мяч различим рядом с крупным при 160 CSS px; сравнение дополнительно проверено бок о бок.",
         "readableCssPx": [
           160,
@@ -226,7 +303,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Длинный карандаш полностью помещается в кадр; пара с ew-0104 читается по длине при малом размере.",
         "readableCssPx": [
           160,
@@ -339,7 +416,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Короткий карандаш сохраняет модель и ракурс ew-0103; разница длины ясна без подписей.",
         "readableCssPx": [
           160,
@@ -453,7 +530,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Книга выглядит чистой и неиспользованной; обложка не содержит текста и символов.",
         "readableCssPx": [
           160,
@@ -566,7 +643,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Возраст показан мягким выцветанием и закруглёнными уголками. Книга остаётся целой и чистой; различие с ew-0105 умеренное и намеренно не преувеличено.",
         "readableCssPx": [
           160,
@@ -680,7 +757,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Яблоко выглядит свежим и целым; объект крупный и центрированный.",
         "readableCssPx": [
           160,
@@ -793,7 +870,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Пятно порчи на яблоке заметно рядом со свежим ew-0107 и остаётся не натуралистичным.",
         "readableCssPx": [
           160,
@@ -907,7 +984,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Пар над чашкой читается при малом размере и не закрывает предмет.",
         "readableCssPx": [
           160,
@@ -1020,7 +1097,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Прозрачный стакан и несколько кубиков льда различимы; пар отсутствует.",
         "readableCssPx": [
           160,
@@ -1134,7 +1211,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Радостное выражение читается по бровям и улыбке; персонаж центрирован.",
         "readableCssPx": [
           160,
@@ -1247,7 +1324,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Грустное выражение читается по наклону бровей и рту; персонаж, кроп и одежда согласуются с ew-0111.",
         "readableCssPx": [
           160,
@@ -1361,7 +1438,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Чистая тарелка имеет ясные блики и ровную поверхность.",
         "readableCssPx": [
           160,
@@ -1474,7 +1551,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Остатки еды и следы соуса усилены относительно раннего варианта; контраст с ew-0113 виден при 160 CSS px, сцена остаётся аккуратной и неотталкивающей.",
         "readableCssPx": [
           160,
@@ -1588,7 +1665,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Простая головоломка имеет крупные элементы и очевидное свободное место для детали.",
         "readableCssPx": [
           160,
@@ -1701,7 +1778,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "candidate review recorded; owner SHA-bound decision pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound decision pending",
         "notes": "Более сложная головоломка сохраняет тему и композицию ew-0115, но использует сетку из 12 частей; отличие читается при малом размере.",
         "readableCssPx": [
           160,
