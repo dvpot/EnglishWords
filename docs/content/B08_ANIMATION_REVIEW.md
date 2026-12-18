@@ -1,6 +1,6 @@
 # B08 — пакет независимого Review анимационных кандидатов
 
-Статический Review и решение владельца по WebP ведутся отдельно в [B08_REVIEW.md](B08_REVIEW.md). Этот пакет проверяет только изолированные сцены и их движущиеся preview GIF. Сцены не импортированы и не подключены к runtime.
+Статический Review, точное решение владельца и post-import Review WebP завершены; см. [B08_REVIEW.md](B08_REVIEW.md) и [post-import Review](../../codex/reviews/002b-b08-import-review.md). Этот отдельный пакет содержит независимо принятые ChatGPT animation candidates и их движущиеся preview GIF. Ни SVG, ни GIF B08 не импортированы в production или подключены к runtime; они остаются review previews.
 
 ## Скрининг всех действий
 

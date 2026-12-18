@@ -1,6 +1,6 @@
 # Производство иллюстраций — Task 002B
 
-Статус: пилот, B01–B07 и Task 002C-A/B приняты; два утверждённых animation supplement учтены в отдельном manifest. B07 прошла post-import Review, оба CI на импортном HEAD успешны. Статический production manifest — 75 approved / 75 planned. Активная партия — B08 actions, 15 static candidates. Статические файлы требуют независимого Review и SHA-bound approval владельца; разовая делегация B07 записана отдельно в B07_OWNER_DECISION.md. Самостоятельное согласование ChatGPT для анимаций действует в границах [решения](ANIMATION_OWNER_DECISION.md). Производство разрешено; публикация требует отдельного разрешения владельца. Состав — starter-v1.json, машинная проекция — data/content/production-batches-v1.json.
+Статус: пилот, B01–B08 и Task 002C-A/B приняты; два утверждённых animation supplement учтены в отдельном manifest. B08 прошла post-import Review ACCEPT 15/15; Push/PR CI успешны на проверенном HEAD. Статический production manifest — 90 approved / 60 planned. Активная партия — B09 actions, 14 static candidates; [задание Codex](../../codex/tasks/002b-b09-actions.md) и [brief](B09_ACTIONS.md). Статические файлы требуют независимого Review и SHA-bound approval владельца. Самостоятельное согласование ChatGPT для анимаций действует в границах [решения](ANIMATION_OWNER_DECISION.md). Производство разрешено; публикация требует отдельного разрешения владельца. Состав — starter-v1.json, машинная проекция — data/content/production-batches-v1.json.
 
 ## Этапы
 1. Решение владельца об утверждении общего стиля Visual Style v1 записано в `docs/content/IMAGE_STYLE_GUIDE.md` и Task 002.
@@ -43,3 +43,7 @@ B06 v2 принята после импорта; повторно сверены
 ## Контрольная точка 17.12.2026 — B07 завершена
 
 B07 v1: 9/9 статических WebP приняты по делегированному решению, побайтно импортированы и прошли post-import Review ACCEPT. Исправленный Push/PR CI успешен: 105/105 тестов и 150/150 catalog/static assets. Production manifest — 75 approved / 75 planned. Активна B08 actions; точное задание: [codex/tasks/002b-b08-actions.md](../../codex/tasks/002b-b08-actions.md). Разовое делегирование B07 не меняет owner gate следующих статических партий.
+
+## Контрольная точка 18.12.2026 — B08 завершена, B09 активна
+
+B08: owner SHA approval, импорт 15/15, post-import Review ACCEPT 15/15, production manifest 90/60; Push/PR CI успешны. B09: 14 статических кандидатов `ew-0086`, `ew-0088`–`ew-0100`; отдельное задание — [002B-B09](../../codex/tasks/002b-b09-actions.md).

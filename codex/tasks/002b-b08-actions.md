@@ -1,6 +1,6 @@
 # Task 002B-B08 — действия
 
-**Статус: активен после завершения post-import Review B07. Исполнитель: Codex.** Ветка `task/002-content-production`, PR #2 остаётся draft. Источник истины — GitHub.
+**Статус: выполнено; post-import Review ACCEPT 15/15 на `38db49c5b67fc0ec75bb21d7b5839def347d43b7`.** Решение владельца и импорт отражены ниже; следующее активное задание — [B09 actions](002b-b09-actions.md). Ветка `task/002-content-production`, PR #2 остаётся open/draft.
 
 ## Цель
 
@@ -56,3 +56,10 @@
 - Не делать merge, release, deploy или публикацию в Telegram.
 
 Следующий этап — определяется post-import Review B08 и Roadmap.
+## Результат исполнения (18.12.2026)
+
+Владелец подтвердил все 15 статических WebP по точным SHA из [B08_OWNER_DECISION.md](../../docs/content/B08_OWNER_DECISION.md). Импорт выполнен коммитом `d4163325dd145cfeffd173f8894763ed1ad511c6`; production manifest — 90 approved / 60 planned. Post-import Review — [ACCEPT 15/15](../reviews/002b-b08-import-review.md) по точным production bytes и unchanged 75 прежним approved rows.
+
+На проверенной ревизии `38db49c5b67fc0ec75bb21d7b5839def347d43b7` успешны [Push CI #50231096134](https://github.com/dvpot/EnglishWords/actions/runs/50231096134) и [PR CI #50231105327](https://github.com/dvpot/EnglishWords/actions/runs/50231105327), включая 105/105 тестов, сборку payload, core Browser QA, v1 и v2 animation Browser QA. В QA исправлены устаревшие ожидания для `ew-0074 give`: v1 использует принятый static poster; v2 не считает superseded dev prototype активной анимацией.
+
+Следующее активное задание — [B09 actions](002b-b09-actions.md). Шесть B08 SVG/GIF остаются review previews; в production их нет. PR #2 остаётся draft; merge, release, deploy и публикация в Telegram не выполнены.

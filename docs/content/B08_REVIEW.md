@@ -1,6 +1,6 @@
 # B08 — пакет независимого Review статических WebP
 
-Статус: **независимый Review ACCEPT 15/15** на candidate HEAD `cecf50f55d68bdd03bb64ad9703391aa31bff7d2`. Решение владельца по exact SHA ожидается; импорт не выполнен. [Результат Review](../../codex/reviews/002b-b08-static-review.md). Кандидаты `ew-0071`–`ew-0085` не импортированы. Пожалуйста, проверьте фактические WebP и точные SHA в таблице; рекомендуйте ACCEPT или конкретные исправления отдельно для каждого ID. Смысл, короткие наблюдения, QA и сравнение пар приведены в [отчёте B08](../../codex/reports/002b-b08.md), provenance — в [batch manifest](../../assets/batches/B08/v1/manifest.json) и [точных prompts/output IDs](../../assets/batches/B08/v1/provenance-prompts.json).
+Статический Review — **ACCEPT 15/15** на candidate HEAD `cecf50f55d68bdd03bb64ad9703391aa31bff7d2`; владелец принял все 15 exact SHA и импорт разрешён. Post-import Review — **ACCEPT 15/15** на проверенной ревизии `38db49c5b67fc0ec75bb21d7b5839def347d43b7`. Production-копии побайтно совпадают с reviewed WebP; таблица с фактическими хэшами production-файлов — в [post-import Review](../../codex/reviews/002b-b08-import-review.md). Ниже показана галерея тех же файлов, поэтому изображения совпадают с production. Прежние 75 approved assets неизменны. Смысл, QA и comparison pairs — в [отчёте B08](../../codex/reports/002b-b08.md), provenance — в [batch manifest](../../assets/batches/B08/v1/manifest.json) и [точных prompts/output IDs](../../assets/batches/B08/v1/provenance-prompts.json).
 
 Критерии: совпадение со starter catalog brief и Visual Style v1; ясность при малом размере; отсутствие текста/лишних сюжетов; различимость заданных пар с оговоркой, что картинка не снимает языковую многозначность. В этом пакете рассматривается только статический WebP. Отдельный пакет сцен: [B08_ANIMATION_REVIEW.md](B08_ANIMATION_REVIEW.md).
 
@@ -115,4 +115,4 @@
 ![ew-0085 write — исходный WebP](../../assets/batches/B08/v1/review-webp/ew-0085.webp)
 
 
-Окончательное решение владельца по точным SHA требуется отдельно после независимого Review; подготовка этого пакета не означает согласования или импорта.
+Окончательное решение владельца зафиксировано в [B08_OWNER_DECISION.md](B08_OWNER_DECISION.md). Все 15 WebP импортированы побайтно и приняты post-import Review; точные production SHA и размеры приведены в [заключении](../../codex/reviews/002b-b08-import-review.md).
