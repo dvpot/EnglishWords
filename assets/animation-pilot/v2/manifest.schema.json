@@ -4,148 +4,722 @@
   "title": "Манифест dev-пилота анимации EnglishWords v2",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schemaVersion", "task", "revision", "generatedAt", "lifecycle", "baseline", "budgets", "playback", "entries"],
+  "required": [
+    "schemaVersion",
+    "task",
+    "revision",
+    "generatedAt",
+    "lifecycle",
+    "baseline",
+    "budgets",
+    "playback",
+    "entries"
+  ],
   "properties": {
-    "schemaVersion": { "const": 2 },
-    "task": { "const": "Task 002C-A" },
-    "revision": { "const": "v2" },
-    "generatedAt": { "type": "string", "format": "date-time" },
-    "lifecycle": { "const": "Только dev; не утверждено для production; все кандидаты вне app/public." },
+    "schemaVersion": {
+      "const": 2
+    },
+    "task": {
+      "const": "Task 002C-A"
+    },
+    "revision": {
+      "const": "v2"
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "lifecycle": {
+      "const": "Только dev; не утверждено для production; все кандидаты вне app/public."
+    },
     "baseline": {
-      "type": "object", "additionalProperties": false,
-      "required": ["approvedStaticCount", "plannedCount", "pilotRosterCount", "staticManifestSha256", "approvedStaticResourcesUnchanged"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "approvedStaticCount",
+        "plannedCount",
+        "pilotRosterCount",
+        "staticManifestSha256",
+        "approvedStaticResourcesUnchanged"
+      ],
       "properties": {
-        "approvedStaticCount": { "type": "integer", "minimum": 0 }, "plannedCount": { "type": "integer", "minimum": 0 }, "pilotRosterCount": { "const": 9 },
-        "staticManifestSha256": { "$ref": "#/$defs/sha256" }, "approvedStaticResourcesUnchanged": { "const": true }
+        "approvedStaticCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "plannedCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pilotRosterCount": {
+          "const": 9
+        },
+        "staticManifestSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "approvedStaticResourcesUnchanged": {
+          "const": true
+        }
       }
     },
     "budgets": {
-      "type": "object", "additionalProperties": false,
-      "required": ["maxSingleRasterBytes", "maxStoredAlternativesPerIdBytes", "maxUniquePilotResources", "maxTotalPilotRasterBytes"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "maxSingleRasterBytes",
+        "maxStoredAlternativesPerIdBytes",
+        "maxUniquePilotResources",
+        "maxTotalPilotRasterBytes"
+      ],
       "properties": {
-        "maxSingleRasterBytes": { "const": 500000 }, "maxStoredAlternativesPerIdBytes": { "const": 700000 },
-        "maxUniquePilotResources": { "const": 32 }, "maxTotalPilotRasterBytes": { "const": 5000000 }
+        "maxSingleRasterBytes": {
+          "const": 500000
+        },
+        "maxStoredAlternativesPerIdBytes": {
+          "const": 700000
+        },
+        "maxUniquePilotResources": {
+          "const": 32
+        },
+        "maxTotalPilotRasterBytes": {
+          "const": 5000000
+        }
       }
     },
     "playback": {
-      "type": "object", "additionalProperties": false,
-      "required": ["autoplayDelayMs", "hiddenPagePolicy", "reducedMotionPolicy", "oneShotStatePolicy", "userStopPolicy"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "autoplayDelayMs",
+        "hiddenPagePolicy",
+        "reducedMotionPolicy",
+        "oneShotStatePolicy",
+        "userStopPolicy"
+      ],
       "properties": {
-        "autoplayDelayMs": { "const": 400 }, "hiddenPagePolicy": { "const": "no-fetch-and-no-resume" },
-        "reducedMotionPolicy": { "const": "poster-only" },
-        "oneShotStatePolicy": { "const": "retain-final-frame-until-stop-or-card-change" },
-        "userStopPolicy": { "const": "do-not-autoplay-until-user-action" }
+        "autoplayDelayMs": {
+          "const": 400
+        },
+        "hiddenPagePolicy": {
+          "const": "no-fetch-and-no-resume"
+        },
+        "reducedMotionPolicy": {
+          "const": "poster-only"
+        },
+        "oneShotStatePolicy": {
+          "const": "retain-final-frame-until-stop-or-card-change"
+        },
+        "userStopPolicy": {
+          "const": "do-not-autoplay-until-user-action"
+        }
       }
     },
-    "entries": { "type": "array", "minItems": 9, "maxItems": 9, "items": { "$ref": "#/$defs/entry" } }
+    "entries": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    }
   },
   "$defs": {
-    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
     "resource": {
-      "type": "object", "additionalProperties": false,
-      "required": ["path", "sha256", "bytes", "width", "height"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256",
+        "bytes",
+        "width",
+        "height"
+      ],
       "properties": {
-        "path": { "type": "string", "minLength": 1 }, "sha256": { "$ref": "#/$defs/sha256" },
-        "bytes": { "type": "integer", "minimum": 1 }, "width": { "type": "integer", "minimum": 1 },
-        "height": { "type": "integer", "minimum": 1 }
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        }
       }
     },
     "poster": {
-      "type": "object", "additionalProperties": false,
-      "required": ["authority", "path", "sha256", "bytes", "width", "height", "sourceArtworkPath", "sourceArtworkSha256", "revision"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authority",
+        "path",
+        "sha256",
+        "bytes",
+        "width",
+        "height",
+        "sourceArtworkPath",
+        "sourceArtworkSha256",
+        "revision"
+      ],
       "properties": {
-        "authority": { "enum": ["approved-production", "generated-candidate"] },
-        "path": { "type": "string" }, "sha256": { "$ref": "#/$defs/sha256" },
-        "bytes": { "type": "integer", "minimum": 1 }, "width": { "const": 512 }, "height": { "const": 512 },
-        "sourceArtworkPath": { "type": ["string", "null"] }, "sourceArtworkSha256": { "anyOf": [{ "$ref": "#/$defs/sha256" }, { "type": "null" }] },
-        "revision": { "type": "string", "minLength": 1 }
+        "authority": {
+          "enum": [
+            "approved-production",
+            "generated-candidate"
+          ]
+        },
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "width": {
+          "const": 512
+        },
+        "height": {
+          "const": 512
+        },
+        "sourceArtworkPath": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sourceArtworkSha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        }
       }
     },
     "attempt": {
-      "type": "object", "additionalProperties": false,
-      "required": ["attempt", "artifactId", "sourcePath", "sourceSha256", "promptSha256", "references", "prompt"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "attempt",
+        "artifactId",
+        "sourcePath",
+        "sourceSha256",
+        "promptSha256",
+        "references",
+        "prompt"
+      ],
       "properties": {
-        "attempt": { "enum": [1, 2] }, "artifactId": { "type": "string", "pattern": "^exec-[a-f0-9-]+\\.png$" },
-        "sourcePath": { "type": "string", "pattern": "^assets/animation-pilot/v2/source/attempt-[12]/ew-[0-9]{4}-storyboard\\.png$" },
-        "sourceSha256": { "$ref": "#/$defs/sha256" }, "promptSha256": { "$ref": "#/$defs/sha256" },
-        "references": { "type": "array", "items": { "type": "string" } }, "prompt": { "type": "string", "minLength": 50 }
+        "attempt": {
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "artifactId": {
+          "type": "string",
+          "pattern": "^exec-[a-f0-9-]+\\.png$"
+        },
+        "sourcePath": {
+          "type": "string",
+          "pattern": "^assets/animation-pilot/v2/source/attempt-[12]/ew-[0-9]{4}-storyboard\\.png$"
+        },
+        "sourceSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "promptSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 50
+        }
       }
     },
     "frameSource": {
-      "type": "object", "additionalProperties": false,
-      "required": ["path", "sha256", "bytes", "width", "height"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256",
+        "bytes",
+        "width",
+        "height"
+      ],
       "properties": {
-        "path": { "type": "string" }, "sha256": { "$ref": "#/$defs/sha256" },
-        "bytes": { "type": "integer", "minimum": 1 }, "width": { "const": 512 }, "height": { "const": 512 }
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "width": {
+          "const": 512
+        },
+        "height": {
+          "const": 512
+        }
       }
     },
     "raster": {
-      "type": "object", "additionalProperties": false,
-      "required": ["path", "sha256", "bytes", "width", "height", "kind", "format", "frameCount", "frameDurationsMs", "durationMs", "transitionDurationMs", "terminalHoldMs", "loopCount", "quality", "encoder"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256",
+        "bytes",
+        "width",
+        "height",
+        "kind",
+        "format",
+        "frameCount",
+        "frameDurationsMs",
+        "durationMs",
+        "transitionDurationMs",
+        "terminalHoldMs",
+        "loopCount",
+        "quality",
+        "encoder"
+      ],
       "properties": {
-        "path": { "type": "string" }, "sha256": { "$ref": "#/$defs/sha256" },
-        "bytes": { "type": "integer", "minimum": 1, "maximum": 500000 },
-        "width": { "enum": [512, 768, 1024] }, "height": { "enum": [512, 768, 1024] },
-        "kind": { "const": "animated-webp" }, "format": { "const": "image/webp" },
-        "frameCount": { "type": "integer", "minimum": 2, "maximum": 16 },
-        "frameDurationsMs": { "type": "array", "minItems": 2, "maxItems": 16, "items": { "type": "integer", "minimum": 20, "maximum": 3000 } },
-        "durationMs": { "type": "integer", "minimum": 1, "maximum": 5000 },
-        "transitionDurationMs": { "type": "integer", "minimum": 1, "maximum": 4000 },
-        "terminalHoldMs": { "type": "integer", "minimum": 0, "maximum": 2000 },
-        "loopCount": { "enum": [0, 1] }, "quality": { "const": 0.82 }, "encoder": { "const": "Pillow 12.1.1 / libwebp 1.5.0, method 4" }
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 500000
+        },
+        "width": {
+          "enum": [
+            512,
+            768,
+            1024
+          ]
+        },
+        "height": {
+          "enum": [
+            512,
+            768,
+            1024
+          ]
+        },
+        "kind": {
+          "const": "animated-webp"
+        },
+        "format": {
+          "const": "image/webp"
+        },
+        "frameCount": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 16
+        },
+        "frameDurationsMs": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 16,
+          "items": {
+            "type": "integer",
+            "minimum": 20,
+            "maximum": 3000
+          }
+        },
+        "durationMs": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5000
+        },
+        "transitionDurationMs": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4000
+        },
+        "terminalHoldMs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2000
+        },
+        "loopCount": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "quality": {
+          "const": 0.82
+        },
+        "encoder": {
+          "const": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+        }
       }
     },
     "sprite": {
-      "type": "object", "additionalProperties": false,
-      "required": ["path", "sha256", "bytes", "width", "height", "kind", "format", "frameCount", "frameDurationsMs", "loopCount", "frameSources", "encoder"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256",
+        "bytes",
+        "width",
+        "height",
+        "kind",
+        "format",
+        "frameCount",
+        "frameDurationsMs",
+        "loopCount",
+        "frameSources",
+        "encoder"
+      ],
       "properties": {
-        "path": { "type": "string" }, "sha256": { "$ref": "#/$defs/sha256" },
-        "bytes": { "type": "integer", "minimum": 1, "maximum": 500000 }, "width": { "const": 2048 }, "height": { "const": 512 },
-        "kind": { "const": "css-frame-sprite-v1" }, "format": { "const": "image/webp" }, "frameCount": { "const": 4 },
-        "frameDurationsMs": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "integer", "minimum": 20, "maximum": 3000 } },
-        "loopCount": { "enum": [0, 1] }, "frameSources": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "$ref": "#/$defs/frameSource" } },
-        "encoder": { "const": "Pillow 12.1.1 / libwebp 1.5.0, method 4" }
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 500000
+        },
+        "width": {
+          "const": 2048
+        },
+        "height": {
+          "const": 512
+        },
+        "kind": {
+          "const": "css-frame-sprite-v1"
+        },
+        "format": {
+          "const": "image/webp"
+        },
+        "frameCount": {
+          "const": 4
+        },
+        "frameDurationsMs": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "integer",
+            "minimum": 20,
+            "maximum": 3000
+          }
+        },
+        "loopCount": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "frameSources": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/frameSource"
+          }
+        },
+        "encoder": {
+          "const": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+        }
       }
     },
     "composition": {
-      "type": "object", "additionalProperties": false,
-      "required": ["kind", "sceneId", "revision", "configPath", "configSha256", "rendererPath", "rendererSha256"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "sceneId",
+        "revision",
+        "configPath",
+        "configSha256",
+        "rendererPath",
+        "rendererSha256"
+      ],
       "properties": {
-        "kind": { "const": "trusted-svg-scene-v2" }, "sceneId": { "type": "string" }, "revision": { "type": "string" },
-        "configPath": { "const": "assets/animation-pilot/v2/scene-config.json" }, "configSha256": { "$ref": "#/$defs/sha256" },
-        "rendererPath": { "const": "assets/animation-pilot/v2/preview/scenes.js" }, "rendererSha256": { "$ref": "#/$defs/sha256" }
+        "kind": {
+          "const": "trusted-svg-scene-v2"
+        },
+        "sceneId": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "string"
+        },
+        "configPath": {
+          "const": "assets/animation-pilot/v2/scene-config.json"
+        },
+        "configSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "rendererPath": {
+          "const": "assets/animation-pilot/v2/preview/scenes.js"
+        },
+        "rendererSha256": {
+          "$ref": "#/$defs/sha256"
+        }
       }
     },
     "prototypes": {
-      "type": "object", "additionalProperties": false,
-      "required": ["sceneId", "revision", "raster", "sprite", "composition", "sourceFrames"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sceneId",
+        "revision",
+        "raster",
+        "sprite",
+        "composition",
+        "sourceFrames"
+      ],
       "properties": {
-        "sceneId": { "type": "string" }, "revision": { "type": "string" },
-        "raster": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "$ref": "#/$defs/raster" } },
-        "sprite": { "anyOf": [{ "$ref": "#/$defs/sprite" }, { "type": "null" }] },
-        "composition": { "anyOf": [{ "$ref": "#/$defs/composition" }, { "type": "null" }] },
-        "sourceFrames": { "type": "array", "minItems": 0, "maxItems": 8, "items": { "$ref": "#/$defs/frameSource" } }
+        "sceneId": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "string"
+        },
+        "raster": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/raster"
+          }
+        },
+        "sprite": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/sprite"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "composition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/composition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sourceFrames": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 8,
+          "items": {
+            "$ref": "#/$defs/frameSource"
+          }
+        }
       }
     },
     "entry": {
-      "type": "object", "additionalProperties": false,
-      "required": ["id", "lemma", "meaningRu", "status", "reason", "poster", "sceneId", "sceneRevision", "sceneConfigSha256", "sceneConfigPath", "sourceArtworkPath", "sourceArtworkSha256", "attempts", "prototypes"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "lemma",
+        "meaningRu",
+        "status",
+        "reason",
+        "poster",
+        "sceneId",
+        "sceneRevision",
+        "sceneConfigSha256",
+        "sceneConfigPath",
+        "sourceArtworkPath",
+        "sourceArtworkSha256",
+        "attempts",
+        "prototypes"
+      ],
       "properties": {
-        "id": { "enum": ["ew-0040", "ew-0042", "ew-0074", "ew-0087", "ew-0089", "ew-0093", "ew-0119", "ew-0133", "ew-0149"] },
-        "lemma": { "type": "string", "minLength": 1 }, "meaningRu": { "type": "string", "minLength": 1 },
-        "status": { "enum": ["candidate-animation", "static-only", "rejected-static-only", "candidate-static-only"] },
-        "reason": { "type": "string", "minLength": 20 }, "poster": { "anyOf": [{ "$ref": "#/$defs/poster" }, { "type": "null" }] },
-        "sceneId": { "type": ["string", "null"] }, "sceneRevision": { "type": "string", "minLength": 1 },
-        "sceneConfigSha256": { "$ref": "#/$defs/sha256" }, "sceneConfigPath": { "const": "assets/animation-pilot/v2/scene-config.json" },
-        "sourceArtworkPath": { "type": ["string", "null"] }, "sourceArtworkSha256": { "anyOf": [{ "$ref": "#/$defs/sha256" }, { "type": "null" }] },
-        "attempts": { "type": "array", "maxItems": 2, "items": { "$ref": "#/$defs/attempt" } },
-        "prototypes": { "anyOf": [{ "$ref": "#/$defs/prototypes" }, { "type": "null" }] }
+        "id": {
+          "enum": [
+            "ew-0040",
+            "ew-0042",
+            "ew-0074",
+            "ew-0087",
+            "ew-0089",
+            "ew-0093",
+            "ew-0119",
+            "ew-0133",
+            "ew-0149"
+          ]
+        },
+        "lemma": {
+          "type": "string",
+          "minLength": 1
+        },
+        "meaningRu": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "candidate-animation",
+            "static-only",
+            "rejected-static-only",
+            "candidate-static-only",
+            "superseded-candidate"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 20
+        },
+        "poster": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/poster"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sceneId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sceneRevision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sceneConfigSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "sceneConfigPath": {
+          "const": "assets/animation-pilot/v2/scene-config.json"
+        },
+        "sourceArtworkPath": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sourceArtworkSha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "attempts": {
+          "type": "array",
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/attempt"
+          }
+        },
+        "prototypes": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/prototypes"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
       },
       "allOf": [
-        { "if": { "properties": { "status": { "const": "candidate-animation" } }, "required": ["status"] },
-          "then": { "properties": { "poster": { "$ref": "#/$defs/poster" }, "sceneId": { "type": "string" }, "prototypes": { "$ref": "#/$defs/prototypes" } } } },
-        { "if": { "properties": { "status": { "enum": ["static-only", "rejected-static-only", "candidate-static-only"] } }, "required": ["status"] },
-          "then": { "properties": { "poster": { "$ref": "#/$defs/poster" }, "prototypes": { "type": "null" } } } }
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "candidate-animation"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "poster": {
+                "$ref": "#/$defs/poster"
+              },
+              "sceneId": {
+                "type": "string"
+              },
+              "prototypes": {
+                "$ref": "#/$defs/prototypes"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "static-only",
+                  "rejected-static-only",
+                  "candidate-static-only"
+                ]
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "poster": {
+                "$ref": "#/$defs/poster"
+              },
+              "prototypes": {
+                "type": "null"
+              }
+            }
+          }
+        }
       ]
     }
   }

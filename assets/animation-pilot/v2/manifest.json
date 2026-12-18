@@ -3,7 +3,7 @@
   "task": "Task 002C-A",
   "revision": "v2",
   "generatedAt": "2026-12-17T00:00:00Z",
-  "lifecycle": "Только dev; не утверждено для production; все кандидаты вне app/public. Прототип ew-0074 superseded как актуальный визуальный кандидат, но сохранён для исторического сравнения форматов.",
+  "lifecycle": "Только dev; не утверждено для production; все кандидаты вне app/public.",
   "baseline": {
     "approvedStaticCount": 90,
     "plannedCount": 60,
