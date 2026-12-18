@@ -154,9 +154,15 @@
       "id": "ew-0074",
       "lemma": "give",
       "meaningRu": "давать",
-      "status": "missing-artwork",
-      "reason": "Постер-кандидат не создан: встроенный ImageGen завершился connection failed без выходного файла.",
-      "poster": null,
+      "status": "static-only",
+      "reason": "После SHA-bound принятия B08 static WebP для ew-0074 give; пилот 002C-A не создал анимационный арт для этого ID. В этом пилоте карточка остаётся static-only.",
+      "poster": {
+        "path": "assets/vocabulary/ew-0074.webp",
+        "sha256": "248c124a9362d651ceba06ac9dbb86ef7a5d4415b213bc59aafa57f62644af3b",
+        "width": 512,
+        "height": 512,
+        "approved": true
+      },
       "prototypes": null
     },
     {

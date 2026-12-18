@@ -3,7 +3,7 @@
   "task": "Task 002C-A",
   "revision": "v2",
   "generatedAt": "2026-12-17T00:00:00Z",
-  "lifecycle": "Только dev; не утверждено для production; все кандидаты вне app/public.",
+  "lifecycle": "Только dev; не утверждено для production; все кандидаты вне app/public. Прототип ew-0074 superseded как актуальный визуальный кандидат, но сохранён для исторического сравнения форматов.",
   "baseline": {
     "approvedStaticCount": 90,
     "plannedCount": 60,
@@ -202,8 +202,8 @@
       "id": "ew-0074",
       "lemma": "give",
       "meaningRu": "давать",
-      "status": "candidate-animation",
-      "reason": "Кандидат с завершённой передачей книги, четырьмя фазами и двумя сравниваемыми способами воспроизведения.",
+      "status": "superseded-candidate",
+      "reason": "Этот 002C-A storyboard и форматный прототип сохранены только как исторический dev benchmark; активный визуальный кандидат give superseded принятым B08 production poster. Этот прототип не одобрен и не импортирован.",
       "poster": {
         "authority": "generated-candidate",
         "path": "assets/animation-pilot/v2/posters/ew-0074.webp",

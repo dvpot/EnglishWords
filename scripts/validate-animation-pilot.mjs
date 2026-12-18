@@ -64,7 +64,7 @@ function validateV1AfterShape(manifest, repoRoot, errors) {
   const decodeQa = JSON.parse(readFileSync(resolve(repoRoot, 'assets/animation-pilot/v1/animated-webp-decode-qa.json'), 'utf8'));
   const ids = new Set();
   const expectedStatuses = new Map([
-    ['ew-0040', 'animated'], ['ew-0042', 'animated'], ['ew-0074', 'missing-artwork'],
+    ['ew-0040', 'animated'], ['ew-0042', 'animated'], ['ew-0074', 'static-only'],
     ['ew-0087', 'static-only'], ['ew-0089', 'missing-artwork'], ['ew-0093', 'missing-artwork'],
     ['ew-0119', 'missing-artwork'], ['ew-0133', 'animated'], ['ew-0149', 'missing-artwork'],
   ]);
@@ -214,7 +214,7 @@ function validateV2AfterShape(manifest, repoRoot, errors) {
   }
   const expectedStatuses = new Map([
     ['ew-0040', 'candidate-animation'], ['ew-0042', 'rejected-static-only'],
-    ['ew-0074', 'candidate-animation'], ['ew-0087', 'static-only'],
+    ['ew-0074', 'superseded-candidate'], ['ew-0087', 'static-only'],
     ['ew-0089', 'candidate-animation'], ['ew-0093', 'candidate-animation'],
     ['ew-0119', 'candidate-static-only'], ['ew-0133', 'candidate-animation'],
     ['ew-0149', 'candidate-animation'],
@@ -261,7 +261,8 @@ function validateV2AfterShape(manifest, repoRoot, errors) {
     } else if (entry.sourceArtworkSha256 !== null) errors.push(`${entry.id}: null source artwork path must have null SHA`);
 
     const approved = approvedById.get(entry.id);
-    if (approved) {
+    const supersededHistoricalCandidate = entry.status === 'superseded-candidate';
+    if (approved && !supersededHistoricalCandidate) {
       const expectedPath = `app/public/${approved.path}`;
       if (entry.poster?.authority !== 'approved-production') errors.push(`${entry.id}: approved poster authority changed`);
       if (entry.poster?.sha256 !== approved.sha256 || entry.poster?.width !== approved.width || entry.poster?.height !== approved.height) errors.push(`${entry.id}: approved poster differs from the production manifest`);
@@ -317,7 +318,7 @@ function validateV2AfterShape(manifest, repoRoot, errors) {
       if (bytes && (bytes.subarray(0, 8).toString('hex') !== '89504e470d0a1a0a' || frame.width !== 512 || frame.height !== 512)) errors.push(`${entry.id}: frame source is not a 512px PNG`);
     }
 
-    if (entry.status !== 'candidate-animation') {
+    if (!['candidate-animation', 'superseded-candidate'].includes(entry.status)) {
       if (entry.prototypes !== null) errors.push(`${entry.id}: static-only decision must not contain animation prototypes`);
       continue;
     }
