@@ -1,6 +1,6 @@
 # Task 002B-B12 — цвета
 
-**Статус: кандидатный этап завершён; SHA-bound решение владельца ожидается. Исполнитель следующего шага: владелец.** Review ACCEPT 9/9 и CI зафиксированы в [галерее](../../docs/content/B12_REVIEW.md), [Review](../reviews/002b-b12-static-review.md) и [отчёте](../reports/002b-b12.md). Кандидаты остаются вне `app/public`; импорта нет. После отдельного решения владельца Codex выполняет штатный импорт, CI и post-import Review. Ветка `task/002-content-production`, PR #2 open/draft. Источник истины — GitHub.
+**Статус: импорт B12 v1 завершён; ожидается независимый post-import Review ChatGPT.** Владелец утвердил 9/9 WebP по точным SHA из Review на HEAD `0598cc37f513398e4cd402945c9734a5217f8565`; решение записано в [B12_OWNER_DECISION.md](../../docs/content/B12_OWNER_DECISION.md). Штатный importer добавил 9/9; production manifest — 132 approved / 18 planned. Полный локальный `npm run check` прошёл (105/105 тестов), Push CI [#312](https://github.com/dvpot/EnglishWords/actions/runs/50375503832) и PR CI [#313](https://github.com/dvpot/EnglishWords/actions/runs/50375521683) успешны на import HEAD `f74accfcc52f50768e02f0447dda85bd03fc83dc`. Пакет Review: [отчёт импорта B12](../reports/002b-b12-import.md). B13 не активировать до завершения Review. PR #2 open/draft; merge/release/deploy и Telegram publication не выполнялись.
 
 ## Цель
 

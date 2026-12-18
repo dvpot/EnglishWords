@@ -1,12 +1,13 @@
 # B12 — галерея статических иллюстраций
 
-Независимый Review принят; решение владельца по точным SHA ожидается. [Review](../../codex/reviews/002b-b12-static-review.md) на HEAD `1920462ac71bcd20db1a82b2778716c11830b3bc`. Все девять WebP — кандидаты вне `app/public`; SHA-bound импорт не выполнялся. Production manifest остаётся **123 approved / 27 planned**. Для B12 анимации не создавались.
+Независимый static Review принял 9/9 кандидатов на HEAD `1920462ac71bcd20db1a82b2778716c11830b3bc`; исправленная таблица SHA зафиксирована на HEAD `0598cc37f513398e4cd402945c9734a5217f8565`. Владелец утвердил все девять точных SHA; штатный importer добавил 9/9 WebP. Production manifest: **132 approved / 18 planned**. Пакет для независимого post-import Review: [отчёт импорта B12](../../codex/reports/002b-b12-import.md). Для B12 анимации не создавались.
 
 - Задание: [Task 002B-B12](../../codex/tasks/002b-b12-colors.md).
 - Brief: [B12_COLORS.md](B12_COLORS.md).
 - Утверждённый неизменяемый эталон: [ew-0121 red](../../app/public/assets/vocabulary/ew-0121.webp), SHA-256 `4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38`.
 - [Полные prompt/output provenance](../../assets/batches/B12/v1/provenance-prompts.json), [batch manifest](../../assets/batches/B12/v1/manifest.json), [SHA256SUMS](../../assets/batches/B12/v1/qa/SHA256SUMS).
-- Candidate HEAD: `1920462ac71bcd20db1a82b2778716c11830b3bc`.
+- Candidate Review HEAD: `1920462ac71bcd20db1a82b2778716c11830b3bc`.
+- SHA-table correction and owner-approval basis: `0598cc37f513398e4cd402945c9734a5217f8565`; see [B12_OWNER_DECISION.md](B12_OWNER_DECISION.md).
 
 ## Палитра при 160 CSS px
 
@@ -81,7 +82,9 @@
 
 ## Gate
 
-- Static Review: принят по каждому SHA; см. Review выше.
-- Решение владельца по каждому точному WebP SHA: **ожидается**; [таблица решения](B12_OWNER_DECISION.md).
-- Импорт: **не выполнялся**. `data/content/assets-v1.json`, каталог, IPA, examples, `ew-0121` и production runtime не изменялись.
+- Static Review: ACCEPT 9/9 по каждому точному SHA; см. Review выше.
+- SHA-bound решение владельца: принято для всех девяти WebP; [таблица решения](B12_OWNER_DECISION.md).
+- Импорт: 9/9. Файлы в `app/public/assets/vocabulary/` побайтно совпадают с reviewed WebP. Production manifest: 132 approved / 18 planned; прежние 123 approved rows и файлы сохранены.
+- Независимый post-import Review ChatGPT: ожидается; доказательства собраны в [отчёте импорта B12](../../codex/reports/002b-b12-import.md).
 - Animation gate: для B12 статический набор; animation candidates: **0**.
+- B13 не активирована до завершения post-import Review.
