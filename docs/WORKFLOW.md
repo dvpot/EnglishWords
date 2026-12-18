@@ -133,7 +133,7 @@ B06 v2 post-import Review принят; [заключение](../codex/reviews/
 
 ## Текущая контрольная точка — импорт B08 (18.12.2026 UTC)
 
-Владелец подтвердил «ОК» для всех 15 статических WebP B08 по точным SHA на pre-import HEAD `4812869c842e2497ad248fbdce40b3c2cf1ab966`; решение — [B08_OWNER_DECISION.md](content/B08_OWNER_DECISION.md). Файлы добавлены в `app/public/assets/vocabulary/`, production manifest показывает 90 approved / 60 planned. Существующие 75 approved строк и их бинарные файлы не изменялись. Три animation baseline manifests синхронизированы с новым static manifest SHA `528d9c5c8f952f81e04462104d79631695d81c89d057f029a48b1e75aac1c548` и счётчиками 90/60.
+Владелец подтвердил «ОК» для всех 15 статических WebP B08 по точным SHA на pre-import HEAD `4812869c842e2497ad248fbdce40b3c2cf1ab966`; решение — [B08_OWNER_DECISION.md](content/B08_OWNER_DECISION.md). Файлы добавлены в `app/public/assets/vocabulary/`, production manifest показывает 90 approved / 60 planned. Существующие 75 approved строк и их бинарные файлы не изменялись. `data/content/animations-v1.json`, `assets/animation-pilot/v2/manifest.json` и `assets/animation-pilot/002c-b/v1/candidate-index.json` синхронизированы с SHA static manifest `528d9c5c8f952f81e04462104d79631695d81c89d057f029a48b1e75aac1c548`; production manifest и два dev baseline используют его, а dev baselines показывают 90/60.
 
 На импортном HEAD ожидаются GitHub Actions и post-import Review. Локальный CLI importer не запускался: в рабочей папке нет checkout репозитория; импорт выполняется через GitHub Git Data API. Анимационные SVG/GIF B08 не импортированы, Telegram runtime не менялся. PR #2 остаётся draft; merge/release/deploy/публикации нет.
 
