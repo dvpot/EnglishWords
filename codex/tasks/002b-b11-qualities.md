@@ -1,6 +1,6 @@
 # Task 002B-B11 — качества и движение
 
-**Статус: активен после завершения B10 post-import Review. Исполнитель: Codex.** Ветка `task/002-content-production`, PR #2 open/draft. Источник истины — GitHub.
+**Статус: кандидатный пакет подготовлен; ожидаются независимый Review и решения отдельных gates. Исполнитель: Codex.** Ветка `task/002-content-production`, PR #2 open/draft. Источник истины — GitHub.
 
 ## Цель
 
@@ -33,3 +33,7 @@
 ## Ограничения
 
 Не выполнять merge, release, deploy, Telegram publication, force-push или редактирование утверждённых предыдущих файлов. Не просить владельца повторно утверждать действия, уже охваченные решением по анимациям; при выходе за его границы зафиксировать точную причину и оставить такие кандидаты pending.
+
+## Текущий статус
+
+Кандидаты и QA-пакет сохранены в [B11 Review](../../docs/content/B11_REVIEW.md), static SHA-bound decision table — в [B11_OWNER_DECISION.md](../../docs/content/B11_OWNER_DECISION.md). Все четыре статики остаются вне production и ждут независимого Review, затем отдельного решения владельца. Fast/slow Animated WebP остаются вне production до отдельного ChatGPT motion Review; `full/empty` motion не создавались. Текущие проверки и CI записываются в [отчёте B11](../reports/002b-b11.md). PR #2 остаётся draft.

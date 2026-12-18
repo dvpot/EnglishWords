@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>B11 · preview анимаций</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: 16px; background: #eef1f4; color: #344054; font: 16px system-ui, sans-serif; }
+      main { max-width: 620px; margin: 0 auto; }
+      .notice, .card, .controls { margin: 0 0 12px; padding: 12px; background: #fff; border: 1px solid #d8dde3; border-radius: 10px; }
+      .notice { background: #fff8e6; }
+      .media { display: block; width: 240px; height: 240px; max-width: 100%; margin: 12px auto; background: #F7F8FA; object-fit: contain; }
+      .controls { display: grid; gap: 12px; }
+      label { display: flex; gap: 8px; align-items: center; min-height: 36px; }
+      .buttons { display: flex; gap: 8px; flex-wrap: wrap; }
+      button, select { min-height: 42px; padding: 8px 12px; font: inherit; }
+      #status { min-height: 24px; font-weight: 650; }
+      .links { display: flex; gap: 10px; flex-wrap: wrap; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>B11 · fast / slow</h1>
+      <p class="notice">Development-only candidate preview. Эти файлы не подключены к runtime приложения и не импортированы.</p>
+      <section class="card" aria-label="Кандидат анимации">
+        <label for="candidate">Слово</label>
+        <select id="candidate">
+          <option value="ew-0117">fast · быстрый</option>
+          <option value="ew-0118">slow · медленный</option>
+        </select>
+        <img id="media" class="media" alt="Static poster fallback">
+        <p id="status" aria-live="polite">Загрузка постера…</p>
+        <div class="links" id="resources"></div>
+      </section>
+      <section class="controls" aria-label="Управление просмотром">
+        <label><input id="enabled" type="checkbox" checked> Анимации включены</label>
+        <label><input id="active" type="checkbox" checked> Карточка активна и видима</label>
+        <label><input id="quiz" type="checkbox"> Режим проверки</label>
+        <button id="reveal" type="button" hidden>Раскрыть ответ</button>
+        <div class="buttons">
+          <button id="stop" type="button">Stop</button>
+          <button id="replay" type="button">Replay</button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="preview.js"></script>
+  </body>
+</html>

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B11",
+  "generatedAt": "2026-12-18T14:00:08.190Z",
+  "environment": {
+    "browser": "Chromium",
+    "version": "160.0.8195.19",
+    "playwright": "1.66.0"
+  },
+  "previewOnly": true,
+  "applicationRuntimeIntegrated": false,
+  "checks": [
+    {
+      "id": "ew-0117",
+      "posterFirst": true,
+      "delayMs": 400,
+      "stopAndReplay": true,
+      "reducedMotionAndVisibility": "poster-only before autoplay; reduced-motion and hidden-state interruption stop motion without auto-resume",
+      "activeQuizRevealFallback": true,
+      "finalFrameHeld": true
+    },
+    {
+      "id": "ew-0118",
+      "posterFirst": true,
+      "delayMs": 400,
+      "stopAndReplay": true,
+      "reducedMotionAndVisibility": "poster-only before autoplay; reduced-motion and hidden-state interruption stop motion without auto-resume",
+      "activeQuizRevealFallback": true,
+      "finalFrameHeld": true
+    }
+  ],
+  "resolutionSelections": [
+    {
+      "cssSize": 240,
+      "dpr": 2,
+      "selectedWidth": 512,
+      "onlySelectedVariantFetched": true
+    },
+    {
+      "cssSize": 240,
+      "dpr": 3,
+      "selectedWidth": 768,
+      "onlySelectedVariantFetched": true
+    },
+    {
+      "cssSize": 240,
+      "dpr": 4,
+      "selectedWidth": 1024,
+      "onlySelectedVariantFetched": true
+    }
+  ],
+  "activeSceneSwitch": {
+    "passed": true,
+    "concurrentScenesObserved": 1
+  },
+  "screenshots": [
+    {
+      "path": "assets/batches/B11/v1/qa/animation-ew-0117-mid.png",
+      "sha256": "fc683e0acf83f96cad7d93b1668a20f8d8b324da616e1b364bd8e481b85e3096",
+      "moment": "motion"
+    },
+    {
+      "path": "assets/batches/B11/v1/qa/animation-ew-0117-final.png",
+      "sha256": "3fcbc4103d71fbb7f247115e4111fce6b05e880503473d2416cca0a572d9a585",
+      "moment": "terminal hold"
+    },
+    {
+      "path": "assets/batches/B11/v1/qa/animation-ew-0118-mid.png",
+      "sha256": "6fa0908fa7166b0917169ffc8838e96b6f20f436f113d0a29f1a3a7ff7c071f4",
+      "moment": "motion"
+    },
+    {
+      "path": "assets/batches/B11/v1/qa/animation-ew-0118-final.png",
+      "sha256": "d41b2d9910181bc5f6543c6c1c8b8cfd7b98ec219d0aa3f5c1a7a427cae8f2f8",
+      "moment": "terminal hold"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Это QA development-only preview-контроллера и raster candidates, не интеграционный тест приложения.",
+    "Физические iOS/Android устройства и Telegram WebView не проверялись."
+  ]
+}
