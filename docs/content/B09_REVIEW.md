@@ -1,6 +1,6 @@
 # B09 — статические кандидаты на проверку
 
-Партия содержит 14 WebP-кандидатов из утверждённого brief B09. Все файлы находятся вне `app/public`; статус — `pending-owner-review`. Независимая проверка и SHA-bound решение владельца ещё не выполнены. Импорт не выполнялся.
+Партия содержит 14 WebP-кандидатов из утверждённого brief B09. Все файлы находятся вне `app/public`; статус — `pending-owner-review`. Независимый ChatGPT Review принял 14/14 на точном HEAD `b992f2ec7c5726b315e6f3d39412dd329d5f034b`; отдельное owner SHA-bound решение ещё не выполнено. Импорт не выполнялся.
 
 ## Состав и визуальный QA
 
@@ -105,6 +105,10 @@
 [Открыть WebP](../../assets/batches/B09/v1/review-webp/ew-0100.webp) · SHA-256: `1be3f06865811ba0b0e35b8ea38414ba2fac72c6857bef8511d27742d0b27408`
 
 ![ew-0100 want](../../assets/batches/B09/v1/review-webp/ew-0100.webp)
+
+## Независимая проверка
+
+Итог: **ACCEPT 14/14**. Сверены точные SHA, Visual Style v1 и все три пары. Полная оценка reviewer: [codex/reviews/002b-b09-static-review.md](../../codex/reviews/002b-b09-static-review.md). Owner approval остаётся pending.
 
 ## Статус решения
 

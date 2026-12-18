@@ -35,11 +35,83 @@
     "outputDirectory": "Candidate source, master, WebP, provenance and QA remain under assets/batches/B09/v1, outside app/public. No production static manifest or catalog changed."
   },
   "independentReview": {
-    "status": "pending",
-    "reviewer": "ChatGPT",
-    "reviewedHead": null,
-    "reviewPackage": "docs/content/B09_REVIEW.md",
-    "candidates": []
+    "status": "accepted",
+    "reviewer": "Independent ChatGPT Review",
+    "reviewedHead": "b992f2ec7c5726b315e6f3d39412dd329d5f034b",
+    "reviewDocument": "codex/reviews/002b-b09-static-review.md",
+    "reviewedOn": "2026-12-18",
+    "candidates": [
+      {
+        "id": "ew-0086",
+        "webpSha256": "4884baaa32b4279f3e32cf16023eae57599cfd586977c55533816c75611542b0",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0088",
+        "webpSha256": "7f8a800a90bc5687defdea86d3ea1db14843023880b9aca73aa174e774842a95",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0089",
+        "webpSha256": "d21fa18998215c77d878f28760b0f2deab62de9ae73c68ec23cc4a620526944c",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0090",
+        "webpSha256": "6392a0ab9b0e640ebbaa8a0b78a3aae50acfc7e7944bfa2b09617bb226455464",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0091",
+        "webpSha256": "b7318f76ae0a2099efc50875c64c8e7a4c77bac2f284a608ac3cbeb0779cd1ef",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0092",
+        "webpSha256": "e99b6169cfe8f4ec06ff93de9372e9189967b5884985fc0ff36ca52aa256b1dc",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0093",
+        "webpSha256": "211c459885760edc3fbfa10c30e6c51cab911ce79a5dfafa57f4110dcc39315f",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0094",
+        "webpSha256": "2e8bc325b13f6bc946ca4bf14405ef11a419f0c7a5ddea87b23dcb39890965df",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0095",
+        "webpSha256": "23c6ac2a64ecafbcd621f53412150eab77c93c60de0551988e2d5f82ebd6d733",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0096",
+        "webpSha256": "26ddf3898be248a28451145d5379b843a5bfcab86b9912f52662cd21bfb6323b",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0097",
+        "webpSha256": "3c4c22418e2e67a33bb84384702caa9df622d532a4b637942d1c0ee3cb434ed2",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0098",
+        "webpSha256": "797bae8d6ec6f04e1f9949307c7b0ef174d894bcfb400b73c2bed699e1964de5",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0099",
+        "webpSha256": "b198075e2cc3a280bd4af5d4789ed09d8f4603ba93bfe166b2f3249e5db2ea0d",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0100",
+        "webpSha256": "1be3f06865811ba0b0e35b8ea38414ba2fac72c6857bef8511d27742d0b27408",
+        "decision": "ACCEPT"
+      }
+    ]
   },
   "summary": {
     "candidateCount": 14,
@@ -168,7 +240,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0088",
@@ -279,7 +352,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0089",
@@ -397,7 +471,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0090",
@@ -508,7 +583,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0091",
@@ -626,7 +702,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0092",
@@ -737,7 +814,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0093",
@@ -855,7 +933,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0094",
@@ -973,7 +1052,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0095",
@@ -1091,7 +1171,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0096",
@@ -1202,7 +1283,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0097",
@@ -1320,7 +1402,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0098",
@@ -1431,7 +1514,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0099",
@@ -1549,7 +1633,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     },
     {
       "id": "ew-0100",
@@ -1660,7 +1745,8 @@
         "reviewedAt": null,
         "decisionDocument": null,
         "notes": null
-      }
+      },
+      "independentReview": "accepted"
     }
   ]
 }
