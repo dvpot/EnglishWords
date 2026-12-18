@@ -37,7 +37,7 @@
   "independentReview": {
     "status": "accepted",
     "reviewer": "Independent ChatGPT Review",
-    "reviewedHead": "b992f2ec7c5726b315e6f3d39412dd329d5f034b",
+    "reviewedHead": "e1e57297eb2abb3083f1efffc1a5c65192be980f",
     "reviewDocument": "codex/reviews/002b-b09-static-review.md",
     "reviewedOn": "2026-12-18",
     "candidates": [
@@ -179,7 +179,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Персонаж ест яблоко; предмет и жест находятся в центре кадра.",
         "readableCssPx": [
           160,
@@ -291,7 +291,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Спящий человек под одеялом и луна в окне задают значение sleep.",
         "readableCssPx": [
           160,
@@ -403,7 +403,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Обычный шаг, бирюзовая одежда и небольшой парк; сцена вписана в поля.",
         "readableCssPx": [
           160,
@@ -522,7 +522,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Бег отличает поднятое колено и фаза полёта; палитра и персонаж согласованы с walk.",
         "readableCssPx": [
           160,
@@ -634,7 +634,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Посадка на стул читается по позе и контакту с сиденьем.",
         "readableCssPx": [
           160,
@@ -753,7 +753,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Вертикальная поза рядом со стулом ясно отличается от sit.",
         "readableCssPx": [
           160,
@@ -865,7 +865,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Руки поднимают крышку коробки; действие и предмет различимы.",
         "readableCssPx": [
           160,
@@ -984,7 +984,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Руки опускают крышку на коробку; финал пары отличается от open, без стрелок.",
         "readableCssPx": [
           160,
@@ -1103,7 +1103,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Покупатель, хлеб и обмен монет у стойки читаются как покупка; валютных знаков нет.",
         "readableCssPx": [
           160,
@@ -1222,7 +1222,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Один человек помогает другому нести небольшую коробку.",
         "readableCssPx": [
           160,
@@ -1334,7 +1334,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Взрослый работает за столом с ноутбуком; экран без читаемого текста.",
         "readableCssPx": [
           160,
@@ -1453,7 +1453,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Два человека и мяч делают игру понятной; в кадре одно основное действие.",
         "readableCssPx": [
           160,
@@ -1565,7 +1565,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Руки находятся под краном; мыло и вода помогают прочитать мытьё.",
         "readableCssPx": [
           160,
@@ -1684,7 +1684,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "self-reviewed; independent review pending",
+        "reviewStatus": "independent review accepted; owner SHA-bound approval pending",
         "notes": "Человек смотрит на банан в облачке мысли; текст в облачке отсутствует.",
         "readableCssPx": [
           160,
