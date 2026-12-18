@@ -82,8 +82,8 @@ Push CI [#50231096134](https://github.com/dvpot/EnglishWords/actions/runs/502310
 Активное задание Codex — [B09 actions](../codex/tasks/002b-b09-actions.md), brief — [B09_ACTIONS.md](content/B09_ACTIONS.md), 14 static candidates. B08 SVG/GIF не импортированы. PR #2 остаётся draft; main, merge, release, deploy и публикация в Telegram не менялись.
 
 
-## Контрольная точка 18.12.2026 — B09 Review принят, ожидание owner SHA decision
+## Контрольная точка 18.12.2026 — B09 Review принят, ожидается SHA-bound решение владельца
 
 B09 подготовлена: 14 статических WebP `ew-0086`, `ew-0088`–`ew-0100`. Независимый Review ACCEPT 14/14; SHA-256 фактических WebP совпали 14/14. Production manifest остаётся 90 approved / 60 planned; все B09 статусы остаются planned, кандидатные ресурсы вне app/public. Владелец должен принять отдельное решение по точным SHA из [Review-пакета](content/B09_REVIEW.md); импорт не выполнен.
 
-Предыдущие animation prototypes `ew-0089 walk` и `ew-0093 open` помечены superseded из-за несовпадения сцены с новой статикой. Новые animation assets B09 не создавались. Следующий шаг — owner decision, штатный import и post-import Review; B10 не активировать до завершения этого цикла. PR #2 остаётся open/draft; merge/release/deploy/Telegram publication не выполнялись.
+Предыдущие animation prototypes `ew-0089 walk` и `ew-0093 open` помечены superseded из-за несовпадения сцены с новой статикой. Новые animation assets B09 не создавались. Следующий шаг — решение владельца, штатный импорт и post-import Review; B10 не активировать до завершения этого цикла. PR #2 остаётся open/draft; merge/release/deploy/Telegram publication не выполнялись.
