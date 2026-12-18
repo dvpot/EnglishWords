@@ -112,36 +112,36 @@ try {
   collect(page);
   const requests = [];
   page.on('request', (request) => requests.push(request.url()));
-  await page.goto(`${baseUrl}${previewUrlPath}?id=ew-0074`, { waitUntil: 'domcontentloaded' });
+  await page.goto(`${baseUrl}${previewUrlPath}?id=ew-0149`, { waitUntil: 'domcontentloaded' });
   await waitForApp(page);
   await page.waitForFunction(() => window.__animationPilot.state === 'animated-webp', null, { timeout: 5000 });
-  const giveRaster = entryById.get('ew-0074').prototypes.raster[0];
-  assert.ok(selectedAnimationUrls(requests).some((url) => url.includes('ew-0074-512-q82-one-shot.webp')),
-    'give should load its single native-resolution animation at 240 CSS px and DPR 3');
+  const upRaster = entryById.get('ew-0149').prototypes.raster[0];
+  assert.ok(selectedAnimationUrls(requests).some((url) => url.includes('ew-0149-512-q82-one-shot.webp')),
+    'up should load its single native-resolution animation at 240 CSS px and DPR 3');
   assert.equal(selectedAnimationUrls(requests).length, 1, 'the active card alone should request an animation');
-  await page.waitForTimeout(giveRaster.durationMs + 100);
-  const finalGiveHash1 = await screenshotSha(page);
+  await page.waitForTimeout(upRaster.durationMs + 100);
+  const finalUpHash1 = await screenshotSha(page);
   await page.waitForTimeout(300);
-  const finalGiveHash2 = await screenshotSha(page);
-  assert.equal(finalGiveHash1, finalGiveHash2, 'give one-shot must hold the changed ownership state');
-  const finalGiveState = { frameHash: finalGiveHash1, status: await page.locator('#status').textContent() };
+  const finalUpHash2 = await screenshotSha(page);
+  assert.equal(finalUpHash1, finalUpHash2, 'up one-shot must hold the final upward position');
+  const finalUpState = { frameHash: finalUpHash1, status: await page.locator('#status').textContent() };
   await page.locator('#pause').click();
   assert.equal(await page.evaluate(() => window.__animationPilot.state), 'poster');
   await page.waitForTimeout(500);
   assert.equal(selectedAnimationUrls(requests).length, 1, 'pause must not schedule another animation request');
   await page.locator('#replay').click();
   await page.waitForFunction(() => window.__animationPilot.state === 'animated-webp', null, { timeout: 5000 });
-  checks.push({ name: 'give-webp-one-shot-hold-pause-replay', passed: true, loopCount: giveRaster.loopCount,
-    durationMs: giveRaster.durationMs, networkAnimationRequestsAfterReplay: selectedAnimationUrls(requests).length });
+  checks.push({ name: 'up-webp-one-shot-hold-pause-replay', passed: true, loopCount: upRaster.loopCount,
+    durationMs: upRaster.durationMs, networkAnimationRequestsAfterReplay: selectedAnimationUrls(requests).length });
 
   await page.locator('#pause').click();
   await page.locator('#mode-select').selectOption('css-sprite');
   await page.locator('#replay').click();
   await page.waitForFunction(() => window.__animationPilot.state === 'css-sprite', null, { timeout: 5000 });
-  const giveSprite = entryById.get('ew-0074').prototypes.sprite;
-  const spriteDurations = giveSprite.frameDurationsMs;
+  const upSprite = entryById.get('ew-0149').prototypes.sprite;
+  const spriteDurations = upSprite.frameDurationsMs;
   const spriteDurationMs = spriteDurations.reduce((sum, value) => sum + value, 0);
-  assert.deepEqual(spriteDurations, [300, 350, 450, 1400], 'give sprite must use the reviewed manifest frame durations');
+  assert.deepEqual(spriteDurations, [300, 350, 450, 1400], 'up sprite must use the reviewed manifest frame durations');
   const cumulativeBoundaries = [];
   for (const duration of spriteDurations.slice(0, -1)) {
     cumulativeBoundaries.push((cumulativeBoundaries.at(-1) ?? 0) + duration);
@@ -150,7 +150,7 @@ try {
   const cssTimeline = await page.evaluate(() => {
     const animation = [...document.querySelector('#sprite-image').getAnimations()]
       .find((candidate) => candidate.animationName === 'sprite-sequence');
-    if (!animation) throw new Error('give CSS sprite animation is missing');
+    if (!animation) throw new Error('up CSS sprite animation is missing');
     return { durationMs: animation.effect.getTiming().duration,
       offsets: animation.effect.getKeyframes().map(({ offset }) => offset) };
   });
@@ -162,7 +162,7 @@ try {
     const state = await page.evaluate((time) => {
       const image = document.querySelector('#sprite-image');
       const animation = [...image.getAnimations()].find((candidate) => candidate.animationName === 'sprite-sequence');
-      if (!animation) throw new Error('give CSS sprite animation disappeared during timeline sampling');
+      if (!animation) throw new Error('up CSS sprite animation disappeared during timeline sampling');
       animation.pause();
       animation.currentTime = time;
       const bounds = document.querySelector('#sprite-viewport').getBoundingClientRect();
@@ -175,13 +175,13 @@ try {
     return { ...state, screenshotSha256: sha256(screenshot) };
   };
 
-  const firstSpriteFrame = await captureSpriteAt(0, 'give-frame-01.png');
+  const firstSpriteFrame = await captureSpriteAt(0, 'up-frame-01.png');
   assert.equal(firstSpriteFrame.frameIndex, 0, 'sprite must begin on frame 1');
   const spriteBoundaryChecks = [];
   for (let index = 0; index < cumulativeBoundaries.length; index += 1) {
     const boundaryMs = cumulativeBoundaries[index];
     const before = await captureSpriteAt(boundaryMs - 5);
-    const after = await captureSpriteAt(boundaryMs + 5, `give-frame-${String(index + 2).padStart(2, '0')}.png`);
+    const after = await captureSpriteAt(boundaryMs + 5, `up-frame-${String(index + 2).padStart(2, '0')}.png`);
     assert.equal(before.frameIndex, index, `frame ${index + 1} must remain visible 5 ms before ${boundaryMs} ms`);
     assert.equal(after.frameIndex, index + 1, `frame ${index + 2} must appear 5 ms after ${boundaryMs} ms`);
     assert.notEqual(before.screenshotSha256, after.screenshotSha256, `sprite pixels must change at ${boundaryMs} ms`);
@@ -189,7 +189,7 @@ try {
       beforeSha256: before.screenshotSha256, afterSha256: after.screenshotSha256 });
   }
   const spriteAtEnd = await captureSpriteAt(spriteDurationMs);
-  const spriteAfterEnd = await captureSpriteAt(spriteDurationMs + 500, 'give-frame-04-terminal.png');
+  const spriteAfterEnd = await captureSpriteAt(spriteDurationMs + 500, 'up-frame-04-terminal.png');
   assert.equal(spriteAtEnd.frameIndex, 3, 'CSS sprite must finish on frame 4');
   assert.equal(spriteAfterEnd.frameIndex, 3, 'CSS sprite must retain frame 4 after the manifest duration');
   assert.equal(spriteAfterEnd.screenshotSha256, spriteAtEnd.screenshotSha256, 'CSS sprite terminal hold must be visually stable');
@@ -220,8 +220,8 @@ try {
   }), 3, 'replayed sprite must finish at frame 4');
   await page.waitForTimeout(300);
   assert.equal(spriteReplayFinalHash, await screenshotSha(page, '#sprite-viewport'), 'replay must hold the terminal frame');
-  checks.push({ name: 'give-css-sprite-same-artwork-state-transition', passed: true,
-    animatedWebpBytes: giveRaster.bytes, cssSpriteBytes: giveSprite.bytes, frameDurationsMs: spriteDurations,
+  checks.push({ name: 'up-css-sprite-timeline-and-terminal-hold', passed: true,
+    animatedWebpBytes: upRaster.bytes, cssSpriteBytes: upSprite.bytes, frameDurationsMs: spriteDurations,
     durationMs: spriteDurationMs, cssKeyframeOffsets: cssTimeline.offsets, boundaryToleranceMs: 5,
     boundaryChecks: spriteBoundaryChecks, terminalFrameHeld: true,
     stopReturnsToPoster: true, replayStartsAtFrameOne: true, replayFinalSha256: spriteReplayFinalHash });
@@ -255,7 +255,7 @@ try {
       sceneChecks.push({ id, loopingGait: true });
     }
   }
-  checks.push({ name: 'give-walk-open-up-semantic-art-movement', passed: true, scenes: sceneChecks });
+  checks.push({ name: 'active-scenes-semantic-art-movement', passed: true, scenes: sceneChecks });
 
   await page.locator('#word-select').selectOption('ew-0040');
   await page.locator('#mode-select').selectOption('trusted-svg');
@@ -328,9 +328,16 @@ try {
   assert.equal(await page.locator('#replay').isDisabled(), true, 'static-only drink must not expose motion');
   await page.locator('#word-select').selectOption('ew-0119');
   assert.equal(await page.locator('#replay').isDisabled(), true, 'full remains static so animation does not imply filling');
+  const requestsBeforeSuperseded = selectedAnimationUrls(requests).length;
+  await page.locator('#word-select').selectOption('ew-0074');
+  await page.waitForFunction(() => document.querySelector('#poster').naturalWidth === 512);
+  assert.equal(await page.evaluate(() => window.__animationPilot.state), 'poster');
+  assert.equal(await page.locator('#replay').isDisabled(), true, 'superseded give prototype must remain static');
+  assert.equal(selectedAnimationUrls(requests).length, requestsBeforeSuperseded, 'superseded give must not request animation');
+  checks.push({ name: 'superseded-give-stays-static', passed: true });
   checks.push({ name: 'static-and-rejected-scenes-remain-static', passed: true });
 
-  await page.locator('#word-select').selectOption('ew-0074');
+  await page.locator('#word-select').selectOption('ew-0149');
   await page.locator('#mode-select').selectOption('animated-webp');
   await page.waitForFunction(() => window.__animationPilot.state === 'animated-webp', null, { timeout: 5000 });
   await page.evaluate(() => {
@@ -359,7 +366,7 @@ try {
   const reducedPage = await reducedContext.newPage(); collect(reducedPage);
   const reducedRequests = [];
   reducedPage.on('request', (request) => reducedRequests.push(request.url()));
-  await reducedPage.goto(`${baseUrl}${previewUrlPath}?id=ew-0074`, { waitUntil: 'domcontentloaded' });
+  await reducedPage.goto(`${baseUrl}${previewUrlPath}?id=ew-0149`, { waitUntil: 'domcontentloaded' });
   await waitForApp(reducedPage); await reducedPage.waitForTimeout(850);
   assert.equal(await reducedPage.evaluate(() => window.__animationPilot.state), 'poster');
   assert.equal(selectedAnimationUrls(reducedRequests).length, 0, 'reduced motion must prevent animation requests');
@@ -372,7 +379,7 @@ try {
   const hiddenPage = await initiallyHiddenContext.newPage(); collect(hiddenPage);
   const hiddenRequests = [];
   hiddenPage.on('request', (request) => hiddenRequests.push(request.url()));
-  await hiddenPage.goto(`${baseUrl}${previewUrlPath}?id=ew-0074`, { waitUntil: 'domcontentloaded' });
+  await hiddenPage.goto(`${baseUrl}${previewUrlPath}?id=ew-0149`, { waitUntil: 'domcontentloaded' });
   await waitForApp(hiddenPage); await hiddenPage.waitForTimeout(800);
   assert.equal(await hiddenPage.evaluate(() => window.__animationPilot.state), 'poster');
   assert.equal(selectedAnimationUrls(hiddenRequests).length, 0, 'initially hidden document must not schedule a raster request');
@@ -389,7 +396,7 @@ try {
   const delayedPage = await delayedContext.newPage(); collect(delayedPage);
   const delayedRequests = [];
   delayedPage.on('request', (request) => delayedRequests.push(request.url()));
-  await delayedPage.goto(`${baseUrl}${previewUrlPath}?id=ew-0074`, { waitUntil: 'domcontentloaded' });
+  await delayedPage.goto(`${baseUrl}${previewUrlPath}?id=ew-0149`, { waitUntil: 'domcontentloaded' });
   await waitForApp(delayedPage);
   await delayedPage.evaluate(() => {
     Object.defineProperty(document, 'hidden', { configurable: true, value: true });
@@ -412,10 +419,10 @@ try {
   let slowRouteStarted;
   const slowStarted = new Promise((resolveStarted) => { slowRouteStarted = resolveStarted; });
   const holdRoute = new Promise((resolveRoute) => { releaseSlowRoute = resolveRoute; });
-  await slowPage.route('**/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp', async (route) => {
+  await slowPage.route('**/assets/animation-pilot/v2/animated/ew-0149-512-q82-one-shot.webp', async (route) => {
     slowRouteStarted(); await holdRoute; await route.continue();
   });
-  await slowPage.goto(`${baseUrl}${previewUrlPath}?id=ew-0074`, { waitUntil: 'domcontentloaded' });
+  await slowPage.goto(`${baseUrl}${previewUrlPath}?id=ew-0149`, { waitUntil: 'domcontentloaded' });
   await waitForApp(slowPage);
   await slowStarted;
   await slowPage.locator('#word-select').selectOption('ew-0087');
@@ -429,8 +436,8 @@ try {
 
   const failureContext = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
   const failurePage = await failureContext.newPage(); collect(failurePage, { expectedAnimationFailure: true });
-  await failurePage.route('**/assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp', (route) => route.abort());
-  await failurePage.goto(`${baseUrl}${previewUrlPath}?id=ew-0074`, { waitUntil: 'domcontentloaded' });
+  await failurePage.route('**/assets/animation-pilot/v2/animated/ew-0149-512-q82-one-shot.webp', (route) => route.abort());
+  await failurePage.goto(`${baseUrl}${previewUrlPath}?id=ew-0149`, { waitUntil: 'domcontentloaded' });
   await waitForApp(failurePage);
   await failurePage.waitForFunction(() => document.querySelector('#status').textContent.includes('не загрузилась'), null, { timeout: 5000 });
   const firstFailure = await failurePage.locator('#status').textContent();
@@ -444,7 +451,7 @@ try {
   const quizPage = await quizContext.newPage(); collect(quizPage);
   const quizRequests = [];
   quizPage.on('request', (request) => quizRequests.push(request.url()));
-  await quizPage.goto(`${baseUrl}${previewUrlPath}?id=ew-0074`, { waitUntil: 'domcontentloaded' });
+  await quizPage.goto(`${baseUrl}${previewUrlPath}?id=ew-0149`, { waitUntil: 'domcontentloaded' });
   await waitForApp(quizPage);
   await quizPage.locator('#quiz-mode').check();
   await quizPage.waitForTimeout(650);
@@ -457,7 +464,7 @@ try {
     ariaLabel: select.getAttribute('aria-label'), options: [...select.options].map((option) => option.textContent).join(' '),
   }));
   assert.equal(selectEvidence.ariaLabel, 'Выбрать карточку');
-  assert.ok(!/give|давать/i.test(selectEvidence.options), 'quiz selector must not name the answer');
+  assert.ok(!/up|давать/i.test(selectEvidence.options), 'quiz selector must not name the answer');
   assert.equal(selectedAnimationUrls(quizRequests).length, 0, 'quiz mode must not preload before revealing the answer');
   assert.equal(await quizPage.locator('#replay').isDisabled(), true);
   await quizPage.locator('#reveal-answer').click();
