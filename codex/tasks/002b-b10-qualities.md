@@ -1,6 +1,6 @@
 # Task 002B-B10 — качества
 
-**Статус: активен после завершения B09 post-import Review. Исполнитель: Codex.** Ветка `task/002-content-production`, PR #2 open/draft. Источник истины — GitHub.
+**Статус: завершён после post-import Review ACCEPT 15/15 на точном HEAD `ca0825aab1cfd6f431f420e2991f414c9d046a2e`. Исполнитель: Codex.** Ветка `task/002-content-production`, PR #2 open/draft. Источник истины — GitHub.
 
 ## Цель
 
@@ -24,3 +24,10 @@
 - Каталог, IPA, примеры, `assets-v1.json` и ранее утверждённые бинарные файлы не менялись.
 - Review-пакет показывает сами изображения, содержит прямые ссылки и имеет точный candidate HEAD; CI успешен на этой ревизии.
 - Статика остаётся вне production до SHA-bound решения владельца; PR #2 остаётся open/draft.
+
+
+## Итог B10 (18.12.2026)
+
+Все критерии выполнены. Владелец утвердил 15 точных WebP SHA; importer добавил 15/15 файлов и обновил только B10 production rows. Post-import Review ACCEPT 15/15 подтвердил побайтное совпадение кандидатов и production copies, manifest — 119 approved / 31 planned, прежние production rows не изменены. Push и PR CI на import HEAD успешны: 105/105 тестов, content validation 150/150. Подробности: [отчёт](../reports/002b-b10.md), [post-import Review](../reviews/002b-b10-import-review.md).
+
+Следующее задание — [B11 qualities](002b-b11-qualities.md), brief: [B11_QUALITIES.md](../../docs/content/B11_QUALITIES.md). PR #2 остаётся open/draft; merge, release, deploy и публикация в Telegram не выполнялись.

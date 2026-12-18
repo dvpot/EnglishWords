@@ -3,7 +3,7 @@
   "batchId": "B10",
   "batchName": "qualities",
   "revision": "1",
-  "status": "candidate-review-pending-owner-approval",
+  "status": "imported-to-production",
   "generatedOn": "2026-12-18",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -189,7 +189,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Красная модель мяча согласуется с утверждённым ew-0101. Ближний маленький мяч различим рядом с крупным при 160 CSS px; сравнение дополнительно проверено бок о бок.",
         "readableCssPx": [
           160,
@@ -304,7 +304,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Длинный карандаш полностью помещается в кадр; пара с ew-0104 читается по длине при малом размере.",
         "readableCssPx": [
           160,
@@ -418,7 +418,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Короткий карандаш сохраняет модель и ракурс ew-0103; разница длины ясна без подписей.",
         "readableCssPx": [
           160,
@@ -533,7 +533,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Книга выглядит чистой и неиспользованной; обложка не содержит текста и символов.",
         "readableCssPx": [
           160,
@@ -647,7 +647,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Возраст показан мягким выцветанием и закруглёнными уголками. Книга остаётся целой и чистой; различие с ew-0105 умеренное и намеренно не преувеличено.",
         "readableCssPx": [
           160,
@@ -762,7 +762,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Яблоко выглядит свежим и целым; объект крупный и центрированный.",
         "readableCssPx": [
           160,
@@ -876,7 +876,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Пятно порчи на яблоке заметно рядом со свежим ew-0107 и остаётся не натуралистичным.",
         "readableCssPx": [
           160,
@@ -991,7 +991,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Пар над чашкой читается при малом размере и не закрывает предмет.",
         "readableCssPx": [
           160,
@@ -1105,7 +1105,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Прозрачный стакан и несколько кубиков льда различимы; пар отсутствует.",
         "readableCssPx": [
           160,
@@ -1220,7 +1220,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Радостное выражение читается по бровям и улыбке; персонаж центрирован.",
         "readableCssPx": [
           160,
@@ -1334,7 +1334,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Грустное выражение читается по наклону бровей и рту; персонаж, кроп и одежда согласуются с ew-0111.",
         "readableCssPx": [
           160,
@@ -1449,7 +1449,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Чистая тарелка имеет ясные блики и ровную поверхность.",
         "readableCssPx": [
           160,
@@ -1563,7 +1563,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Остатки еды и следы соуса усилены относительно раннего варианта; контраст с ew-0113 виден при 160 CSS px, сцена остаётся аккуратной и неотталкивающей.",
         "readableCssPx": [
           160,
@@ -1678,7 +1678,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Простая головоломка имеет крупные элементы и очевидное свободное место для детали.",
         "readableCssPx": [
           160,
@@ -1792,7 +1792,7 @@
         "uniqueHashes": true
       },
       "visualQa": {
-        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review pending",
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
         "notes": "Более сложная головоломка сохраняет тему и композицию ew-0115, но использует сетку из 12 частей; отличие читается при малом размере.",
         "readableCssPx": [
           160,

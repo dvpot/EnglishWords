@@ -1,6 +1,6 @@
 # B10 — Review статических иллюстраций
 
-> Кандидаты B10 `ew-0102`–`ew-0116`. Все изображения ниже — реальные review WebP 512×512; нажмите на изображение или прямую ссылку, чтобы открыть файл. Пакет находится вне `app/public`; SHA-bound решение владельца и импорт ещё не выполнялись.
+> Кандидаты B10 `ew-0102`–`ew-0116`. Все изображения ниже — фактические review WebP 512×512; нажмите на изображение или прямую ссылку, чтобы открыть файл. Кандидаты и provenance сохранены в `assets/batches/B10/v1/`; утверждённые копии побайтно импортированы в `app/public/assets/vocabulary/` на HEAD `ca0825aab1cfd6f431f420e2991f414c9d046a2e`. SHA-bound решение владельца и post-import Review — ACCEPT 15/15.
 
 ## Обязательное сравнение: small и утверждённый big
 
@@ -153,4 +153,4 @@
 
 SHA/байты всех source PNG, master PNG и review WebP записаны в `assets/batches/B10/v1/manifest.json`; результаты QA — в `assets/batches/B10/v1/qa/`.
 
-**Статус решения:** SHA-bound approval владельца ожидается отдельно. До него production manifest не меняется, кандидаты в `app/public` не импортируются.
+**Итог:** владелец утвердил 15/15 WebP по точным SHA из [решения](B10_OWNER_DECISION.md). Импорт завершён; побайтное совпадение production-копий, SHA и manifest подтверждено post-import Review ACCEPT 15/15.

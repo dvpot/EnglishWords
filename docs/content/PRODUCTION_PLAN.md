@@ -1,6 +1,6 @@
 # Производство иллюстраций — Task 002B
 
-Статус: пилот, B01–B08 и Task 002C-A/B приняты; два утверждённых animation supplement учтены в отдельном manifest. B08 прошла post-import Review ACCEPT 15/15; Push/PR CI успешны. B09 v1: 14/14 WebP приняты владельцем по SHA, импортированы и прошли post-import Review ACCEPT 14/14 на `de0a5065c4ce3f1a47f60063954d92a4a19f075e`; Push/PR CI успешны. Production manifest — 104 approved / 46 planned. Активна B10 qualities, 15 ID; см. [задание Codex](../../codex/tasks/002b-b10-qualities.md), [brief](B10_QUALITIES.md) и [отчёт B09](../../codex/reports/002b-b09.md). Самостоятельное согласование ChatGPT для анимаций действует в границах [решения](ANIMATION_OWNER_DECISION.md). Производство разрешено; публикация требует отдельного разрешения владельца. Состав — starter-v1.json, машинная проекция — data/content/production-batches-v1.json.
+Статус на 18.12.2026: пилот, B01–B10 и Task 002C-A/B завершены; два утверждённых animation supplement учтены в отдельном manifest. B10 v1: 15/15 WebP приняты владельцем по точным SHA, импортированы и прошли post-import Review ACCEPT 15/15 на `ca0825aab1cfd6f431f420e2991f414c9d046a2e`. Production manifest — 119 approved / 31 planned; Push/PR CI успешны, 105/105 тестов. Активна B11 qualities, 4 ID; см. [задание Codex](../../codex/tasks/002b-b11-qualities.md) и [brief](B11_QUALITIES.md). ChatGPT review/approval будущих анимаций действует только в границах [решения владельца](ANIMATION_OWNER_DECISION.md). Производство разрешено; публикация требует отдельного разрешения владельца. Состав — starter-v1.json, машинная проекция — data/content/production-batches-v1.json.
 
 ## Этапы
 1. Решение владельца об утверждении общего стиля Visual Style v1 записано в `docs/content/IMAGE_STYLE_GUIDE.md` и Task 002.
@@ -47,3 +47,9 @@ B07 v1: 9/9 статических WebP приняты по делегирова
 ## Контрольная точка 18.12.2026 — B08 завершена, B09 активна
 
 B08: owner SHA approval, импорт 15/15, post-import Review ACCEPT 15/15, production manifest 90/60; Push/PR CI успешны. B09: 14 статических кандидатов `ew-0086`, `ew-0088`–`ew-0100`; отдельное задание — [002B-B09](../../codex/tasks/002b-b09-actions.md).
+
+## Контрольная точка 18.12.2026 — B10 завершена, B11 активна
+
+B10 v1 импортирована целиком после owner SHA approval; независимый post-import Review ACCEPT 15/15 подтвердил побайтное совпадение candidate и production WebP, manifest 119 approved / 31 planned и сохранность прежних 104 approved rows. Push/PR CI на import HEAD успешны: 105/105 тестов, 150/150 catalog entries/static assets, Browser QA. См. [post-import Review](../../codex/reviews/002b-b10-import-review.md) и [отчёт](../../codex/reports/002b-b10.md).
+
+Следующий ограниченный этап — [B11](../../codex/tasks/002b-b11-qualities.md): четыре качества `fast/slow/full/empty`. Для fast/slow задание также предусматривает animation candidates; full/empty остаются static-only. Статика ждёт отдельного owner SHA approval, animations проходят независимый ChatGPT Review в рамках делегированного решения. PR #2 остаётся draft, release gate закрыт; без merge, deploy и публикации.
