@@ -5,10 +5,10 @@
   "generatedAt": "2026-12-17T00:00:00Z",
   "lifecycle": "Только dev; не утверждено для production; все кандидаты вне app/public.",
   "baseline": {
-    "approvedStaticCount": 132,
-    "plannedCount": 18,
+    "approvedStaticCount": 141,
+    "plannedCount": 9,
     "pilotRosterCount": 9,
-    "staticManifestSha256": "94261ca5c9a8fb4e94cdcb7b22a5c6b15455c03480f178a167ad86240a3f1f89",
+    "staticManifestSha256": "ccdc8f1bd37b271307ededd334faf9a517da4fc21457560febc80f59ff17c49e",
     "approvedStaticResourcesUnchanged": true
   },
   "budgets": {

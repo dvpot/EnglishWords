@@ -18,7 +18,7 @@
 | ew-0139 | nine | 9 | 3 + 3 + 3 |
 | ew-0140 | ten | 10 | 4 + 3 + 3 |
 
-Все девять файлов — candidate-only: исходники, мастера и WebP находятся в `assets/batches/B13/v1/`; production manifest остаётся на 132 approved / 18 planned до отдельных Review и SHA-bound решения владельца.
+Текущий статус: все девять статических WebP прошли независимый Review, одобрены владельцем по exact SHA и импортированы; production manifest — 141 approved / 9 planned. Кандидатные исходники и мастера остаются в `assets/batches/B13/v1/`. Следующий gate — независимый post-import Review; B14 до его завершения не активировать.
 
 ## Композиция и происхождение
 
@@ -33,6 +33,6 @@
 - Просмотреть каждый кандидат при отображении 160×160 CSS px и DPR 2, 3 и 4; не подменять этим физический QA Telegram WebView.
 - Сверить фактические WebP, SHA-256SUMS, фон, формат, размеры, декодирование и ограничения payload.
 - Не менять `ew-0133`, его static SHA или `three-count.svg`; не создавать анимации в рамках B13.
-- Независимый ChatGPT Review должен быть привязан к точному candidate HEAD и каждому из девяти SHA. Только после отдельного решения владельца Codex может импортировать кандидатов.
+- Независимый ChatGPT Review привязан к exact candidate HEAD и каждому из девяти SHA; решение владельца зарегистрировано в [B13_OWNER_DECISION.md](B13_OWNER_DECISION.md). После штатного импорта требуется отдельный post-import Review ChatGPT.
 
 Пакет статического Review: [B13_REVIEW.md](B13_REVIEW.md). Отдельное решение по целесообразности будущего движения: [B13_ANIMATION_ASSESSMENT.md](B13_ANIMATION_ASSESSMENT.md).

@@ -1,6 +1,6 @@
 # B13 Numbers — пакет независимого Review
 
-**Статус:** визуальный Review ACCEPT 9/9 на HEAD `a844d3b86950bd56fc616b5f9f37d7cfa522d136`. Фактические SHA-256 пересчитаны воспроизводимым скриптом и сохранены в `assets/batches/B13/v1/qa/sha256-verification.json`; ожидаются окончательный технический Review и отдельное SHA-bound решение владельца. Импорт не выполнялся; production manifest — 132 approved / 18 planned.
+**Статус:** visual Review и окончательный технический Review ChatGPT — ACCEPT 9/9; владелец утвердил девять точных WebP SHA и решение записано в [PR #2 comment 7866774977](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7866774977). Штатный импорт выполнен и проверен на идемпотентность. Production manifest: 141 approved / 9 planned. Независимый post-import Review ожидается; до его ACCEPT B14 не активировать.
 
 ## Владелец / контекст
 
@@ -10,14 +10,13 @@ B12 закрыта после post-import Review ACCEPT 9/9; решение вл
 
 ChatGPT принял визуальную серию **ACCEPT 9/9** на HEAD `a844d3b86950bd56fc616b5f9f37d7cfa522d136`; запись владельца — [PR #2 comment 7853576918](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7853576918). Просмотрены фактические галереи Chromium при 160 CSS px и DPR 2/3/4. Подтверждены правильное количество яблок и разделение объектов; программная композиция из утверждённого мотива соответствует заданию. Утверждённый `ew-0133 three` нужно сохранить.
 
-Это визуальное ACCEPT не завершило технический SHA review: в исходном комментарии фактические байты WebP не пересчитывались. Codex выполнил воспроизводимый пересчёт на визуально принятом HEAD `a844d3b86950bd56fc616b5f9f37d7cfa522d136`:
+Визуальный ACCEPT дополнен независимой технической проверкой. ChatGPT подтвердил фактические байты на exact HEAD `f981a28b1be976423cc1ce786d603231c21fc0ea`: [Review ACCEPT 9/9](../../codex/reviews/002b-b13-static-review.md), зарегистрированный в [PR #2 comment 7866367124](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7866367124). Проверка Review включала фактические SHA-256 из GitHub API.
 
-- `npm run assets:b13:record-sha256` записывает результат; `npm run assets:b13:verify-sha256` повторно пересчитывает ресурсы и сверяет результат. Проверка SHA подключена к полному `npm run check`.
+- `npm run assets:b13:verify-sha256` поддерживает pre/post-import lifecycle и подключён к полному `npm run check`; `npm run assets:b13:record-sha256` записывает отдельный post-import результат без перезаписи исторического audit.
 - Фактические SHA **27/27** source/master/WebP ресурсов совпали с manifest, provenance и `SHA256SUMS`; девять WebP SHA в галерее совпали с manifest.
-- Все **38/38** записей в `SHA256SUMS` подтверждены по байтам. Сверены также утверждённый reference master, static `ew-0133 three` и его SVG-анимация.
-- Подробная запись: [sha256-verification.json](../../assets/batches/B13/v1/qa/sha256-verification.json), SHA-256 `01fb20081c2fa088e15998236bfd0ed1cf49c436195056a3b654a1ea41674596`. Сам файл результатов исключён из `SHA256SUMS`, чтобы не создавать самоссылочный хэш; скрипт проверки и manifest включены в список.
-
-Независимый окончательный технический Review и SHA-bound решение владельца ожидаются. До них импорт запрещён.
+- Регрессионные тесты покрывают pre/post lifecycle, неподтверждённые решения и SHA, подмену импортированных байтов, частичный импорт и последующее одобрение заранее запланированной строки.
+- Исходная проверка сохранена неизменной: [sha256-verification.json](../../assets/batches/B13/v1/qa/sha256-verification.json), SHA-256 `01fb20081c2fa088e15998236bfd0ed1cf49c436195056a3b654a1ea41674596`. Immutable production baseline сохранён в `qa/pre-b13-production-manifest.json`, SHA-256 `94261ca5c9a8fb4e94cdcb7b22a5c6b15455c03480f178a167ad86240a3f1f89`.
+- Актуальная проверка охватывает 27 candidate source/master/WebP ресурсов, девять production-копий, решения и checksum inventory. Результат: [sha256-lifecycle-post-import.json](../../assets/batches/B13/v1/qa/sha256-lifecycle-post-import.json).
 
 ## Результаты
 
@@ -85,6 +84,16 @@ ChatGPT принял визуальную серию **ACCEPT 9/9** на HEAD `a
 
 Подробный вывод: [B13_ANIMATION_ASSESSMENT.md](B13_ANIMATION_ASSESSMENT.md). Новые анимации не создавались. Это заключение не утверждает будущие animation assets.
 
+## Зарегистрированные решения и импорт
+
+Независимый технический Review ChatGPT — ACCEPT 9/9, комментарий PR #2 [7866367124](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7866367124). Владелец утвердил ровно девять перечисленных WebP по SHA из этого Review: [B13_OWNER_DECISION.md](B13_OWNER_DECISION.md), [PR #2 comment 7866774977](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7866774977).
+
+Штатный `assets:batch:import` выполнил dry-run для девяти ID, затем импортировал 9/9. Повторный запуск вернул все девять в `alreadyImported`, не изменив файлы. Production manifest содержит 150 строк: 141 approved / 9 planned. Все прежние 132 approved строки сохранены побайтно; production-копии совпадают с одобренными SHA. `ew-0133 three` static WebP и SVG-анимация сохранены.
+
+Полный локальный `npm run check` прошёл на Node.js 26.15.0: lifecycle SHA check — 27/27 candidate resources, 9/9 production copies и 55/55 inventory entries; тесты — 112/112; content validation — 150 entries и 150 static rows; animation validators v1/v2 и 002C-B успешны; legacy baseline — 82/82. Два draft build воспроизводимы, итоговый payload SHA-256 `135f125267b333be2229e0b6670e8715a3139764cfe6d5d55d03989774da911c`; Browser QA прошёл. Animation QA v1 — 9 assertions / 15 viewport / 9 resolution samples; v2 — 15 / 15 / 9; 002C-B — 10 checks / 126 mobile samples. Push/PR CI запускаются для импортированного состояния и будут добавлены после завершения.
+
+Следующий gate — независимый post-import Review ChatGPT. B14 пока не активна.
+
 ## Обязательное решение Review
 
-Проверить девять WebP по exact SHA выше и в галерее, проверить точное число яблок, различимость на малом размере, provenance, ограничения QA и неизменность `ew-0133`. Review привязать к candidate HEAD, указанному в PR #2; при любом изменении файла/HEAD, влияющем на кандидатов, повторно определить объём Review. До независимого ACCEPT и отдельного решения владельца production import запрещён.
+Для post-import Review сверить все девять production-файлов с одобренными SHA и candidate WebP, подтвердить 141/9, неизменность прежних 132 строк и `ew-0133`, изучить lifecycle report, regression tests, CI и ограничения QA. Review привязать к import HEAD из PR #2; при изменении ресурсов или production manifest заново определить объём проверки. До независимого post-import ACCEPT B14 не активировать.

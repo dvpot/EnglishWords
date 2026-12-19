@@ -28,33 +28,107 @@
     "outputDirectory": "Исходники, мастера, WebP и QA B13 находятся в assets/batches/B13/v1, вне app/public; production manifest не менялся."
   },
   "independentReview": {
-    "status": "pending",
+    "status": "accepted",
     "reviewer": "ChatGPT",
-    "reviewedHead": null,
-    "reviewDocument": null,
-    "reviewedAt": null,
-    "candidates": [],
-    "reviewPackage": "docs/content/B13_REVIEW.md"
+    "reviewedHead": "f981a28b1be976423cc1ce786d603231c21fc0ea",
+    "reviewDocument": "codex/reviews/002b-b13-static-review.md",
+    "reviewedAt": "2026-12-19T11:42:32Z",
+    "candidates": [
+      {
+        "id": "ew-0131",
+        "webpSha256": "0446ea998fdc04c5bf6d5982e1127987d46be64c4c11fe38187afcc93617c494"
+      },
+      {
+        "id": "ew-0132",
+        "webpSha256": "bf1c95ec20131808d8c17675ce217d9e709e669d7454c81161b940a860061368"
+      },
+      {
+        "id": "ew-0134",
+        "webpSha256": "8cc7f89c8920b548709fc5452cd3e6b26bed3d5435c82378b30e1e243e2fc399"
+      },
+      {
+        "id": "ew-0135",
+        "webpSha256": "ca63ef69f70eee3bf66c2abace5b890659d15884667660b81b4ac9a94e1f499c"
+      },
+      {
+        "id": "ew-0136",
+        "webpSha256": "087449bd929cdcf1aa88f407be1e327fb7a5f96ba0652c311b69f8702548a184"
+      },
+      {
+        "id": "ew-0137",
+        "webpSha256": "6cc7d5f22be2ef659f74d1427c7a2576de788c8341201ef4d926f55468ca1dbe"
+      },
+      {
+        "id": "ew-0138",
+        "webpSha256": "de7f1d5c31ad7e944a5e24126ddfeca58e5faad28d5c6f6acbfc096e09d42923"
+      },
+      {
+        "id": "ew-0139",
+        "webpSha256": "5fa9d969b1d88daae06ec76b6600b131c23ed037a42d7d74f52ce9a9906a5734"
+      },
+      {
+        "id": "ew-0140",
+        "webpSha256": "6580b483f9282d87f9f1a920f3afd0f22b6e51feef07afeae1d090c86483e0c3"
+      }
+    ]
   },
   "staticOwnerDecision": {
-    "status": "pending",
-    "reviewer": null,
-    "approvedAt": null,
-    "approvedHead": null,
-    "decisionDocument": null,
-    "approvedCandidateCount": 0,
-    "candidates": []
+    "status": "approved",
+    "reviewer": "Владелец проекта",
+    "approvedAt": "2026-12-19T12:08:26Z",
+    "approvedHead": "2db8123acdf4420f2ad9d7dd084a0dcdf0d0c46c",
+    "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+    "decisionComment": "https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7866774977",
+    "approvedCandidateCount": 9,
+    "candidates": [
+      {
+        "id": "ew-0131",
+        "webpSha256": "0446ea998fdc04c5bf6d5982e1127987d46be64c4c11fe38187afcc93617c494"
+      },
+      {
+        "id": "ew-0132",
+        "webpSha256": "bf1c95ec20131808d8c17675ce217d9e709e669d7454c81161b940a860061368"
+      },
+      {
+        "id": "ew-0134",
+        "webpSha256": "8cc7f89c8920b548709fc5452cd3e6b26bed3d5435c82378b30e1e243e2fc399"
+      },
+      {
+        "id": "ew-0135",
+        "webpSha256": "ca63ef69f70eee3bf66c2abace5b890659d15884667660b81b4ac9a94e1f499c"
+      },
+      {
+        "id": "ew-0136",
+        "webpSha256": "087449bd929cdcf1aa88f407be1e327fb7a5f96ba0652c311b69f8702548a184"
+      },
+      {
+        "id": "ew-0137",
+        "webpSha256": "6cc7d5f22be2ef659f74d1427c7a2576de788c8341201ef4d926f55468ca1dbe"
+      },
+      {
+        "id": "ew-0138",
+        "webpSha256": "de7f1d5c31ad7e944a5e24126ddfeca58e5faad28d5c6f6acbfc096e09d42923"
+      },
+      {
+        "id": "ew-0139",
+        "webpSha256": "5fa9d969b1d88daae06ec76b6600b131c23ed037a42d7d74f52ce9a9906a5734"
+      },
+      {
+        "id": "ew-0140",
+        "webpSha256": "6580b483f9282d87f9f1a920f3afd0f22b6e51feef07afeae1d090c86483e0c3"
+      }
+    ]
   },
   "summary": {
     "candidateCount": 9,
-    "independentReview": "pending",
-    "productionApproved": 132,
-    "productionPlanned": 18,
-    "newlyApproved": 0,
+    "independentReview": "accepted",
+    "productionApproved": 141,
+    "productionPlanned": 9,
+    "newlyApproved": 9,
     "previousApprovedUnchanged": 132,
-    "ownerApprovalRequired": true,
-    "ownerApprovalStatus": "pending",
-    "importStatus": "not-imported",
+    "ownerApprovalRequired": false,
+    "ownerApprovalStatus": "approved",
+    "importStatus": "imported",
     "animationCandidates": 0
   },
   "qa": {
@@ -70,8 +144,9 @@
     ],
     "objectCountVerification": "assets/batches/B13/v1/qa/object-count-results.json",
     "sha256VerificationScript": "assets/batches/B13/v1/verify-sha256.mjs",
-    "sha256VerificationResults": "assets/batches/B13/v1/qa/sha256-verification.json",
-    "ci": null
+    "sha256VerificationResults": "assets/batches/B13/v1/qa/sha256-lifecycle-post-import.json",
+    "ci": null,
+    "sha256HistoricalVerificationResults": "assets/batches/B13/v1/qa/sha256-verification.json"
   },
   "provenance": "assets/batches/B13/v1/provenance.json",
   "candidates": [
@@ -80,7 +155,7 @@
       "lemma": "one",
       "meaningRu": "один",
       "visualBrief": "Exactly 1 identical red apples",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "creationMethod": "programmatic",
       "background": {
         "targetHex": "#F7F8FA",
@@ -239,6 +314,15 @@
           "quality": 0.82,
           "inPublic": false
         }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0131.webp",
+        "reviewedFileSha256": "0446ea998fdc04c5bf6d5982e1127987d46be64c4c11fe38187afcc93617c494",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
       }
     },
     {
@@ -246,7 +330,7 @@
       "lemma": "two",
       "meaningRu": "два",
       "visualBrief": "Exactly 2 identical red apples",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "creationMethod": "programmatic",
       "background": {
         "targetHex": "#F7F8FA",
@@ -414,6 +498,15 @@
           "quality": 0.82,
           "inPublic": false
         }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0132.webp",
+        "reviewedFileSha256": "bf1c95ec20131808d8c17675ce217d9e709e669d7454c81161b940a860061368",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
       }
     },
     {
@@ -421,7 +514,7 @@
       "lemma": "four",
       "meaningRu": "четыре",
       "visualBrief": "Exactly 4 identical red apples",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "creationMethod": "programmatic",
       "background": {
         "targetHex": "#F7F8FA",
@@ -608,6 +701,15 @@
           "quality": 0.82,
           "inPublic": false
         }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0134.webp",
+        "reviewedFileSha256": "8cc7f89c8920b548709fc5452cd3e6b26bed3d5435c82378b30e1e243e2fc399",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
       }
     },
     {
@@ -615,7 +717,7 @@
       "lemma": "five",
       "meaningRu": "пять",
       "visualBrief": "Exactly 5 identical red apples",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "creationMethod": "programmatic",
       "background": {
         "targetHex": "#F7F8FA",
@@ -811,6 +913,15 @@
           "quality": 0.82,
           "inPublic": false
         }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0135.webp",
+        "reviewedFileSha256": "ca63ef69f70eee3bf66c2abace5b890659d15884667660b81b4ac9a94e1f499c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
       }
     },
     {
@@ -818,7 +929,7 @@
       "lemma": "six",
       "meaningRu": "шесть",
       "visualBrief": "Exactly 6 identical red apples",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "creationMethod": "programmatic",
       "background": {
         "targetHex": "#F7F8FA",
@@ -1023,6 +1134,15 @@
           "quality": 0.82,
           "inPublic": false
         }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0136.webp",
+        "reviewedFileSha256": "087449bd929cdcf1aa88f407be1e327fb7a5f96ba0652c311b69f8702548a184",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
       }
     },
     {
@@ -1030,7 +1150,7 @@
       "lemma": "seven",
       "meaningRu": "семь",
       "visualBrief": "Exactly 7 identical red apples",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "creationMethod": "programmatic",
       "background": {
         "targetHex": "#F7F8FA",
@@ -1244,6 +1364,15 @@
           "quality": 0.82,
           "inPublic": false
         }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0137.webp",
+        "reviewedFileSha256": "6cc7d5f22be2ef659f74d1427c7a2576de788c8341201ef4d926f55468ca1dbe",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
       }
     },
     {
@@ -1251,7 +1380,7 @@
       "lemma": "eight",
       "meaningRu": "восемь",
       "visualBrief": "Exactly 8 identical red apples",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "creationMethod": "programmatic",
       "background": {
         "targetHex": "#F7F8FA",
@@ -1474,6 +1603,15 @@
           "quality": 0.82,
           "inPublic": false
         }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0138.webp",
+        "reviewedFileSha256": "de7f1d5c31ad7e944a5e24126ddfeca58e5faad28d5c6f6acbfc096e09d42923",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
       }
     },
     {
@@ -1481,7 +1619,7 @@
       "lemma": "nine",
       "meaningRu": "девять",
       "visualBrief": "Exactly 9 identical red apples",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "creationMethod": "programmatic",
       "background": {
         "targetHex": "#F7F8FA",
@@ -1714,6 +1852,15 @@
           "quality": 0.82,
           "inPublic": false
         }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0139.webp",
+        "reviewedFileSha256": "5fa9d969b1d88daae06ec76b6600b131c23ed037a42d7d74f52ce9a9906a5734",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
       }
     },
     {
@@ -1721,7 +1868,7 @@
       "lemma": "ten",
       "meaningRu": "десять",
       "visualBrief": "Exactly 10 identical red apples",
-      "status": "candidate-static",
+      "status": "approved-by-owner",
       "creationMethod": "programmatic",
       "background": {
         "targetHex": "#F7F8FA",
@@ -1963,6 +2110,15 @@
           "quality": 0.82,
           "inPublic": false
         }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0140.webp",
+        "reviewedFileSha256": "6580b483f9282d87f9f1a920f3afd0f22b6e51feef07afeae1d090c86483e0c3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
       }
     }
   ]
