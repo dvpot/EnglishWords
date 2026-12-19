@@ -1,6 +1,6 @@
 # Task 002B-B13 — числительные
 
-Статус: B13 Numbers активна после закрытия B12. Подготовить и передать независимому ChatGPT Review девять статических candidate WebP: `ew-0131`, `ew-0132`, `ew-0134`–`ew-0140`. Основание активации: B12 post-import Review ACCEPT 9/9, зафиксирован владельцем в PR #2 comment [7852097881](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7852097881).
+Статус: B13 Numbers активна после закрытия B12. Независимый визуальный Review — ACCEPT 9/9 на HEAD `a844d3b86950bd56fc616b5f9f37d7cfa522d136`, запись: [PR #2 comment 7853576918](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7853576918). Codex выполняет воспроизводимую сверку фактических SHA-256; окончательный технический Review и отдельное SHA-bound решение владельца остаются обязательными до импорта. Подготовлены девять статических candidate WebP: `ew-0131`, `ew-0132`, `ew-0134`–`ew-0140`. Основание активации: B12 post-import Review ACCEPT 9/9, зафиксирован владельцем в PR #2 comment [7852097881](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7852097881).
 
 ## До начала
 

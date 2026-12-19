@@ -34,3 +34,5 @@ ff1104a03732b73bc900eaa92535b20ebe4aee1a7e90187a9b14febabefe8c58  assets/batches
 62a37aea96a219b6318d468eb6b731ad918a261bb24a3706b5189008eb34d966  assets/batches/B13/v1/qa/screenshots/gallery-160css-dpr4.png
 20d26d40b0397eca3c75fa123c2e653eefa5dc75e37cc3f9d9f57e52776795fe  assets/batches/B13/v1/prepare-candidates.mjs
 e6ac4908df08a4bf2ab86c95db08da7eae429da96cda537a7601709f996cc1a0  assets/batches/B13/v1/qa/browser-qa.mjs
+10b00a5c0eb320a42ed5fe93d24a1e972d0507258eed1d10407a01151466bb2f  assets/batches/B13/v1/manifest.json
+b6fcbff9ebcde44a8b44c4f9b1c3b68b2981e8b038a9fa5a085e87277fff37e0  assets/batches/B13/v1/verify-sha256.mjs

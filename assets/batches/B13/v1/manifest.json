@@ -69,6 +69,8 @@
       4
     ],
     "objectCountVerification": "assets/batches/B13/v1/qa/object-count-results.json",
+    "sha256VerificationScript": "assets/batches/B13/v1/verify-sha256.mjs",
+    "sha256VerificationResults": "assets/batches/B13/v1/qa/sha256-verification.json",
     "ci": null
   },
   "provenance": "assets/batches/B13/v1/provenance.json",
