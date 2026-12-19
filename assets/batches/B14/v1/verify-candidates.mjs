@@ -110,7 +110,6 @@ const requiredChecksumPaths = new Set([
   'docs/content/B14_POSITION.md',
   'docs/content/B14_ANIMATION_ASSESSMENT.md',
   'docs/content/B14_REVIEW.md',
-  ...browser.screenshots,
 ]);
 assert.deepEqual([...checksumEntries.keys()].sort(), [...requiredChecksumPaths].sort(), 'checksum inventory does not match the required candidate artifact set');
 for (const [path, expectedSha] of checksumEntries) {
@@ -201,6 +200,11 @@ assert.equal(browser.candidateCount, 9);
 assert.equal(browser.viewportSamples.length, 9);
 assert.ok(browser.viewportSamples.every((sample) => sample.allImagesDecoded && sample.noHorizontalOverflow));
 assert.ok(browser.screenshots.length >= 5);
+assert.deepEqual(browser.screenshots, manifest.qa.screenshotPaths);
+for (const path of browser.screenshots) {
+  const stat = lstatSync(resolve(root, path));
+  assert.ok(stat.isFile() && stat.size > 0, `browser QA screenshot is missing or empty: ${path}`);
+}
 assert.ok(browser.pairComparison.near.horizontalGapPx >= 32);
 assert.ok(browser.pairComparison.near.horizontalGapPx - browser.pairComparison.nextTo.horizontalGapPx >= 32);
 

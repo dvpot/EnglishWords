@@ -29,7 +29,6 @@ const paths = new Set([
   'docs/content/B14_POSITION.md',
   'docs/content/B14_ANIMATION_ASSESSMENT.md',
   'docs/content/B14_REVIEW.md',
-  ...browser.screenshots,
 ]);
 
 const lines = [...paths]

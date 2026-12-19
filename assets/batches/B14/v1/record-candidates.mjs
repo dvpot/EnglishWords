@@ -272,7 +272,6 @@ const inventory = [
   'docs/content/B14_POSITION.md',
   'docs/content/B14_ANIMATION_ASSESSMENT.md',
   'docs/content/B14_REVIEW.md',
-  ...browserQa.screenshots,
   'assets/batches/B14/v1/manifest.json',
   'assets/batches/B14/v1/provenance.json',
 ];
