@@ -1,0 +1,354 @@
+{
+  "generatedAt": "2026-12-17T18:26:50.018Z",
+  "browser": "Chromium 160.0.8195.19",
+  "playwright": "1.66.0",
+  "static": [
+    {
+      "cssSize": 160,
+      "dpr": 1,
+      "decodedImages": 27,
+      "candidates": 9,
+      "referenceImages": 2,
+      "horizontalOverflow": false,
+      "screenshot": "captures/mobile-160.png"
+    },
+    {
+      "cssSize": 200,
+      "dpr": 1,
+      "decodedImages": 27,
+      "candidates": 9,
+      "referenceImages": 2,
+      "horizontalOverflow": false,
+      "screenshot": "captures/mobile-200.png"
+    },
+    {
+      "cssSize": 240,
+      "dpr": 1,
+      "decodedImages": 27,
+      "candidates": 9,
+      "referenceImages": 2,
+      "horizontalOverflow": false,
+      "screenshot": "captures/mobile-240.png"
+    },
+    {
+      "cssSize": 512,
+      "dpr": 1,
+      "decodedImages": 27,
+      "candidates": 9,
+      "referenceImages": 2,
+      "horizontalOverflow": false,
+      "screenshot": "captures/mobile-512.png"
+    }
+  ],
+  "staticDpr": [
+    {
+      "cssSize": 240,
+      "dpr": 2,
+      "physicalDisplaySizePx": 480,
+      "sourceSizePx": 512,
+      "sourceToPhysicalScale": 1.067,
+      "decodedCandidates": 9,
+      "horizontalOverflow": false,
+      "screenshot": "captures/dpr-2-240.png"
+    },
+    {
+      "cssSize": 240,
+      "dpr": 3,
+      "physicalDisplaySizePx": 720,
+      "sourceSizePx": 512,
+      "sourceToPhysicalScale": 0.711,
+      "decodedCandidates": 9,
+      "horizontalOverflow": false,
+      "screenshot": "captures/dpr-3-240.png"
+    },
+    {
+      "cssSize": 240,
+      "dpr": 4,
+      "physicalDisplaySizePx": 960,
+      "sourceSizePx": 512,
+      "sourceToPhysicalScale": 0.533,
+      "decodedCandidates": 9,
+      "horizontalOverflow": false,
+      "screenshot": "captures/dpr-4-240.png"
+    }
+  ],
+  "animation": [
+    {
+      "scene": "rain",
+      "stoppedByReducedMotion": true,
+      "staticCompositionVisible": true,
+      "movingObjectsAt512": 5,
+      "testedResolutionSamples": 12,
+      "frameCount": 15,
+      "durationMs": 1500,
+      "posterPauseMs": 2000,
+      "fpsPreview": 10,
+      "framePaths": [
+        "animation-frames/rain-00.png",
+        "animation-frames/rain-01.png",
+        "animation-frames/rain-02.png",
+        "animation-frames/rain-03.png",
+        "animation-frames/rain-04.png",
+        "animation-frames/rain-05.png",
+        "animation-frames/rain-06.png",
+        "animation-frames/rain-07.png",
+        "animation-frames/rain-08.png",
+        "animation-frames/rain-09.png",
+        "animation-frames/rain-10.png",
+        "animation-frames/rain-11.png",
+        "animation-frames/rain-12.png",
+        "animation-frames/rain-13.png",
+        "animation-frames/rain-14.png"
+      ]
+    },
+    {
+      "scene": "snow",
+      "stoppedByReducedMotion": true,
+      "staticCompositionVisible": true,
+      "movingObjectsAt512": 4,
+      "testedResolutionSamples": 12,
+      "frameCount": 18,
+      "durationMs": 1800,
+      "posterPauseMs": 2000,
+      "fpsPreview": 10,
+      "framePaths": [
+        "animation-frames/snow-00.png",
+        "animation-frames/snow-01.png",
+        "animation-frames/snow-02.png",
+        "animation-frames/snow-03.png",
+        "animation-frames/snow-04.png",
+        "animation-frames/snow-05.png",
+        "animation-frames/snow-06.png",
+        "animation-frames/snow-07.png",
+        "animation-frames/snow-08.png",
+        "animation-frames/snow-09.png",
+        "animation-frames/snow-10.png",
+        "animation-frames/snow-11.png",
+        "animation-frames/snow-12.png",
+        "animation-frames/snow-13.png",
+        "animation-frames/snow-14.png",
+        "animation-frames/snow-15.png",
+        "animation-frames/snow-16.png",
+        "animation-frames/snow-17.png"
+      ]
+    }
+  ],
+  "animationResolutionSamples": [
+    {
+      "scene": "rain",
+      "cssSize": 160,
+      "dpr": 1,
+      "cssViewport": "390x844",
+      "movingObjects": 5,
+      "totalObjects": 5,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "rain",
+      "cssSize": 160,
+      "dpr": 2,
+      "cssViewport": "390x844",
+      "movingObjects": 5,
+      "totalObjects": 5,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "rain",
+      "cssSize": 160,
+      "dpr": 3,
+      "cssViewport": "390x844",
+      "movingObjects": 5,
+      "totalObjects": 5,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "rain",
+      "cssSize": 160,
+      "dpr": 4,
+      "cssViewport": "390x844",
+      "movingObjects": 5,
+      "totalObjects": 5,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "rain",
+      "cssSize": 200,
+      "dpr": 1,
+      "cssViewport": "390x844",
+      "movingObjects": 5,
+      "totalObjects": 5,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "rain",
+      "cssSize": 200,
+      "dpr": 2,
+      "cssViewport": "390x844",
+      "movingObjects": 5,
+      "totalObjects": 5,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "rain",
+      "cssSize": 200,
+      "dpr": 3,
+      "cssViewport": "390x844",
+      "movingObjects": 5,
+      "totalObjects": 5,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "rain",
+      "cssSize": 200,
+      "dpr": 4,
+      "cssViewport": "390x844",
+      "movingObjects": 5,
+      "totalObjects": 5,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "rain",
+      "cssSize": 240,
+      "dpr": 1,
+      "cssViewport": "390x844",
+      "movingObjects": 5,
+      "totalObjects": 5,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "rain",
+      "cssSize": 240,
+      "dpr": 2,
+      "cssViewport": "390x844",
+      "movingObjects": 5,
+      "totalObjects": 5,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "rain",
+      "cssSize": 240,
+      "dpr": 3,
+      "cssViewport": "390x844",
+      "movingObjects": 5,
+      "totalObjects": 5,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "rain",
+      "cssSize": 240,
+      "dpr": 4,
+      "cssViewport": "390x844",
+      "movingObjects": 5,
+      "totalObjects": 5,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "snow",
+      "cssSize": 160,
+      "dpr": 1,
+      "cssViewport": "390x844",
+      "movingObjects": 4,
+      "totalObjects": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "snow",
+      "cssSize": 160,
+      "dpr": 2,
+      "cssViewport": "390x844",
+      "movingObjects": 4,
+      "totalObjects": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "snow",
+      "cssSize": 160,
+      "dpr": 3,
+      "cssViewport": "390x844",
+      "movingObjects": 4,
+      "totalObjects": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "snow",
+      "cssSize": 160,
+      "dpr": 4,
+      "cssViewport": "390x844",
+      "movingObjects": 4,
+      "totalObjects": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "snow",
+      "cssSize": 200,
+      "dpr": 1,
+      "cssViewport": "390x844",
+      "movingObjects": 4,
+      "totalObjects": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "snow",
+      "cssSize": 200,
+      "dpr": 2,
+      "cssViewport": "390x844",
+      "movingObjects": 4,
+      "totalObjects": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "snow",
+      "cssSize": 200,
+      "dpr": 3,
+      "cssViewport": "390x844",
+      "movingObjects": 4,
+      "totalObjects": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "snow",
+      "cssSize": 200,
+      "dpr": 4,
+      "cssViewport": "390x844",
+      "movingObjects": 4,
+      "totalObjects": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "snow",
+      "cssSize": 240,
+      "dpr": 1,
+      "cssViewport": "390x844",
+      "movingObjects": 4,
+      "totalObjects": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "snow",
+      "cssSize": 240,
+      "dpr": 2,
+      "cssViewport": "390x844",
+      "movingObjects": 4,
+      "totalObjects": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "snow",
+      "cssSize": 240,
+      "dpr": 3,
+      "cssViewport": "390x844",
+      "movingObjects": 4,
+      "totalObjects": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "scene": "snow",
+      "cssSize": 240,
+      "dpr": 4,
+      "cssViewport": "390x844",
+      "movingObjects": 4,
+      "totalObjects": 4,
+      "horizontalOverflow": false
+    }
+  ]
+}

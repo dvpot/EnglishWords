@@ -1,0 +1,1387 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B07",
+  "batchName": "nature-animals",
+  "revision": "1",
+  "status": "imported-to-production",
+  "generatedOn": "2026-12-18",
+  "styleVersion": "Visual Style v1",
+  "generator": {
+    "tool": "Built-in image_gen.imagegen",
+    "version": "Version is not exposed by the tool response",
+    "mode": "generate",
+    "model": null
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0011",
+      "lemma": "house",
+      "path": "app/public/assets/vocabulary/ew-0011.webp",
+      "sha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
+      "role": "approved style reference only",
+      "use": "Использован только для Visual Style v1; сюжет дома не копировался.",
+      "usedBy": [
+        "ew-0061",
+        "ew-0062",
+        "ew-0063",
+        "ew-0064",
+        "ew-0065",
+        "ew-0066",
+        "ew-0068",
+        "ew-0069",
+        "ew-0070"
+      ]
+    },
+    {
+      "id": "ew-0036",
+      "lemma": "cup",
+      "path": "app/public/assets/vocabulary/ew-0036.webp",
+      "sha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
+      "role": "approved style reference only",
+      "use": "Использован только для Visual Style v1; сюжет чашки не копировался.",
+      "usedBy": [
+        "ew-0061",
+        "ew-0062",
+        "ew-0063",
+        "ew-0064",
+        "ew-0065",
+        "ew-0066",
+        "ew-0068",
+        "ew-0069",
+        "ew-0070"
+      ]
+    }
+  ],
+  "processing": {
+    "source": "Сохранены исходные PNG built-in image_gen; ImageGen выдавал квадратные RGB PNG 1254×1254. Для sun и moon в provenance.outputId и prompt записана точная последняя ImageGen-правка финального source.",
+    "master": "Существующий scripts/prepare-batch-image.mjs: Chromium sRGB canvas, high-quality масштабирование в RGB PNG 1024×1024.",
+    "backgroundNormalization": "Edge-connected flood fill нормализует только фоновые пиксели, связанные с краями, в пределах ±12 RGB от #F7F8FA; четыре измеренных угла финального WebP находятся в пределах ±1.",
+    "webp": "512×512, quality 0.82; Playwright 1.66.0 / Chromium 160.0.8195.19; ICC/EXIF/XMP отсутствуют.",
+    "outputDirectory": "Источники, masters, статические WebP, SVG-сцены, QA и GIF-предпросмотры находятся вне app/public. Production manifest не менялся."
+  },
+  "independentReview": {
+    "status": "accepted",
+    "reviewer": "ChatGPT",
+    "reviewedHead": "3dc13e9a4683e27ed5c62c420ed059f2818ffdd4",
+    "reviewDocument": "codex/reviews/002b-b07-static-review.md",
+    "reviewedOn": "2026-12-18",
+    "candidates": [
+      {
+        "id": "ew-0061",
+        "webpSha256": "5d73e4fef1b4cd4212937fbf7a427d7e39c148e9a02b5bd0530004c2f336f9fb"
+      },
+      {
+        "id": "ew-0062",
+        "webpSha256": "4c52c1b96047195dfb61c2722d9af4cf6d69e1aab9518c2609a32a504974d177"
+      },
+      {
+        "id": "ew-0063",
+        "webpSha256": "fd7cfb06654935a5e90773ebbe0cccceb88aa0fa67c351b055d203b359507219"
+      },
+      {
+        "id": "ew-0064",
+        "webpSha256": "c7690f65bff52c8e52707e9009a26b1fa4bcb9caf5649c0086e08deb43c2e81e"
+      },
+      {
+        "id": "ew-0065",
+        "webpSha256": "eccb82698adbe75079521dfabaae7969c7a3bc3c00abaeec7fe9b32ed445338b"
+      },
+      {
+        "id": "ew-0066",
+        "webpSha256": "9eb817e3c8bfb5a04b34a24de382b4e988346bcc1506a54d4c61d5ac10258806"
+      },
+      {
+        "id": "ew-0068",
+        "webpSha256": "22e33059419ec53892e8ee93bed8fd272313dd3e62aaf4233ff38e9cb67ba0c4"
+      },
+      {
+        "id": "ew-0069",
+        "webpSha256": "e12cf5eed8ed93b976c096449f46327a4f7625266b2be9abd85155398637ff17"
+      },
+      {
+        "id": "ew-0070",
+        "webpSha256": "9810071b313df6a592f21d426910f5cc8d789ff442fd64a93082f832c1ba1d78"
+      }
+    ]
+  },
+  "summary": {
+    "candidateCount": 9,
+    "productionApproved": 9,
+    "productionPlanned": 75,
+    "previousApprovedUnchanged": 66,
+    "ownerApprovalRequired": true,
+    "ownerApprovalStatus": "approved",
+    "importStatus": "imported"
+  },
+  "candidates": [
+    {
+      "id": "ew-0061",
+      "lemma": "sun",
+      "translation": "солнце",
+      "visualBrief": "Yellow sun in a pale sky",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-f80f3185-0ce2-40b6-9815-ddd030d81dae",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B07_NATURE_ANIMALS.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "Финальный результат получен ImageGen-правкой ранее сгенерированного кандидата; точный prompt финальной версии и её output ID сохранены."
+      },
+      "prompt": "Edit Image 1 only. Preserve its single yellow sun disk, all rays, silhouette, size, centered position, warm yellow shading, and subtle upper-left highlight. Remove every hill, landscape form, or horizon beneath the sun and replace it with an uninterrupted pale neutral #F7F8FA sky. Use Images 2 and 3 only as approved EnglishWords style references, without copying their subjects: semi-flat editorial painted illustration, softly modeled rounded forms, restrained dark slate outlines, gentle upper-left light, clean pale background. Keep the sun as one clear noun with no face, clouds, other objects, text, lettering, numbers, logo, frame, or watermark. Output one square sRGB PNG.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B07/v1/source/ew-0061-revision3.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 949633,
+          "sha256": "d7bc6a48286068a2bd3709f5c9b50d42f1cd76d95e3ad23e1be46397c5b76305"
+        },
+        "master": {
+          "path": "assets/batches/B07/v1/master/ew-0061.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 443032,
+          "sha256": "075ea5fdae8761bae86edf60fafb716079526890ee3fff5df7f1ad6591f04dc3",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B07/v1/review-webp/ew-0061.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 13436,
+          "sha256": "5d73e4fef1b4cd4212937fbf7a427d7e39c148e9a02b5bd0530004c2f336f9fb",
+          "budget": "13.12 KiB; below 25–70 KiB target range and under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "prepare-batch-image.mjs / Chromium browser QA",
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        },
+        {
+          "cssPx": 512,
+          "readable": true
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Силуэт и ключевые детали ясны."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        }
+      ],
+      "visualQa": "Один жёлтый диск с лучами на чистом бледном фоне; сразу отличим от серпа луны.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0061.webp",
+        "reviewedFileSha256": "5d73e4fef1b4cd4212937fbf7a427d7e39c148e9a02b5bd0530004c2f336f9fb",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
+      }
+    },
+    {
+      "id": "ew-0062",
+      "lemma": "moon",
+      "translation": "луна",
+      "visualBrief": "One crescent moon on neutral pale sky",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-e1e6aa25-20a6-49b2-9ee4-6644e1826533",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B07_NATURE_ANIMALS.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "Финальный результат получен ImageGen-правкой ранее сгенерированного кандидата; точный prompt финальной версии и её output ID сохранены."
+      },
+      "prompt": "Edit Image 1 only. Preserve its single warm ivory crescent moon, exact crescent silhouette, size, position, shading and highlight. Change only the surrounding sky/background to a quiet, even pale neutral #F7F8FA, with no strong blue cast or visible gradient. Use Images 2 and 3 only as approved EnglishWords style references, without copying their subjects: semi-flat editorial painted illustration, softly modeled rounded forms, restrained dark slate outline, gentle upper-left light and pale clean surroundings. Keep this a single clear noun with no face, stars, sun, clouds, landscape, text, lettering, numbers, logo, frame, or watermark. Output one square sRGB PNG.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B07/v1/source/ew-0062-revision3.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 701792,
+          "sha256": "cdd65ba8bfef69d184fd53f4c37e13013c535814061e44e786adf6682bf12fac"
+        },
+        "master": {
+          "path": "assets/batches/B07/v1/master/ew-0062.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 268105,
+          "sha256": "30cfd0f90cc90a759583b290cd4d8e4ae41b7b4bad9b41d4c1acb83b9c3cc11a",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B07/v1/review-webp/ew-0062.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 6260,
+          "sha256": "4c52c1b96047195dfb61c2722d9af4cf6d69e1aab9518c2609a32a504974d177",
+          "budget": "6.11 KiB; below 25–70 KiB target range and under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "prepare-batch-image.mjs / Chromium browser QA",
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        },
+        {
+          "cssPx": 512,
+          "readable": true
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Силуэт и ключевые детали ясны."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        }
+      ],
+      "visualQa": "Один хорошо очерченный тёплый серп; нейтральный фон помогает отличить его от солнца.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0062.webp",
+        "reviewedFileSha256": "4c52c1b96047195dfb61c2722d9af4cf6d69e1aab9518c2609a32a504974d177",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
+      }
+    },
+    {
+      "id": "ew-0063",
+      "lemma": "tree",
+      "translation": "дерево",
+      "visualBrief": "One leafy tree",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-d2162a44-1c72-46f3-bd8b-7796d7f10ccf",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B07_NATURE_ANIMALS.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "Built-in image_gen generation; original source preserved."
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one square English vocabulary flashcard illustration for beginner learners\nInput images: Image 1 and Image 2 are approved EnglishWords illustrations used only as style references; do not copy their subjects.\nPrimary request: Create one original illustration for the noun tree, meaning one leafy tree.\nScene/backdrop: minimal pale neutral sky and a small natural ground shadow.\nSubject: one healthy deciduous tree with a clearly visible trunk and a broad leafy crown attached to the trunk.\nStyle/medium: match approved Visual Style v1: semi-flat editorial painted illustration, softly modeled rounded forms, restrained dark slate outlines, subtle upper-left light, gentle grounded shadow, natural muted greens and browns, pale #F7F8FA background.\nComposition/framing: centered whole tree, 10–15% safe margins, large simple silhouette legible at 160 CSS px.\nLighting/mood: soft daylight.\nConstraints: exactly one tree; no fruit, flowers, animals, buildings, text, letters, numbers, extra plants, logos, frame, or watermark. Output one square sRGB PNG, no collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B07/v1/source/ew-0063.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1097132,
+          "sha256": "47dbc2d377ff4e0b3368dfa543bcb0f506b5371c47ad7512a0e660a6af4a233a"
+        },
+        "master": {
+          "path": "assets/batches/B07/v1/master/ew-0063.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 632870,
+          "sha256": "f7e8530c0cad76e7d9241d1b138b4c515a9d4c5d6da65f8f4977ac59eb5f145d",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B07/v1/review-webp/ew-0063.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 12638,
+          "sha256": "fd7cfb06654935a5e90773ebbe0cccceb88aa0fa67c351b055d203b359507219",
+          "budget": "12.34 KiB; below 25–70 KiB target range and under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "prepare-batch-image.mjs / Chromium browser QA",
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        },
+        {
+          "cssPx": 512,
+          "readable": true
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Силуэт и ключевые детали ясны."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        }
+      ],
+      "visualQa": "Виден целый силуэт, отдельный ствол и широкая крона.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0063.webp",
+        "reviewedFileSha256": "fd7cfb06654935a5e90773ebbe0cccceb88aa0fa67c351b055d203b359507219",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
+      }
+    },
+    {
+      "id": "ew-0064",
+      "lemma": "flower",
+      "translation": "цветок",
+      "visualBrief": "One flower with stem and leaves",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-2dde8a0a-ee56-4af8-99ea-17f7fb2189c8",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B07_NATURE_ANIMALS.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "Built-in image_gen generation; original source preserved."
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one square English vocabulary flashcard illustration for beginner learners\nInput images: Image 1 and Image 2 are approved EnglishWords illustrations used only as style references; do not copy their subjects.\nPrimary request: Create one original illustration for the noun flower, meaning one red flower.\nScene/backdrop: quiet pale neutral #F7F8FA background with a soft grounded shadow.\nSubject: one single flower with exactly five broad rounded red petals, a warm yellow center, one clear green stem and two simple green leaves.\nStyle/medium: match approved Visual Style v1: semi-flat editorial painted illustration, softly modeled rounded forms, restrained dark slate outlines, subtle upper-left light, gentle natural shading.\nComposition/framing: centered whole flower, 10–15% safe margins, large petal and stem shapes, clear at 160 CSS px.\nLighting/mood: soft daylight, calm.\nConstraints: exactly one flower and five petals; no pot, vase, extra buds, other flowers, insects, text, letters, numbers, logos, frame, or watermark. Output one square sRGB PNG, no collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B07/v1/source/ew-0064.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1047620,
+          "sha256": "63de8dfea515df9a16214e3e8deea3e57d7be10c78da67b8aff30b8839c9846d"
+        },
+        "master": {
+          "path": "assets/batches/B07/v1/master/ew-0064.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 542370,
+          "sha256": "d38da1b4af1b5f151102d1a5d112d49ccfb417d368a999dec21b9179d9d215d2",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B07/v1/review-webp/ew-0064.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 11528,
+          "sha256": "c7690f65bff52c8e52707e9009a26b1fa4bcb9caf5649c0086e08deb43c2e81e",
+          "budget": "11.26 KiB; below 25–70 KiB target range and under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "prepare-batch-image.mjs / Chromium browser QA",
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        },
+        {
+          "cssPx": 512,
+          "readable": true
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Силуэт и ключевые детали ясны."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        }
+      ],
+      "visualQa": "Один цветок с пятью крупными лепестками, стеблем и двумя листьями.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0064.webp",
+        "reviewedFileSha256": "c7690f65bff52c8e52707e9009a26b1fa4bcb9caf5649c0086e08deb43c2e81e",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
+      }
+    },
+    {
+      "id": "ew-0065",
+      "lemma": "rain",
+      "translation": "дождь",
+      "visualBrief": "Cloud with falling raindrops",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-646807cf-efe4-4f03-8817-e2b180423ccb",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B07_NATURE_ANIMALS.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "Built-in image_gen generation; original source preserved."
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one square English vocabulary flashcard illustration for beginner learners\nInput images: Image 1 and Image 2 are approved EnglishWords illustrations used only as style references; do not copy their subjects.\nPrimary request: Create one original illustration for the noun rain, clearly showing rain falling from a cloud.\nScene/backdrop: simple pale neutral #F7F8FA sky with a small, understated ground hint.\nSubject: one soft slate-blue rain cloud and five large, distinct blue raindrops visibly falling beneath it in a staggered vertical arrangement.\nStyle/medium: match approved Visual Style v1: semi-flat editorial painted illustration, softly modeled rounded forms, restrained dark slate outlines, subtle upper-left light, gentle shading and soft ground shadow.\nComposition/framing: centered cloud and drops as one clear composition, 10–15% safe margins; cloud and all five drops remain inside frame and readable at 160 CSS px.\nLighting/mood: soft overcast light, quiet and clear.\nConstraints: rain must be unmistakable from falling drops; exactly one cloud, exactly five drops; no lightning, sun, umbrella, people, text, letters, numbers, logos, frame, or watermark. Output one square sRGB PNG, no collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B07/v1/source/ew-0065.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 898787,
+          "sha256": "fc95c67e8673e1f3ad6f6dee6e27c9c0879972dadd76e0170deadf26000fd228"
+        },
+        "master": {
+          "path": "assets/batches/B07/v1/master/ew-0065.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 470130,
+          "sha256": "da99b316e217a6c8be46d48f2cd5d9e58f29f0125faa78ebf8fcfaaea0879097",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B07/v1/review-webp/ew-0065.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 9732,
+          "sha256": "eccb82698adbe75079521dfabaae7969c7a3bc3c00abaeec7fe9b32ed445338b",
+          "budget": "9.5 KiB; below 25–70 KiB target range and under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "prepare-batch-image.mjs / Chromium browser QA",
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        },
+        {
+          "cssPx": 512,
+          "readable": true
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Силуэт и ключевые детали ясны."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        }
+      ],
+      "visualQa": "Облако и пять крупных отдельных капель; осадки сразу считываются как дождь.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0065.webp",
+        "reviewedFileSha256": "eccb82698adbe75079521dfabaae7969c7a3bc3c00abaeec7fe9b32ed445338b",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
+      }
+    },
+    {
+      "id": "ew-0066",
+      "lemma": "snow",
+      "translation": "снег",
+      "visualBrief": "Falling snowflakes over a small snowy patch",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-797e6d15-45f9-472c-9c3b-742854457cff",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B07_NATURE_ANIMALS.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "Built-in image_gen generation; original source preserved."
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one square English vocabulary flashcard illustration for beginner learners\nInput images: Image 1 and Image 2 are approved EnglishWords illustrations used only as style references; do not copy their subjects.\nPrimary request: Create one original illustration for the noun snow, clearly showing falling snowflakes over snow on the ground.\nScene/backdrop: pale cool neutral #F7F8FA winter sky and one small smooth snow-covered ground patch.\nSubject: four separate, generously sized white snowflakes with six clear branches falling above the snowy patch; the flakes have subtle blue-gray outlines so they remain visible against the pale sky.\nStyle/medium: match approved Visual Style v1: semi-flat editorial painted illustration, softly modeled rounded forms, restrained dark slate outlines, subtle upper-left light and restrained blue-gray shadows.\nComposition/framing: centered flakes and snow patch, 10–15% safe margins, simple bold silhouettes legible at 160 CSS px.\nLighting/mood: soft cool daylight.\nConstraints: snowflakes must be distinct six-branched flakes, not dots or rain; exactly four flakes; no snowman, people, trees, houses, text, letters, numbers, logos, frame, or watermark. Output one square sRGB PNG, no collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B07/v1/source/ew-0066.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1080813,
+          "sha256": "cb396c8cfa94d075d91eab1a1190b63ab64800cd9693e9e76c05a353641b5495"
+        },
+        "master": {
+          "path": "assets/batches/B07/v1/master/ew-0066.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 489215,
+          "sha256": "62f09a07ca5298e8e5ecf0dfbfb491381557a6d2b80443d37d91e714fb7be064",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B07/v1/review-webp/ew-0066.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 17494,
+          "sha256": "9eb817e3c8bfb5a04b34a24de382b4e988346bcc1506a54d4c61d5ac10258806",
+          "budget": "17.08 KiB; below 25–70 KiB target range and under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "prepare-batch-image.mjs / Chromium browser QA",
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        },
+        {
+          "cssPx": 512,
+          "readable": true
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Силуэт и ключевые детали ясны."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        }
+      ],
+      "visualQa": "Четыре различимые шестилучевые снежинки над снежным участком; сюжет не смешивается с дождём.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0066.webp",
+        "reviewedFileSha256": "9eb817e3c8bfb5a04b34a24de382b4e988346bcc1506a54d4c61d5ac10258806",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
+      }
+    },
+    {
+      "id": "ew-0068",
+      "lemma": "cat",
+      "translation": "кошка",
+      "visualBrief": "One cat sitting",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-b535b5a5-da02-421f-9da4-c7cb814b718a",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B07_NATURE_ANIMALS.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "Built-in image_gen generation; original source preserved."
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one square English vocabulary flashcard illustration for beginner learners\nInput images: Image 1 and Image 2 are approved EnglishWords illustrations used only as style references; do not copy their subjects.\nPrimary request: Create one original illustration for the noun cat, meaning one domestic cat.\nScene/backdrop: quiet pale neutral #F7F8FA background with a soft grounded shadow.\nSubject: one clearly recognizable short-haired domestic cat sitting upright, full body visible, with pointed ears, whiskers, paws and a gently curled tail.\nStyle/medium: match approved Visual Style v1: semi-flat editorial painted illustration, softly modeled rounded forms, restrained dark slate outlines, subtle upper-left light, gentle natural shading; friendly but not childish.\nComposition/framing: centered single cat, 10–15% safe margins, clear silhouette and face legible at 160 CSS px.\nLighting/mood: soft daylight.\nConstraints: one cat only; neutral natural coat, no collar, no furniture, no yarn, no bowl, no other animal, no text, letters, numbers, logos, frame, or watermark. Output one square sRGB PNG, no collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B07/v1/source/ew-0068.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1453117,
+          "sha256": "8056dc7b59164a01bb7fc30006ba854134cd0c85e091e22f868925c7e87c8cd3"
+        },
+        "master": {
+          "path": "assets/batches/B07/v1/master/ew-0068.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 527076,
+          "sha256": "94338d2bbe421e237a8953e6bd5fc73f5f5c3fbc1062698342f41267aaf5bc69",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B07/v1/review-webp/ew-0068.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 13200,
+          "sha256": "22e33059419ec53892e8ee93bed8fd272313dd3e62aaf4233ff38e9cb67ba0c4",
+          "budget": "12.89 KiB; below 25–70 KiB target range and under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "prepare-batch-image.mjs / Chromium browser QA",
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        },
+        {
+          "cssPx": 512,
+          "readable": true
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Силуэт и ключевые детали ясны."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        }
+      ],
+      "visualQa": "Сидящая кошка целиком; читаются уши, морда, лапы и хвост.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0068.webp",
+        "reviewedFileSha256": "22e33059419ec53892e8ee93bed8fd272313dd3e62aaf4233ff38e9cb67ba0c4",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
+      }
+    },
+    {
+      "id": "ew-0069",
+      "lemma": "bird",
+      "translation": "птица",
+      "visualBrief": "One small bird perched on a twig",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-41fb50dd-56cb-4d53-8acf-ca92ab6a4b58",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B07_NATURE_ANIMALS.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "Built-in image_gen generation; original source preserved."
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one square English vocabulary flashcard illustration for beginner learners\nInput images: Image 1 and Image 2 are approved EnglishWords illustrations used only as style references; do not copy their subjects.\nPrimary request: Create one original illustration for the noun bird, meaning one small bird.\nScene/backdrop: quiet pale neutral #F7F8FA background.\nSubject: one small, recognizable blue songbird perched on a single simple brown twig; show beak, body, folded wing, tail and two feet clearly.\nStyle/medium: match approved Visual Style v1: semi-flat editorial painted illustration, softly modeled rounded forms, restrained dark slate outlines, subtle upper-left light and gentle natural shading; no photorealism.\nComposition/framing: centered bird and short twig, 10–15% safe margins, bird is the dominant subject and remains legible at 160 CSS px.\nLighting/mood: soft daylight.\nConstraints: exactly one bird; no nest, eggs, extra branches, other birds, text, letters, numbers, logos, frame, or watermark. Output one square sRGB PNG, no collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B07/v1/source/ew-0069.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1295178,
+          "sha256": "441da79f1d1b578d3c190bb43d9c24b1c0858c7b2e57370bb737da9f80162306"
+        },
+        "master": {
+          "path": "assets/batches/B07/v1/master/ew-0069.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 428570,
+          "sha256": "e4e892e220560fde35f1de6cdfdbc1bf6f22689da88f97f075297efe744d22e0",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B07/v1/review-webp/ew-0069.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 10594,
+          "sha256": "e12cf5eed8ed93b976c096449f46327a4f7625266b2be9abd85155398637ff17",
+          "budget": "10.35 KiB; below 25–70 KiB target range and under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "prepare-batch-image.mjs / Chromium browser QA",
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        },
+        {
+          "cssPx": 512,
+          "readable": true
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Силуэт и ключевые детали ясны."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        }
+      ],
+      "visualQa": "Синяя птица на одной ветке; читаются клюв, сложенное крыло, хвост и лапы.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0069.webp",
+        "reviewedFileSha256": "e12cf5eed8ed93b976c096449f46327a4f7625266b2be9abd85155398637ff17",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
+      }
+    },
+    {
+      "id": "ew-0070",
+      "lemma": "horse",
+      "translation": "лошадь",
+      "visualBrief": "One horse standing",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-cc93febe-e501-4736-9805-d26c4ab32622",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B07_NATURE_ANIMALS.md",
+        "modelVersion": "Built-in image_gen; the tool response does not expose model/version",
+        "authoringMethod": "Built-in image_gen generation; original source preserved."
+      },
+      "prompt": "Use case: scientific-educational\nAsset type: one square English vocabulary flashcard illustration for beginner learners\nInput images: Image 1 and Image 2 are approved EnglishWords illustrations used only as style references; do not copy their subjects.\nPrimary request: Create one original illustration for the noun horse, meaning one adult horse standing.\nScene/backdrop: quiet pale neutral #F7F8FA background with a soft grounded shadow.\nSubject: one chestnut adult horse standing calmly, full body visible in a clear three-quarter side view; show four legs, mane, tail, muzzle and hooves.\nStyle/medium: match approved Visual Style v1: semi-flat editorial painted illustration, softly modeled rounded forms, restrained dark slate outlines, subtle upper-left light, gentle natural shading; friendly editorial treatment, not photorealistic.\nComposition/framing: centered whole horse, 10–15% safe margins, recognizable large silhouette at 160 CSS px.\nLighting/mood: soft daylight.\nConstraints: exactly one horse standing; no rider, saddle, bridle, fence, barn, other animals, text, letters, numbers, logos, frame, or watermark. Output one square sRGB PNG, no collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B07/v1/source/ew-0070.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1143375,
+          "sha256": "406b3256cace18c8cc0705ade321628ddc0d32744fbcc103cce36be3e85aad59"
+        },
+        "master": {
+          "path": "assets/batches/B07/v1/master/ew-0070.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 612966,
+          "sha256": "b01b22319f0d8c78cbf68c923827f5f0dc67a51e4e6a0212c534f1912b2bf16d",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B07/v1/review-webp/ew-0070.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 14188,
+          "sha256": "9810071b313df6a592f21d426910f5cc8d789ff442fd64a93082f832c1ba1d78",
+          "budget": "13.86 KiB; below 25–70 KiB target range and under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "prepare-batch-image.mjs / Chromium browser QA",
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        },
+        {
+          "cssPx": 512,
+          "readable": true
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Силуэт и ключевые детали ясны."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Силуэт остаётся ясным; при исходнике 512 px заметна лёгкая мягкость при масштабировании."
+        }
+      ],
+      "visualQa": "Стоящая лошадь целиком; различимы четыре ноги, грива, хвост и копыта.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B07/v1/review-webp/ew-0070.webp",
+        "reviewedFileSha256": "9810071b313df6a592f21d426910f5cc8d789ff442fd64a93082f832c1ba1d78",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z",
+        "decisionDocument": "docs/content/B07_OWNER_DECISION.md",
+        "notes": "Принято ChatGPT по ранее делегированному владельцем поручению для следующей партии; решение относится только к указанному WebP SHA-256."
+      }
+    }
+  ]
+}

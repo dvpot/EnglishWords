@@ -1,0 +1,913 @@
+{
+  "task": "Task 002C-A",
+  "generatedAt": "2026-12-16T17:31:33.322Z",
+  "node": "v24.24.0",
+  "platform": "linux 7.0.0-48-generic x64",
+  "browser": {
+    "engine": "Chromium",
+    "version": "160.0.8195.19",
+    "playwright": "1.66.0"
+  },
+  "encoder": {
+    "name": "img2webp",
+    "version": "WebP Encoder version: 1.5.0; WebP Mux version: 1.5.0; libsharpyuv: 0.4.1",
+    "executableSha256": "fefb199d8b7d5993ffb89c2f08363ff81ab7fa79ca3e8719574ad0cb5a08442f"
+  },
+  "notes": [
+    "Размеры 512/768/1024 и качества 0.65/0.82/0.92 получены из одного сохранённого мастера 1024×1024.",
+    "Задержка decode измерена в настольном headless Chromium; это не замер на телефоне или в Telegram WebView.",
+    "Объём decoded memory — расчёт размера RGBA-буфера; фактический пик памяти декодера/GPU браузером не открыт.",
+    "Анимированный WebP создан через img2webp (/tmp/ew-webp-tools/usr/bin/img2webp); PNG-кадры 512px сохранены, крупные промежуточные кадры можно повторно сгенерировать.",
+    "Воспроизведение WebP отдельно проверяется снимками области кадра в QA-скрипте."
+  ],
+  "timing": {
+    "autoplayDelayMs": 400,
+    "motionDurationMs": 1500,
+    "cyclePauseMs": 2000,
+    "framesPerSecond": 8
+  },
+  "staticVariants": [
+    {
+      "id": "ew-0040",
+      "size": 512,
+      "quality": 0.65,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0040-512-q65.webp",
+      "bytes": 8472,
+      "sha256": "6f2c0ea661ea0ed3e510720387812c2dc294e8efe59a5180d610178e2f75dc71",
+      "encodeMs": 41.8,
+      "decodeMedianMs": 3.9,
+      "decodeP95Ms": 4.9,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 1,
+      "approvedPosterPath": "assets/vocabulary/ew-0040.webp",
+      "approvedPosterSha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+      "sourceMasterPath": "assets/batches/B04/v1/master/ew-0040.png",
+      "sourceMasterSha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f"
+    },
+    {
+      "id": "ew-0040",
+      "size": 512,
+      "quality": 0.82,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0040-512-q82.webp",
+      "bytes": 11428,
+      "sha256": "2e232786fefb69dab3150c6aebcd2dc912a9164e4779c8c471cf6c5083fb6ad7",
+      "encodeMs": 36.5,
+      "decodeMedianMs": 4.7,
+      "decodeP95Ms": 5.4,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 1,
+      "approvedPosterPath": "assets/vocabulary/ew-0040.webp",
+      "approvedPosterSha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+      "sourceMasterPath": "assets/batches/B04/v1/master/ew-0040.png",
+      "sourceMasterSha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f"
+    },
+    {
+      "id": "ew-0040",
+      "size": 512,
+      "quality": 0.92,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0040-512-q92.webp",
+      "bytes": 17088,
+      "sha256": "a92ebc548ce44be76968e910bfe1259ca57918e43af9ef550ccfca6cfe740290",
+      "encodeMs": 52,
+      "decodeMedianMs": 5.2,
+      "decodeP95Ms": 6.2,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 1,
+      "approvedPosterPath": "assets/vocabulary/ew-0040.webp",
+      "approvedPosterSha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+      "sourceMasterPath": "assets/batches/B04/v1/master/ew-0040.png",
+      "sourceMasterSha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f"
+    },
+    {
+      "id": "ew-0040",
+      "size": 768,
+      "quality": 0.82,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0040-768-q82.webp",
+      "bytes": 17162,
+      "sha256": "cbe0c79a8fa0ac992af4b2efe85da33e9ee07044bcdaac960b03ada6d57d8104",
+      "encodeMs": 76.4,
+      "decodeMedianMs": 9,
+      "decodeP95Ms": 11.4,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 2.25,
+      "approvedPosterPath": "assets/vocabulary/ew-0040.webp",
+      "approvedPosterSha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+      "sourceMasterPath": "assets/batches/B04/v1/master/ew-0040.png",
+      "sourceMasterSha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f"
+    },
+    {
+      "id": "ew-0040",
+      "size": 1024,
+      "quality": 0.82,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0040-1024-q82.webp",
+      "bytes": 24396,
+      "sha256": "f0a952fe1d98afc6e5256f8f253da397dea113a3f84b4666f437ba65b161adc5",
+      "encodeMs": 129.1,
+      "decodeMedianMs": 12.7,
+      "decodeP95Ms": 15.4,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 4,
+      "approvedPosterPath": "assets/vocabulary/ew-0040.webp",
+      "approvedPosterSha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+      "sourceMasterPath": "assets/batches/B04/v1/master/ew-0040.png",
+      "sourceMasterSha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f"
+    },
+    {
+      "id": "ew-0042",
+      "size": 512,
+      "quality": 0.65,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0042-512-q65.webp",
+      "bytes": 7670,
+      "sha256": "3ffd86a78503f012b453208ad3a2dca109f9ba6dcbdce433e59cdf867c646997",
+      "encodeMs": 44.7,
+      "decodeMedianMs": 4,
+      "decodeP95Ms": 6.8,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 1,
+      "approvedPosterPath": "assets/vocabulary/ew-0042.webp",
+      "approvedPosterSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+      "sourceMasterPath": "assets/batches/B05/v1/master/ew-0042.png",
+      "sourceMasterSha256": "5ffd5bb42212194fd98708cab17b3047b4bce78895818c51cba54fa38abc36cf"
+    },
+    {
+      "id": "ew-0042",
+      "size": 512,
+      "quality": 0.82,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0042-512-q82.webp",
+      "bytes": 10700,
+      "sha256": "61f149dca0a80517dd0fb227fc407cd53d69d9fbfd9000975d5320a5ad40baa1",
+      "encodeMs": 47.6,
+      "decodeMedianMs": 4.2,
+      "decodeP95Ms": 5.1,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 1,
+      "approvedPosterPath": "assets/vocabulary/ew-0042.webp",
+      "approvedPosterSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+      "sourceMasterPath": "assets/batches/B05/v1/master/ew-0042.png",
+      "sourceMasterSha256": "5ffd5bb42212194fd98708cab17b3047b4bce78895818c51cba54fa38abc36cf"
+    },
+    {
+      "id": "ew-0042",
+      "size": 512,
+      "quality": 0.92,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0042-512-q92.webp",
+      "bytes": 16928,
+      "sha256": "b1f9df0468b3f9408fc96eab8c782b5d8d61456b2ed658fd44e73d424817f79c",
+      "encodeMs": 58,
+      "decodeMedianMs": 5.1,
+      "decodeP95Ms": 7.8,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 1,
+      "approvedPosterPath": "assets/vocabulary/ew-0042.webp",
+      "approvedPosterSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+      "sourceMasterPath": "assets/batches/B05/v1/master/ew-0042.png",
+      "sourceMasterSha256": "5ffd5bb42212194fd98708cab17b3047b4bce78895818c51cba54fa38abc36cf"
+    },
+    {
+      "id": "ew-0042",
+      "size": 768,
+      "quality": 0.82,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0042-768-q82.webp",
+      "bytes": 16308,
+      "sha256": "97cf4daed0f1f7fec8c934cf2a0d3954b0bb2bd685127ed5026a35dfa43cb195",
+      "encodeMs": 105.5,
+      "decodeMedianMs": 7.7,
+      "decodeP95Ms": 9.5,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 2.25,
+      "approvedPosterPath": "assets/vocabulary/ew-0042.webp",
+      "approvedPosterSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+      "sourceMasterPath": "assets/batches/B05/v1/master/ew-0042.png",
+      "sourceMasterSha256": "5ffd5bb42212194fd98708cab17b3047b4bce78895818c51cba54fa38abc36cf"
+    },
+    {
+      "id": "ew-0042",
+      "size": 1024,
+      "quality": 0.82,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0042-1024-q82.webp",
+      "bytes": 23382,
+      "sha256": "650c14744e6bc0671e45f896d4dc5c221c802aff5f11de55ccfa52295ff4c79e",
+      "encodeMs": 145.7,
+      "decodeMedianMs": 14,
+      "decodeP95Ms": 15.2,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 4,
+      "approvedPosterPath": "assets/vocabulary/ew-0042.webp",
+      "approvedPosterSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+      "sourceMasterPath": "assets/batches/B05/v1/master/ew-0042.png",
+      "sourceMasterSha256": "5ffd5bb42212194fd98708cab17b3047b4bce78895818c51cba54fa38abc36cf"
+    },
+    {
+      "id": "ew-0087",
+      "size": 512,
+      "quality": 0.65,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0087-512-q65.webp",
+      "bytes": 11058,
+      "sha256": "b2081c86a8c4c307836e378493b8690092c7975e100f5e2d9e6af28f85919dec",
+      "encodeMs": 55.8,
+      "decodeMedianMs": 4.6,
+      "decodeP95Ms": 6.5,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 1,
+      "approvedPosterPath": "assets/vocabulary/ew-0087.webp",
+      "approvedPosterSha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0087.png",
+      "sourceMasterSha256": "ddb8e3822c9152588ad75b4ee5f61fc34e52df5e39e5080c0be9459c727bc6d7"
+    },
+    {
+      "id": "ew-0087",
+      "size": 512,
+      "quality": 0.82,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0087-512-q82.webp",
+      "bytes": 15534,
+      "sha256": "26a25aeecb4f2771974f22158f36eab1b5551e93436f4fbda4ec16d8d6871f6f",
+      "encodeMs": 46.7,
+      "decodeMedianMs": 5.4,
+      "decodeP95Ms": 6.2,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 1,
+      "approvedPosterPath": "assets/vocabulary/ew-0087.webp",
+      "approvedPosterSha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0087.png",
+      "sourceMasterSha256": "ddb8e3822c9152588ad75b4ee5f61fc34e52df5e39e5080c0be9459c727bc6d7"
+    },
+    {
+      "id": "ew-0087",
+      "size": 512,
+      "quality": 0.92,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0087-512-q92.webp",
+      "bytes": 24664,
+      "sha256": "933355bc5c9f4f2145961fcbafdee27ffd099b95bb91a728757d00524718dab8",
+      "encodeMs": 54.4,
+      "decodeMedianMs": 6.4,
+      "decodeP95Ms": 11.7,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 1,
+      "approvedPosterPath": "assets/vocabulary/ew-0087.webp",
+      "approvedPosterSha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0087.png",
+      "sourceMasterSha256": "ddb8e3822c9152588ad75b4ee5f61fc34e52df5e39e5080c0be9459c727bc6d7"
+    },
+    {
+      "id": "ew-0087",
+      "size": 768,
+      "quality": 0.82,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0087-768-q82.webp",
+      "bytes": 24500,
+      "sha256": "217cb40cddb05efa190b70fc62f8b564f685f995c1057a2ed3d020bb77fa83ee",
+      "encodeMs": 113.3,
+      "decodeMedianMs": 8.6,
+      "decodeP95Ms": 11.1,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 2.25,
+      "approvedPosterPath": "assets/vocabulary/ew-0087.webp",
+      "approvedPosterSha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0087.png",
+      "sourceMasterSha256": "ddb8e3822c9152588ad75b4ee5f61fc34e52df5e39e5080c0be9459c727bc6d7"
+    },
+    {
+      "id": "ew-0087",
+      "size": 1024,
+      "quality": 0.82,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0087-1024-q82.webp",
+      "bytes": 34982,
+      "sha256": "0cb1c3b50328cd27a258c41cd01e55093cce3f2896d16a5f38b2ecbc6e386d9f",
+      "encodeMs": 175.1,
+      "decodeMedianMs": 14.7,
+      "decodeP95Ms": 21,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 4,
+      "approvedPosterPath": "assets/vocabulary/ew-0087.webp",
+      "approvedPosterSha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0087.png",
+      "sourceMasterSha256": "ddb8e3822c9152588ad75b4ee5f61fc34e52df5e39e5080c0be9459c727bc6d7"
+    },
+    {
+      "id": "ew-0133",
+      "size": 512,
+      "quality": 0.65,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0133-512-q65.webp",
+      "bytes": 6864,
+      "sha256": "9fd378a5d3955c9b1d708e96fe145a59ae9488477975f091b6b9d8513623bb5f",
+      "encodeMs": 51.3,
+      "decodeMedianMs": 5.9,
+      "decodeP95Ms": 8.2,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 1,
+      "approvedPosterPath": "assets/vocabulary/ew-0133.webp",
+      "approvedPosterSha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0133.png",
+      "sourceMasterSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+    },
+    {
+      "id": "ew-0133",
+      "size": 512,
+      "quality": 0.82,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0133-512-q82.webp",
+      "bytes": 9488,
+      "sha256": "d16f428f3ab202125156eee28ba3a84bd5ba7f3b3a8f325d56ca0bad31667057",
+      "encodeMs": 49.3,
+      "decodeMedianMs": 4.6,
+      "decodeP95Ms": 6.5,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 1,
+      "approvedPosterPath": "assets/vocabulary/ew-0133.webp",
+      "approvedPosterSha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0133.png",
+      "sourceMasterSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+    },
+    {
+      "id": "ew-0133",
+      "size": 512,
+      "quality": 0.92,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0133-512-q92.webp",
+      "bytes": 14452,
+      "sha256": "43792b0d9c81066d8598cbb27c3557083276a106eb15aa81c80cb054d3b08bdd",
+      "encodeMs": 59.9,
+      "decodeMedianMs": 5.5,
+      "decodeP95Ms": 7.3,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 1,
+      "approvedPosterPath": "assets/vocabulary/ew-0133.webp",
+      "approvedPosterSha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0133.png",
+      "sourceMasterSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+    },
+    {
+      "id": "ew-0133",
+      "size": 768,
+      "quality": 0.82,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0133-768-q82.webp",
+      "bytes": 14582,
+      "sha256": "15e2ad718ebc939323641d645471780076497d5b461e5616cc63048e8d8569f6",
+      "encodeMs": 94,
+      "decodeMedianMs": 8.9,
+      "decodeP95Ms": 9.8,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 2.25,
+      "approvedPosterPath": "assets/vocabulary/ew-0133.webp",
+      "approvedPosterSha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0133.png",
+      "sourceMasterSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+    },
+    {
+      "id": "ew-0133",
+      "size": 1024,
+      "quality": 0.82,
+      "format": "webp",
+      "path": "assets/animation-pilot/v1/benchmark/static/ew-0133-1024-q82.webp",
+      "bytes": 21478,
+      "sha256": "f465b283066e971c794da676205ef013cabae96fbaf2fb54702bda4e7acf2580",
+      "encodeMs": 174.8,
+      "decodeMedianMs": 13.4,
+      "decodeP95Ms": 16.4,
+      "decodeRepetitions": 21,
+      "decodedFrameMiB": 4,
+      "approvedPosterPath": "assets/vocabulary/ew-0133.webp",
+      "approvedPosterSha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0133.png",
+      "sourceMasterSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+    }
+  ],
+  "animatedVariants": [
+    {
+      "id": "ew-0040",
+      "format": "animated-webp",
+      "size": 512,
+      "quality": 0.82,
+      "path": "assets/animation-pilot/v1/benchmark/animated/ew-0040-512-q82-8fps-pause2s.webp",
+      "bytes": 23472,
+      "sha256": "892135b9deb03f2232b934768c05bed20b0b9b8232903a75bc883f02b653fb4a",
+      "frameCount": 13,
+      "durationMs": 3500,
+      "motionDurationMs": 1500,
+      "cyclePauseMs": 2000,
+      "fpsDuringMotion": 8,
+      "encoder": "libwebp img2webp 1.5.0, lossy q82, method 4",
+      "frameRenderTotalMs": 146.4,
+      "posterRenderMs": 27.3,
+      "encoderElapsedMs": 233.546,
+      "sourceFrames": [
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/frame-01.png",
+          "bytes": 164344,
+          "sha256": "dd03c647eae68fa160911778aa22fc5c221acef65783f22286903863d6c4a666"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/frame-02.png",
+          "bytes": 165642,
+          "sha256": "610f39c8df33fcb09d6ac6790d0fc8e20882370f8b715895f64a74d959867849"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/frame-03.png",
+          "bytes": 164717,
+          "sha256": "7afd162ff22e9d59361ce2826a35b49cfeb821ffada74783ed7cb71e3aab6801"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/frame-04.png",
+          "bytes": 164615,
+          "sha256": "14dfc07a5374aa6fbff47c582fd5620d6cdb9a4fba3ac8390b6dcda20ed14eab"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/frame-05.png",
+          "bytes": 165966,
+          "sha256": "a847777064c933db08432149cc2a4e8daade38c3c6d5f43181b90ed0dc94812a"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/frame-06.png",
+          "bytes": 165639,
+          "sha256": "b8d12c975232199180e71850aafc8066e168b34bc4c97a4249299c6a230fbeb1"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/frame-07.png",
+          "bytes": 164515,
+          "sha256": "dfb463eca1571e2664ce59cb1a5f64dc883ca489321fe1bfab2b8bb52f39efac"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/frame-08.png",
+          "bytes": 165657,
+          "sha256": "6bb335cf7047c54322276cb55751be9f836ccfbfb865ed03939b444c820cc326"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/frame-09.png",
+          "bytes": 165982,
+          "sha256": "ef8867c24010d5ac2a6857b300d08171da99e79006d380e866a51dbf39536d3d"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/frame-10.png",
+          "bytes": 164574,
+          "sha256": "ffc5ed8b1a9efd5e5fbb8657627f6f2d97089ff17b61cc413cf63a3b0e1333fc"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/frame-11.png",
+          "bytes": 165177,
+          "sha256": "18a2f90465133ea914213dfd975130a8b8d58e4776771cdb34eca87e4347697f"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/frame-12.png",
+          "bytes": 165471,
+          "sha256": "17d5a3ff2c3bf185c51bba23bdbf4eb131c8e535397b10050d77cb0b0b6b5665"
+        }
+      ],
+      "sourcePosterFrame": {
+        "path": "assets/animation-pilot/v1/benchmark/frames/ew-0040/512/poster.png",
+        "bytes": 164698,
+        "sha256": "89e71b03038f0373a14072c6b87784f70c68c147dc1c0b67e2b11edc78429dfa"
+      },
+      "sourceFrameRetention": "512px PNG source frames retained; larger frames are rendered deterministically from the recorded 1024px master and scene code, encoded, then deleted to avoid duplicating multi-megabyte raster sources.",
+      "decode": {
+        "supported": true,
+        "method": "HTMLImageElement.decode (first frame)",
+        "width": 512,
+        "height": 512,
+        "firstFrameDecodeMs": 6.299999997019768
+      },
+      "decodedFrameMiB": 1,
+      "allFramesDecodedMiB": 13,
+      "approvedPosterPath": "assets/vocabulary/ew-0040.webp",
+      "approvedPosterSha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+      "sourceMasterPath": "assets/batches/B04/v1/master/ew-0040.png",
+      "sourceMasterSha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f"
+    },
+    {
+      "id": "ew-0040",
+      "format": "animated-webp",
+      "size": 768,
+      "quality": 0.82,
+      "path": "assets/animation-pilot/v1/benchmark/animated/ew-0040-768-q82-8fps-pause2s.webp",
+      "bytes": 33982,
+      "sha256": "5c94061d5e8a47b25c58f37f887fe938f0c43cedfc1dc248fafc9f1e0be347f6",
+      "frameCount": 13,
+      "durationMs": 3500,
+      "motionDurationMs": 1500,
+      "cyclePauseMs": 2000,
+      "fpsDuringMotion": 8,
+      "encoder": "libwebp img2webp 1.5.0, lossy q82, method 4",
+      "frameRenderTotalMs": 283,
+      "posterRenderMs": 37.2,
+      "encoderElapsedMs": 428.238,
+      "sourceFrames": [],
+      "sourcePosterFrame": null,
+      "sourceFrameRetention": "Generated transiently from the same 1024px master and scene code for this benchmark; PNG intermediates deleted after encoding.",
+      "decode": {
+        "supported": true,
+        "method": "HTMLImageElement.decode (first frame)",
+        "width": 768,
+        "height": 768,
+        "firstFrameDecodeMs": 16.200000002980232
+      },
+      "decodedFrameMiB": 2.25,
+      "allFramesDecodedMiB": 29.25,
+      "approvedPosterPath": "assets/vocabulary/ew-0040.webp",
+      "approvedPosterSha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+      "sourceMasterPath": "assets/batches/B04/v1/master/ew-0040.png",
+      "sourceMasterSha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f"
+    },
+    {
+      "id": "ew-0040",
+      "format": "animated-webp",
+      "size": 1024,
+      "quality": 0.82,
+      "path": "assets/animation-pilot/v1/benchmark/animated/ew-0040-1024-q82-8fps-pause2s.webp",
+      "bytes": 46376,
+      "sha256": "ae4c611dc80ece94f2b936db9a02d88cd0071995d308826b133cb4651449c9fc",
+      "frameCount": 13,
+      "durationMs": 3500,
+      "motionDurationMs": 1500,
+      "cyclePauseMs": 2000,
+      "fpsDuringMotion": 8,
+      "encoder": "libwebp img2webp 1.5.0, lossy q82, method 4",
+      "frameRenderTotalMs": 448,
+      "posterRenderMs": 29.4,
+      "encoderElapsedMs": 1042.05,
+      "sourceFrames": [],
+      "sourcePosterFrame": null,
+      "sourceFrameRetention": "Generated transiently from the same 1024px master and scene code for this benchmark; PNG intermediates deleted after encoding.",
+      "decode": {
+        "supported": true,
+        "method": "HTMLImageElement.decode (first frame)",
+        "width": 1024,
+        "height": 1024,
+        "firstFrameDecodeMs": 20.200000002980232
+      },
+      "decodedFrameMiB": 4,
+      "allFramesDecodedMiB": 52,
+      "approvedPosterPath": "assets/vocabulary/ew-0040.webp",
+      "approvedPosterSha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+      "sourceMasterPath": "assets/batches/B04/v1/master/ew-0040.png",
+      "sourceMasterSha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f"
+    },
+    {
+      "id": "ew-0042",
+      "format": "animated-webp",
+      "size": 512,
+      "quality": 0.82,
+      "path": "assets/animation-pilot/v1/benchmark/animated/ew-0042-512-q82-8fps-pause2s.webp",
+      "bytes": 19084,
+      "sha256": "96609e2c468d71bd519905dc6b5c99dee024290a46f992c7f991c9792e64ef8f",
+      "frameCount": 13,
+      "durationMs": 3500,
+      "motionDurationMs": 1500,
+      "cyclePauseMs": 2000,
+      "fpsDuringMotion": 8,
+      "encoder": "libwebp img2webp 1.5.0, lossy q82, method 4",
+      "frameRenderTotalMs": 163,
+      "posterRenderMs": 18.5,
+      "encoderElapsedMs": 241.922,
+      "sourceFrames": [
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/frame-01.png",
+          "bytes": 165560,
+          "sha256": "24df85fc246a09fde2491410ddfa82538e7cc5c4f806d4d2dfe0108554b1151e"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/frame-02.png",
+          "bytes": 165499,
+          "sha256": "020d179741167feec4bcf7b2ad9406377ff4cba9a9e2a0fb818edbed2051bc92"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/frame-03.png",
+          "bytes": 165617,
+          "sha256": "dc41e21f969a6ed27c187868a77ffe000e6fb132b8608bd939b0e5e9d358e6e1"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/frame-04.png",
+          "bytes": 165764,
+          "sha256": "931ac7e414455cd519b5264d71d90bad557866ca8d0ad3fbd27deade8ea8e8ec"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/frame-05.png",
+          "bytes": 165617,
+          "sha256": "dc41e21f969a6ed27c187868a77ffe000e6fb132b8608bd939b0e5e9d358e6e1"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/frame-06.png",
+          "bytes": 165499,
+          "sha256": "020d179741167feec4bcf7b2ad9406377ff4cba9a9e2a0fb818edbed2051bc92"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/frame-07.png",
+          "bytes": 165560,
+          "sha256": "24df85fc246a09fde2491410ddfa82538e7cc5c4f806d4d2dfe0108554b1151e"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/frame-08.png",
+          "bytes": 165499,
+          "sha256": "020d179741167feec4bcf7b2ad9406377ff4cba9a9e2a0fb818edbed2051bc92"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/frame-09.png",
+          "bytes": 165617,
+          "sha256": "dc41e21f969a6ed27c187868a77ffe000e6fb132b8608bd939b0e5e9d358e6e1"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/frame-10.png",
+          "bytes": 165764,
+          "sha256": "931ac7e414455cd519b5264d71d90bad557866ca8d0ad3fbd27deade8ea8e8ec"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/frame-11.png",
+          "bytes": 165617,
+          "sha256": "dc41e21f969a6ed27c187868a77ffe000e6fb132b8608bd939b0e5e9d358e6e1"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/frame-12.png",
+          "bytes": 165499,
+          "sha256": "020d179741167feec4bcf7b2ad9406377ff4cba9a9e2a0fb818edbed2051bc92"
+        }
+      ],
+      "sourcePosterFrame": {
+        "path": "assets/animation-pilot/v1/benchmark/frames/ew-0042/512/poster.png",
+        "bytes": 164399,
+        "sha256": "70f0b10c44385dc8039a750a2cf4fc8e9c4079998da43acd10c3ed254b51a052"
+      },
+      "sourceFrameRetention": "512px PNG source frames retained; larger frames are rendered deterministically from the recorded 1024px master and scene code, encoded, then deleted to avoid duplicating multi-megabyte raster sources.",
+      "decode": {
+        "supported": true,
+        "method": "HTMLImageElement.decode (first frame)",
+        "width": 512,
+        "height": 512,
+        "firstFrameDecodeMs": 9.200000002980232
+      },
+      "decodedFrameMiB": 1,
+      "allFramesDecodedMiB": 13,
+      "approvedPosterPath": "assets/vocabulary/ew-0042.webp",
+      "approvedPosterSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+      "sourceMasterPath": "assets/batches/B05/v1/master/ew-0042.png",
+      "sourceMasterSha256": "5ffd5bb42212194fd98708cab17b3047b4bce78895818c51cba54fa38abc36cf"
+    },
+    {
+      "id": "ew-0042",
+      "format": "animated-webp",
+      "size": 768,
+      "quality": 0.82,
+      "path": "assets/animation-pilot/v1/benchmark/animated/ew-0042-768-q82-8fps-pause2s.webp",
+      "bytes": 28140,
+      "sha256": "09ec508e61304b6b2f6333c551a597d06eab0221211b00939e6abfa40f9c8e86",
+      "frameCount": 13,
+      "durationMs": 3500,
+      "motionDurationMs": 1500,
+      "cyclePauseMs": 2000,
+      "fpsDuringMotion": 8,
+      "encoder": "libwebp img2webp 1.5.0, lossy q82, method 4",
+      "frameRenderTotalMs": 295.8,
+      "posterRenderMs": 38.5,
+      "encoderElapsedMs": 483.229,
+      "sourceFrames": [],
+      "sourcePosterFrame": null,
+      "sourceFrameRetention": "Generated transiently from the same 1024px master and scene code for this benchmark; PNG intermediates deleted after encoding.",
+      "decode": {
+        "supported": true,
+        "method": "HTMLImageElement.decode (first frame)",
+        "width": 768,
+        "height": 768,
+        "firstFrameDecodeMs": 16.400000005960464
+      },
+      "decodedFrameMiB": 2.25,
+      "allFramesDecodedMiB": 29.25,
+      "approvedPosterPath": "assets/vocabulary/ew-0042.webp",
+      "approvedPosterSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+      "sourceMasterPath": "assets/batches/B05/v1/master/ew-0042.png",
+      "sourceMasterSha256": "5ffd5bb42212194fd98708cab17b3047b4bce78895818c51cba54fa38abc36cf"
+    },
+    {
+      "id": "ew-0042",
+      "format": "animated-webp",
+      "size": 1024,
+      "quality": 0.82,
+      "path": "assets/animation-pilot/v1/benchmark/animated/ew-0042-1024-q82-8fps-pause2s.webp",
+      "bytes": 39364,
+      "sha256": "ff584ef14e1d0a5046979f0da2c55dd5705604566c4c0370ca9215868c203f90",
+      "frameCount": 13,
+      "durationMs": 3500,
+      "motionDurationMs": 1500,
+      "cyclePauseMs": 2000,
+      "fpsDuringMotion": 8,
+      "encoder": "libwebp img2webp 1.5.0, lossy q82, method 4",
+      "frameRenderTotalMs": 478.3,
+      "posterRenderMs": 31.5,
+      "encoderElapsedMs": 1039.774,
+      "sourceFrames": [],
+      "sourcePosterFrame": null,
+      "sourceFrameRetention": "Generated transiently from the same 1024px master and scene code for this benchmark; PNG intermediates deleted after encoding.",
+      "decode": {
+        "supported": true,
+        "method": "HTMLImageElement.decode (first frame)",
+        "width": 1024,
+        "height": 1024,
+        "firstFrameDecodeMs": 21.599999994039536
+      },
+      "decodedFrameMiB": 4,
+      "allFramesDecodedMiB": 52,
+      "approvedPosterPath": "assets/vocabulary/ew-0042.webp",
+      "approvedPosterSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+      "sourceMasterPath": "assets/batches/B05/v1/master/ew-0042.png",
+      "sourceMasterSha256": "5ffd5bb42212194fd98708cab17b3047b4bce78895818c51cba54fa38abc36cf"
+    },
+    {
+      "id": "ew-0133",
+      "format": "animated-webp",
+      "size": 512,
+      "quality": 0.82,
+      "path": "assets/animation-pilot/v1/benchmark/animated/ew-0133-512-q82-8fps-pause2s.webp",
+      "bytes": 37500,
+      "sha256": "b0405ac833f96b97bd9366993958c5d4675929cd31409c959219881b7e8f7ceb",
+      "frameCount": 13,
+      "durationMs": 3500,
+      "motionDurationMs": 1500,
+      "cyclePauseMs": 2000,
+      "fpsDuringMotion": 8,
+      "encoder": "libwebp img2webp 1.5.0, lossy q82, method 4",
+      "frameRenderTotalMs": 192.2,
+      "posterRenderMs": 28.5,
+      "encoderElapsedMs": 327.482,
+      "sourceFrames": [
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/frame-01.png",
+          "bytes": 289068,
+          "sha256": "3c8c4bd814a1d2fd416f5eced6ab7e03b7fd355ed143b9799abb9ae3960224dc"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/frame-02.png",
+          "bytes": 289493,
+          "sha256": "f41ff377361d9d74d0c30b024dfdb052117508efe16f121c434ee918a68a813c"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/frame-03.png",
+          "bytes": 289504,
+          "sha256": "3a6bc66ff6994b24119aa0cad23e440903d0fd0709c114b783734cfa36e5286f"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/frame-04.png",
+          "bytes": 289493,
+          "sha256": "f41ff377361d9d74d0c30b024dfdb052117508efe16f121c434ee918a68a813c"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/frame-05.png",
+          "bytes": 289097,
+          "sha256": "ad6b79888ae61a16208d5d993c1d79dbcb2afe07a3cb905e794da99c1983a4d6"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/frame-06.png",
+          "bytes": 289530,
+          "sha256": "b70713cdf435e88a2b2a2656c75839c1cacdde2bea65c8b42d953d216fc54902"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/frame-07.png",
+          "bytes": 289603,
+          "sha256": "56599f40990171616c5b26fffb8ad1f419ba5acb1484eb0642c18cd1a4e434dd"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/frame-08.png",
+          "bytes": 289530,
+          "sha256": "b70713cdf435e88a2b2a2656c75839c1cacdde2bea65c8b42d953d216fc54902"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/frame-09.png",
+          "bytes": 289151,
+          "sha256": "bb1bb43228ed273947a99a1bc7d65e33cbc5918c2933198133d2c89ac3584052"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/frame-10.png",
+          "bytes": 289518,
+          "sha256": "14ad614221cd37b45859fdd06cc3cd68051a38ea60b7e1ae46d8b50c5319257d"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/frame-11.png",
+          "bytes": 289640,
+          "sha256": "2d42dbbf4a8075804d5e8e7693a492d5a62fd454f885e84bf85a21c181510921"
+        },
+        {
+          "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/frame-12.png",
+          "bytes": 289518,
+          "sha256": "14ad614221cd37b45859fdd06cc3cd68051a38ea60b7e1ae46d8b50c5319257d"
+        }
+      ],
+      "sourcePosterFrame": {
+        "path": "assets/animation-pilot/v1/benchmark/frames/ew-0133/512/poster.png",
+        "bytes": 285033,
+        "sha256": "9e8248627f5da988a3bfd8a0eaf3f52e71e99be272e8852172724d607106cbb8"
+      },
+      "sourceFrameRetention": "512px PNG source frames retained; larger frames are rendered deterministically from the recorded 1024px master and scene code, encoded, then deleted to avoid duplicating multi-megabyte raster sources.",
+      "decode": {
+        "supported": true,
+        "method": "HTMLImageElement.decode (first frame)",
+        "width": 512,
+        "height": 512,
+        "firstFrameDecodeMs": 6.700000002980232
+      },
+      "decodedFrameMiB": 1,
+      "allFramesDecodedMiB": 13,
+      "approvedPosterPath": "assets/vocabulary/ew-0133.webp",
+      "approvedPosterSha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0133.png",
+      "sourceMasterSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+    },
+    {
+      "id": "ew-0133",
+      "format": "animated-webp",
+      "size": 768,
+      "quality": 0.82,
+      "path": "assets/animation-pilot/v1/benchmark/animated/ew-0133-768-q82-8fps-pause2s.webp",
+      "bytes": 57966,
+      "sha256": "f037cfc23c7cbe1ba8849dec1d3089d5882ff8984ea95fd830cc5ad40726edd0",
+      "frameCount": 13,
+      "durationMs": 3500,
+      "motionDurationMs": 1500,
+      "cyclePauseMs": 2000,
+      "fpsDuringMotion": 8,
+      "encoder": "libwebp img2webp 1.5.0, lossy q82, method 4",
+      "frameRenderTotalMs": 415.2,
+      "posterRenderMs": 40.4,
+      "encoderElapsedMs": 577.074,
+      "sourceFrames": [],
+      "sourcePosterFrame": null,
+      "sourceFrameRetention": "Generated transiently from the same 1024px master and scene code for this benchmark; PNG intermediates deleted after encoding.",
+      "decode": {
+        "supported": true,
+        "method": "HTMLImageElement.decode (first frame)",
+        "width": 768,
+        "height": 768,
+        "firstFrameDecodeMs": 10.399999991059303
+      },
+      "decodedFrameMiB": 2.25,
+      "allFramesDecodedMiB": 29.25,
+      "approvedPosterPath": "assets/vocabulary/ew-0133.webp",
+      "approvedPosterSha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0133.png",
+      "sourceMasterSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+    },
+    {
+      "id": "ew-0133",
+      "format": "animated-webp",
+      "size": 1024,
+      "quality": 0.82,
+      "path": "assets/animation-pilot/v1/benchmark/animated/ew-0133-1024-q82-8fps-pause2s.webp",
+      "bytes": 81260,
+      "sha256": "0af9c918af5b1f3861ac357621a0ce909a3902c55df8e22118d8819c5152b66b",
+      "frameCount": 13,
+      "durationMs": 3500,
+      "motionDurationMs": 1500,
+      "cyclePauseMs": 2000,
+      "fpsDuringMotion": 8,
+      "encoder": "libwebp img2webp 1.5.0, lossy q82, method 4",
+      "frameRenderTotalMs": 558.1,
+      "posterRenderMs": 51,
+      "encoderElapsedMs": 1361.687,
+      "sourceFrames": [],
+      "sourcePosterFrame": null,
+      "sourceFrameRetention": "Generated transiently from the same 1024px master and scene code for this benchmark; PNG intermediates deleted after encoding.",
+      "decode": {
+        "supported": true,
+        "method": "HTMLImageElement.decode (first frame)",
+        "width": 1024,
+        "height": 1024,
+        "firstFrameDecodeMs": 16.69999998807907
+      },
+      "decodedFrameMiB": 4,
+      "allFramesDecodedMiB": 52,
+      "approvedPosterPath": "assets/vocabulary/ew-0133.webp",
+      "approvedPosterSha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "sourceMasterPath": "assets/pilot/v1/master/ew-0133.png",
+      "sourceMasterSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+    }
+  ],
+  "totals": {
+    "currentApprovedStaticPayloadBytes": 604306,
+    "animatedWebpBytesBySize": {
+      "512": 80056,
+      "768": 120088,
+      "1024": 167000
+    },
+    "animatedPilotIds": [
+      "ew-0040",
+      "ew-0042",
+      "ew-0133"
+    ],
+    "staticPosterPilotIds": [
+      "ew-0040",
+      "ew-0042",
+      "ew-0087",
+      "ew-0133"
+    ]
+  }
+}

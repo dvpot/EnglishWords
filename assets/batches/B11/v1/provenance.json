@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B11",
+  "revision": "1",
+  "generator": {
+    "tool": "Built-in image_gen.imagegen",
+    "version": "Version is not exposed by the tool response",
+    "mode": "generate",
+    "model": null
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0101",
+      "path": "app/public/assets/vocabulary/ew-0101.webp",
+      "sha256": "ce3270d6f6a86dcf0f738b3e7d85eb80eee0f5a847070a40aa617752495fd674",
+      "role": "approved Visual Style v1 reference only"
+    },
+    {
+      "id": "ew-0133",
+      "path": "app/public/assets/vocabulary/ew-0133.webp",
+      "sha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "role": "approved Visual Style v1 reference only"
+    }
+  ],
+  "entries": [
+    {
+      "id": "ew-0117",
+      "lemma": "fast",
+      "outputId": "exec-c4ca121c-bab6-4ee8-83f0-31d53f2c8746.png",
+      "sourcePath": "assets/batches/B11/v1/source/ew-0117.png",
+      "inputImage": {
+        "role": "selected intermediate candidate used as the edit target; archived because the first refinement left excess margins",
+        "outputId": "exec-95d51672-3fcb-45ac-9d75-5789957834f9.png",
+        "path": "assets/batches/B11/v1/source/revisions/ew-0117-v1.png",
+        "sha256": "f06f4b0b6e4a72336b7df0ddd613b2272b36231c62cadec5e64fadab600aab2b"
+      },
+      "supersededOutputSha256": "130bfa41cabad26cd919bd3512c7b330d600f57194af76c0ccf1c74a5402d276",
+      "finalPrompt": "Use case: precise-object-edit\nAsset type: revised educational vocabulary flashcard illustration\nInput image: Image 1 is the edit target.\nPrimary request: Keep this exact train and all its current details, but enlarge the entire train, speed lines, and ground shadow by 16% around the same center. The train itself should occupy about 65% of the square image width; with its short speed lines, the whole illustration should span about 73% of the width, leaving at least 12% clear margins on both sides.\nConstraints: preserve the exact train model, colors, proportions, direction, crisp wheels, restrained lines, flat #F7F8FA background, lighting, and Visual Style v1. Make no other changes.\nAvoid: clipping, filling the full canvas, changing train details, adding objects, text, logos, watermark, border, collage, photorealism.",
+      "intermediatePrompt": "Use case: precise-object-edit\nAsset type: revised educational vocabulary flashcard illustration\nInput image: Image 1 is the edit target.\nPrimary request: Keep this exact passenger train, colors, design, direction, and restrained speed lines, but scale the entire train and its motion lines down together and center them. The train and all lines must occupy no more than 72% of the square image width, leaving clear 14% or larger side margins.\nConstraints: change only the size and centered placement of the existing train and its existing motion lines; preserve their shapes and proportions, the flat #F7F8FA background, lighting, low shadow, and Visual Style v1. Keep the train crisp and clearly recognizable at 160 CSS pixels.\nAvoid: clipping, adding a carriage or objects, changing the train design, changing the background, text, logo, watermark, border, collage, photorealism.",
+      "supersededPrompt": "Use case: stylized-concept\nAsset type: original educational vocabulary flashcard illustration\nPrimary request: Create one square image for the adjective “fast”: a single passenger train traveling quickly from left to right. Make the train clearly recognizable and readable at 160 CSS pixels. Add only a few short, restrained motion lines trailing behind it to support speed; keep the train itself crisp.\nScene/backdrop: flat pale neutral background exactly #F7F8FA, with a simple low ground shadow and no scenery.\nSubject: one compact streamlined locomotive with one connected passenger carriage, visible wheels, no people.\nStyle/medium: match the attached approved EnglishWords Visual Style v1 references only for style: clean semi-flat editorial illustration, rounded forms, restrained dark gray #344054 outlines, gentle upper-left shading, natural colors, soft compact shadow; friendly for a broad audience, not childish, not photorealistic.\nComposition/framing: centered train occupying about 70% of the square frame, 10–15% safe margin, simple side three-quarter view, train faces right.\nConstraints: keep only one train and a few short motion lines; no words, letters, digits, labels, logos, watermark, border, collage, extra vehicles, extra scenery, smoke, exaggerated blur, or dramatic effects.\nAvoid: photorealism, glossy 3D rendering, clutter, black/dark background.",
+      "supersededOutputId": "exec-6a799c41-6cd1-40d8-9653-3faa21883ebf.png",
+      "supersededOutputSha256": "130bfa41cabad26cd919bd3512c7b330d600f57194af76c0ccf1c74a5402d276",
+      "supersededIntermediateOutputId": "exec-95d51672-3fcb-45ac-9d75-5789957834f9.png",
+      "supersededIntermediateOutputSha256": "f06f4b0b6e4a72336b7df0ddd613b2272b36231c62cadec5e64fadab600aab2b"
+    },
+    {
+      "id": "ew-0118",
+      "lemma": "slow",
+      "outputId": "exec-64532d9a-20c7-48ba-a734-74112738bc7d.png",
+      "sourcePath": "assets/batches/B11/v1/source/ew-0118.png",
+      "inputImage": {
+        "role": "selected intermediate candidate used as the edit target; archived because the first refinement left excess margins",
+        "outputId": "exec-02130401-471f-4a49-bc72-ddff7c862ba8.png",
+        "path": "assets/batches/B11/v1/source/revisions/ew-0118-v1.png",
+        "sha256": "8adcb75c2ec5de1b996edaa820efba5440f0076b32a909e75c35e8d76a83810f"
+      },
+      "supersededOutputSha256": "034e6e82fee2033d83cfe74a5e88aaa78690e3bc7ecb029d2955c0d30add82bd",
+      "finalPrompt": "Use case: precise-object-edit\nAsset type: revised educational vocabulary flashcard illustration\nInput image: Image 1 is the edit target.\nPrimary request: Keep this exact turtle, its leg pose, subtle walking marks, and ground shadow, but enlarge the complete illustration by 16% around the same center. The turtle itself should occupy about 66% of the square image width, leaving clear 15–17% side margins.\nConstraints: preserve the exact green turtle design and colors, visible legs, shell, neutral expression, flat #F7F8FA background, lighting, and Visual Style v1. Make no other changes.\nAvoid: clipping, filling the full canvas, changing turtle details, adding objects, text, logo, watermark, border, collage, photorealism.",
+      "intermediatePrompt": "Use case: precise-object-edit\nAsset type: revised educational vocabulary flashcard illustration\nInput image: Image 1 is the edit target.\nPrimary request: Keep this exact green turtle and its subtle slow-walking marks, but scale the turtle, marks, and ground shadow down together and center them. The turtle and its marks must occupy no more than 72% of the square image width, leaving clear 14% or larger side margins.\nConstraints: change only overall size and centered placement; preserve the turtle design, colors, leg pose, clear shell, neutral expression, flat #F7F8FA background, lighting, and Visual Style v1. Keep the turtle and walking cue readable at 160 CSS pixels.\nAvoid: clipping, extra animals or objects, changing the turtle's identity, adding text, changing the background, logo, watermark, border, collage, photorealism.",
+      "supersededPrompt": "Use case: stylized-concept\nAsset type: original educational vocabulary flashcard illustration\nPrimary request: Create one square image for the adjective “slow”: one turtle walking slowly, shown in a clear side three-quarter view with legs visible. Add one or two short, subtle ground movement marks behind the turtle to support slow walking without suggesting speed.\nScene/backdrop: flat pale neutral background exactly #F7F8FA, with a simple low ground shadow and no scenery.\nSubject: one original green turtle with a clear shell, head extended slightly forward, mid-step; calm neutral expression.\nStyle/medium: match the attached approved EnglishWords Visual Style v1 references only for style: clean semi-flat editorial illustration, rounded forms, restrained dark gray #344054 outlines, gentle upper-left shading, natural colors, soft compact shadow; friendly for a broad audience, not childish, not photorealistic.\nComposition/framing: centered turtle occupying about 65–70% of the square frame, 10–15% safe margin, ground-level simple side three-quarter view.\nConstraints: one turtle only; make the turtle and slow walking readable at 160 CSS pixels; no other animals, props, landscape, text, letters, labels, logos, watermark, frame, collage, speed lines, or exaggerated blur.\nAvoid: photorealism, glossy 3D rendering, clutter, dark background.",
+      "supersededOutputId": "exec-ae23311e-9ec2-4197-9f07-3b349e46a994.png",
+      "supersededOutputSha256": "034e6e82fee2033d83cfe74a5e88aaa78690e3bc7ecb029d2955c0d30add82bd",
+      "supersededIntermediateOutputId": "exec-02130401-471f-4a49-bc72-ddff7c862ba8.png",
+      "supersededIntermediateOutputSha256": "8adcb75c2ec5de1b996edaa820efba5440f0076b32a909e75c35e8d76a83810f"
+    },
+    {
+      "id": "ew-0119",
+      "lemma": "full",
+      "outputId": "exec-0ed8d3d9-2d04-4a84-af88-e461ef15882f.png",
+      "sourcePath": "assets/batches/B11/v1/source/ew-0119.png",
+      "inputImage": null,
+      "finalPrompt": "Use case: stylized-concept\nAsset type: original educational vocabulary flashcard illustration\nPrimary request: Create one square image for the adjective “full”: a single clear drinking tumbler containing still water filled almost to the rim. The water surface is level and visibly just below the top edge, leaving a narrow clear glass rim; show the water level cleanly through the glass.\nScene/backdrop: flat pale neutral background exactly #F7F8FA, with a soft compact ground shadow and no scenery.\nSubject: one simple straight-sided transparent tumbler, viewed straight-on at eye level; pale blue water nearly to the brim.\nStyle/medium: match the attached approved EnglishWords Visual Style v1 references only for style: clean semi-flat editorial illustration, rounded simple forms, restrained dark gray #344054 outlines, gentle upper-left shading, natural clear colors, soft compact shadow; not photorealistic or glossy.\nComposition/framing: centered glass occupying about 65% of the square frame height, 10–15% safe margin; upright straight-on camera.\nConstraints: one glass only; clearly visible water surface and empty glass rim; no ice, bubbles, pouring, hands, extra objects, text, letters, labels, logos, watermark, border, or collage.\nAvoid: photorealism, glossy 3D rendering, reflections that hide the waterline, dark background."
+    },
+    {
+      "id": "ew-0120",
+      "lemma": "empty",
+      "outputId": "exec-742b4350-9312-4684-8e6c-2c73b0c228b7.png",
+      "sourcePath": "assets/batches/B11/v1/source/ew-0120.png",
+      "inputImage": {
+        "role": "edit target; matched glass model and composition",
+        "sourcePath": "assets/batches/B11/v1/source/ew-0119.png",
+        "sha256": "a07a58ec33d73b661588abf6e13058a6e7ae0b93e59e1bcb023be931e9fe4286"
+      },
+      "finalPrompt": "Use case: precise-object-edit\nAsset type: paired educational vocabulary flashcard illustration\nInput image: Image 1 is the edit target and the exact full-glass composition reference.\nPrimary request: Create the matching “empty” version of Image 1 by removing only the water from the glass.\nConstraints: preserve the exact same glass model, dimensions, rim, shape, outline, position, camera, crop, lighting, background color #F7F8FA, highlights, shadows, and image framing. Change only the water: remove the blue fill and its waterline completely so the inside of the glass is empty and transparent. Keep the original bottom glass reflections and glass outline. The two images must read as a matched pair at thumbnail size.\nAvoid: changing any glass geometry or scale, changing the background, adding objects, adding liquid, leaving blue tint or a residual waterline, photorealism, watermark."
+    }
+  ]
+}

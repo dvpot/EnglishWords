@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://englishwords.invalid/schemas/animation-pilot-v1.json",
+  "title": "Манифест пилота анимации EnglishWords v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "task", "generatedAt", "lifecycle", "timing", "entries"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "task": { "const": "Task 002C-A" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "lifecycle": { "const": "только dev; не утверждено для production; вне app/public" },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["autoplayDelayMs", "motionDurationMs", "cyclePauseMs", "framesPerSecond"],
+      "properties": {
+        "autoplayDelayMs": { "const": 400 },
+        "motionDurationMs": { "const": 1500 },
+        "cyclePauseMs": { "const": 2000 },
+        "framesPerSecond": { "const": 8 }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "items": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "$defs": {
+    "poster": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "width", "height", "approved"],
+      "properties": {
+        "path": { "type": "string", "pattern": "^assets/vocabulary/ew-[0-9]{4}\\.webp$" },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "width": { "const": 512 },
+        "height": { "const": 512 },
+        "approved": { "const": true }
+      }
+    },
+    "variant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "format", "path", "sha256", "bytes", "width", "height", "durationMs", "motionDurationMs", "cyclePauseMs", "frameCount", "loopCount", "quality"],
+      "properties": {
+        "kind": { "const": "animated-webp" },
+        "format": { "const": "image/webp" },
+        "path": { "type": "string", "pattern": "^assets/animation-pilot/v1/benchmark/animated/ew-[0-9]{4}-([0-9]{3,4})-q82-8fps-pause2s\\.webp$" },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "bytes": { "type": "integer", "minimum": 1, "maximum": 500000 },
+        "width": { "enum": [512, 768, 1024] },
+        "height": { "enum": [512, 768, 1024] },
+        "durationMs": { "const": 3500 },
+        "motionDurationMs": { "const": 1500 },
+        "cyclePauseMs": { "const": 2000 },
+        "frameCount": { "const": 13 },
+        "loopCount": { "const": 0 },
+        "quality": { "const": 0.82 }
+      }
+    },
+    "composition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "scene", "sourcePath", "sourceSha256", "renderer"],
+      "properties": {
+        "kind": { "const": "trusted-svg-scene-v1" },
+        "scene": { "enum": ["clock", "eye", "three"] },
+        "sourcePath": { "const": "assets/animation-pilot/v1/preview/scenes.js" },
+        "sourceSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "renderer": { "const": "Доверенная SVG-сцена из allowlist; content data не содержит SVG или JavaScript." }
+      }
+    },
+    "prototypes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["raster", "composition"],
+      "properties": {
+        "raster": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "$ref": "#/$defs/variant" } },
+        "composition": { "$ref": "#/$defs/composition" }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "lemma", "meaningRu", "status", "reason", "poster", "prototypes"],
+      "properties": {
+        "id": { "enum": ["ew-0040", "ew-0042", "ew-0074", "ew-0087", "ew-0089", "ew-0093", "ew-0119", "ew-0133", "ew-0149"] },
+        "lemma": { "type": "string", "minLength": 1 },
+        "meaningRu": { "type": "string", "minLength": 1 },
+        "status": { "enum": ["animated", "static-only", "missing-artwork"] },
+        "reason": { "type": "string", "minLength": 10 },
+        "poster": { "oneOf": [{ "$ref": "#/$defs/poster" }, { "type": "null" }] },
+        "prototypes": { "oneOf": [{ "$ref": "#/$defs/prototypes" }, { "type": "null" }] }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "missing-artwork" } }, "required": ["status"] },
+          "then": { "properties": { "poster": { "type": "null" }, "prototypes": { "type": "null" } } }
+        },
+        {
+          "if": { "properties": { "status": { "const": "static-only" } }, "required": ["status"] },
+          "then": { "properties": { "poster": { "$ref": "#/$defs/poster" }, "prototypes": { "type": "null" } } }
+        },
+        {
+          "if": { "properties": { "status": { "const": "animated" } }, "required": ["status"] },
+          "then": { "properties": { "poster": { "$ref": "#/$defs/poster" }, "prototypes": { "$ref": "#/$defs/prototypes" } } }
+        }
+      ]
+    }
+  }
+}

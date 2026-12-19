@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="presentation" aria-hidden="true" focusable="false" class="ew-svg-scene ew-svg-scene--snow" data-scene-id="ew-0066-snow-v1">
+  <style>
+    .snowflake { opacity: 1; transform-box: fill-box; transform-origin: center; transform: translate(0,0) rotate(0deg); }
+    .is-playing .snowflake {
+      animation: ew-snow-fall 1800ms ease-in-out 1;
+      animation-delay: var(--delay);
+    }
+    @keyframes ew-snow-fall {
+      0% { opacity: 1; transform: translate(0,0) rotate(0deg); }
+      12% { opacity: 1; }
+      84% { opacity: 1; }
+      100% { opacity: 0; transform: translate(var(--drift),92px) rotate(35deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .is-playing .snowflake { animation: none !important; opacity: 1; transform: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="snow-ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset="1" stop-color="#dce8f2" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#F7F8FA" />
+  <ellipse cx="256" cy="459" rx="170" ry="13" fill="#344054" opacity="0.12" />
+  <path d="M58 427c22-21 44-27 72-20 26-26 59-34 92-24 19-22 45-33 72-29 30-4 57 8 74 29 29-7 57-1 83 20 7 5 10 12 10 19 0 12-10 21-22 21H76c-14 0-24-9-24-21 0-6 2-11 6-15z" fill="url(#snow-ground)" stroke="#344054" stroke-width="6" stroke-linejoin="round" />
+  <path d="M105 420c19-15 37-17 58-11m156-22c22 0 39 9 52 24" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".8" />
+  <g transform="translate(128 96)"><g class="snowflake" style="--delay:0ms;--drift:16px"><g fill="none" stroke="#344054" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-27V27M-23.4-13.5L23.4 13.5M-23.4 13.5L23.4-13.5"/><path d="M0-27l-7 8m7-8 7 8M0 27l-7-8m7 8 7-8M-23.4-13.5l10 1m-10-1 5 9m28.4-9-10-1m10 1-5 9m-28.4 3.5 10-1m-10 1 5-9m28.4 9-10 1m10-1-5-9"/></g></g></g>
+  <g transform="translate(354 134)"><g class="snowflake" style="--delay:-450ms;--drift:-12px"><g fill="none" stroke="#344054" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-24V24M-20.8-12L20.8 12M-20.8 12L20.8-12"/><path d="M0-24l-6 7m6-7 6 7M0 24l-6-7m6 7 6-7M-20.8-12l9 1m-9-1 4 8m25-9-9-1m9 1-4 8m-25 3 9-1m-9 1 4-8m25 9-9 1m9-1-4-8"/></g></g></g>
+  <g transform="translate(221 226)"><g class="snowflake" style="--delay:-900ms;--drift:11px"><g fill="none" stroke="#344054" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-22V22M-19-11L19 11M-19 11L19-11"/><path d="M0-22l-5 6m5-6 5 6M0 22l-5-6m5 6 5-6M-19-11l8 1m-8-1 4 7m23-8-8-1m8 1-4 7m-23 3 8-1m-8 1 4-7m23 8-8 1m8-1-4-7"/></g></g></g>
+  <g transform="translate(394 279)"><g class="snowflake" style="--delay:-1350ms;--drift:-14px"><g fill="none" stroke="#344054" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-25V25M-21.7-12.5L21.7 12.5M-21.7 12.5L21.7-12.5"/><path d="M0-25l-6 7m6-7 6 7M0 25l-6-7m6 7 6-7M-21.7-12.5l9 1m-9-1 4 8m26-9-9-1m9 1-4 8m-26 3.5 9-1m-9 1 4-8m26 9-9 1m9-1-4-8"/></g></g></g>
+</svg>

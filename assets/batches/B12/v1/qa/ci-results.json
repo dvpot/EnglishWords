@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "candidateHead": "1920462ac71bcd20db1a82b2778716c11830b3bc",
+  "push": {
+    "runNumber": 306,
+    "runId": 50366316326,
+    "status": "success",
+    "url": "https://github.com/dvpot/EnglishWords/actions/runs/50366316326"
+  },
+  "pullRequest": {
+    "number": 2,
+    "runNumber": 307,
+    "runId": 50366332644,
+    "status": "success",
+    "url": "https://github.com/dvpot/EnglishWords/actions/runs/50366332644"
+  },
+  "verified": {
+    "tests": "105/105",
+    "contentValidation": "150 entries; 150 static assets; 2 approved animations",
+    "browserQa": "passed",
+    "releasePayload": "reproducible draft payload validated"
+  }
+}

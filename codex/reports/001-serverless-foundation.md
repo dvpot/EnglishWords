@@ -1,59 +1,59 @@
-# Task 001 execution report — serverless foundation
+# Отчёт Task 001 — основа Serverless
 
-Date: 2026-12-14
-Branch: `redesign/serverless-foundation`
+Дата: 14.12.2026
+Ветка: `redesign/serverless-foundation`
 Base: `cebb699bf9d2b645022f5f413a09e6e8bf9ac53b`
-Implementation commit: `f27b9161c9e968e4de9a524d99d336b28b7f0c5d`
+Коммит реализации: `f27b9161c9e968e4de9a524d99d336b28b7f0c5d`
 Pull request: [#1](https://github.com/dvpot/EnglishWords/pull/1)
 
-## Initial implementation result — `f27b9161c9e968e4de9a524d99d336b28b7f0c5d`
+## Результат первоначальной реализации — `f27b9161c9e968e4de9a524d99d336b28b7f0c5d`
 
-The initial implementation integrated the 150-entry `starter-v1` catalog and its 150-row asset manifest. The legacy 82-entry catalog remains as a historical fixture and its 44 original image blobs remain in the pinned Git history; the legacy JPEGs are absent from the new static payload. Planned assets display a neutral placeholder and are not requested from the browser.
+Первоначальная реализация подключила каталог `starter-v1` из 150 записей и manifest из 150 строк. Старый каталог из 82 записей оставлен историческим fixture; 44 исходных image blobs сохранены в закреплённой истории Git, но legacy JPEG отсутствуют в новом static payload. Для плановых ресурсов отображается нейтральная заглушка; браузер не запрашивает отсутствующие файлы.
 
-Catalog and asset validation enforce the schemas, stable IDs, category and part-of-speech counts, unique meanings, safe paths, one-to-one asset mapping, file format/dimensions/size/checksum, and review provenance. All 150 entries are still drafts with null IPA; all 150 manifest rows are planned. The release gate rejects those states and requires reviewed content plus approved, present assets. The draft build writes to `dist-draft/`; only a successful release build can write to Telegram's configured `dist/` directory.
+Валидация каталога и ресурсов проверяет схемы, стабильные ID, распределение категорий/POS, уникальные значения, безопасные пути, взаимно-однозначное сопоставление ресурсов, формат/размер/байты/SHA и provenance проверки. Все 150 записей — draft с `null` IPA; все 150 строк manifest — planned. Release gate отклоняет эти состояния и требует reviewed-контент, а также реальные approved assets. Draft build пишет только в `dist-draft/`; только успешная release-сборка может записать в настроенную Telegram папку `dist/`.
 
-## Toolchain and platform compatibility
+## Совместимость инструментов и платформы
 
-- Node.js 26.15.0 LTS; npm 11.21.3
-- Vite 8.4.3; Ajv 8.20.0; `@tgcloud/cli` 0.3.0; Playwright 1.66.0
-- Official `@tgcloud/create-bot` scaffold 0.1.1 inspected; SDK reference saved in `docs/tgcloud-sdk.md`.
-- Exact direct dependency pins and npm lockfile are committed. CI pins checkout and setup-node by verified action commit SHA and uses Node from `.nvmrc`.
-- `tgcloud.jsonc` points static hosting at `dist`; the `/start` handler uses only the documented SDK module. Offline CLI help/config checks succeeded. The CLI reports that this checkout is not linked to an app and has no snapshot.
+- Node.js 26.15.0 LTS; npm 11.21.3.
+- Vite 8.4.3; Ajv 8.20.0; `@tgcloud/cli` 0.3.0; Playwright 1.66.0.
+- Проверен официальный scaffold `@tgcloud/create-bot` 0.1.1; SDK reference сохранён в `docs/tgcloud-sdk.md`.
+- Точные версии прямых зависимостей и npm lockfile закоммичены. CI закрепляет checkout и setup-node через проверенные action commit SHA и берёт Node из `.nvmrc`.
+- `tgcloud.jsonc` указывает на `dist`; `/start` handler использует только документированный модуль SDK. Offline CLI help/config checks прошли. CLI сообщает, что checkout не связан с приложением и snapshot отсутствует.
 
-## Verification
+## Проверки
 
-- `npm ci` — succeeded with the committed lockfile; zero reported vulnerabilities.
-- `npm test` — 14/14 tests passed.
-- `npm run check` — passed: tests, draft content/asset validation, baseline verification, reproducible payload check, and Playwright browser QA.
-- Draft validation — 150 catalog entries and 150 asset rows; all are correctly draft/planned, with no invented IPA.
-- Baseline verification — 82/82 content records and 44/44 original image blobs accounted for against the pinned base.
-- Draft build — `npm run build` produced three static files under `dist-draft/`. Two builds matched, including SHA-256 `dc7f4744b2576afae970b00dfda00b5b61699e13d3e7e9b05b23b503b0ba1ee2` for the checked payload files.
-- Browser QA — speech and Telegram mocks, content reveal, English/Russian speech selection, no immediate repeat, no planned-image requests, and 390px mobile viewport passed.
-- Release gate — `npm run build:release` exited non-zero as expected because editorial review/IPA and approved image files are absent. It did not produce `dist/`.
-- Offline platform checks — `npx tgcloud --help` and `npx tgcloud status` succeeded; no app link or remote snapshot was present.
-- GitHub Actions — [CI run #2](https://github.com/dvpot/EnglishWords/actions/runs/49283816491) completed successfully for the implementation commit.
-- `git diff --check` — passed.
+- `npm ci` — успешно с закоммиченным lockfile; уязвимостей по результатам команды — ноль.
+- `npm test` — 14/14 тестов прошли.
+- `npm run check` — прошёл: tests, draft content/asset validation, проверка baseline, воспроизводимого payload и Playwright browser QA.
+- Draft validation — 150 записей каталога и 150 строк assets; всё корректно draft/planned, IPA не выдумана.
+- Проверка baseline — 82/82 записей и 44/44 исходных image blobs учтены по закреплённой базе.
+- Draft build — `npm run build` сформировал три static files в `dist-draft/`. Две сборки совпали, SHA-256 проверенных файлов payload: `dc7f4744b2576afae970b00dfda00b5b61699e13d3e7e9b05b23b503b0ba1ee2`.
+- Browser QA — прошли mocks речи и Telegram, раскрытие карточки, выбор EN/RU речи, отсутствие немедленного повтора, отсутствие запросов planned images и мобильный viewport 390px.
+- Release gate — `npm run build:release` ожидаемо завершился с ненулевым кодом, так как нет редакционной проверки/IPA и approved image files. `dist/` не создан.
+- Offline platform checks — `npx tgcloud --help` и `npx tgcloud status` прошли; ссылка на приложение и удалённый snapshot отсутствовали.
+- GitHub Actions — [CI run #2](https://github.com/dvpot/EnglishWords/actions/runs/49283816491) успешно завершился на implementation commit.
+- `git diff --check` — прошёл.
 
-## Remaining gates and deployment state
+## Блокировки и состояние развёртывания
 
-Task 002 must supply verified IPA and complete editorial review evidence for each entry, produce and approve the 150 new illustrations, and check in matching manifest metadata. Until those gates pass, production release builds stay blocked. No illustration generation, learning-mode expansion, credentials, live Telegram inventory, deployment, or merge occurred. No Telegram Serverless app identity was linked, so live platform validation was unavailable and no live change was made.
+Task 002 должен предоставить проверенную IPA и редакционные evidence для каждой записи, создать/утвердить 150 новых иллюстраций и внести соответствующие metadata в manifest. Пока все эти условия не выполнены, production release build остаётся заблокирован. В рамках Task 001 не генерировались изображения, не расширялись learning modes, не запрашивались credentials, не проводилась live-инвентаризация Telegram, deployment или merge. ID Telegram-приложения не проверен, live-операций не было.
 
-The remediation below responds to the independent review. A pre-existing untracked local `.codex/` directory was left untouched and is not included in the PR.
+Исправления ниже отвечают на independent review. Локальный незакоммиченный каталог `.codex/` существовал заранее; оставлен без изменений и не входит в PR.
 
-## Independent review remediation R001–R004 — 2026-12-14
+## Исправления по независимому review R001–R004 — 14.12.2026
 
-Review source: [independent Task 001 review](../reviews/001-serverless-foundation-review.md), reviewed head `5b4b000c551b2b75a2c076d4d0a08d5c5fa198c2`. Remediation commit: [`67744cbd0c140026c27adfdcaa6ceaed37c7d49a`](https://github.com/dvpot/EnglishWords/commit/67744cbd0c140026c27adfdcaa6ceaed37c7d49a).
+Источник review: [независимое review Task 001](../reviews/001-serverless-foundation-review.md), проверенный head `5b4b000c551b2b75a2c076d4d0a08d5c5fa198c2`. Коммит исправлений: [`67744cbd0c140026c27adfdcaa6ceaed37c7d49a`](https://github.com/dvpot/EnglishWords/commit/67744cbd0c140026c27adfdcaa6ceaed37c7d49a).
 
-- **R001 — evolving catalog QA:** Live validation tests derive state counts from the current catalog/manifest. A separate starter-pack baseline protects the 150 IDs, ID-to-lemma/POS identity, order, category/POS counts and number entries. Synthetic all-draft, mixed and fully reviewed states are tested independently. Browser QA uses a seeded fixture with approved and planned assets, successful and failed image requests, a stale error callback, Enter/Space keyboard input, and both Telegram and browser-only contexts.
-- **R002 — full WebP decoding:** Validation checks RIFF/chunk boundaries, rejects animation and requires one image frame, then uses pinned Playwright 1.66.0 Chromium 160.0.8195.19 (revision 1259) to decode pixels and verify 512×512 output. Tests generate real deterministic WebP fixtures in a temporary project, render one in Chromium, reject animation/multiple frames, and reject the historical 26-byte header-only fixture after pixel decoding.
-- **R003 — release fails closed:** `npm run build:release` clears `dist/` and `.release-staging/`, validates/builds only in `.release-staging/`, validates the exact output payload, then renames it into `dist/`. Integration tests start from sentinel `dist/` output and cover content-validation, Vite compilation, and payload-verification failure; each leaves no `dist/` or staging directory. A fully reviewed synthetic fixture successfully publishes the exact expected payload. Draft builds remain in `dist-draft/`.
-- **R004 — stable IDs:** General validation checks ID format and uniqueness without coupling IDs to row indexes. Duplicate senses use normalized lemma + part of speech + Russian meaning; same-gloss entries with different lemmas and reordered entries pass. Duplicate IDs and exact duplicate sense tuples fail. Starter-pack membership/count/order checks live in the separate regression fixture.
+- **R001 — эволюционирующий контент в QA.** Live validation tests выводят счётчики состояния из текущего каталога/manifest. Отдельная baseline стартового набора защищает 150 ID, соответствие ID → lemma/POS, порядок, количество категорий/POS и числительных. Синтетические состояния all-draft, mixed и fully reviewed проверяются независимо. Browser QA использует зафиксированный fixture с approved и planned ресурсами, успешными и ошибочными image request, устаревшим error callback, Enter/Space, Telegram и только браузерной средой.
+- **R002 — полное декодирование WebP.** Валидация проверяет границы RIFF/chunk, отклоняет анимацию и требует ровно один кадр, затем закреплённый Playwright 1.66.0 Chromium 160.0.8195.19 (revision 1259) декодирует пиксели и проверяет размер 512 × 512. Тесты генерируют реальные детерминированные WebP-fixtures во временном проекте, отображают один в Chromium, отклоняют анимацию/несколько кадров и 26-байтный fixture только с заголовком после декодирования пикселей.
+- **R003 — release fail-closed.** `npm run build:release` очищает `dist/` и `.release-staging/`, валидирует и собирает только в `.release-staging/`, проверяет точный payload, затем переносит результат в `dist/`. Integration tests предварительно создают sentinel в `dist/` и проверяют ошибки content validation, Vite compilation и payload verification; в каждом случае `dist/` и staging-каталог отсутствуют. Полностью reviewed синтетический fixture успешно публикует только ожидаемый payload. Draft build остаётся в `dist-draft/`.
+- **R004 — стабильные ID.** Общая валидация проверяет формат и уникальность ID без привязки к индексу массива. Точные дубликаты определяются нормализованной тройкой lemma + часть речи + русский meaning; переставленные записи и разные леммы с одним переводом проходят. Повторные ID и точные дубликаты sense-кортежа отклоняются. Membership/count/order checks стартового набора находятся в отдельной regression baseline.
 
-### Remediation verification
+### Проверки исправлений
 
-- `npm run check` — passed; 21/21 tests, current content validation, 82/82 legacy records and 44/44 image blobs verified, two reproducible draft builds (SHA-256 `dc7f4744b2576afae970b00dfda00b5b61699e13d3e7e9b05b23b503b0ba1ee2`), and deterministic browser QA.
-- `npm run build:release` against the real draft catalog — exited 1 as expected on draft entries, null IPA/review evidence and planned assets. `dist/` was absent before and after; no `.release-staging/` remained.
-- GitHub Actions — [PR CI run #8](https://github.com/dvpot/EnglishWords/actions/runs/49293622775) and [push CI run #7](https://github.com/dvpot/EnglishWords/actions/runs/49293612630) both succeeded on remediation commit `67744cbd0c140026c27adfdcaa6ceaed37c7d49a`.
-- Production catalog/manifest, illustrations and approved status were not changed. No deploy, merge, or live Telegram operation occurred.
+- `npm run check` — прошёл; 21/21 тест, текущая валидация контента, baseline 82/82 и 44/44, две совпадающие draft-сборки (SHA-256 `dc7f4744b2576afae970b00dfda00b5b61699e13d3e7e9b05b23b503b0ba1ee2`) и детерминированный browser QA.
+- `npm run build:release` на реальном draft-каталоге — ожидаемо завершился с кодом 1 из-за draft-записей, пустой IPA/evidence и planned assets. `dist/` отсутствовал до и после команды; `.release-staging/` также не остался.
+- GitHub Actions — [PR CI run #8](https://github.com/dvpot/EnglishWords/actions/runs/49293622775) и [push CI run #7](https://github.com/dvpot/EnglishWords/actions/runs/49293612630) прошли на remediation commit `67744cbd0c140026c27adfdcaa6ceaed37c7d49a`.
+- Production catalog/manifest, иллюстрации и approved statuses не менялись. Не было deploy, merge или live Telegram-операций.
 
-R005 remains a Task 002 gate: real editorial/source evidence and verified IPA for each entry, plus reviewed production illustrations. Task 001 remediation is ready for ChatGPT re-review; Task 002 remains inactive until acceptance.
+R005 остаётся gate Task 002: реальные редакционные/source evidence и проверенная IPA для каждой записи, а также просмотренные production-иллюстрации. Исправления Task 001 готовы к повторному ChatGPT Review. Task 002 неактивен до принятия Task 001.

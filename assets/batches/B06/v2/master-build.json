@@ -1,0 +1,474 @@
+{
+  "tool": "Pillow",
+  "version": "12.1.1",
+  "command": "python3 assets/batches/B06/v2/prepare-master.py",
+  "resize": "LANCZOS to 1024x1024 RGB",
+  "backgroundNormalization": {
+    "target": "#F7F8FA",
+    "method": "add a deterministic per-channel offset computed from the median of the four source corner pixels; set a 16x16 flat patch at each empty corner to #F7F8FA after resize",
+    "flatCornerPatchPx": 16,
+    "maximumCornerDeviation": 3
+  },
+  "items": [
+    {
+      "id": "ew-0051",
+      "source": {
+        "path": "source/ew-0051.png",
+        "sha256": "a46d35ec12a4a9e57de437c128de6b4acd97843c355f7c879e6a229354efc1a6",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "metadataKeys": []
+      },
+      "master": {
+        "path": "master/ew-0051.png",
+        "sha256": "b5e4115b4abdbc9fcca685ed1248b0922db66099c61e2430ff460729356b12ed",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "channelOffsets": [
+          8,
+          6,
+          4
+        ],
+        "flatCornerPatchPx": 16,
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ew-0052",
+      "source": {
+        "path": "source/ew-0052.png",
+        "sha256": "393b7b5c8d51d41b05b697016a6f3dbbfe757dad5722112d19e8ab5d90d6e333",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "metadataKeys": []
+      },
+      "master": {
+        "path": "master/ew-0052.png",
+        "sha256": "6a10d777958d23d4fbdd7785b29a57407737bd5a80516cee59c4a538f7b34621",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "channelOffsets": [
+          6,
+          4,
+          2
+        ],
+        "flatCornerPatchPx": 16,
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ew-0053",
+      "source": {
+        "path": "source/ew-0053.png",
+        "sha256": "9f66a543001813055d2885712217cd2bd2f7758617c772f532686cd3093e44a4",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "metadataKeys": []
+      },
+      "master": {
+        "path": "master/ew-0053.png",
+        "sha256": "24f974fac2112a612b2274cb05f0920b6bfe4dd27e628c4107879f8f2a845866",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "channelOffsets": [
+          6,
+          4,
+          3
+        ],
+        "flatCornerPatchPx": 16,
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ew-0054",
+      "source": {
+        "path": "source/ew-0054.png",
+        "sha256": "a47c770a82364781f6152a28edafd0a4a10ac7d404d3d1907150889896b45d6b",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "metadataKeys": []
+      },
+      "master": {
+        "path": "master/ew-0054.png",
+        "sha256": "3a90dde5c6961f2ac4a9ed7b9700bd16a237ed1bb19e195ce2cc650d65700ff6",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "channelOffsets": [
+          6,
+          5,
+          4
+        ],
+        "flatCornerPatchPx": 16,
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ew-0055",
+      "source": {
+        "path": "source/ew-0055.png",
+        "sha256": "0c95398e2fb25fcc428263ee769c70f09eb5a8e5ee7fb8a943515b9ec03e60d0",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "metadataKeys": []
+      },
+      "master": {
+        "path": "master/ew-0055.png",
+        "sha256": "d4f2f5fd30b5b1a43b52b9d5c846114c3e56305ea09a250caf08d95bd304b6dd",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "channelOffsets": [
+          7,
+          5,
+          4
+        ],
+        "flatCornerPatchPx": 16,
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ew-0056",
+      "source": {
+        "path": "source/ew-0056.png",
+        "sha256": "be425393b14e066dc756dc8fc9d2fec5d6ddd03d6081e18d8c93f131d74a6612",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "metadataKeys": []
+      },
+      "master": {
+        "path": "master/ew-0056.png",
+        "sha256": "1b773df55d9162ee385b83a078008e3bcd3c4467bc101d281f3d37474913d00b",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "channelOffsets": [
+          6,
+          5,
+          3
+        ],
+        "flatCornerPatchPx": 16,
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ew-0057",
+      "source": {
+        "path": "source/ew-0057.png",
+        "sha256": "147e736419b046744ed1d74792eb0492cecddcc84bd834d601cafe99cd3be572",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "metadataKeys": []
+      },
+      "master": {
+        "path": "master/ew-0057.png",
+        "sha256": "a31c393b6600685a4c39e2b0815761db62961995620cb481eee618adfcfb8c55",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "channelOffsets": [
+          4,
+          4,
+          2
+        ],
+        "flatCornerPatchPx": 16,
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ew-0058",
+      "source": {
+        "path": "source/ew-0058.png",
+        "sha256": "1314c673ae8236980cc93bd140777c3181e585d50485cf682bb1017b334e3975",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "metadataKeys": []
+      },
+      "master": {
+        "path": "master/ew-0058.png",
+        "sha256": "f43b72f30f5aa11716e953186b6da5cd111371487d9bd489ff7d82a1c824ab57",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "channelOffsets": [
+          6,
+          5,
+          4
+        ],
+        "flatCornerPatchPx": 16,
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ew-0059",
+      "source": {
+        "path": "source/ew-0059.png",
+        "sha256": "683e8b54a835a2db37bac0051e8883dfd3a785ec2a5a0b2fba2754329c74242d",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "metadataKeys": []
+      },
+      "master": {
+        "path": "master/ew-0059.png",
+        "sha256": "e77957535f3c6830ad9db65a6359df1d9128ea655ccb2055d559fe670fb26944",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "channelOffsets": [
+          6,
+          4,
+          3
+        ],
+        "flatCornerPatchPx": 16,
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ew-0060",
+      "source": {
+        "path": "source/ew-0060.png",
+        "sha256": "003697f4ad189905c5efb6c1c5c9bbf2e3e484590003a417bbc793e78ef4a1da",
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB",
+        "metadataKeys": []
+      },
+      "master": {
+        "path": "master/ew-0060.png",
+        "sha256": "3c4aeecae2a6dd1deb49ee05f7adf7117d4c1bea3f2a41bc6dc333a5cdf1dfae",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "channelOffsets": [
+          6,
+          5,
+          3
+        ],
+        "flatCornerPatchPx": 16,
+        "cornerPixels": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ]
+      }
+    }
+  ]
+}

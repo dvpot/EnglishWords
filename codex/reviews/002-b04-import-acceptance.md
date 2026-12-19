@@ -1,0 +1,6 @@
+# Приёмка импорта B04 — Task 002B
+
+Дата: 16.12.2026 UTC. Проверенный head: d6070e18510ea438279cd938c573c43e2adcb17b. PR #2 draft, main 4d507c6bce5b8cd93a6b0cce0f3d032ea6381602.
+Проверены diff от 948a77fa4c08c9f3983111c39f303b4dcdcc726d, production и B04 manifest, фактические Git trees, отчёт и этапы [CI 49756675365](https://github.com/dvpot/EnglishWords/actions/runs/49756675365). Последние 8 CI success. Codex сообщает 88/88 тестов, dry-run 9/9, импорт 9/9, повтор 9 alreadyImported, Browser QA, ожидаемый отказ validate:release (312 сообщений для 104 planned). Независимый локальный запуск не выполнялся.
+9/9 новых public WebP совпадают по Git blob с ранее просмотренными и независимо хешированными кандидатами; SHA-256 в production, ownerReview и candidate manifest совпадают. 37 прежних WebP и LICENSE неизменны; в app/public ровно 46 WebP и LICENSE. Изменены ровно 9 production rows, остальные 141 неизменны. Словарь, IPA evidence, pilot/B01–B03 manifest, машинный план и importer неизменны. Provenance заполнен. Статус B04 imported-to-production корректен. Изменений кода/тестов относительно предыдущего решения нет. Импорт принят: 46 approved / 104 planned.
+Повторное утверждение B04 не требуется. Активировать B05 по существующему плану. Новые файлы проходят независимый Review и отдельное утверждение владельца. Не merge/release/deploy.

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Пилот анимации v2 — EnglishWords</title>
+    <link rel="stylesheet" href="./pilot.css">
+  </head>
+  <body>
+    <main>
+      <h1>Пилот анимации v2</h1>
+      <p>Локальный dev-only просмотр Task 002C-A. Новые динамические ресурсы не утверждены и не входят в production.</p>
+      <section class="card" aria-label="Карточка пилота">
+        <div class="settings">
+          <label id="word-label" for="word-select">Слово
+            <select id="word-select" aria-label="Выбрать слово">
+              <option value="ew-0040">clock — часы</option>
+              <option value="ew-0042">eye — глаз</option>
+              <option value="ew-0074">give — давать</option>
+              <option value="ew-0087">drink — пить</option>
+              <option value="ew-0089">walk — ходить пешком</option>
+              <option value="ew-0093">open — открывать</option>
+              <option value="ew-0119">full — полный</option>
+              <option value="ew-0133">three — три</option>
+              <option value="ew-0149">up — вверх</option>
+            </select>
+          </label>
+          <label for="size-select">Размер изображения
+            <select id="size-select" aria-label="Размер изображения">
+              <option value="160">160 CSS px</option>
+              <option value="200">200 CSS px</option>
+              <option value="240" selected>240 CSS px</option>
+            </select>
+          </label>
+          <label for="mode-select">Подход
+            <select id="mode-select" aria-label="Формат пилота">
+              <option value="animated-webp">Animated WebP</option>
+              <option value="css-sprite">CSS sprite sheet</option>
+              <option value="trusted-svg">Управляемая SVG-композиция</option>
+            </select>
+          </label>
+          <label class="toggle"><input id="animation-enabled" type="checkbox" checked> Разрешить анимацию</label>
+          <label class="toggle"><input id="quiz-mode" type="checkbox"> Режим проверки: скрыть ответ до раскрытия</label>
+        </div>
+        <div class="media-stage">
+          <div id="media" class="media" data-state="poster">
+            <img id="poster" alt="">
+            <img id="animation" alt="" aria-hidden="true">
+            <div id="sprite-viewport" aria-hidden="true"><img id="sprite-image" alt=""></div>
+            <div id="svg-overlay" aria-hidden="true"></div>
+            <div id="artwork-placeholder" role="img" aria-label="Artwork для этого пилота отсутствует" hidden>Artwork для этого пилота отсутствует</div>
+          </div>
+        </div>
+        <h2 id="lemma"></h2>
+        <p id="meaning" class="meaning"></p>
+        <div class="controls" aria-label="Управление анимацией">
+          <button id="reveal-answer" type="button" hidden>Показать ответ</button>
+          <button id="pause" type="button">Пауза</button>
+          <button id="replay" type="button">Повторить</button>
+          <button id="stop" type="button">Остановить</button>
+        </div>
+        <p id="status" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+    <script type="module" src="./pilot.js"></script>
+  </body>
+</html>

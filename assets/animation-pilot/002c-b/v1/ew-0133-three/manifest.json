@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "task": "Task 002C-B",
+  "candidateId": "ew-0133",
+  "lemma": "three",
+  "meaningRu": "три",
+  "status": "approved-and-imported",
+  "scene": {
+    "id": "three-count-v2",
+    "revision": "2.0.0",
+    "configPath": "assets/animation-pilot/v2/scene-config.json",
+    "configSha256": "e6118095fcbfba7e596eb1c090aecfcadb532a2f6de72805a70edbde1c40e364",
+    "rendererPath": "assets/animation-pilot/v2/preview/scenes.js",
+    "rendererSha256": "5944665c911f52f927c7ca7c6abdfc1081827ee472c5d195c600bc553c6e3bc5",
+    "sourceArtworkPath": "assets/pilot/v1/master/ew-0133.png",
+    "sourceArtworkSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+  },
+  "poster": {
+    "authority": "approved-production",
+    "path": "app/public/assets/vocabulary/ew-0133.webp",
+    "sha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+    "bytes": 9024,
+    "width": 512,
+    "height": 512,
+    "revision": "approved-static-v1"
+  },
+  "candidate": {
+    "path": "assets/animation-pilot/002c-b/v1/ew-0133-three/three-count.svg",
+    "format": "image/svg+xml",
+    "sha256": "b4e2e4aa74302ab995acffdd50167366b2ac1de2b4a86a8dde12889c14631a77",
+    "bytes": 1467,
+    "width": 512,
+    "height": 512,
+    "composition": "transparent SVG overlay; approved poster remains a separate mandatory layer",
+    "animation": "CSS class-triggered, three softly appearing whole-object outlines from left to right over 1200 ms; terminal state is retained until Stop or scene deactivation"
+  },
+  "timeline": {
+    "frameDurationsMs": [
+      400,
+      400,
+      400,
+      1200
+    ],
+    "transitionDurationMs": 1200,
+    "terminalHoldMs": 1200,
+    "loopCount": 1,
+    "repeatPolicy": "One forward sequence; after Stop, Replay starts from the approved poster; no flashing or automatic loop"
+  },
+  "provenancePath": "assets/animation-pilot/002c-b/v1/ew-0133-three/provenance.json",
+  "provenanceSha256": "1b2e49481eff4058daafd110f16d21f059a8dddfd6c79b8ca9e6a634c7375d3f",
+  "approval": {
+    "independentReview": "accepted",
+    "ownerApprovalForExactCandidateSha256": "accepted",
+    "productionImport": "imported-after-owner-approval"
+  }
+}

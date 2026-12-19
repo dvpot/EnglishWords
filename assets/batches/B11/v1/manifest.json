@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B11",
+  "batchName": "qualities",
+  "revision": "1",
+  "status": "static-imported-motion-deferred",
+  "generatedOn": "2026-12-18",
+  "styleVersion": "Visual Style v1",
+  "generator": {
+    "tool": "Built-in image_gen.imagegen",
+    "version": "Version is not exposed by the tool response",
+    "mode": "generate",
+    "model": null
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0101",
+      "path": "app/public/assets/vocabulary/ew-0101.webp",
+      "sha256": "ce3270d6f6a86dcf0f738b3e7d85eb80eee0f5a847070a40aa617752495fd674",
+      "role": "approved Visual Style v1 reference only"
+    },
+    {
+      "id": "ew-0133",
+      "path": "app/public/assets/vocabulary/ew-0133.webp",
+      "sha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "role": "approved Visual Style v1 reference only"
+    }
+  ],
+  "processing": {
+    "source": "Four distinct built-in image_gen.imagegen outputs; source PNG preserved before project processing.",
+    "master": "scripts/prepare-batch-image.mjs; Chromium sRGB canvas; flood-fill normalization to #F7F8FA; 1024×1024 RGB PNG.",
+    "webp": "512×512 static opaque WebP, quality 0.82; Chromium decode; metadata stripped; SHA-256 recorded.",
+    "outputDirectory": "All candidate files and QA remain under assets/batches/B11/v1, outside app/public."
+  },
+  "independentReview": {
+    "status": "accepted",
+    "reviewer": "Independent ChatGPT Review",
+    "reviewedHead": "ac2c13eb991cdae6b504b9b0aa30a12cd527a012",
+    "reviewDocument": "codex/reviews/002b-b11-static-review.md",
+    "reviewedOn": "2026-12-18",
+    "candidates": [
+      {
+        "id": "ew-0117",
+        "webpSha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0118",
+        "webpSha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0119",
+        "webpSha256": "aded5b19598cb5a8e8c65f20b8b319104b7f2cec02ea2e218934d60031cc2e0d",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0120",
+        "webpSha256": "bc05d09ee568f97a966c1bd9151eb6a3a54c7621008f278f7a1a0f0b9a40bf24",
+        "decision": "ACCEPT"
+      }
+    ],
+    "reviewPackage": "docs/content/B11_REVIEW.md"
+  },
+  "staticOwnerDecision": {
+    "status": "approved",
+    "reviewer": "Владелец проекта",
+    "approvedAt": "2026-12-18T17:52:08Z",
+    "decisionDocument": "docs/content/B11_OWNER_DECISION.md",
+    "approvedCandidateCount": 4,
+    "candidates": [
+      {
+        "id": "ew-0117",
+        "path": "assets/batches/B11/v1/review-webp/ew-0117.webp",
+        "sha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0118",
+        "path": "assets/batches/B11/v1/review-webp/ew-0118.webp",
+        "sha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0119",
+        "path": "assets/batches/B11/v1/review-webp/ew-0119.webp",
+        "sha256": "aded5b19598cb5a8e8c65f20b8b319104b7f2cec02ea2e218934d60031cc2e0d",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0120",
+        "path": "assets/batches/B11/v1/review-webp/ew-0120.webp",
+        "sha256": "bc05d09ee568f97a966c1bd9151eb6a3a54c7621008f278f7a1a0f0b9a40bf24",
+        "decision": "ACCEPT"
+      }
+    ]
+  },
+  "motionReview": {
+    "status": "separate-candidate-gate",
+    "candidatesPath": "assets/batches/B11/v1/animation/manifest.json",
+    "statusDetail": "Independent motion Review ACCEPT 2/2; static poster SHA approval and static import are complete. Animated WebP remains outside production because the current animation schema/runtime accepts SVG only; no runtime contract was changed."
+  },
+  "candidates": [
+    {
+      "id": "ew-0117",
+      "lemma": "fast",
+      "meaningRu": "быстрый",
+      "visualBrief": "Train with restrained motion lines",
+      "status": "approved-by-owner",
+      "source": {
+        "path": "assets/batches/B11/v1/source/ew-0117.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 716427,
+        "sha256": "26c1205af3de03eea119c927061b25d97db7405b50d33536f5447193c8c1b313"
+      },
+      "master": {
+        "path": "assets/batches/B11/v1/master/ew-0117.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 271491,
+        "sha256": "e634ded78ce3926aebb3f078dce6463de83d0341c9a3bd9d40c9cbfc637d3f70",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0117",
+        "source": "assets/batches/B11/v1/master/ew-0117.png",
+        "output": "assets/batches/B11/v1/review-webp/ew-0117.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 7804,
+        "kib": 7.62,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 894146
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "promptSha256": "4d60737b4bfaceadfddb55d82511382859f0f311df5769e8d2bfb127450fe373",
+      "outputId": "exec-c4ca121c-bab6-4ee8-83f0-31d53f2c8746.png",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B11/v1/review-webp/ew-0117.webp",
+        "reviewedFileSha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T17:52:08Z",
+        "decisionDocument": "docs/content/B11_OWNER_DECISION.md",
+        "notes": "Владелец утвердил статический WebP по точному SHA в ответ на запрос в ChatGPT; решение не распространяется на анимационные ресурсы."
+      },
+      "translation": "быстрый",
+      "provenance": {
+        "outputId": "exec-c4ca121c-bab6-4ee8-83f0-31d53f2c8746.png",
+        "referenceIds": [
+          "ew-0101",
+          "ew-0133"
+        ],
+        "promptSource": "docs/content/B11_QUALITIES.md",
+        "modelVersion": "Built-in image_gen.imagegen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen.imagegen"
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: revised educational vocabulary flashcard illustration\nInput image: Image 1 is the edit target.\nPrimary request: Keep this exact train and all its current details, but enlarge the entire train, speed lines, and ground shadow by 16% around the same center. The train itself should occupy about 65% of the square image width; with its short speed lines, the whole illustration should span about 73% of the width, leaving at least 12% clear margins on both sides.\nConstraints: preserve the exact train model, colors, proportions, direction, crisp wheels, restrained lines, flat #F7F8FA background, lighting, and Visual Style v1. Make no other changes.\nAvoid: clipping, filling the full canvas, changing train details, adding objects, text, logos, watermark, border, collage, photorealism.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B11/v1/source/ew-0117.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 716427,
+          "sha256": "26c1205af3de03eea119c927061b25d97db7405b50d33536f5447193c8c1b313"
+        },
+        "master": {
+          "path": "assets/batches/B11/v1/master/ew-0117.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 271491,
+          "sha256": "e634ded78ce3926aebb3f078dce6463de83d0341c9a3bd9d40c9cbfc637d3f70",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B11/v1/review-webp/ew-0117.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7804,
+          "sha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95"
+        }
+      }
+    },
+    {
+      "id": "ew-0118",
+      "lemma": "slow",
+      "meaningRu": "медленный",
+      "visualBrief": "Turtle walking slowly with short movement cue",
+      "status": "approved-by-owner",
+      "source": {
+        "path": "assets/batches/B11/v1/source/ew-0118.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 802560,
+        "sha256": "166ae4150868298dca3333240516b431212eac51655d91e41d480094aad3e257"
+      },
+      "master": {
+        "path": "assets/batches/B11/v1/master/ew-0118.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 343619,
+        "sha256": "1740522aa0cf3b77f4bbe2dc7f50c5abc41b720e280a44fab4dd1ebbbc8ee0c8",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0118",
+        "source": "assets/batches/B11/v1/master/ew-0118.png",
+        "output": "assets/batches/B11/v1/review-webp/ew-0118.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 10496,
+        "kib": 10.25,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 836938
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "promptSha256": "18b82607cc7f9946f28da43e0e5b7c2594595b2a75173be82edd537bc9cd740c",
+      "outputId": "exec-64532d9a-20c7-48ba-a734-74112738bc7d.png",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B11/v1/review-webp/ew-0118.webp",
+        "reviewedFileSha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T17:52:08Z",
+        "decisionDocument": "docs/content/B11_OWNER_DECISION.md",
+        "notes": "Владелец утвердил статический WebP по точному SHA в ответ на запрос в ChatGPT; решение не распространяется на анимационные ресурсы."
+      },
+      "translation": "медленный",
+      "provenance": {
+        "outputId": "exec-64532d9a-20c7-48ba-a734-74112738bc7d.png",
+        "referenceIds": [
+          "ew-0101",
+          "ew-0133"
+        ],
+        "promptSource": "docs/content/B11_QUALITIES.md",
+        "modelVersion": "Built-in image_gen.imagegen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen.imagegen"
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: revised educational vocabulary flashcard illustration\nInput image: Image 1 is the edit target.\nPrimary request: Keep this exact turtle, its leg pose, subtle walking marks, and ground shadow, but enlarge the complete illustration by 16% around the same center. The turtle itself should occupy about 66% of the square image width, leaving clear 15–17% side margins.\nConstraints: preserve the exact green turtle design and colors, visible legs, shell, neutral expression, flat #F7F8FA background, lighting, and Visual Style v1. Make no other changes.\nAvoid: clipping, filling the full canvas, changing turtle details, adding objects, text, logo, watermark, border, collage, photorealism.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B11/v1/source/ew-0118.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 802560,
+          "sha256": "166ae4150868298dca3333240516b431212eac51655d91e41d480094aad3e257"
+        },
+        "master": {
+          "path": "assets/batches/B11/v1/master/ew-0118.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 343619,
+          "sha256": "1740522aa0cf3b77f4bbe2dc7f50c5abc41b720e280a44fab4dd1ebbbc8ee0c8",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B11/v1/review-webp/ew-0118.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 10496,
+          "sha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a"
+        }
+      }
+    },
+    {
+      "id": "ew-0119",
+      "lemma": "full",
+      "meaningRu": "полный",
+      "visualBrief": "Glass filled to near rim with water",
+      "status": "approved-by-owner",
+      "source": {
+        "path": "assets/batches/B11/v1/source/ew-0119.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 777904,
+        "sha256": "a07a58ec33d73b661588abf6e13058a6e7ae0b93e59e1bcb023be931e9fe4286"
+      },
+      "master": {
+        "path": "assets/batches/B11/v1/master/ew-0119.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 419820,
+        "sha256": "8d337ad6200cad0e5b5ae3d5ae4414364c61d85c50603ea85af93f05ce75bb19",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0119",
+        "source": "assets/batches/B11/v1/master/ew-0119.png",
+        "output": "assets/batches/B11/v1/review-webp/ew-0119.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 6374,
+        "kib": 6.22,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "aded5b19598cb5a8e8c65f20b8b319104b7f2cec02ea2e218934d60031cc2e0d",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 695037
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "promptSha256": "138642eac1c3b33078fcd335c354d99edf6dc7fd7b59efb91a6bf6d48acd5ff9",
+      "outputId": "exec-0ed8d3d9-2d04-4a84-af88-e461ef15882f.png",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B11/v1/review-webp/ew-0119.webp",
+        "reviewedFileSha256": "aded5b19598cb5a8e8c65f20b8b319104b7f2cec02ea2e218934d60031cc2e0d",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T17:52:08Z",
+        "decisionDocument": "docs/content/B11_OWNER_DECISION.md",
+        "notes": "Владелец утвердил статический WebP по точному SHA в ответ на запрос в ChatGPT; решение не распространяется на анимационные ресурсы."
+      },
+      "translation": "полный",
+      "provenance": {
+        "outputId": "exec-0ed8d3d9-2d04-4a84-af88-e461ef15882f.png",
+        "referenceIds": [
+          "ew-0101",
+          "ew-0133"
+        ],
+        "promptSource": "docs/content/B11_QUALITIES.md",
+        "modelVersion": "Built-in image_gen.imagegen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen.imagegen"
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: original educational vocabulary flashcard illustration\nPrimary request: Create one square image for the adjective “full”: a single clear drinking tumbler containing still water filled almost to the rim. The water surface is level and visibly just below the top edge, leaving a narrow clear glass rim; show the water level cleanly through the glass.\nScene/backdrop: flat pale neutral background exactly #F7F8FA, with a soft compact ground shadow and no scenery.\nSubject: one simple straight-sided transparent tumbler, viewed straight-on at eye level; pale blue water nearly to the brim.\nStyle/medium: match the attached approved EnglishWords Visual Style v1 references only for style: clean semi-flat editorial illustration, rounded simple forms, restrained dark gray #344054 outlines, gentle upper-left shading, natural clear colors, soft compact shadow; not photorealistic or glossy.\nComposition/framing: centered glass occupying about 65% of the square frame height, 10–15% safe margin; upright straight-on camera.\nConstraints: one glass only; clearly visible water surface and empty glass rim; no ice, bubbles, pouring, hands, extra objects, text, letters, labels, logos, watermark, border, or collage.\nAvoid: photorealism, glossy 3D rendering, reflections that hide the waterline, dark background.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B11/v1/source/ew-0119.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 777904,
+          "sha256": "a07a58ec33d73b661588abf6e13058a6e7ae0b93e59e1bcb023be931e9fe4286"
+        },
+        "master": {
+          "path": "assets/batches/B11/v1/master/ew-0119.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 419820,
+          "sha256": "8d337ad6200cad0e5b5ae3d5ae4414364c61d85c50603ea85af93f05ce75bb19",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B11/v1/review-webp/ew-0119.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 6374,
+          "sha256": "aded5b19598cb5a8e8c65f20b8b319104b7f2cec02ea2e218934d60031cc2e0d"
+        }
+      }
+    },
+    {
+      "id": "ew-0120",
+      "lemma": "empty",
+      "meaningRu": "пустой",
+      "visualBrief": "Identical glass without liquid",
+      "status": "approved-by-owner",
+      "source": {
+        "path": "assets/batches/B11/v1/source/ew-0120.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 722660,
+        "sha256": "d4b81b2c5c9f3b8737c11d426cde102ab688825f9dc589b4e1f8f9bc598e0d01"
+      },
+      "master": {
+        "path": "assets/batches/B11/v1/master/ew-0120.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 319097,
+        "sha256": "42d3296bd2df05d61b3615e9d0dc7cb7e51dd73dce546837e0e261f4bd0415e5",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0120",
+        "source": "assets/batches/B11/v1/master/ew-0120.png",
+        "output": "assets/batches/B11/v1/review-webp/ew-0120.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5020,
+        "kib": 4.9,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "bc05d09ee568f97a966c1bd9151eb6a3a54c7621008f278f7a1a0f0b9a40bf24",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 694442
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "promptSha256": "2fa5e21743875ca06b12dfc954618adf9a736c1e64950030c1f9535a5b24e87c",
+      "outputId": "exec-742b4350-9312-4684-8e6c-2c73b0c228b7.png",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B11/v1/review-webp/ew-0120.webp",
+        "reviewedFileSha256": "bc05d09ee568f97a966c1bd9151eb6a3a54c7621008f278f7a1a0f0b9a40bf24",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T17:52:08Z",
+        "decisionDocument": "docs/content/B11_OWNER_DECISION.md",
+        "notes": "Владелец утвердил статический WebP по точному SHA в ответ на запрос в ChatGPT; решение не распространяется на анимационные ресурсы."
+      },
+      "translation": "пустой",
+      "provenance": {
+        "outputId": "exec-742b4350-9312-4684-8e6c-2c73b0c228b7.png",
+        "referenceIds": [
+          "ew-0101",
+          "ew-0133"
+        ],
+        "promptSource": "docs/content/B11_QUALITIES.md",
+        "modelVersion": "Built-in image_gen.imagegen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen.imagegen"
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: paired educational vocabulary flashcard illustration\nInput image: Image 1 is the edit target and the exact full-glass composition reference.\nPrimary request: Create the matching “empty” version of Image 1 by removing only the water from the glass.\nConstraints: preserve the exact same glass model, dimensions, rim, shape, outline, position, camera, crop, lighting, background color #F7F8FA, highlights, shadows, and image framing. Change only the water: remove the blue fill and its waterline completely so the inside of the glass is empty and transparent. Keep the original bottom glass reflections and glass outline. The two images must read as a matched pair at thumbnail size.\nAvoid: changing any glass geometry or scale, changing the background, adding objects, adding liquid, leaving blue tint or a residual waterline, photorealism, watermark.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B11/v1/source/ew-0120.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 722660,
+          "sha256": "d4b81b2c5c9f3b8737c11d426cde102ab688825f9dc589b4e1f8f9bc598e0d01"
+        },
+        "master": {
+          "path": "assets/batches/B11/v1/master/ew-0120.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 319097,
+          "sha256": "42d3296bd2df05d61b3615e9d0dc7cb7e51dd73dce546837e0e261f4bd0415e5",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B11/v1/review-webp/ew-0120.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 5020,
+          "sha256": "bc05d09ee568f97a966c1bd9151eb6a3a54c7621008f278f7a1a0f0b9a40bf24"
+        }
+      }
+    }
+  ]
+}

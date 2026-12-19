@@ -1,0 +1,1153 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B05",
+  "batchName": "body",
+  "revision": "1",
+  "status": "imported-to-production",
+  "generatedOn": "2026-12-16",
+  "styleVersion": "Visual Style v1",
+  "generator": {
+    "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+    "version": "Версия сервиса не предоставляется инструментом",
+    "mode": "generate",
+    "model": null
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0087",
+      "path": "assets/pilot/v1/master/ew-0087.png",
+      "use": "Утверждённый образец Visual Style v1; не копировать персонажа или действие.",
+      "usedBy": [
+        "ew-0041",
+        "ew-0042",
+        "ew-0043",
+        "ew-0044",
+        "ew-0045",
+        "ew-0046",
+        "ew-0047",
+        "ew-0048",
+        "ew-0049",
+        "ew-0050"
+      ],
+      "sha256": "ddb8e3822c9152588ad75b4ee5f61fc34e52df5e39e5080c0be9459c727bc6d7"
+    },
+    {
+      "id": "ew-0006",
+      "path": "assets/batches/B01/v1/master-v2/ew-0006.png",
+      "use": "Утверждённый взрослый персонаж B01 только как стилевой референс.",
+      "usedBy": [
+        "ew-0041",
+        "ew-0043",
+        "ew-0046"
+      ],
+      "sha256": "a4976c182483bf0ec2db54d078ba8efd9361a613161f48d8835466c804317f26"
+    },
+    {
+      "id": "ew-0007",
+      "path": "assets/batches/B01/v1/master-v2/ew-0007.png",
+      "use": "Утверждённый взрослый персонаж B01 только как стилевой референс.",
+      "usedBy": [
+        "ew-0042",
+        "ew-0045",
+        "ew-0047",
+        "ew-0048",
+        "ew-0049",
+        "ew-0050"
+      ],
+      "sha256": "1e2d5fc6a0de34420ce5c220c21addf2fb096b0a868035d0aca556aacc9236c6"
+    },
+    {
+      "id": "ew-0010",
+      "path": "assets/batches/B01/v1/master-v2/ew-0010.png",
+      "use": "Утверждённый нейтральный взрослый персонаж B01 только как стилевой референс.",
+      "usedBy": [
+        "ew-0044"
+      ],
+      "sha256": "e131afbceabd70e3a054568792f6119b050bef5d91547ca2c13d13792688394e"
+    }
+  ],
+  "processing": {
+    "source": "Отдельный PNG 1254x1254 на каждый ID, созданный встроенным генератором изображений; OpenAI API и CLI не использовались.",
+    "master": "PNG 1024x1024; Chromium canvas, sRGB, high-quality resize.",
+    "backgroundNormalization": "Краевой flood fill заменяет только соединённые с границей пиксели в пределах ±12 по каждому sRGB-каналу на #F7F8FA.",
+    "webp": "512x512; Playwright 1.66.0 / Chromium 160.0.8195.19; quality 0.82; метаданные ICC/EXIF/XMP удалены и проверены.",
+    "outputDirectory": "Исходники, мастера, WebP и superseded-файлы находятся в assets/batches/B05/v1/ вне app/public; production manifest не менялся."
+  },
+  "independentReview": {
+    "status": "accepted",
+    "reviewer": "ChatGPT",
+    "reviewedHead": "3c714da184266731aa622bdb53e65da68de17b99",
+    "reviewDocument": "codex/reviews/002-b05-review.md",
+    "reviewedOn": "2026-12-16",
+    "candidates": [
+      {
+        "id": "ew-0041",
+        "webpSha256": "a1b5675927f982e11ccceb036b2265c8130f70fc90ce1729ec2f62b65d902e7b"
+      },
+      {
+        "id": "ew-0042",
+        "webpSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149"
+      },
+      {
+        "id": "ew-0043",
+        "webpSha256": "40a5087a4a73d9f566f39524f226fbf1d8eeb29dafefc2a5920e2bad47726be3"
+      },
+      {
+        "id": "ew-0044",
+        "webpSha256": "183bb825585f515fadf336ef517e2b2abf216290f1e76d295d0addb0d343250f"
+      },
+      {
+        "id": "ew-0045",
+        "webpSha256": "3e5aa9fabd566ec14c0ef026b6107d045d65f921d57ab8825821b5e849ec5435"
+      },
+      {
+        "id": "ew-0046",
+        "webpSha256": "af8c42420b1aa17b585fb714b26428cff2e4da0b70c162a7acd422ad6d326382"
+      },
+      {
+        "id": "ew-0047",
+        "webpSha256": "b14ae8b71442f6eddb86f224ee40d429064bd132b0fda497f86a1eb423e5c314"
+      },
+      {
+        "id": "ew-0048",
+        "webpSha256": "5886f2654a0a815de6e2ad487b1d7358695e20dbc5186c6e402b6dc90cbf149c"
+      },
+      {
+        "id": "ew-0049",
+        "webpSha256": "22a5a948b0dc0d01187b1730d82361c936ac92315925c84310bf5371912d9268"
+      },
+      {
+        "id": "ew-0050",
+        "webpSha256": "d118be5983202d86e1e67ea922bfd6610da7bc4c2e290bf287f1c1d607e50639"
+      }
+    ]
+  },
+  "summary": {
+    "candidateCount": 10,
+    "productionApproved": 10,
+    "productionPlanned": 94,
+    "previousApprovedUnchanged": 46,
+    "ownerApprovalRequired": true,
+    "ownerApprovalStatus": "approved",
+    "importStatus": "completed"
+  },
+  "supersededCandidates": [
+    {
+      "id": "ew-0044",
+      "outputId": "exec-6ddb9262-bf26-41f3-b18e-18bafce1abdd.png",
+      "status": "superseded-before-owner-review",
+      "reason": "Заменён после визуальной проверки: указатель перекрывал область носа. Сохранены исходник и результаты pipeline.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/superseded/ew-0044-v1-source.png",
+          "bytes": 1108356,
+          "sha256": "5d602039457cebcd11c83ea640f6f12eba0b62ff4c7d61a059347adf1199efdf"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/superseded/ew-0044-v1-master.png",
+          "bytes": 613690,
+          "sha256": "6071168d7d5471e054034bf427741a409845a8659f3137ed3a8380aae27dea47"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/superseded/ew-0044-v1-review.webp",
+          "bytes": 10252,
+          "sha256": "d5422bdfa489df2108ad016733af53cc8581fb7f9c21ee5db1a9c7f20c9ec10f"
+        }
+      }
+    },
+    {
+      "id": "ew-0049",
+      "outputId": "exec-9bae0b73-a24e-4f61-b2f5-41cd84035d3d.png",
+      "status": "superseded-before-owner-review",
+      "reason": "Заменён: стопа была без носка, что не соответствовало B05_BODY.md.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/superseded/ew-0049-v1-source.png",
+          "bytes": 1012062,
+          "sha256": "c0ed2185ea27477f1e28ad39f0aa4a7f0567db6c4a8680252cd83d1b1ee332cc"
+        }
+      }
+    },
+    {
+      "id": "ew-0049",
+      "outputId": "exec-37677095-bb92-4231-8a1b-f7c1bc9f9305.png",
+      "status": "superseded-before-owner-review",
+      "reason": "Заменён: фон не прошёл допуск к #F7F8FA и визуальный стиль был слишком фактурным.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/superseded/ew-0049-v2-source.png",
+          "bytes": 2491394,
+          "sha256": "4268b035114fa98f315f8dcd45cce992af03f4bd85d6824a321b1653a3ab4306"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/superseded/ew-0049-v2-master.png",
+          "bytes": 1673374,
+          "sha256": "40cc66e6cb7514d8b1b21bb81d48a4a3389c84ded06df701175e769ec47d3423"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/superseded/ew-0049-v2-review.webp",
+          "bytes": 19968,
+          "sha256": "a987c3c549b1e41b785aebdd2f6e9d28c40972d9b4501e4433f09e91978471fd"
+        }
+      }
+    },
+    {
+      "id": "ew-0049",
+      "outputId": "exec-adc30de5-d40e-4ede-afec-390ecd094b53.png",
+      "status": "superseded-before-owner-review",
+      "reason": "Заменён вариантом, для которого утверждённые референсы были переданы генератору как входные изображения.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/superseded/ew-0049-v3-source.png",
+          "bytes": 897680,
+          "sha256": "bce2fb5f93a4125bcd05ceeace8de8f2698f705721d751fa0fc83173f73e8441"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/superseded/ew-0049-v3-master.png",
+          "bytes": 398927,
+          "sha256": "4c336079a20254d0e2aa31bb917da11e7843f1c5771a282806a354345b97bc9a"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/superseded/ew-0049-v3-review.webp",
+          "bytes": 6724,
+          "sha256": "d0078cd32b2cbfcf0a73cd172cf6692bb7376d6f6b9b5f8bef44aa15ebf0c975"
+        }
+      }
+    },
+    {
+      "id": "ew-0050",
+      "outputId": "exec-1e9b3d5b-c80f-4fd5-9043-79527d18809f.png",
+      "status": "superseded-before-owner-review",
+      "reason": "Заменён: углы фона не прошли допуск к #F7F8FA; стиль был слишком реалистичным. Финальный вариант создан с входными утверждёнными референсами.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/superseded/ew-0050-v1-source.png",
+          "bytes": 2125212,
+          "sha256": "929384756f9909919b03dbe9fde6941c922e06b998a3f51e79ba5b7d28757d78"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/superseded/ew-0050-v1-master.png",
+          "bytes": 1497209,
+          "sha256": "f370e2c731a94275f97fad266898df9baf6fe9b6b9c924913eb91fb50677861e"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/superseded/ew-0050-v1-review.webp",
+          "bytes": 14224,
+          "sha256": "e621176c4d241fdafdb7c1dc6cbd30e92f2e2c84a9059d924b93c9a8d86fc549"
+        }
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "ew-0041",
+      "lemma": "head",
+      "translation": "голова",
+      "visualBrief": "Neutral fully clothed character pointing to head",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-199b7b86-1132-4b85-af67-2318e24d4981.png",
+        "referenceIds": [
+          "ew-0087",
+          "ew-0006"
+        ],
+        "promptSource": "docs/content/B05_BODY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: vocabulary flashcard illustration.\nAsset type: one separate square source image for EnglishWords ID ew-0041, “head” (голова).\nInput images: Image 1 is approved ew-0087 drink master, used only for its Visual Style v1 illustration style, outline weight, rounded forms, light and palette; do not copy its person or drinking action. Image 2 is approved B01 ew-0006 man, used only for its adult character illustration style; create a different original adult, do not reproduce this person or clothing.\nScene/backdrop: plain pale neutral #F7F8FA with a very subtle soft shadow only.\nSubject: One fully clothed adult in a neutral simple bust view, gently touching the top or side of their whole head with one hand. The whole head is clearly visible and the main subject; a small restrained blue outline or pointer may emphasize the head if needed. Do not emphasize hair alone.\nStyle/medium: clean semi-flat editorial illustration matching the references, restrained dark slate outlines #344054, rounded forms, natural proportions, soft upper-left light and minimal shadows. Friendly, ordinary adult appearance; neutral expression and clothing.\nComposition/framing: centered square 1:1, one adult only, head and shoulders fully visible, 10–15% safe margins, clear at 512 × 512.\nConstraints: Age-appropriate, non-sexual educational anatomy. No additional people or objects, no text, labels, letters, digits, logos, frames, watermark, injury, medical procedure, beauty ideal, photorealism, decorative clutter or collage. Output one original 1024 × 1024 sRGB PNG.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/source/ew-0041.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1193931,
+          "sha256": "67d9bcdeb1b87a9e8413299c1a28bfde08176c432004f8eef1e3b61a6ed806d9"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/master/ew-0041.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 723062,
+          "sha256": "0b03d00f8e7e2e99b5134c941984c9e4746899e88cfa7f73ca4bcb7450d4f60e",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/review-webp/ew-0041.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 12800,
+          "sha256": "a1b5675927f982e11ccceb036b2265c8130f70fc90ce1729ec2f62b65d902e7b",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Взрослый полностью одет; вся голова видна, рука касается её верхней части. Цель — голова целиком, а не волосы.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0041.webp",
+        "reviewedFileSha256": "a1b5675927f982e11ccceb036b2265c8130f70fc90ce1729ec2f62b65d902e7b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0042",
+      "lemma": "eye",
+      "translation": "глаз",
+      "visualBrief": "Neutral face with one eye gently highlighted",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-6a027a4d-97d4-47a9-b5bf-3d581a32ab2c.png",
+        "referenceIds": [
+          "ew-0087",
+          "ew-0007"
+        ],
+        "promptSource": "docs/content/B05_BODY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: vocabulary flashcard illustration.\nAsset type: one separate square source image for EnglishWords ID ew-0042, “eye” (глаз).\nInput images: Image 1 is approved ew-0087 drink master, used only for Visual Style v1; Image 2 is approved B01 ew-0007 woman, used only as adult illustration style. Do not copy either referenced person's identity, face, clothing, pose, or action; create a different original adult.\nScene/backdrop: plain pale neutral #F7F8FA, no setting or props.\nSubject: One original adult face in a simple front-facing bust portrait; show both anatomically normal eyes. Gently emphasize exactly one eye with a small restrained blue outline or pointer just outside the eye, never covering it. Give the adult naturally deep brown skin and short textured dark hair; no makeup emphasis. Do not draw a detached eye.\nStyle/medium: clean semi-flat editorial illustration matching the references, restrained dark slate outlines #344054, rounded forms, soft upper-left light, subtle shadow and natural proportions.\nComposition/framing: centered square portrait, entire head visible, 10–15% safe margins, clear at 512 × 512.\nConstraints: Friendly neutral expression; age-appropriate, non-sexual educational anatomy. No extra people or objects, text, labels, letters, digits, logos, frames, watermark, injury, medical diagram, exaggerated features, beauty ideal, photorealism or clutter. Output one original 1024 × 1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/source/ew-0042.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1135591,
+          "sha256": "0e8085a3aa30df6e5d2603dd1ea9e991d253799e0363343e7494a579c3991b3c"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/master/ew-0042.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 614975,
+          "sha256": "5ffd5bb42212194fd98708cab17b3047b4bce78895818c51cba54fa38abc36cf",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/review-webp/ew-0042.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 10236,
+          "sha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "На нейтральном лице выделен ровно один глаз; второй глаз естественный, указатель не закрывает цель.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0042.webp",
+        "reviewedFileSha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0043",
+      "lemma": "ear",
+      "translation": "ухо",
+      "visualBrief": "Side view of neutral head with ear highlighted",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-6e02e60a-39a0-4317-a7d9-54fef527452c.png",
+        "referenceIds": [
+          "ew-0087",
+          "ew-0006"
+        ],
+        "promptSource": "docs/content/B05_BODY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: vocabulary flashcard illustration.\nAsset type: one separate square source image for EnglishWords ID ew-0043, “ear” (ухо).\nInput images: Image 1 is approved ew-0087 drink master, used only for Visual Style v1. Image 2 is approved B01 ew-0006 man, used only as adult illustration style. Do not copy the referenced person's identity, face, clothing, pose, or action; create a different original adult.\nScene/backdrop: plain pale neutral #F7F8FA with only a subtle soft shadow.\nSubject: One different original adult head in a clean side view, with the ear fully visible and gently emphasized by a small restrained blue pointer or outline outside the ear. Natural dark wavy hair is neatly arranged away from the ear; show a simple clothing collar. Use a warm medium-brown skin tone and neutral expression. No jewelry or distractors.\nStyle/medium: clean semi-flat editorial illustration matching the references, restrained dark slate outlines #344054, rounded forms, soft upper-left light, minimal shadows and natural proportions.\nComposition/framing: centered square head-and-shoulders profile, entire head and visible ear inside the frame, 10–15% safe margins, clear at 512 × 512.\nConstraints: Age-appropriate, non-sexual educational anatomy. No extra person or objects, no text, labels, letters, digits, logos, frames, watermark, injury, medical procedure, exaggerated ear, photorealism or decorative clutter. Output one original 1024 × 1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/source/ew-0043.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1435448,
+          "sha256": "f9d326c5165d7913ee34bd4918303c8c063eba05c06ebed6550d285af1c3eeb7"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/master/ew-0043.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 655068,
+          "sha256": "0bf07e3075341b3045aafbccaf879dc722bf47802df9ceeb61b4e3175d62e040",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/review-webp/ew-0043.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 11842,
+          "sha256": "40a5087a4a73d9f566f39524f226fbf1d8eeb29dafefc2a5920e2bad47726be3",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Профиль показывает открытое ухо; волосы убраны, украшений нет.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0043.webp",
+        "reviewedFileSha256": "40a5087a4a73d9f566f39524f226fbf1d8eeb29dafefc2a5920e2bad47726be3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0044",
+      "lemma": "nose",
+      "translation": "нос",
+      "visualBrief": "Neutral face with nose highlighted",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-9650f10f-f26c-488a-9b03-4693ffe3b058.png",
+        "referenceIds": [
+          "ew-0087",
+          "ew-0010"
+        ],
+        "promptSource": "docs/content/B05_BODY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: vocabulary flashcard illustration.\nAsset type: one separate square source image for EnglishWords ID ew-0044, “nose” (нос), final revised candidate.\nInput images: Image 1 is approved ew-0087 drink master, used only for Visual Style v1. Image 2 is approved B01 ew-0010 person, used only as adult illustration style. Do not copy either referenced person's identity, face, clothing, pose, or action; create a different original adult.\nScene/backdrop: plain pale neutral #F7F8FA, no setting or props.\nSubject: One original adult face in a simple three-quarter bust view. Keep both eyes and mouth anatomically natural and visually secondary. Use warm deep-brown skin and close-cropped natural hair, with a neutral ordinary collar. Emphasize the nose with a very small restrained blue pointer positioned beside the nose; its tip must stop with a visible gap before the skin/nose outline and must not overlap, touch, cross, or cover any part of the nose, eye, or cheek. No other highlighting.\nStyle/medium: clean semi-flat editorial illustration matching the references, restrained dark slate outlines #344054, rounded forms, soft upper-left light, subtle shadow and natural proportions.\nComposition/framing: centered square portrait with whole head visible, 10–15% safe margins, readable at 512 × 512.\nConstraints: Friendly neutral expression; age-appropriate, non-sexual educational anatomy. No extra people or objects, text, labels, letters, digits, logos, frames, watermark, caricature, exaggerated nose, medical diagram, injury, beauty ideal, photorealism or clutter. Output one original 1024 × 1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/source/ew-0044-v2.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1125431,
+          "sha256": "9ab88999924a0f38282bd529b84c885458be1e77a7a46ae4e1bd47181145e4c1"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/master/ew-0044-v2.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 609237,
+          "sha256": "1507cce7166dc8cadf85a8d1e3839b9df162d8e604741349d3e93fff78d2d0d9",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/review-webp/ew-0044.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 9412,
+          "sha256": "183bb825585f515fadf336ef517e2b2abf216290f1e76d295d0addb0d343250f",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Нос подчёркнут маленьким синим указателем с видимым зазором; нет карикатуры или медицинской схемы.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0044.webp",
+        "reviewedFileSha256": "183bb825585f515fadf336ef517e2b2abf216290f1e76d295d0addb0d343250f",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0045",
+      "lemma": "mouth",
+      "translation": "рот",
+      "visualBrief": "Neutral face with mouth highlighted",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-daf418df-c6cc-4424-9f8f-c3e7670663bf.png",
+        "referenceIds": [
+          "ew-0087",
+          "ew-0007"
+        ],
+        "promptSource": "docs/content/B05_BODY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Create one original square EnglishWords flashcard illustration for ew-0045 “mouth” (рот), in the approved Visual Style v1.\nUse Image 1 (approved ew-0087 drink master) and Image 2 (approved B01 ew-0007 adult) as style references only. Make a different adult; do not copy their identity or poses.\nShow one adult facing forward in a simple bust portrait with a calm, slightly open mouth. The mouth is the clear subject and has natural simple lips. Add a small restrained blue pointer below the lower lip with a clear gap before the lips. Keep the whole head visible.\nSemi-flat editorial illustration, rounded forms, restrained dark-slate outline #344054, soft upper-left light, subtle shadow, plain #F7F8FA background, 10–15% margins. Friendly neutral expression, ordinary clothing, age-appropriate educational content.\nNo detailed inside of the mouth, food, props, text, labels, letters, digits, logos, frame, watermark, caricature or clutter. Output one separate 1024 × 1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/source/ew-0045.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1107211,
+          "sha256": "e46a719b1ef92e7611fb2377d29868d755e9901058a0be5e675f0adac3095af8"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/master/ew-0045.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 632315,
+          "sha256": "ad4cfcdca73002b1757674605bd03817b9d9b2e5c08c89520f29a511e4221702",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/review-webp/ew-0045.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 11584,
+          "sha256": "3e5aa9fabd566ec14c0ef026b6107d045d65f921d57ab8825821b5e849ec5435",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Рот слегка открыт и отмечен указателем ниже губ с зазором; внутреннее строение рта не детализировано.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0045.webp",
+        "reviewedFileSha256": "3e5aa9fabd566ec14c0ef026b6107d045d65f921d57ab8825821b5e849ec5435",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0046",
+      "lemma": "hand",
+      "translation": "кисть руки",
+      "visualBrief": "One open hand with wrist visible",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-7abf141c-a383-43f6-8781-27dbb52b1a68.png",
+        "referenceIds": [
+          "ew-0087",
+          "ew-0006"
+        ],
+        "promptSource": "docs/content/B05_BODY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: vocabulary flashcard illustration.\nAsset type: one separate square source image for EnglishWords ID ew-0046, “hand” (кисть руки).\nInput images: Image 1 is approved ew-0087 drink master, used only for Visual Style v1. Image 2 is approved B01 ew-0006 man, used only as illustration style for a naturally proportioned hand and sleeve cuff. Do not copy the referenced person's identity, hand pose, clothing details, or action.\nScene/backdrop: plain pale neutral #F7F8FA with only a subtle soft shadow.\nSubject: One ordinary open hand, palm facing the viewer, with exactly five naturally separated fingers and a clearly visible wrist, connected to a simple long-sleeve cuff at the wrist. The hand and wrist are the only subject; show a clean complete silhouette, not detached anatomy. Use a natural medium skin tone.\nStyle/medium: clean semi-flat editorial illustration matching the references, restrained dark slate outlines #344054, rounded forms, soft upper-left light, subtle shadow and natural proportions.\nComposition/framing: centered, upright hand and cuff in a square frame, all five fingertips and wrist fully visible, 10–15% safe margins, clear at 512 × 512.\nConstraints: Age-appropriate, non-sexual educational anatomy. No other body parts or objects, jewelry, nail polish, gesture meaning other than showing the hand, text, labels, digits, logos, frame, watermark, injury, medical diagram, exaggerated anatomy, photorealism or clutter. Output one original 1024 × 1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/source/ew-0046.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 897591,
+          "sha256": "dde11e0e6baecefd7b630cbed4ab90dd83f2f83332183ae9361861a610f5642a"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/master/ew-0046.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 426425,
+          "sha256": "127f1d9c3e01722c0459e8c90b3e81889558d273ff6d4eaa3add022b64bb7a64",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/review-webp/ew-0046.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 10026,
+          "sha256": "af8c42420b1aa17b585fb714b26428cff2e4da0b70c162a7acd422ad6d326382",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Открытая кисть, ровно пять пальцев, запястье продолжается в манжету; кисть не отсоединена.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0046.webp",
+        "reviewedFileSha256": "af8c42420b1aa17b585fb714b26428cff2e4da0b70c162a7acd422ad6d326382",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0047",
+      "lemma": "arm",
+      "translation": "рука (от плеча до кисти)",
+      "visualBrief": "Fully clothed character with entire arm highlighted",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-a34991ef-bebc-4fc9-b05e-864541d776e7.png",
+        "referenceIds": [
+          "ew-0087",
+          "ew-0007"
+        ],
+        "promptSource": "docs/content/B05_BODY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: vocabulary flashcard illustration.\nAsset type: one separate square source image for EnglishWords ID ew-0047, “arm” (рука от плеча до кисти).\nInput images: Image 1 is approved ew-0087 drink master, used only for Visual Style v1. Image 2 is approved B01 ew-0007 woman, used only for adult character style and ordinary clothing. Create a different original adult; do not copy the referenced person's identity, pose, or action.\nScene/backdrop: plain pale neutral #F7F8FA with a subtle soft ground shadow only.\nSubject: One fully clothed adult in an ordinary long-sleeve shirt, shown from waist up. Extend one arm slightly outward at a comfortable angle so the entire limb from shoulder through elbow to wrist and hand is fully visible. Keep the other arm neutral and unhighlighted. Add a slim restrained blue outline or pointer alongside the sleeve from shoulder to wrist only; it must not cover the arm or highlight the hand alone.\nStyle/medium: clean semi-flat editorial illustration matching the references, restrained dark slate outlines #344054, rounded forms, natural proportions, soft upper-left light and subtle shadow.\nComposition/framing: centered square, clear shoulder, elbow, wrist and hand, 10–15% safe margins, readable at 512 × 512.\nConstraints: Neutral everyday posture, no exercise or physique emphasis. No exposed shoulder, extra people or objects, text, labels, letters, digits, logos, frames, watermark, injury, medical procedure, caricature, photorealism or clutter. Output one original 1024 × 1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/source/ew-0047.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1036254,
+          "sha256": "95693145d66a8cfc1e6432016c4193903eacd22afec17d471693e08f476f5154"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/master/ew-0047.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 545549,
+          "sha256": "40eb12031036ef79d1949019649cf9f87334197a10c2a7bbe15d0057e7e61093",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/review-webp/ew-0047.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 12204,
+          "sha256": "b14ae8b71442f6eddb86f224ee40d429064bd132b0fda497f86a1eb423e5c314",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Одетая фигура показывает руку целиком от плеча через локоть до запястья; кисть видна, выделена рука, а не только ладонь.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0047.webp",
+        "reviewedFileSha256": "b14ae8b71442f6eddb86f224ee40d429064bd132b0fda497f86a1eb423e5c314",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0048",
+      "lemma": "leg",
+      "translation": "нога",
+      "visualBrief": "Fully clothed character with one leg highlighted",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-14347622-eabf-43a4-9b2b-b86bedbdb23b.png",
+        "referenceIds": [
+          "ew-0087",
+          "ew-0007"
+        ],
+        "promptSource": "docs/content/B05_BODY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Use case: vocabulary flashcard illustration.\nAsset type: one separate square source image for EnglishWords ID ew-0048, “leg” (нога).\nInput images: Image 1 is approved ew-0087 drink master, used only for Visual Style v1. Image 2 is approved B01 ew-0007 woman, used only for fully clothed adult illustration style. Create a different original adult; do not copy identity, face, clothing, pose, or action.\nScene/backdrop: plain pale neutral #F7F8FA with a subtle soft ground shadow only.\nSubject: One fully clothed adult standing comfortably, wearing ordinary long trousers and simple shoes. Show the full body, including both legs, with one leg clearly indicated by a restrained slim blue outline along the trouser leg from hip to ankle; stop the emphasis at the ankle, not on the shoe. The knee on the highlighted leg should be recognizable. The other leg remains neutral. Use a natural relaxed stance, no exercise pose.\nStyle/medium: clean semi-flat editorial illustration matching the references, restrained dark slate outlines #344054, rounded forms, natural proportions, soft upper-left light and subtle shadow.\nComposition/framing: centered square, entire adult and both shoes fully inside the frame, 10–15% safe margins, clear at 512 × 512.\nConstraints: Fully clothed, age-appropriate. No exposed skin emphasis, extra people or objects, text, labels, digits, logos, frames, watermark, injury, medical procedure, exaggerated physique, photorealism or clutter. Output one original 1024 × 1024 sRGB PNG, not a collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/source/ew-0048.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1032101,
+          "sha256": "629dcf3ad35df7921ec96a9422f60e18a294c2cc44dfe8b4a061472440c4820d"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/master/ew-0048.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 314735,
+          "sha256": "9c6832698fc6fa2d54db7f8d1ae88870df47516a6d48302e057ec11bc60849ea",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/review-webp/ew-0048.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8366,
+          "sha256": "5886f2654a0a815de6e2ad487b1d7358695e20dbc5186c6e402b6dc90cbf149c",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Одетая фигура показана целиком; одна штанина выделена от бедра до голеностопа, колено читается, обувь не выделена.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0048.webp",
+        "reviewedFileSha256": "5886f2654a0a815de6e2ad487b1d7358695e20dbc5186c6e402b6dc90cbf149c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0049",
+      "lemma": "foot",
+      "translation": "ступня",
+      "visualBrief": "Neutral foot in a plain sock, ankle visible",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-4152fc71-36e4-413f-842d-29afeca9f5a9.png",
+        "referenceIds": [
+          "ew-0087",
+          "ew-0007"
+        ],
+        "promptSource": "docs/content/B05_BODY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Square semi-flat editorial illustration for ew-0049 foot. Use Image 1 only for Visual Style v1 and Image 2 only for adult illustration style; do not copy either person. Show a close-up of exactly one lower leg from mid-calf down, ending in exactly one fully socked foot. No body, hands, other leg, or second foot. Dark trouser cuff above ankle. Plain opaque blue sock covers the entire foot, toes, heel, sole and ankle; no skin visible. Side view, toes left, heel visible, natural foot silhouette, fully in frame, clearly a sock not a shoe. Match reference style: rounded simple forms, dark slate outline #344054, muted colors, pale flat #F7F8FA background, soft upper-left light and shadow, 10% margin. Modest neutral educational vocabulary card. No bare foot, shoe, extra anatomy, text, labels, arrows, logo, watermark, photorealism, texture, gradient or clutter. One square source.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/source/ew-0049.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 835432,
+          "sha256": "97747a8460080540dd28d93946efe2cbb96a1b381a7066f1db85ed4566efb2a7"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/master/ew-0049.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 355976,
+          "sha256": "36701b7c05607ff20b23270c99437467e4516c363649b0ed80f468a4765816bc",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/review-webp/ew-0049.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 4724,
+          "sha256": "22a5a948b0dc0d01187b1730d82361c936ac92315925c84310bf5371912d9268",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Один носок закрывает всю стопу и голеностоп; видны форма пальцев, пятка и нижняя часть ноги с манжетой брюк; второй стопы и обуви нет.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0049.webp",
+        "reviewedFileSha256": "22a5a948b0dc0d01187b1730d82361c936ac92315925c84310bf5371912d9268",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0050",
+      "lemma": "hair",
+      "translation": "волосы",
+      "visualBrief": "Neutral head with hair highlighted",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-2dd3ae7b-c72d-4c54-8139-257130e2951f.png",
+        "referenceIds": [
+          "ew-0087",
+          "ew-0007"
+        ],
+        "promptSource": "docs/content/B05_BODY.md",
+        "modelVersion": "Версия сервиса не предоставляется инструментом"
+      },
+      "prompt": "Create a square 1:1 EnglishWords vocabulary illustration for ew-0050, hair. Use Image 1 (approved ew-0087) and Image 2 (approved B01 adult character) as artistic style references only; do not reproduce their person, pose, clothing, or action. Match their clean semi-flat editorial illustration: rounded forms, restrained dark slate outline #344054, muted natural colors, subtle upper-left light, soft shadow, flat pale neutral #F7F8FA background. Show one ordinary adult head and shoulders wearing a plain fully covering shirt, neutral expression, with the person's natural everyday hair clearly highlighted by a subtle blue outline around the hair only. Hair is the vocabulary target; the face and head are secondary context. Natural ordinary hairstyle, no beauty ideal, fashion emphasis, age/gender stereotype, styling products, comparison, or evaluation of appearance. Safe 10–15% margins. No text, labels, logo, frame, watermark, extra objects, photo-realism, glossy 3D, background texture or clutter.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B05/v1/source/ew-0050.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1027144,
+          "sha256": "30b008907f23f90d66c7eb2ab187e93f0b236e4b77b7229c3a31d60ef1109ce7"
+        },
+        "master": {
+          "path": "assets/batches/B05/v1/master/ew-0050.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 590001,
+          "sha256": "4a8b37ed4d3eb449f2c2b7c40482c69a82c57d1c5eb4dc6c4d38ae918ef4eba6",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B05/v1/review-webp/ew-0050.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 11236,
+          "sha256": "d118be5983202d86e1e67ea922bfd6610da7bc4c2e290bf287f1c1d607e50639",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Естественные волосы выделены синей обводкой; одежда закрытая, лицо и голова остаются контекстом, внешность не оценивается.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B05/v1/review-webp/ew-0050.webp",
+        "reviewedFileSha256": "d118be5983202d86e1e67ea922bfd6610da7bc4c2e290bf287f1c1d607e50639",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z",
+        "decisionDocument": "docs/content/B05_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B05. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    }
+  ]
+}

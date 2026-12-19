@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B11",
+  "generatedAt": "2026-12-18T13:59:42.597Z",
+  "browser": {
+    "name": "Chromium",
+    "version": "160.0.8195.19",
+    "playwright": "1.66.0"
+  },
+  "candidateCount": 4,
+  "integrity": [
+    {
+      "id": "ew-0117",
+      "source": {
+        "path": "assets/batches/B11/v1/source/ew-0117.png",
+        "bytes": 716427,
+        "sha256": "26c1205af3de03eea119c927061b25d97db7405b50d33536f5447193c8c1b313",
+        "width": 1254,
+        "height": 1254,
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B11/v1/master/ew-0117.png",
+        "bytes": 271491,
+        "sha256": "e634ded78ce3926aebb3f078dce6463de83d0341c9a3bd9d40c9cbfc637d3f70",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B11/v1/review-webp/ew-0117.webp",
+        "bytes": 7804,
+        "kib": 7.62,
+        "sha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95",
+        "width": 512,
+        "height": 512,
+        "staticOpaque": true,
+        "metadataFree": true,
+        "under100KiB": true
+      },
+      "background": {
+        "masterMaxDelta": 0,
+        "webpMaxDelta": 1,
+        "within3Rgb": true
+      }
+    },
+    {
+      "id": "ew-0118",
+      "source": {
+        "path": "assets/batches/B11/v1/source/ew-0118.png",
+        "bytes": 802560,
+        "sha256": "166ae4150868298dca3333240516b431212eac51655d91e41d480094aad3e257",
+        "width": 1254,
+        "height": 1254,
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B11/v1/master/ew-0118.png",
+        "bytes": 343619,
+        "sha256": "1740522aa0cf3b77f4bbe2dc7f50c5abc41b720e280a44fab4dd1ebbbc8ee0c8",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B11/v1/review-webp/ew-0118.webp",
+        "bytes": 10496,
+        "kib": 10.25,
+        "sha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a",
+        "width": 512,
+        "height": 512,
+        "staticOpaque": true,
+        "metadataFree": true,
+        "under100KiB": true
+      },
+      "background": {
+        "masterMaxDelta": 0,
+        "webpMaxDelta": 1,
+        "within3Rgb": true
+      }
+    },
+    {
+      "id": "ew-0119",
+      "source": {
+        "path": "assets/batches/B11/v1/source/ew-0119.png",
+        "bytes": 777904,
+        "sha256": "a07a58ec33d73b661588abf6e13058a6e7ae0b93e59e1bcb023be931e9fe4286",
+        "width": 1254,
+        "height": 1254,
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B11/v1/master/ew-0119.png",
+        "bytes": 419820,
+        "sha256": "8d337ad6200cad0e5b5ae3d5ae4414364c61d85c50603ea85af93f05ce75bb19",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B11/v1/review-webp/ew-0119.webp",
+        "bytes": 6374,
+        "kib": 6.22,
+        "sha256": "aded5b19598cb5a8e8c65f20b8b319104b7f2cec02ea2e218934d60031cc2e0d",
+        "width": 512,
+        "height": 512,
+        "staticOpaque": true,
+        "metadataFree": true,
+        "under100KiB": true
+      },
+      "background": {
+        "masterMaxDelta": 0,
+        "webpMaxDelta": 1,
+        "within3Rgb": true
+      }
+    },
+    {
+      "id": "ew-0120",
+      "source": {
+        "path": "assets/batches/B11/v1/source/ew-0120.png",
+        "bytes": 722660,
+        "sha256": "d4b81b2c5c9f3b8737c11d426cde102ab688825f9dc589b4e1f8f9bc598e0d01",
+        "width": 1254,
+        "height": 1254,
+        "metadataFree": true
+      },
+      "master": {
+        "path": "assets/batches/B11/v1/master/ew-0120.png",
+        "bytes": 319097,
+        "sha256": "42d3296bd2df05d61b3615e9d0dc7cb7e51dd73dce546837e0e261f4bd0415e5",
+        "width": 1024,
+        "height": 1024,
+        "colorType": "RGB",
+        "metadataFree": true
+      },
+      "webp": {
+        "path": "assets/batches/B11/v1/review-webp/ew-0120.webp",
+        "bytes": 5020,
+        "kib": 4.9,
+        "sha256": "bc05d09ee568f97a966c1bd9151eb6a3a54c7621008f278f7a1a0f0b9a40bf24",
+        "width": 512,
+        "height": 512,
+        "staticOpaque": true,
+        "metadataFree": true,
+        "under100KiB": true
+      },
+      "background": {
+        "masterMaxDelta": 0,
+        "webpMaxDelta": 1,
+        "within3Rgb": true
+      }
+    }
+  ],
+  "viewportResults": [
+    {
+      "cssSize": 160,
+      "dpr": 1,
+      "candidateCount": 4,
+      "horizontalOverflow": false,
+      "samples": [
+        {
+          "id": "ew-0117",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 160,
+          "cssHeight": 160
+        },
+        {
+          "id": "ew-0118",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 160,
+          "cssHeight": 160
+        },
+        {
+          "id": "ew-0119",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 160,
+          "cssHeight": 160
+        },
+        {
+          "id": "ew-0120",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 160,
+          "cssHeight": 160
+        }
+      ]
+    },
+    {
+      "cssSize": 200,
+      "dpr": 1,
+      "candidateCount": 4,
+      "horizontalOverflow": false,
+      "samples": [
+        {
+          "id": "ew-0117",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 200,
+          "cssHeight": 200
+        },
+        {
+          "id": "ew-0118",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 200,
+          "cssHeight": 200
+        },
+        {
+          "id": "ew-0119",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 200,
+          "cssHeight": 200
+        },
+        {
+          "id": "ew-0120",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 200,
+          "cssHeight": 200
+        }
+      ]
+    },
+    {
+      "cssSize": 240,
+      "dpr": 1,
+      "candidateCount": 4,
+      "horizontalOverflow": false,
+      "samples": [
+        {
+          "id": "ew-0117",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 240,
+          "cssHeight": 240
+        },
+        {
+          "id": "ew-0118",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 240,
+          "cssHeight": 240
+        },
+        {
+          "id": "ew-0119",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 240,
+          "cssHeight": 240
+        },
+        {
+          "id": "ew-0120",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 240,
+          "cssHeight": 240
+        }
+      ]
+    },
+    {
+      "cssSize": 512,
+      "dpr": 1,
+      "candidateCount": 4,
+      "horizontalOverflow": false,
+      "samples": [
+        {
+          "id": "ew-0117",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 512,
+          "cssHeight": 512
+        },
+        {
+          "id": "ew-0118",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 512,
+          "cssHeight": 512
+        },
+        {
+          "id": "ew-0119",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 512,
+          "cssHeight": 512
+        },
+        {
+          "id": "ew-0120",
+          "complete": true,
+          "naturalWidth": 512,
+          "naturalHeight": 512,
+          "cssWidth": 512,
+          "cssHeight": 512
+        }
+      ]
+    }
+  ],
+  "dprResults": [
+    {
+      "cssSize": 240,
+      "dpr": 2,
+      "physicalDisplaySizePx": 480,
+      "sourceSizePx": 512,
+      "candidateCount": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "cssSize": 240,
+      "dpr": 3,
+      "physicalDisplaySizePx": 720,
+      "sourceSizePx": 512,
+      "candidateCount": 4,
+      "horizontalOverflow": false
+    },
+    {
+      "cssSize": 240,
+      "dpr": 4,
+      "physicalDisplaySizePx": 960,
+      "sourceSizePx": 512,
+      "candidateCount": 4,
+      "horizontalOverflow": false
+    }
+  ],
+  "pairComparisons": [
+    {
+      "path": "assets/batches/B11/v1/qa/pair-fast-slow-160.png",
+      "sha256": "1436303f210c2b07f4e7d6af980b190131120eb6ed8b235e1139a0d63d1fc3fd",
+      "ids": [
+        "ew-0117",
+        "ew-0118"
+      ],
+      "cssSize": 160
+    },
+    {
+      "path": "assets/batches/B11/v1/qa/pair-full-empty-160.png",
+      "sha256": "edefa4b10f31a9ad40b313812b65f022bada04dd7156c13f4c3f0579c5002c4f",
+      "ids": [
+        "ew-0119",
+        "ew-0120"
+      ],
+      "cssSize": 160
+    }
+  ],
+  "visualLimitations": [
+    "Размеры проверены в headless Chromium; физические устройства и Telegram WebView не проверялись."
+  ]
+}

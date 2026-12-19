@@ -1,0 +1,783 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B13",
+  "revision": "1",
+  "creationMethod": "programmatic",
+  "generator": {
+    "tool": "Node.js canvas composition + scripts/prepare-batch-image.mjs",
+    "version": "Node.js v24.24.0; Playwright 1.66.0; Chromium 160.0.8195.19",
+    "model": null,
+    "mode": "programmatic",
+    "generatedOn": "2026-12-18"
+  },
+  "reference": {
+    "id": "ew-0133",
+    "approvedMasterPath": "assets/pilot/v1/master/ew-0133.png",
+    "approvedMasterSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f",
+    "productionStaticPath": "app/public/assets/vocabulary/ew-0133.webp",
+    "productionStaticSha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+    "productionAnimationPath": "app/public/assets/animations/ew-0133-three.svg",
+    "productionAnimationSha256": "b4e2e4aa74302ab995acffdd50167366b2ac1de2b4a86a8dde12889c14631a77"
+  },
+  "composition": {
+    "canvas": {
+      "width": 1024,
+      "height": 1024,
+      "background": "#F7F8FA"
+    },
+    "appleCropFromApprovedThreeMaster": {
+      "x": 367,
+      "y": 346,
+      "width": 289,
+      "height": 353
+    },
+    "cropSelection": "Центральное яблоко вырезано из approved ew-0133; все яблоки в серии являются одинаковыми копиями этого одного мотива. Формы, цвет, контур, тень и пропорции не меняются.",
+    "layout": "Упорядоченные центрированные ряды; горизонтальный зазор 24 px, вертикальный зазор 32 px; максимальная ширина группы 900 px, высота 780 px; максимальная ширина яблока 350 px; размер уменьшается по ограничениям группы, без обрезки и перекрытий.",
+    "resampling": "Canvas 2D sRGB, imageSmoothingEnabled=true, imageSmoothingQuality=high; квадратный PNG 1024×1024."
+  },
+  "animation": {
+    "created": false,
+    "existingApprovedPilotPreserved": "ew-0133 static WebP and SVG animation are immutable during this task.",
+    "recommendationDocument": "docs/content/B13_ANIMATION_ASSESSMENT.md"
+  },
+  "candidates": [
+    {
+      "id": "ew-0131",
+      "lemma": "one",
+      "number": 1,
+      "sourcePath": "assets/batches/B13/v1/source/ew-0131.png",
+      "sourceSha256": "270ddd995a953042aad78029818e58fa072f359aa4888b6140455a5b6eee8da1",
+      "referenceCrop": {
+        "x": 367,
+        "y": 346,
+        "width": 289,
+        "height": 353
+      },
+      "layout": {
+        "rows": [
+          1
+        ],
+        "appleCount": 1,
+        "appleWidthSourcePx": 350,
+        "appleHeightSourcePx": 427.51,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 337,
+            "y": 298.25,
+            "width": 350,
+            "height": 427.51
+          }
+        ]
+      },
+      "prompt": null,
+      "promptNote": "Промпт генерации не использовался; изображение собрано программно из утверждённого мотива по правилам категории чисел.",
+      "masterPath": "assets/batches/B13/v1/master/ew-0131.png",
+      "masterSha256": "9484a17a66c821aebe9511fd57f66e2d34446600173deb16e98425bae317be6f",
+      "reviewWebpPath": "assets/batches/B13/v1/review-webp/ew-0131.webp",
+      "reviewWebpSha256": "0446ea998fdc04c5bf6d5982e1127987d46be64c4c11fe38187afcc93617c494"
+    },
+    {
+      "id": "ew-0132",
+      "lemma": "two",
+      "number": 2,
+      "sourcePath": "assets/batches/B13/v1/source/ew-0132.png",
+      "sourceSha256": "6a813b5efbddba8540d3ed389120e8129f7d95b55e798b61afebbe4562ca11fd",
+      "referenceCrop": {
+        "x": 367,
+        "y": 346,
+        "width": 289,
+        "height": 353
+      },
+      "layout": {
+        "rows": [
+          2
+        ],
+        "appleCount": 2,
+        "appleWidthSourcePx": 350,
+        "appleHeightSourcePx": 427.51,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 150,
+            "y": 298.25,
+            "width": 350,
+            "height": 427.51
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 524,
+            "y": 298.25,
+            "width": 350,
+            "height": 427.51
+          }
+        ]
+      },
+      "prompt": null,
+      "promptNote": "Промпт генерации не использовался; изображение собрано программно из утверждённого мотива по правилам категории чисел.",
+      "masterPath": "assets/batches/B13/v1/master/ew-0132.png",
+      "masterSha256": "06920fe7c3298b959d5021c5e9d345c5387019b664192ca07e329e7e56c70d24",
+      "reviewWebpPath": "assets/batches/B13/v1/review-webp/ew-0132.webp",
+      "reviewWebpSha256": "bf1c95ec20131808d8c17675ce217d9e709e669d7454c81161b940a860061368"
+    },
+    {
+      "id": "ew-0134",
+      "lemma": "four",
+      "number": 4,
+      "sourcePath": "assets/batches/B13/v1/source/ew-0134.png",
+      "sourceSha256": "32d58499c49be43da72f549b817e2c81adcb750125c6607bea32c35559e6ac56",
+      "referenceCrop": {
+        "x": 367,
+        "y": 346,
+        "width": 289,
+        "height": 353
+      },
+      "layout": {
+        "rows": [
+          2,
+          2
+        ],
+        "appleCount": 4,
+        "appleWidthSourcePx": 306.19,
+        "appleHeightSourcePx": 374,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 193.81,
+            "y": 122,
+            "width": 306.19,
+            "height": 374
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 524,
+            "y": 122,
+            "width": 306.19,
+            "height": 374
+          },
+          {
+            "ordinal": 3,
+            "row": 2,
+            "column": 1,
+            "x": 193.81,
+            "y": 528,
+            "width": 306.19,
+            "height": 374
+          },
+          {
+            "ordinal": 4,
+            "row": 2,
+            "column": 2,
+            "x": 524,
+            "y": 528,
+            "width": 306.19,
+            "height": 374
+          }
+        ]
+      },
+      "prompt": null,
+      "promptNote": "Промпт генерации не использовался; изображение собрано программно из утверждённого мотива по правилам категории чисел.",
+      "masterPath": "assets/batches/B13/v1/master/ew-0134.png",
+      "masterSha256": "5273e941f130477f750cff68dca439b66d4f166d4de9d5e23ee816c8d79bb83b",
+      "reviewWebpPath": "assets/batches/B13/v1/review-webp/ew-0134.webp",
+      "reviewWebpSha256": "8cc7f89c8920b548709fc5452cd3e6b26bed3d5435c82378b30e1e243e2fc399"
+    },
+    {
+      "id": "ew-0135",
+      "lemma": "five",
+      "number": 5,
+      "sourcePath": "assets/batches/B13/v1/source/ew-0135.png",
+      "sourceSha256": "4c240aa5f13b6b7e6ceee6229e856bafb253aa4ec25b74add3a01f65bc28f2ac",
+      "referenceCrop": {
+        "x": 367,
+        "y": 346,
+        "width": 289,
+        "height": 353
+      },
+      "layout": {
+        "rows": [
+          3,
+          2
+        ],
+        "appleCount": 5,
+        "appleWidthSourcePx": 284,
+        "appleHeightSourcePx": 346.89,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 62,
+            "y": 149.11,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 370,
+            "y": 149.11,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 3,
+            "row": 1,
+            "column": 3,
+            "x": 678,
+            "y": 149.11,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 4,
+            "row": 2,
+            "column": 1,
+            "x": 216,
+            "y": 528,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 5,
+            "row": 2,
+            "column": 2,
+            "x": 524,
+            "y": 528,
+            "width": 284,
+            "height": 346.89
+          }
+        ]
+      },
+      "prompt": null,
+      "promptNote": "Промпт генерации не использовался; изображение собрано программно из утверждённого мотива по правилам категории чисел.",
+      "masterPath": "assets/batches/B13/v1/master/ew-0135.png",
+      "masterSha256": "f59d6f29868dea0a628ef159a4f9daa355520ae9f7acf59573b6a30d624e376b",
+      "reviewWebpPath": "assets/batches/B13/v1/review-webp/ew-0135.webp",
+      "reviewWebpSha256": "ca63ef69f70eee3bf66c2abace5b890659d15884667660b81b4ac9a94e1f499c"
+    },
+    {
+      "id": "ew-0136",
+      "lemma": "six",
+      "number": 6,
+      "sourcePath": "assets/batches/B13/v1/source/ew-0136.png",
+      "sourceSha256": "48d8f22411c5490c5255db87da58c57d420ba31b47239088232b170c4c4d9971",
+      "referenceCrop": {
+        "x": 367,
+        "y": 346,
+        "width": 289,
+        "height": 353
+      },
+      "layout": {
+        "rows": [
+          3,
+          3
+        ],
+        "appleCount": 6,
+        "appleWidthSourcePx": 284,
+        "appleHeightSourcePx": 346.89,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 62,
+            "y": 149.11,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 370,
+            "y": 149.11,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 3,
+            "row": 1,
+            "column": 3,
+            "x": 678,
+            "y": 149.11,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 4,
+            "row": 2,
+            "column": 1,
+            "x": 62,
+            "y": 528,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 5,
+            "row": 2,
+            "column": 2,
+            "x": 370,
+            "y": 528,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 6,
+            "row": 2,
+            "column": 3,
+            "x": 678,
+            "y": 528,
+            "width": 284,
+            "height": 346.89
+          }
+        ]
+      },
+      "prompt": null,
+      "promptNote": "Промпт генерации не использовался; изображение собрано программно из утверждённого мотива по правилам категории чисел.",
+      "masterPath": "assets/batches/B13/v1/master/ew-0136.png",
+      "masterSha256": "084ff86522c37d9f0ed08cc3488810db866d13f15db60904134ee7d5c2ecc353",
+      "reviewWebpPath": "assets/batches/B13/v1/review-webp/ew-0136.webp",
+      "reviewWebpSha256": "087449bd929cdcf1aa88f407be1e327fb7a5f96ba0652c311b69f8702548a184"
+    },
+    {
+      "id": "ew-0137",
+      "lemma": "seven",
+      "number": 7,
+      "sourcePath": "assets/batches/B13/v1/source/ew-0137.png",
+      "sourceSha256": "616fe3cbd4143cd0fa993e5c8b54e70230da8f4005b2a72e5f5e41b18b810b1f",
+      "referenceCrop": {
+        "x": 367,
+        "y": 346,
+        "width": 289,
+        "height": 353
+      },
+      "layout": {
+        "rows": [
+          4,
+          3
+        ],
+        "appleCount": 7,
+        "appleWidthSourcePx": 207,
+        "appleHeightSourcePx": 252.84,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 62,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 293,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 3,
+            "row": 1,
+            "column": 3,
+            "x": 524,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 4,
+            "row": 1,
+            "column": 4,
+            "x": 755,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 5,
+            "row": 2,
+            "column": 1,
+            "x": 177.5,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 6,
+            "row": 2,
+            "column": 2,
+            "x": 408.5,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 7,
+            "row": 2,
+            "column": 3,
+            "x": 639.5,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          }
+        ]
+      },
+      "prompt": null,
+      "promptNote": "Промпт генерации не использовался; изображение собрано программно из утверждённого мотива по правилам категории чисел.",
+      "masterPath": "assets/batches/B13/v1/master/ew-0137.png",
+      "masterSha256": "564d426f41710c47f8562863d50ff183f255ee6505805d3ec981f670a2efea0a",
+      "reviewWebpPath": "assets/batches/B13/v1/review-webp/ew-0137.webp",
+      "reviewWebpSha256": "6cc7d5f22be2ef659f74d1427c7a2576de788c8341201ef4d926f55468ca1dbe"
+    },
+    {
+      "id": "ew-0138",
+      "lemma": "eight",
+      "number": 8,
+      "sourcePath": "assets/batches/B13/v1/source/ew-0138.png",
+      "sourceSha256": "262b67c1d6bc290c6a65fe2ce84d60cc78bfd0ee63214d48a2a9093a0c165909",
+      "referenceCrop": {
+        "x": 367,
+        "y": 346,
+        "width": 289,
+        "height": 353
+      },
+      "layout": {
+        "rows": [
+          4,
+          4
+        ],
+        "appleCount": 8,
+        "appleWidthSourcePx": 207,
+        "appleHeightSourcePx": 252.84,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 62,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 293,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 3,
+            "row": 1,
+            "column": 3,
+            "x": 524,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 4,
+            "row": 1,
+            "column": 4,
+            "x": 755,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 5,
+            "row": 2,
+            "column": 1,
+            "x": 62,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 6,
+            "row": 2,
+            "column": 2,
+            "x": 293,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 7,
+            "row": 2,
+            "column": 3,
+            "x": 524,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 8,
+            "row": 2,
+            "column": 4,
+            "x": 755,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          }
+        ]
+      },
+      "prompt": null,
+      "promptNote": "Промпт генерации не использовался; изображение собрано программно из утверждённого мотива по правилам категории чисел.",
+      "masterPath": "assets/batches/B13/v1/master/ew-0138.png",
+      "masterSha256": "e31104abe6afcdf704d2ac2d3705776c40560c00051d9a7189bc9fb985e97869",
+      "reviewWebpPath": "assets/batches/B13/v1/review-webp/ew-0138.webp",
+      "reviewWebpSha256": "de7f1d5c31ad7e944a5e24126ddfeca58e5faad28d5c6f6acbfc096e09d42923"
+    },
+    {
+      "id": "ew-0139",
+      "lemma": "nine",
+      "number": 9,
+      "sourcePath": "assets/batches/B13/v1/source/ew-0139.png",
+      "sourceSha256": "58a42989ea830cec3c3fbaef33c07a554654c906c638f2dc77993487cf51d30b",
+      "referenceCrop": {
+        "x": 367,
+        "y": 346,
+        "width": 289,
+        "height": 353
+      },
+      "layout": {
+        "rows": [
+          3,
+          3,
+          3
+        ],
+        "appleCount": 9,
+        "appleWidthSourcePx": 195.4,
+        "appleHeightSourcePx": 238.67,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 194.91,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 414.3,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 3,
+            "row": 1,
+            "column": 3,
+            "x": 633.7,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 4,
+            "row": 2,
+            "column": 1,
+            "x": 194.91,
+            "y": 392.67,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 5,
+            "row": 2,
+            "column": 2,
+            "x": 414.3,
+            "y": 392.67,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 6,
+            "row": 2,
+            "column": 3,
+            "x": 633.7,
+            "y": 392.67,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 7,
+            "row": 3,
+            "column": 1,
+            "x": 194.91,
+            "y": 663.33,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 8,
+            "row": 3,
+            "column": 2,
+            "x": 414.3,
+            "y": 663.33,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 9,
+            "row": 3,
+            "column": 3,
+            "x": 633.7,
+            "y": 663.33,
+            "width": 195.4,
+            "height": 238.67
+          }
+        ]
+      },
+      "prompt": null,
+      "promptNote": "Промпт генерации не использовался; изображение собрано программно из утверждённого мотива по правилам категории чисел.",
+      "masterPath": "assets/batches/B13/v1/master/ew-0139.png",
+      "masterSha256": "674b5e9feeacee9c712d51c660afdba02633b1cc58aa64d30e511710a266af3d",
+      "reviewWebpPath": "assets/batches/B13/v1/review-webp/ew-0139.webp",
+      "reviewWebpSha256": "5fa9d969b1d88daae06ec76b6600b131c23ed037a42d7d74f52ce9a9906a5734"
+    },
+    {
+      "id": "ew-0140",
+      "lemma": "ten",
+      "number": 10,
+      "sourcePath": "assets/batches/B13/v1/source/ew-0140.png",
+      "sourceSha256": "8a7664ac4aa2e4ece8c3bd7306310036989fd746b36cfbdff854000baf6ee633",
+      "referenceCrop": {
+        "x": 367,
+        "y": 346,
+        "width": 289,
+        "height": 353
+      },
+      "layout": {
+        "rows": [
+          4,
+          3,
+          3
+        ],
+        "appleCount": 10,
+        "appleWidthSourcePx": 195.4,
+        "appleHeightSourcePx": 238.67,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 85.21,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 304.6,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 3,
+            "row": 1,
+            "column": 3,
+            "x": 524,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 4,
+            "row": 1,
+            "column": 4,
+            "x": 743.4,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 5,
+            "row": 2,
+            "column": 1,
+            "x": 194.91,
+            "y": 392.67,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 6,
+            "row": 2,
+            "column": 2,
+            "x": 414.3,
+            "y": 392.67,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 7,
+            "row": 2,
+            "column": 3,
+            "x": 633.7,
+            "y": 392.67,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 8,
+            "row": 3,
+            "column": 1,
+            "x": 194.91,
+            "y": 663.33,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 9,
+            "row": 3,
+            "column": 2,
+            "x": 414.3,
+            "y": 663.33,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 10,
+            "row": 3,
+            "column": 3,
+            "x": 633.7,
+            "y": 663.33,
+            "width": 195.4,
+            "height": 238.67
+          }
+        ]
+      },
+      "prompt": null,
+      "promptNote": "Промпт генерации не использовался; изображение собрано программно из утверждённого мотива по правилам категории чисел.",
+      "masterPath": "assets/batches/B13/v1/master/ew-0140.png",
+      "masterSha256": "7d527e3cef4a4de0719b4c98e11176f636a4b421daa308af6ee091eb818b0df8",
+      "reviewWebpPath": "assets/batches/B13/v1/review-webp/ew-0140.webp",
+      "reviewWebpSha256": "6580b483f9282d87f9f1a920f3afd0f22b6e51feef07afeae1d090c86483e0c3"
+    }
+  ]
+}

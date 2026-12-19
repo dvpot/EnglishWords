@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
@@ -17,6 +17,11 @@ function readContent(fileName) {
   return JSON.parse(readFileSync(resolve(contentDir, fileName), 'utf8'));
 }
 
+function readOptionalContent(fileName) {
+  const path = resolve(contentDir, fileName);
+  return existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : null;
+}
+
 function contentReleaseGate(mode) {
   return {
     name: 'englishwords-content-release-gate',
@@ -32,10 +37,12 @@ function contentReleaseGate(mode) {
         const result = await validateContent({
           catalog: readContent('starter-v1.json'),
           manifest: readContent('assets-v1.json'),
+          animationManifest: readOptionalContent('animations-v1.json'),
+          pronunciationEvidence: readContent('pronunciation-evidence-v2.json'),
           rootDir,
           mode: mode === 'draft' ? 'draft' : 'release',
         });
-        this.info(`Validated ${result.entryCount} catalog entries and ${result.assetCount} asset rows.`);
+        this.info(`Validated ${result.entryCount} catalog entries, ${result.assetCount} static asset rows and ${result.approvedAnimationCount} approved animations.`);
       } catch (error) {
         if (error.errors) this.error(formatValidationErrors(error.errors));
         throw error;

@@ -1,20 +1,36 @@
 # EnglishWords
 
-English–Russian vocabulary learning as a Telegram Mini App.
+Мини-приложение Telegram для изучения английской лексики с русским переводом.
 
-## Development
+## Разработка
 
-GitHub is the source of truth. Telegram Serverless is the sole intended production hosting and execution platform. The redesign is in review; no deployment has been performed.
+GitHub — источник истины. Telegram Serverless — единственная целевая платформа размещения и исполнения. Task 001 принят, публикация ещё не выполнялась. Task 002 посвящён учебному контенту.
 
-Pinned local toolchain: Node.js 26.15.0 LTS, Vite 8.4.3, Ajv 8.20.0, `@tgcloud/cli` 0.3.0, and Playwright 1.66.0 for browser QA. The lockfile pins transitive dependencies. The official `@tgcloud/create-bot` 0.1.1 scaffold was checked in a temporary directory; its CLI 0.3.0 SDK reference is saved at [docs/tgcloud-sdk.md](docs/tgcloud-sdk.md).
+Зафиксированное окружение: Node.js 26.15.0 LTS, npm 11.21.3, Vite 8.4.3, Ajv 8.20.0, `@tgcloud/cli` 0.3.0, Playwright 1.66.0. Транзитивные зависимости зафиксированы в lockfile. Официальный scaffold `@tgcloud/create-bot` 0.1.1 проверен отдельно; оригинальный справочник SDK — [docs/tgcloud-sdk.md](docs/tgcloud-sdk.md).
 
-Run `npm ci`, `npx playwright install chromium`, `npm run check`, and `npm run dev`. The development catalog is intentionally marked as draft and shows a neutral placeholder for each planned illustration. `npm run build` writes a local QA build to `dist-draft/`, outside Telegram's configured deployment folder. `npm run build:release` clears stale `dist/`, validates into `.release-staging/`, checks the exact payload and publishes `dist/` only on success. It fails closed until editorial review, verified IPA, and all approved illustrations pass validation.
+Выполнить `npm ci`, `npx playwright install chromium`, `npm run check`, `npm run dev`. Черновой словарь отображает нейтральные заглушки вместо неподготовленных иллюстраций. `npm run build` формирует `dist-draft/`, вне Telegram payload. Только `npm run build:release` формирует `dist/`: удаляет устаревшую сборку, проверяет контент, IPA, иллюстрации, собирает во временный каталог и публикует локально после проверки состава. При ошибке deployable output отсутствует. Прямой production build Vite не использовать.
 
-- [Architecture](docs/ARCHITECTURE.md)
-- [Data migration](docs/DATA_MIGRATION.md)
-- [Roadmap](docs/ROADMAP.md)
-- [Workflow](docs/WORKFLOW.md)
+- [Правила агентов](AGENTS.md)
+- [Архитектура](docs/ARCHITECTURE.md)
+- [История миграции](docs/DATA_MIGRATION.md)
+- [План развития](docs/ROADMAP.md)
+- [Порядок работы](docs/WORKFLOW.md)
 - [Task 001](codex/tasks/001-serverless-foundation.md)
-- [Deployment](docs/TELEGRAM_SERVERLESS.md)
+- [Активный Task 002](codex/tasks/002-content-production.md)
+- [Решение владельца по анимациям](docs/content/ANIMATION_OWNER_DECISION.md)
+- [Выполненный Task 002C-B](codex/tasks/002c-b-approved-asset-supplements.md)
+- [Отчёт и post-import Review B10](codex/reports/002b-b10.md)
+- [Задание B12 colors](codex/tasks/002b-b12-colors.md)
+- [Галерея и SHA-bound решение B12](docs/content/B12_REVIEW.md)
+- [Отчёт кандидатного этапа B12](codex/reports/002b-b12.md)
+- [Brief B12](docs/content/B12_COLORS.md)
+- [Telegram Serverless](docs/TELEGRAM_SERVERLESS.md)
+- [Стратегия контента](docs/content/CONTENT_STRATEGY.md)
+- [Стиль иллюстраций](docs/content/IMAGE_STYLE_GUIDE.md)
+- [Пайплайн контента](docs/content/CONTENT_PIPELINE.md)
+- [Пилотные промпты для 8 эталонов](docs/content/REFERENCE_PROMPTS.md)
+- [Атрибуция и источники IPA](data/content/PRONUNCIATION_ATTRIBUTION.md)
 
-The sole runtime content source is `data/content/starter-v1.json` (150 original draft entries) with `data/content/assets-v1.json`. The earlier `data/catalog.json` remains a historical migration fixture and is not imported by the app. The 44 legacy images remain recoverable from Git history and are removed from the new static payload. See [content strategy](docs/content/CONTENT_STRATEGY.md), [illustration guide](docs/content/IMAGE_STYLE_GUIDE.md) and [content pipeline](docs/content/CONTENT_PIPELINE.md). Preserve stable sense IDs and validate all changes. No live credentials, account data or generated deployment artifacts belong in Git.
+Единственный исходный словарь приложения — `data/content/starter-v1.json` (150 оригинальных черновых единиц), манифест — `data/content/assets-v1.json`. `data/catalog.json` — исторический fixture, не импортируется приложением. 44 старых изображения доступны из Git history и исключены из нового payload. Идентификаторы учебных единиц постоянны. Не хранить секреты, данные пользователей и генерируемую сборку в Git.
+
+Авторская документация и общение с владельцем — на русском языке. Оригиналы сторонних справочников, технические идентификаторы и английский учебный материал сохраняются без перевода.

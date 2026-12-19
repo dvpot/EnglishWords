@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "kind": "candidate-index",
+  "task": "Task 002C-B",
+  "status": "reviewed sources; exact candidates approved and imported separately",
+  "baselineStaticManifestSha256": "ccdc8f1bd37b271307ededd334faf9a517da4fc21457560febc80f59ff17c49e",
+  "approvedStaticCount": 141,
+  "plannedCount": 9,
+  "entries": [
+    {
+      "candidateId": "ew-0040",
+      "lemma": "clock",
+      "meaningRu": "часы",
+      "sceneId": "clock-tick-v2",
+      "sceneRevision": "2.1.0",
+      "manifestPath": "assets/animation-pilot/002c-b/v1/ew-0040-clock/manifest.json",
+      "manifestSha256": "0b3cc66c81c547656526da02f4ec7baacc73b8d7d79f1fda7b665079bf929789",
+      "provenancePath": "assets/animation-pilot/002c-b/v1/ew-0040-clock/provenance.json",
+      "provenanceSha256": "9f1a856527199ca28f92eba1c1d849ef2a8c70c625dcdb8130a99a7ee761a248",
+      "candidatePath": "assets/animation-pilot/002c-b/v1/ew-0040-clock/clock-tick.svg",
+      "candidateSha256": "932e722d3689c5c19fa2256689e7b228ac02f0dd5bc1607a40dfc245dcb2f6e9",
+      "posterPath": "app/public/assets/vocabulary/ew-0040.webp",
+      "posterSha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b"
+    },
+    {
+      "candidateId": "ew-0133",
+      "lemma": "three",
+      "meaningRu": "три",
+      "sceneId": "three-count-v2",
+      "sceneRevision": "2.0.0",
+      "manifestPath": "assets/animation-pilot/002c-b/v1/ew-0133-three/manifest.json",
+      "manifestSha256": "05da31ee6ed2541155ffe924691bdc70b2d411c3aebada3fd759944b116db38e",
+      "provenancePath": "assets/animation-pilot/002c-b/v1/ew-0133-three/provenance.json",
+      "provenanceSha256": "1b2e49481eff4058daafd110f16d21f059a8dddfd6c79b8ca9e6a634c7375d3f",
+      "candidatePath": "assets/animation-pilot/002c-b/v1/ew-0133-three/three-count.svg",
+      "candidateSha256": "b4e2e4aa74302ab995acffdd50167366b2ac1de2b4a86a8dde12889c14631a77",
+      "posterPath": "app/public/assets/vocabulary/ew-0133.webp",
+      "posterSha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e"
+    }
+  ]
+}

@@ -1,0 +1,2794 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "cmudict-en-us-ipa-v1",
+  "source": {
+    "organization": "Carnegie Mellon University",
+    "repository": "cmusphinx/cmudict",
+    "commit": "74790861f652b15e4ac49015a90074ad62a27690",
+    "dictionaryPath": "cmudict.dict",
+    "dictionaryUrl": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+    "dictionarySha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+    "licenseUrl": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/LICENSE",
+    "licensePath": "CMUDICT-LICENSE.txt",
+    "licenseSha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a"
+  },
+  "redistributionStatus": "review-required",
+  "catalogIntegration": "not-integrated",
+  "transcription": {
+    "locale": "en-US",
+    "notation": "broad phonemic IPA",
+    "mappingVersion": "cmudict-arpabet-ipa-v1",
+    "primaryStress": "ˈ before CMUdict stress 1; omitted for one-syllable lexical entries",
+    "secondaryStress": "ˌ before CMUdict stress 2",
+    "unstressedAH": "AH0 → ə",
+    "stressedAH": "AH1/AH2 → ʌ",
+    "unstressedER": "ER0 → ɚ",
+    "stressedER": "ER1/ER2 → ɝ",
+    "syllableBoundaries": "not emitted; broad phonemic target",
+    "rhoticApproximant": "R → ɹ"
+  },
+  "entries": [
+    {
+      "id": "ew-0001",
+      "lemma": "mother",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈmʌðɚ/",
+      "selectedSource": {
+        "key": "mother",
+        "arpabet": "M AH1 DH ER0",
+        "line": 81513,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L81513"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0002",
+      "lemma": "father",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈfɑðɚ/",
+      "selectedSource": {
+        "key": "father",
+        "arpabet": "F AA1 DH ER0",
+        "line": 41357,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L41357"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0003",
+      "lemma": "child",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/t͡ʃaɪld/",
+      "selectedSource": {
+        "key": "child",
+        "arpabet": "CH AY1 L D",
+        "line": 21048,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L21048"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0004",
+      "lemma": "friend",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/fɹɛnd/",
+      "selectedSource": {
+        "key": "friend",
+        "arpabet": "F R EH1 N D",
+        "line": 45238,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L45238"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0005",
+      "lemma": "family",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈfæməli/",
+      "selectedSource": {
+        "key": "family",
+        "arpabet": "F AE1 M AH0 L IY0",
+        "line": 41030,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L41030"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "family(2)",
+          "arpabet": "F AE1 M L IY0",
+          "line": 41031,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L41031",
+          "phonemicIPA": "/ˈfæmli/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0006",
+      "lemma": "man",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/mæn/",
+      "selectedSource": {
+        "key": "man",
+        "arpabet": "M AE1 N",
+        "line": 74126,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L74126"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0007",
+      "lemma": "woman",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈwʊmən/",
+      "selectedSource": {
+        "key": "woman",
+        "arpabet": "W UH1 M AH0 N",
+        "line": 132769,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L132769"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0008",
+      "lemma": "teacher",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈtit͡ʃɚ/",
+      "selectedSource": {
+        "key": "teacher",
+        "arpabet": "T IY1 CH ER0",
+        "line": 119955,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L119955"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0009",
+      "lemma": "doctor",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈdɑktɚ/",
+      "selectedSource": {
+        "key": "doctor",
+        "arpabet": "D AA1 K T ER0",
+        "line": 33644,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L33644"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "doctor(2)",
+          "arpabet": "D AO1 K T ER0",
+          "line": 33645,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L33645",
+          "phonemicIPA": "/ˈdɔktɚ/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0010",
+      "lemma": "person",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈpɝsən/",
+      "selectedSource": {
+        "key": "person",
+        "arpabet": "P ER1 S AH0 N",
+        "line": 91515,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L91515"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0011",
+      "lemma": "house",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/haʊs/",
+      "selectedSource": {
+        "key": "house",
+        "arpabet": "HH AW1 S",
+        "line": 57006,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L57006"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0012",
+      "lemma": "room",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɹum/",
+      "selectedSource": {
+        "key": "room",
+        "arpabet": "R UW1 M",
+        "line": 103742,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L103742"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0013",
+      "lemma": "door",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/dɔɹ/",
+      "selectedSource": {
+        "key": "door",
+        "arpabet": "D AO1 R",
+        "line": 34145,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L34145"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0014",
+      "lemma": "window",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈwɪndoʊ/",
+      "selectedSource": {
+        "key": "window",
+        "arpabet": "W IH1 N D OW0",
+        "line": 132178,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L132178"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0015",
+      "lemma": "table",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈteɪbəl/",
+      "selectedSource": {
+        "key": "table",
+        "arpabet": "T EY1 B AH0 L",
+        "line": 119124,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L119124"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0016",
+      "lemma": "chair",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/t͡ʃɛɹ/",
+      "selectedSource": {
+        "key": "chair",
+        "arpabet": "CH EH1 R",
+        "line": 20151,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L20151"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0017",
+      "lemma": "bed",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/bɛd/",
+      "selectedSource": {
+        "key": "bed",
+        "arpabet": "B EH1 D",
+        "line": 9817,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L9817"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0018",
+      "lemma": "kitchen",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈkɪt͡ʃən/",
+      "selectedSource": {
+        "key": "kitchen",
+        "arpabet": "K IH1 CH AH0 N",
+        "line": 65430,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L65430"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0019",
+      "lemma": "bathroom",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈbæθˌɹum/",
+      "selectedSource": {
+        "key": "bathroom",
+        "arpabet": "B AE1 TH R UW2 M",
+        "line": 9260,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L9260"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0020",
+      "lemma": "lamp",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/læmp/",
+      "selectedSource": {
+        "key": "lamp",
+        "arpabet": "L AE1 M P",
+        "line": 68049,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L68049"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0021",
+      "lemma": "water",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈwɔtɚ/",
+      "selectedSource": {
+        "key": "water",
+        "arpabet": "W AO1 T ER0",
+        "line": 129840,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L129840"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0022",
+      "lemma": "bread",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/bɹɛd/",
+      "selectedSource": {
+        "key": "bread",
+        "arpabet": "B R EH1 D",
+        "line": 14813,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L14813"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0023",
+      "lemma": "milk",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/mɪlk/",
+      "selectedSource": {
+        "key": "milk",
+        "arpabet": "M IH1 L K",
+        "line": 79111,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L79111"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0024",
+      "lemma": "egg",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɛɡ/",
+      "selectedSource": {
+        "key": "egg",
+        "arpabet": "EH1 G",
+        "line": 36637,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L36637"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0025",
+      "lemma": "apple",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈæpəl/",
+      "selectedSource": {
+        "key": "apple",
+        "arpabet": "AE1 P AH0 L",
+        "line": 5032,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L5032"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0026",
+      "lemma": "banana",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/bəˈnænə/",
+      "selectedSource": {
+        "key": "banana",
+        "arpabet": "B AH0 N AE1 N AH0",
+        "line": 8277,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L8277"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0027",
+      "lemma": "rice",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɹaɪs/",
+      "selectedSource": {
+        "key": "rice",
+        "arpabet": "R AY1 S",
+        "line": 102351,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L102351"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0028",
+      "lemma": "meat",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/mit/",
+      "selectedSource": {
+        "key": "meat",
+        "arpabet": "M IY1 T",
+        "line": 77258,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L77258"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0029",
+      "lemma": "fish",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/fɪʃ/",
+      "selectedSource": {
+        "key": "fish",
+        "arpabet": "F IH1 SH",
+        "line": 42946,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L42946"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0030",
+      "lemma": "soup",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/sup/",
+      "selectedSource": {
+        "key": "soup",
+        "arpabet": "S UW1 P",
+        "line": 113653,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L113653"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0031",
+      "lemma": "phone",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/foʊn/",
+      "selectedSource": {
+        "key": "phone",
+        "arpabet": "F OW1 N",
+        "line": 92164,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L92164"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0032",
+      "lemma": "key",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ki/",
+      "selectedSource": {
+        "key": "key",
+        "arpabet": "K IY1",
+        "line": 64706,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L64706"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0033",
+      "lemma": "book",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/bʊk/",
+      "selectedSource": {
+        "key": "book",
+        "arpabet": "B UH1 K",
+        "line": 13550,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L13550"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0034",
+      "lemma": "bag",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/bæɡ/",
+      "selectedSource": {
+        "key": "bag",
+        "arpabet": "B AE1 G",
+        "line": 7804,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L7804"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0035",
+      "lemma": "pen",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/pɛn/",
+      "selectedSource": {
+        "key": "pen",
+        "arpabet": "P EH1 N",
+        "line": 90876,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L90876"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0036",
+      "lemma": "cup",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/kʌp/",
+      "selectedSource": {
+        "key": "cup",
+        "arpabet": "K AH1 P",
+        "line": 27610,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L27610"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0037",
+      "lemma": "shoe",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ʃu/",
+      "selectedSource": {
+        "key": "shoe",
+        "arpabet": "SH UW1",
+        "line": 110438,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L110438"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0038",
+      "lemma": "shirt",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ʃɝt/",
+      "selectedSource": {
+        "key": "shirt",
+        "arpabet": "SH ER1 T",
+        "line": 110372,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L110372"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0039",
+      "lemma": "money",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈmʌni/",
+      "selectedSource": {
+        "key": "money",
+        "arpabet": "M AH1 N IY0",
+        "line": 80697,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L80697"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0040",
+      "lemma": "clock",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/klɑk/",
+      "selectedSource": {
+        "key": "clock",
+        "arpabet": "K L AA1 K",
+        "line": 22456,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L22456"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0041",
+      "lemma": "head",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/hɛd/",
+      "selectedSource": {
+        "key": "head",
+        "arpabet": "HH EH1 D",
+        "line": 53636,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L53636"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0042",
+      "lemma": "eye",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/aɪ/",
+      "selectedSource": {
+        "key": "eye",
+        "arpabet": "AY1",
+        "line": 40590,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L40590"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0043",
+      "lemma": "ear",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/iɹ/",
+      "selectedSource": {
+        "key": "ear",
+        "arpabet": "IY1 R",
+        "line": 35904,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L35904"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "ear(2)",
+          "arpabet": "IH1 R",
+          "line": 35905,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L35905",
+          "phonemicIPA": "/ɪɹ/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0044",
+      "lemma": "nose",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/noʊz/",
+      "selectedSource": {
+        "key": "nose",
+        "arpabet": "N OW1 Z",
+        "line": 85371,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L85371"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0045",
+      "lemma": "mouth",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/maʊθ/",
+      "selectedSource": {
+        "key": "mouth",
+        "arpabet": "M AW1 TH",
+        "line": 81694,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L81694"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0046",
+      "lemma": "hand",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/hænd/",
+      "selectedSource": {
+        "key": "hand",
+        "arpabet": "HH AE1 N D",
+        "line": 52418,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L52418"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0047",
+      "lemma": "arm",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɑɹm/",
+      "selectedSource": {
+        "key": "arm",
+        "arpabet": "AA1 R M",
+        "line": 5638,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L5638"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0048",
+      "lemma": "leg",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/lɛɡ/",
+      "selectedSource": {
+        "key": "leg",
+        "arpabet": "L EH1 G",
+        "line": 69499,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L69499"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0049",
+      "lemma": "foot",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/fʊt/",
+      "selectedSource": {
+        "key": "foot",
+        "arpabet": "F UH1 T",
+        "line": 43978,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L43978"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0050",
+      "lemma": "hair",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/hɛɹ/",
+      "selectedSource": {
+        "key": "hair",
+        "arpabet": "HH EH1 R",
+        "line": 51981,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L51981"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0051",
+      "lemma": "school",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/skul/",
+      "selectedSource": {
+        "key": "school",
+        "arpabet": "S K UW1 L",
+        "line": 107289,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L107289"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0052",
+      "lemma": "shop",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ʃɑp/",
+      "selectedSource": {
+        "key": "shop",
+        "arpabet": "SH AA1 P",
+        "line": 110504,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L110504"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0053",
+      "lemma": "hospital",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈhɑsˌpɪtəl/",
+      "selectedSource": {
+        "key": "hospital",
+        "arpabet": "HH AA1 S P IH2 T AH0 L",
+        "line": 56859,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L56859"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0054",
+      "lemma": "park",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/pɑɹk/",
+      "selectedSource": {
+        "key": "park",
+        "arpabet": "P AA1 R K",
+        "line": 89745,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L89745"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0055",
+      "lemma": "street",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/stɹit/",
+      "selectedSource": {
+        "key": "street",
+        "arpabet": "S T R IY1 T",
+        "line": 116753,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L116753"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0056",
+      "lemma": "car",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/kɑɹ/",
+      "selectedSource": {
+        "key": "car",
+        "arpabet": "K AA1 R",
+        "line": 18391,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L18391"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0057",
+      "lemma": "bus",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/bʌs/",
+      "selectedSource": {
+        "key": "bus",
+        "arpabet": "B AH1 S",
+        "line": 16878,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L16878"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0058",
+      "lemma": "train",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/tɹeɪn/",
+      "selectedSource": {
+        "key": "train",
+        "arpabet": "T R EY1 N",
+        "line": 123043,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L123043"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0059",
+      "lemma": "bike",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/baɪk/",
+      "selectedSource": {
+        "key": "bike",
+        "arpabet": "B AY1 K",
+        "line": 11593,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L11593"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0060",
+      "lemma": "city",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈsɪti/",
+      "selectedSource": {
+        "key": "city",
+        "arpabet": "S IH1 T IY0",
+        "line": 21900,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L21900"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0061",
+      "lemma": "sun",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/sʌn/",
+      "selectedSource": {
+        "key": "sun",
+        "arpabet": "S AH1 N",
+        "line": 117818,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L117818"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0062",
+      "lemma": "moon",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/mun/",
+      "selectedSource": {
+        "key": "moon",
+        "arpabet": "M UW1 N",
+        "line": 81020,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L81020"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0063",
+      "lemma": "tree",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/tɹi/",
+      "selectedSource": {
+        "key": "tree",
+        "arpabet": "T R IY1",
+        "line": 123466,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L123466"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0064",
+      "lemma": "flower",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈflaʊɚ/",
+      "selectedSource": {
+        "key": "flower",
+        "arpabet": "F L AW1 ER0",
+        "line": 43596,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L43596"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0065",
+      "lemma": "rain",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɹeɪn/",
+      "selectedSource": {
+        "key": "rain",
+        "arpabet": "R EY1 N",
+        "line": 98039,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L98039"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0066",
+      "lemma": "snow",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/snoʊ/",
+      "selectedSource": {
+        "key": "snow",
+        "arpabet": "S N OW1",
+        "line": 112877,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L112877"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0067",
+      "lemma": "dog",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/dɔɡ/",
+      "selectedSource": {
+        "key": "dog",
+        "arpabet": "D AO1 G",
+        "line": 33742,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L33742"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0068",
+      "lemma": "cat",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/kæt/",
+      "selectedSource": {
+        "key": "cat",
+        "arpabet": "K AE1 T",
+        "line": 19304,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L19304"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0069",
+      "lemma": "bird",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/bɝd/",
+      "selectedSource": {
+        "key": "bird",
+        "arpabet": "B ER1 D",
+        "line": 11891,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L11891"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0070",
+      "lemma": "horse",
+      "partOfSpeech": "noun",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/hɔɹs/",
+      "selectedSource": {
+        "key": "horse",
+        "arpabet": "HH AO1 R S",
+        "line": 56770,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L56770"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0071",
+      "lemma": "go",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɡoʊ/",
+      "selectedSource": {
+        "key": "go",
+        "arpabet": "G OW1",
+        "line": 48817,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L48817"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0072",
+      "lemma": "come",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/kʌm/",
+      "selectedSource": {
+        "key": "come",
+        "arpabet": "K AH1 M",
+        "line": 23500,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L23500"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0073",
+      "lemma": "get",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɡɛt/",
+      "selectedSource": {
+        "key": "get",
+        "arpabet": "G EH1 T",
+        "line": 47723,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L47723"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "get(2)",
+          "arpabet": "G IH1 T",
+          "line": 47724,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L47724",
+          "phonemicIPA": "/ɡɪt/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0074",
+      "lemma": "give",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɡɪv/",
+      "selectedSource": {
+        "key": "give",
+        "arpabet": "G IH1 V",
+        "line": 48358,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L48358"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0075",
+      "lemma": "take",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/teɪk/",
+      "selectedSource": {
+        "key": "take",
+        "arpabet": "T EY1 K",
+        "line": 119313,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L119313"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0076",
+      "lemma": "make",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/meɪk/",
+      "selectedSource": {
+        "key": "make",
+        "arpabet": "M EY1 K",
+        "line": 73829,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L73829"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0077",
+      "lemma": "do",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/du/",
+      "selectedSource": {
+        "key": "do",
+        "arpabet": "D UW1",
+        "line": 33550,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L33550"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0078",
+      "lemma": "see",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/si/",
+      "selectedSource": {
+        "key": "see",
+        "arpabet": "S IY1",
+        "line": 108367,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L108367"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0079",
+      "lemma": "look",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/lʊk/",
+      "selectedSource": {
+        "key": "look",
+        "arpabet": "L UH1 K",
+        "line": 71886,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L71886"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0080",
+      "lemma": "hear",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/hiɹ/",
+      "selectedSource": {
+        "key": "hear",
+        "arpabet": "HH IY1 R",
+        "line": 53752,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L53752"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0081",
+      "lemma": "listen",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈlɪsən/",
+      "selectedSource": {
+        "key": "listen",
+        "arpabet": "L IH1 S AH0 N",
+        "line": 71183,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L71183"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0082",
+      "lemma": "say",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/seɪ/",
+      "selectedSource": {
+        "key": "say",
+        "arpabet": "S EY1",
+        "line": 106444,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L106444"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0083",
+      "lemma": "speak",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/spik/",
+      "selectedSource": {
+        "key": "speak",
+        "arpabet": "S P IY1 K",
+        "line": 113984,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L113984"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0084",
+      "lemma": "read",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɹid/",
+      "selectedSource": {
+        "key": "read(2)",
+        "arpabet": "R IY1 D",
+        "line": 98826,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L98826"
+      },
+      "selectionRule": "editorial-context-override",
+      "selectionReason": "В примере и русском переводе используется настоящее время: read /riːd/, а не прошедшая форма /rɛd/.",
+      "alternatives": [
+        {
+          "key": "read",
+          "arpabet": "R EH1 D",
+          "line": 98825,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L98825",
+          "phonemicIPA": "/ɹɛd/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0085",
+      "lemma": "write",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɹaɪt/",
+      "selectedSource": {
+        "key": "write",
+        "arpabet": "R AY1 T",
+        "line": 133253,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L133253"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0086",
+      "lemma": "eat",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/it/",
+      "selectedSource": {
+        "key": "eat",
+        "arpabet": "IY1 T",
+        "line": 36077,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L36077"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0087",
+      "lemma": "drink",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/dɹɪŋk/",
+      "selectedSource": {
+        "key": "drink",
+        "arpabet": "D R IH1 NG K",
+        "line": 34860,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L34860"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0088",
+      "lemma": "sleep",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/slip/",
+      "selectedSource": {
+        "key": "sleep",
+        "arpabet": "S L IY1 P",
+        "line": 112170,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L112170"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0089",
+      "lemma": "walk",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/wɔk/",
+      "selectedSource": {
+        "key": "walk",
+        "arpabet": "W AO1 K",
+        "line": 129311,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L129311"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "walk(2)",
+          "arpabet": "W AA1 K",
+          "line": 129312,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L129312",
+          "phonemicIPA": "/wɑk/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0090",
+      "lemma": "run",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɹʌn/",
+      "selectedSource": {
+        "key": "run",
+        "arpabet": "R AH1 N",
+        "line": 104677,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L104677"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0091",
+      "lemma": "sit",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/sɪt/",
+      "selectedSource": {
+        "key": "sit",
+        "arpabet": "S IH1 T",
+        "line": 111656,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L111656"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0092",
+      "lemma": "stand",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/stænd/",
+      "selectedSource": {
+        "key": "stand",
+        "arpabet": "S T AE1 N D",
+        "line": 115138,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L115138"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0093",
+      "lemma": "open",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈoʊpən/",
+      "selectedSource": {
+        "key": "open",
+        "arpabet": "OW1 P AH0 N",
+        "line": 87178,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L87178"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0094",
+      "lemma": "close",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/kloʊz/",
+      "selectedSource": {
+        "key": "close(2)",
+        "arpabet": "K L OW1 Z",
+        "line": 22504,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L22504"
+      },
+      "selectionRule": "editorial-context-override",
+      "selectionReason": "Для глагола close в значении «закрывать» выбран вариант с конечным звонким /z/.",
+      "alternatives": [
+        {
+          "key": "close",
+          "arpabet": "K L OW1 S",
+          "line": 22503,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L22503",
+          "phonemicIPA": "/kloʊs/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0095",
+      "lemma": "buy",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/baɪ/",
+      "selectedSource": {
+        "key": "buy",
+        "arpabet": "B AY1",
+        "line": 17125,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L17125"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0096",
+      "lemma": "help",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/hɛlp/",
+      "selectedSource": {
+        "key": "help",
+        "arpabet": "HH EH1 L P",
+        "line": 54346,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L54346"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0097",
+      "lemma": "work",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/wɝk/",
+      "selectedSource": {
+        "key": "work",
+        "arpabet": "W ER1 K",
+        "line": 132987,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L132987"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0098",
+      "lemma": "play",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/pleɪ/",
+      "selectedSource": {
+        "key": "play",
+        "arpabet": "P L EY1",
+        "line": 93256,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L93256"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0099",
+      "lemma": "wash",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/wɑʃ/",
+      "selectedSource": {
+        "key": "wash",
+        "arpabet": "W AA1 SH",
+        "line": 129737,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L129737"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0100",
+      "lemma": "want",
+      "partOfSpeech": "verb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/wɑnt/",
+      "selectedSource": {
+        "key": "want",
+        "arpabet": "W AA1 N T",
+        "line": 129529,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L129529"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "want(2)",
+          "arpabet": "W AO1 N T",
+          "line": 129530,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L129530",
+          "phonemicIPA": "/wɔnt/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0101",
+      "lemma": "big",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/bɪɡ/",
+      "selectedSource": {
+        "key": "big",
+        "arpabet": "B IH1 G",
+        "line": 11532,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L11532"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0102",
+      "lemma": "small",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/smɔl/",
+      "selectedSource": {
+        "key": "small",
+        "arpabet": "S M AO1 L",
+        "line": 112445,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L112445"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0103",
+      "lemma": "long",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/lɔŋ/",
+      "selectedSource": {
+        "key": "long",
+        "arpabet": "L AO1 NG",
+        "line": 71791,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L71791"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0104",
+      "lemma": "short",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ʃɔɹt/",
+      "selectedSource": {
+        "key": "short",
+        "arpabet": "SH AO1 R T",
+        "line": 110549,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L110549"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0105",
+      "lemma": "new",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/nu/",
+      "selectedSource": {
+        "key": "new",
+        "arpabet": "N UW1",
+        "line": 83911,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L83911"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "new(2)",
+          "arpabet": "N Y UW1",
+          "line": 83912,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L83912",
+          "phonemicIPA": "/nju/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0106",
+      "lemma": "old",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/oʊld/",
+      "selectedSource": {
+        "key": "old",
+        "arpabet": "OW1 L D",
+        "line": 86777,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L86777"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0107",
+      "lemma": "good",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɡʊd/",
+      "selectedSource": {
+        "key": "good",
+        "arpabet": "G UH1 D",
+        "line": 49248,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L49248"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "good(2)",
+          "arpabet": "G IH0 D",
+          "line": 49249,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L49249",
+          "phonemicIPA": "/ɡɪd/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0108",
+      "lemma": "bad",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/bæd/",
+      "selectedSource": {
+        "key": "bad",
+        "arpabet": "B AE1 D",
+        "line": 7738,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L7738"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0109",
+      "lemma": "hot",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/hɑt/",
+      "selectedSource": {
+        "key": "hot",
+        "arpabet": "HH AA1 T",
+        "line": 56902,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L56902"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0110",
+      "lemma": "cold",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/koʊld/",
+      "selectedSource": {
+        "key": "cold",
+        "arpabet": "K OW1 L D",
+        "line": 23105,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L23105"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0111",
+      "lemma": "happy",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈhæpi/",
+      "selectedSource": {
+        "key": "happy",
+        "arpabet": "HH AE1 P IY0",
+        "line": 52719,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L52719"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0112",
+      "lemma": "sad",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/sæd/",
+      "selectedSource": {
+        "key": "sad",
+        "arpabet": "S AE1 D",
+        "line": 105143,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L105143"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0113",
+      "lemma": "clean",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/klin/",
+      "selectedSource": {
+        "key": "clean",
+        "arpabet": "K L IY1 N",
+        "line": 22184,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L22184"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0114",
+      "lemma": "dirty",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈdɝti/",
+      "selectedSource": {
+        "key": "dirty",
+        "arpabet": "D ER1 T IY0",
+        "line": 32626,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L32626"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0115",
+      "lemma": "easy",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈizi/",
+      "selectedSource": {
+        "key": "easy",
+        "arpabet": "IY1 Z IY0",
+        "line": 36074,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L36074"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0116",
+      "lemma": "difficult",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈdɪfəkəlt/",
+      "selectedSource": {
+        "key": "difficult",
+        "arpabet": "D IH1 F AH0 K AH0 L T",
+        "line": 32093,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L32093"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0117",
+      "lemma": "fast",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/fæst/",
+      "selectedSource": {
+        "key": "fast",
+        "arpabet": "F AE1 S T",
+        "line": 41315,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L41315"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0118",
+      "lemma": "slow",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/sloʊ/",
+      "selectedSource": {
+        "key": "slow",
+        "arpabet": "S L OW1",
+        "line": 112372,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L112372"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0119",
+      "lemma": "full",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/fʊl/",
+      "selectedSource": {
+        "key": "full",
+        "arpabet": "F UH1 L",
+        "line": 45622,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L45622"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0120",
+      "lemma": "empty",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈɛmpti/",
+      "selectedSource": {
+        "key": "empty",
+        "arpabet": "EH1 M P T IY0",
+        "line": 37843,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L37843"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "empty(2)",
+          "arpabet": "EH1 M T IY0",
+          "line": 37844,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L37844",
+          "phonemicIPA": "/ˈɛmti/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0121",
+      "lemma": "red",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɹɛd/",
+      "selectedSource": {
+        "key": "red",
+        "arpabet": "R EH1 D",
+        "line": 99533,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L99533"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0122",
+      "lemma": "blue",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/blu/",
+      "selectedSource": {
+        "key": "blue",
+        "arpabet": "B L UW1",
+        "line": 12712,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L12712"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0123",
+      "lemma": "green",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɡɹin/",
+      "selectedSource": {
+        "key": "green",
+        "arpabet": "G R IY1 N",
+        "line": 50233,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L50233"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0124",
+      "lemma": "yellow",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈjɛloʊ/",
+      "selectedSource": {
+        "key": "yellow",
+        "arpabet": "Y EH1 L OW0",
+        "line": 133820,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L133820"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0125",
+      "lemma": "black",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/blæk/",
+      "selectedSource": {
+        "key": "black",
+        "arpabet": "B L AE1 K",
+        "line": 12132,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L12132"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0126",
+      "lemma": "white",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/waɪt/",
+      "selectedSource": {
+        "key": "white",
+        "arpabet": "W AY1 T",
+        "line": 131279,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L131279"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "white(2)",
+          "arpabet": "HH W AY1 T",
+          "line": 131280,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L131280",
+          "phonemicIPA": "/hwaɪt/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0127",
+      "lemma": "brown",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/bɹaʊn/",
+      "selectedSource": {
+        "key": "brown",
+        "arpabet": "B R AW1 N",
+        "line": 15702,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L15702"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0128",
+      "lemma": "pink",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/pɪŋk/",
+      "selectedSource": {
+        "key": "pink",
+        "arpabet": "P IH1 NG K",
+        "line": 92734,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L92734"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0129",
+      "lemma": "orange",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈɔɹənd͡ʒ/",
+      "selectedSource": {
+        "key": "orange",
+        "arpabet": "AO1 R AH0 N JH",
+        "line": 87384,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L87384"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "orange(2)",
+          "arpabet": "AO1 R IH0 N JH",
+          "line": 87385,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L87385",
+          "phonemicIPA": "/ˈɔɹɪnd͡ʒ/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0130",
+      "lemma": "purple",
+      "partOfSpeech": "adjective",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈpɝpəl/",
+      "selectedSource": {
+        "key": "purple",
+        "arpabet": "P ER1 P AH0 L",
+        "line": 96983,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L96983"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0131",
+      "lemma": "one",
+      "partOfSpeech": "numeral",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/wʌn/",
+      "selectedSource": {
+        "key": "one",
+        "arpabet": "W AH1 N",
+        "line": 87056,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L87056"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0132",
+      "lemma": "two",
+      "partOfSpeech": "numeral",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/tu/",
+      "selectedSource": {
+        "key": "two",
+        "arpabet": "T UW1",
+        "line": 124694,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L124694"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0133",
+      "lemma": "three",
+      "partOfSpeech": "numeral",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/θɹi/",
+      "selectedSource": {
+        "key": "three",
+        "arpabet": "TH R IY1",
+        "line": 121453,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L121453"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0134",
+      "lemma": "four",
+      "partOfSpeech": "numeral",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/fɔɹ/",
+      "selectedSource": {
+        "key": "four",
+        "arpabet": "F AO1 R",
+        "line": 44523,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L44523"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0135",
+      "lemma": "five",
+      "partOfSpeech": "numeral",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/faɪv/",
+      "selectedSource": {
+        "key": "five",
+        "arpabet": "F AY1 V",
+        "line": 43053,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L43053"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0136",
+      "lemma": "six",
+      "partOfSpeech": "numeral",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/sɪks/",
+      "selectedSource": {
+        "key": "six",
+        "arpabet": "S IH1 K S",
+        "line": 111717,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L111717"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0137",
+      "lemma": "seven",
+      "partOfSpeech": "numeral",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈsɛvən/",
+      "selectedSource": {
+        "key": "seven",
+        "arpabet": "S EH1 V AH0 N",
+        "line": 109363,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L109363"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0138",
+      "lemma": "eight",
+      "partOfSpeech": "numeral",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/eɪt/",
+      "selectedSource": {
+        "key": "eight",
+        "arpabet": "EY1 T",
+        "line": 36784,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L36784"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0139",
+      "lemma": "nine",
+      "partOfSpeech": "numeral",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/naɪn/",
+      "selectedSource": {
+        "key": "nine",
+        "arpabet": "N AY1 N",
+        "line": 84477,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L84477"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0140",
+      "lemma": "ten",
+      "partOfSpeech": "numeral",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/tɛn/",
+      "selectedSource": {
+        "key": "ten",
+        "arpabet": "T EH1 N",
+        "line": 120442,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L120442"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0141",
+      "lemma": "in",
+      "partOfSpeech": "preposition",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɪn/",
+      "selectedSource": {
+        "key": "in",
+        "arpabet": "IH0 N",
+        "line": 58988,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L58988"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "in(2)",
+          "arpabet": "IH1 N",
+          "line": 58989,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L58989",
+          "phonemicIPA": "/ɪn/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0142",
+      "lemma": "on",
+      "partOfSpeech": "preposition",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ɑn/",
+      "selectedSource": {
+        "key": "on",
+        "arpabet": "AA1 N",
+        "line": 87025,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L87025"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "on(2)",
+          "arpabet": "AO1 N",
+          "line": 87026,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L87026",
+          "phonemicIPA": "/ɔn/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0143",
+      "lemma": "under",
+      "partOfSpeech": "preposition",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ˈʌndɚ/",
+      "selectedSource": {
+        "key": "under",
+        "arpabet": "AH1 N D ER0",
+        "line": 125282,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L125282"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0144",
+      "lemma": "near",
+      "partOfSpeech": "preposition",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/nɪɹ/",
+      "selectedSource": {
+        "key": "near",
+        "arpabet": "N IH1 R",
+        "line": 83281,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L83281"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0145",
+      "lemma": "behind",
+      "partOfSpeech": "preposition",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/bɪˈhaɪnd/",
+      "selectedSource": {
+        "key": "behind",
+        "arpabet": "B IH0 HH AY1 N D",
+        "line": 10063,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L10063"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0146",
+      "lemma": "in front of",
+      "partOfSpeech": "preposition",
+      "status": "editorial-phrase-composition",
+      "phonemicIPA": "/ɪn ˈfɹʌnt əv/",
+      "sourceComponents": [
+        {
+          "lemma": "in",
+          "source": {
+            "key": "in",
+            "arpabet": "IH0 N",
+            "line": 58988,
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L58988"
+          },
+          "alternatives": [
+            {
+              "key": "in(2)",
+              "arpabet": "IH1 N",
+              "line": 58989,
+              "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L58989",
+              "phonemicIPA": "/ɪn/"
+            }
+          ],
+          "surfaceArpabet": "IH0 N",
+          "appliedContextRule": null,
+          "phonemicIPA": "/ɪn/"
+        },
+        {
+          "lemma": "front",
+          "source": {
+            "key": "front",
+            "arpabet": "F R AH1 N T",
+            "line": 45402,
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L45402"
+          },
+          "alternatives": [],
+          "surfaceArpabet": "F R AH1 N T",
+          "appliedContextRule": null,
+          "phonemicIPA": "/ˈfɹʌnt/"
+        },
+        {
+          "lemma": "of",
+          "source": {
+            "key": "of",
+            "arpabet": "AH1 V",
+            "line": 86480,
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L86480"
+          },
+          "alternatives": [],
+          "surfaceArpabet": "AH0 V",
+          "appliedContextRule": "reduce-primary-ah",
+          "phonemicIPA": "/əv/"
+        }
+      ],
+      "editorialNote": "Фраза собрана из зафиксированных записей компонентов CMUdict; основное фразовое ударение поставлено на front, у of применено контекстное ослабление AH1 → AH0. Это редакционная композиция, а не запись фразы в CMUdict.",
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0147",
+      "lemma": "between",
+      "partOfSpeech": "preposition",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/bɪˈtwin/",
+      "selectedSource": {
+        "key": "between",
+        "arpabet": "B IH0 T W IY1 N",
+        "line": 11205,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L11205"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Выбран первый вариант в закреплённом CMUdict; остальные варианты сохранены для редакционного сравнения.",
+      "alternatives": [
+        {
+          "key": "between(2)",
+          "arpabet": "B IY0 T W IY1 N",
+          "line": 11206,
+          "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L11206",
+          "phonemicIPA": "/biˈtwin/"
+        }
+      ],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0148",
+      "lemma": "next to",
+      "partOfSpeech": "preposition",
+      "status": "editorial-phrase-composition",
+      "phonemicIPA": "/ˈnɛkst tə/",
+      "sourceComponents": [
+        {
+          "lemma": "next",
+          "source": {
+            "key": "next",
+            "arpabet": "N EH1 K S T",
+            "line": 84105,
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L84105"
+          },
+          "alternatives": [
+            {
+              "key": "next(2)",
+              "arpabet": "N EH1 K S",
+              "line": 84106,
+              "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L84106",
+              "phonemicIPA": "/nɛks/"
+            }
+          ],
+          "surfaceArpabet": "N EH1 K S T",
+          "appliedContextRule": null,
+          "phonemicIPA": "/ˈnɛkst/"
+        },
+        {
+          "lemma": "to",
+          "source": {
+            "key": "to(3)",
+            "arpabet": "T AH0",
+            "line": 122105,
+            "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L122105"
+          },
+          "alternatives": [
+            {
+              "key": "to",
+              "arpabet": "T UW1",
+              "line": 122103,
+              "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L122103",
+              "phonemicIPA": "/tu/"
+            },
+            {
+              "key": "to(2)",
+              "arpabet": "T IH0",
+              "line": 122104,
+              "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L122104",
+              "phonemicIPA": "/tɪ/"
+            }
+          ],
+          "surfaceArpabet": "T AH0",
+          "appliedContextRule": null,
+          "phonemicIPA": "/tə/"
+        }
+      ],
+      "editorialNote": "Фраза собрана из записей компонентов CMUdict; next сохраняет основное ударение, для to выбран словарный редуцированный вариант T AH0. Это редакционная композиция, а не запись фразы в CMUdict.",
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0149",
+      "lemma": "up",
+      "partOfSpeech": "adverb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/ʌp/",
+      "selectedSource": {
+        "key": "up",
+        "arpabet": "AH1 P",
+        "line": 126236,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L126236"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    },
+    {
+      "id": "ew-0150",
+      "lemma": "down",
+      "partOfSpeech": "adverb",
+      "status": "direct-cmudict-entry",
+      "phonemicIPA": "/daʊn/",
+      "selectedSource": {
+        "key": "down",
+        "arpabet": "D AW1 N",
+        "line": 34478,
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict#L34478"
+      },
+      "selectionRule": "first-listed-cmudict-entry",
+      "selectionReason": "Использована единственная запись леммы в закреплённом CMUdict.",
+      "alternatives": [],
+      "editorialApproval": "pending"
+    }
+  ]
+}

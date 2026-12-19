@@ -1,0 +1,33 @@
+{
+  "candidateId": "ew-0133",
+  "candidatePath": "assets/animation-pilot/002c-b/v1/ew-0133-three/three-count.svg",
+  "candidateSha256": "b4e2e4aa74302ab995acffdd50167366b2ac1de2b4a86a8dde12889c14631a77",
+  "createdAt": "2026-12-17T09:37:33Z",
+  "creationMethod": "Hand-authored transparent SVG overlay from the already reviewed trusted scene; no generated or modified poster pixels.",
+  "authoringTool": "Codex; UTF-8 XML and inline CSS, authored in repository",
+  "rasterGeneration": "none",
+  "sourcePoster": {
+    "authority": "approved-production",
+    "path": "app/public/assets/vocabulary/ew-0133.webp",
+    "sha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e"
+  },
+  "sourceArtwork": {
+    "path": "assets/pilot/v1/master/ew-0133.png",
+    "sha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+  },
+  "sceneConfiguration": {
+    "path": "assets/animation-pilot/v2/scene-config.json",
+    "sha256": "e6118095fcbfba7e596eb1c090aecfcadb532a2f6de72805a70edbde1c40e364",
+    "sceneId": "three-count-v2",
+    "revision": "2.0.0"
+  },
+  "sceneRenderer": {
+    "path": "assets/animation-pilot/v2/preview/scenes.js",
+    "sha256": "5944665c911f52f927c7ca7c6abdfc1081827ee472c5d195c600bc553c6e3bc5"
+  },
+  "design": {
+    "meaning": "The three original apples stay still and in place while whole-object contours appear softly from left to right.",
+    "geometry": "Target boxes match the three allowlisted v2 scene bounds; all three outlines remain visible at completion.",
+    "security": "No script, event handlers, embedded raster, external reference, or network URL; host code starts the allowlisted scene by adding the is-playing class."
+  }
+}

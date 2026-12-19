@@ -1,0 +1,2550 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B08",
+  "batchName": "actions",
+  "revision": "1",
+  "status": "imported-to-production",
+  "generatedOn": "2026-12-18",
+  "styleVersion": "Visual Style v1",
+  "generator": {
+    "tool": "Built-in image_gen.imagegen",
+    "version": "Version is not exposed by the tool response",
+    "mode": "generate",
+    "model": null
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0011",
+      "lemma": "house",
+      "path": "app/public/assets/vocabulary/ew-0011.webp",
+      "sha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
+      "role": "approved style reference only",
+      "use": "Только стилевой эталон Visual Style v1; сюжет дома не копировался.",
+      "usedBy": [
+        "ew-0071",
+        "ew-0072",
+        "ew-0073",
+        "ew-0074",
+        "ew-0075",
+        "ew-0076",
+        "ew-0077",
+        "ew-0078",
+        "ew-0079",
+        "ew-0080",
+        "ew-0081",
+        "ew-0082",
+        "ew-0083",
+        "ew-0084",
+        "ew-0085"
+      ]
+    },
+    {
+      "id": "ew-0036",
+      "lemma": "cup",
+      "path": "app/public/assets/vocabulary/ew-0036.webp",
+      "sha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
+      "role": "approved style reference only",
+      "use": "Только стилевой эталон Visual Style v1; сюжет чашки не копировался, кроме заданного действия ew-0075.",
+      "usedBy": [
+        "ew-0071",
+        "ew-0072",
+        "ew-0073",
+        "ew-0074",
+        "ew-0075",
+        "ew-0076",
+        "ew-0077",
+        "ew-0078",
+        "ew-0079",
+        "ew-0080",
+        "ew-0081",
+        "ew-0082",
+        "ew-0083",
+        "ew-0084",
+        "ew-0085"
+      ]
+    }
+  ],
+  "processing": {
+    "source": "Built-in image_gen generated square 1254×1254 RGB PNGs; two compositions were revised by image_gen to restore the required pale background margin. Original revisions are preserved under source/superseded/ with SHA-256.",
+    "master": "scripts/prepare-batch-image.mjs; Chromium sRGB canvas; high-quality scaling to 1024×1024 RGB PNG.",
+    "backgroundNormalization": "Edge-connected flood fill in sRGB; target #F7F8FA; max per-channel tolerance 12 RGB; corners verified from final WebP within ±3 RGB.",
+    "webp": "512×512, quality 0.82; Playwright 1.66.0 / Chromium 160.0.8195.19; static opaque WebP; ICC/EXIF/XMP stripped.",
+    "outputDirectory": "All sources, masters, candidate WebP, provenance, QA, animation SVGs and GIF previews are outside app/public. Production manifest and existing approved static files were not changed."
+  },
+  "independentReview": {
+    "status": "accepted",
+    "reviewer": "Independent ChatGPT Review",
+    "reviewedHead": "cecf50f55d68bdd03bb64ad9703391aa31bff7d2",
+    "reviewDocument": "codex/reviews/002b-b08-static-review.md",
+    "reviewedOn": "2026-12-18",
+    "candidates": [
+      {
+        "id": "ew-0071",
+        "webpSha256": "202d42c8af615f3719899a9078f3eebd78d560423368428d6cc250381019f202",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0072",
+        "webpSha256": "ecac989e6bbdcd676eb7835d3c36b897376dabf7541fc702288a02c2b8287c18",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0073",
+        "webpSha256": "cc98252e8972742f71188af97675a6069e0d7ad64092256367ca07845e4f1324",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0074",
+        "webpSha256": "248c124a9362d651ceba06ac9dbb86ef7a5d4415b213bc59aafa57f62644af3b",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0075",
+        "webpSha256": "41ae7184fef6701883903e25ab7c6ecac2a0ffc19cc0f69b04b02c69b5396129",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0076",
+        "webpSha256": "12e16851790fb6094e09cbf0964775661d0526d1ceb785ea7e9afd0b43df66d2",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0077",
+        "webpSha256": "5fc5896b96f6c253320498e961b755c9a830df4b48dcc0b19802716c31e6aa7a",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0078",
+        "webpSha256": "9fba7d12a7767d3d3e5af4501aef663707b96ff0218fa722f4ee50b34b9a5e1d",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0079",
+        "webpSha256": "f081d9e1d678a0ca980c427f7670a547b1888a96f12f381eb10e87afbfce91ae",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0080",
+        "webpSha256": "1d5071c5939c50d295b6735e08c2743a3ff2c4dc2f1937f92735d9026ec27996",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0081",
+        "webpSha256": "0ad0a1f44ed18887610308160b55fe1698323913930adca3a9a42a501e768b86",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0082",
+        "webpSha256": "d2111fb1661cb56c634376bb2b00c6cdade9e349f6280f223f397d1bb1d7c324",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0083",
+        "webpSha256": "f1c66c425389933e6aa84398ac7a432bdbb42abcbae167e9b41d660372b475c2",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0084",
+        "webpSha256": "6ab52d7aa274c9e2fd7bc24a0302d7b56bbf312465bccdd14383b82506558f30",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0085",
+        "webpSha256": "e6df1b3c8ff90f835c7024b43831a5cfe6a08372f9f3cb8eff100ce2b92aa59f",
+        "decision": "ACCEPT"
+      }
+    ],
+    "reviewPackage": "docs/content/B08_REVIEW.md"
+  },
+  "summary": {
+    "candidateCount": 15,
+    "productionApproved": 15,
+    "productionPlanned": 60,
+    "previousApprovedUnchanged": 75,
+    "ownerApprovalRequired": true,
+    "ownerApprovalStatus": "approved",
+    "importStatus": "imported"
+  },
+  "qa": {
+    "staticBrowserResults": "assets/batches/B08/v1/qa/browser-results.json",
+    "animationBrowserResults": "assets/batches/B08/v1/qa/animation-results.json",
+    "playwright": "1.66.0",
+    "browser": "Chromium 160.0.8195.19"
+  },
+  "candidates": [
+    {
+      "id": "ew-0071",
+      "lemma": "go",
+      "translation": "идти, направляться",
+      "visualBrief": "Person walking away from a house toward a school, directional cue",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-0a55c492-6dd9-4cb8-a8c7-1a9c8afe53a5.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-0a55c492-6dd9-4cb8-a8c7-1a9c8afe53a5.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0071 “go”, selected sense “идти, направляться”; 1024×1024 sRGB PNG.\nInput images: Image 1 (approved Visual Style v1 reference: house); Image 2 (approved Visual Style v1 reference: cup). Use both only to match their approved semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, subtle shading, and pale background; do not copy either object.\nPrimary request: Depict the exact catalog brief: “Person walking away from a house toward a school, directional cue.” This is the “go” half of a coordinated go/come pair. Show one fully clothed adult walking from a simple house toward a small recognizable school building, with the person's back or three-quarter back visible and clear forward stride. Keep the two destinations modest and uncluttered; no signs or readable text. Use body orientation, walking posture, and a simple path to make travel away from the house toward the school clear. Match the counterpart’s planned palette and scene grammar: muted teal clothing, warm neutral buildings, same adult, similar scale and camera when creating ew-0072.\nScene/backdrop: clean pale neutral field #F7F8FA, minimal ground line/path.\nSubject: one adult walking away from a house toward a school; one action only.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, natural muted colors, gentle upper-left light, restrained #344054 outlines, rounded forms and subtle shadow.\nComposition/framing: square, centered main action, safe margins 10–15%, person and landmarks legible at small mobile size, no important detail near edges.\nConstraints: no arrows, no extra people, no vehicles, no extra actions, no letters, no legible or pseudo-legible text, no labels, logos, watermark, frame, collage, photographic rendering, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0071.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 1395355,
+            "sha256": "e0aa9b56684e2492eba90eb1ed576515d326661ef8f2474f1f5c4d3a821a471c"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0071 “go”, selected sense “идти, направляться”; 1024×1024 sRGB PNG.\nInput images: Image 1 (approved Visual Style v1 reference: house); Image 2 (approved Visual Style v1 reference: cup). Use both only to match their approved semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, subtle shading, and pale background; do not copy either object.\nPrimary request: Depict the exact catalog brief: “Person walking away from a house toward a school, directional cue.” This is the “go” half of a coordinated go/come pair. Show one fully clothed adult walking from a simple house toward a small recognizable school building, with the person's back or three-quarter back visible and clear forward stride. Keep the two destinations modest and uncluttered; no signs or readable text. Use body orientation, walking posture, and a simple path to make travel away from the house toward the school clear. Match the counterpart’s planned palette and scene grammar: muted teal clothing, warm neutral buildings, same adult, similar scale and camera when creating ew-0072.\nScene/backdrop: clean pale neutral field #F7F8FA, minimal ground line/path.\nSubject: one adult walking away from a house toward a school; one action only.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, natural muted colors, gentle upper-left light, restrained #344054 outlines, rounded forms and subtle shadow.\nComposition/framing: square, centered main action, safe margins 10–15%, person and landmarks legible at small mobile size, no important detail near edges.\nConstraints: no arrows, no extra people, no vehicles, no extra actions, no letters, no legible or pseudo-legible text, no labels, logos, watermark, frame, collage, photographic rendering, or decorative clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0071.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1395355,
+          "sha256": "e0aa9b56684e2492eba90eb1ed576515d326661ef8f2474f1f5c4d3a821a471c"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0071.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 575989,
+          "sha256": "38c7a7b507277ea3c31f65391338461ded437b8bee1f162e94c5c27c4b542609",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0071.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 16330,
+          "sha256": "202d42c8af615f3719899a9078f3eebd78d560423368428d6cc250381019f202",
+          "budget": "15.95 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Дом слева, школа справа, фигура идёт по дорожке к школе; направление читается без стрелок."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Дом слева, школа справа, фигура идёт по дорожке к школе; направление читается без стрелок."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Дом слева, школа справа, фигура идёт по дорожке к школе; направление читается без стрелок."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Дом слева, школа справа, фигура идёт по дорожке к школе; направление читается без стрелок."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Дом слева, школа справа, фигура идёт по дорожке к школе; направление читается без стрелок.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0071.webp",
+        "reviewedFileSha256": "202d42c8af615f3719899a9078f3eebd78d560423368428d6cc250381019f202",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0072",
+      "lemma": "come",
+      "translation": "приходить",
+      "visualBrief": "Person approaching a waiting person, directional cue",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-dbde30be-d733-4694-b4a4-ae009f1ab9cd.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0071"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-dbde30be-d733-4694-b4a4-ae009f1ab9cd.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0072 “come”, selected sense “приходить”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); Image 3 is the coordinated ew-0071 “go” pair reference, used only for the same adult character design, muted teal outfit, rendering, and line weight.\nPrimary request: Depict the catalog brief: “Person approaching a waiting person, directional cue.” Show the same teal-clothed adult from Image 3 walking toward a second fully clothed adult who is waiting for them in the foreground. The walking person's face and forward stride should be visible; the waiting person's open posture and position make the direction toward them clear. Preserve Visual Style v1 and the restrained scene grammar of the pair.\nScene/backdrop: simple pale neutral #F7F8FA background with a minimal ground line and a small amount of negative space; no distracting building scenery.\nSubject: exactly two adults; one person approaches the waiting person.\nStyle/medium: approved semi-flat editorial illustration, rounded forms, restrained #344054 outlines, soft upper-left shading, subtle ground shadows, calm natural colors.\nComposition/framing: square, centered, safe margins 10–15%, both figures readable at mobile size; keep the approaching person dominant and the waiting person clearly identifiable as the destination.\nConstraints: no arrows, no extra people, no vehicles, no text or pseudo-text, no signs, no logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0072.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 981810,
+            "sha256": "619c8702f9c5a397f03f6635bc952aa3b498e6b46bb74cc3132802731afa1664"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0072 “come”, selected sense “приходить”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); Image 3 is the coordinated ew-0071 “go” pair reference, used only for the same adult character design, muted teal outfit, rendering, and line weight.\nPrimary request: Depict the catalog brief: “Person approaching a waiting person, directional cue.” Show the same teal-clothed adult from Image 3 walking toward a second fully clothed adult who is waiting for them in the foreground. The walking person's face and forward stride should be visible; the waiting person's open posture and position make the direction toward them clear. Preserve Visual Style v1 and the restrained scene grammar of the pair.\nScene/backdrop: simple pale neutral #F7F8FA background with a minimal ground line and a small amount of negative space; no distracting building scenery.\nSubject: exactly two adults; one person approaches the waiting person.\nStyle/medium: approved semi-flat editorial illustration, rounded forms, restrained #344054 outlines, soft upper-left shading, subtle ground shadows, calm natural colors.\nComposition/framing: square, centered, safe margins 10–15%, both figures readable at mobile size; keep the approaching person dominant and the waiting person clearly identifiable as the destination.\nConstraints: no arrows, no extra people, no vehicles, no text or pseudo-text, no signs, no logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0072.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 981810,
+          "sha256": "619c8702f9c5a397f03f6635bc952aa3b498e6b46bb74cc3132802731afa1664"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0072.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 468283,
+          "sha256": "ba98df46b4aa8a26c1a20490e08e952fdfde618cd724068f82414e61ad391629",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0072.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 15562,
+          "sha256": "ecac989e6bbdcd676eb7835d3c36b897376dabf7541fc702288a02c2b8287c18",
+          "budget": "15.2 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Тот же путник приближается к ожидающему человеку; поза и адресат ясны."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Тот же путник приближается к ожидающему человеку; поза и адресат ясны."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Тот же путник приближается к ожидающему человеку; поза и адресат ясны."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Тот же путник приближается к ожидающему человеку; поза и адресат ясны."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Тот же путник приближается к ожидающему человеку; поза и адресат ясны.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0072.webp",
+        "reviewedFileSha256": "ecac989e6bbdcd676eb7835d3c36b897376dabf7541fc702288a02c2b8287c18",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0073",
+      "lemma": "get",
+      "translation": "получать",
+      "visualBrief": "Recipient taking a letter from a delivery person",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-270e5d88-e488-41c4-bc82-763e7f757c3a.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-270e5d88-e488-41c4-bc82-763e7f757c3a.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0073 “get”, selected sense “получать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup), used only for style. Show the receiving role clearly.\nPrimary request: Depict the exact catalog brief: “Recipient taking a letter from a delivery person.” Show two fully clothed adults facing one another. The delivery person extends one plain, unmarked cream envelope; the recipient is clearly taking it, with their hand grasping the envelope closer to their own body. Make the transfer of possession and recipient's role the focal action.\nScene/backdrop: minimal pale neutral #F7F8FA background and a simple ground shadow; no setting clutter.\nSubject: one delivery person, one recipient, one blank envelope; one hand-to-hand transfer.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, centered, hands and envelope large enough to read at mobile size, safe margins 10–15%, figures cropped only below the waist if necessary.\nConstraints: no logos, uniform text, labels, stamp, writing, extra parcels, extra people, arrows, text, pseudo-text, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0073.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 1165700,
+            "sha256": "6f8d7d4ab0921bf51d5198daa4f43c14cc64cf4587ef4706ee1321e3d3892f77"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0073 “get”, selected sense “получать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup), used only for style. Show the receiving role clearly.\nPrimary request: Depict the exact catalog brief: “Recipient taking a letter from a delivery person.” Show two fully clothed adults facing one another. The delivery person extends one plain, unmarked cream envelope; the recipient is clearly taking it, with their hand grasping the envelope closer to their own body. Make the transfer of possession and recipient's role the focal action.\nScene/backdrop: minimal pale neutral #F7F8FA background and a simple ground shadow; no setting clutter.\nSubject: one delivery person, one recipient, one blank envelope; one hand-to-hand transfer.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, centered, hands and envelope large enough to read at mobile size, safe margins 10–15%, figures cropped only below the waist if necessary.\nConstraints: no logos, uniform text, labels, stamp, writing, extra parcels, extra people, arrows, text, pseudo-text, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0073.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1165700,
+          "sha256": "6f8d7d4ab0921bf51d5198daa4f43c14cc64cf4587ef4706ee1321e3d3892f77"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0073.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 749381,
+          "sha256": "f2bfc78fa3e14252278d8acf75a1b3a7bce54352718575f47e0d94557a4a76ee",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0073.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 18336,
+          "sha256": "cc98252e8972742f71188af97675a6069e0d7ad64092256367ca07845e4f1324",
+          "budget": "17.91 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Получатель справа берёт конверт у доставщика; роль получателя заметна по хвату предмета."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Получатель справа берёт конверт у доставщика; роль получателя заметна по хвату предмета."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Получатель справа берёт конверт у доставщика; роль получателя заметна по хвату предмета."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Получатель справа берёт конверт у доставщика; роль получателя заметна по хвату предмета."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Получатель справа берёт конверт у доставщика; роль получателя заметна по хвату предмета.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0073.webp",
+        "reviewedFileSha256": "cc98252e8972742f71188af97675a6069e0d7ad64092256367ca07845e4f1324",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0074",
+      "lemma": "give",
+      "translation": "давать",
+      "visualBrief": "Giver extending a book toward another person",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-63ba390e-5c9d-4f6d-abbc-384542f620b9.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0073"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-63ba390e-5c9d-4f6d-abbc-384542f620b9.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0074 “give”, selected sense “давать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); Image 3 is the ew-0073 get scene, used only to keep the two adults, clothing palette, line weight, scale, and editorial rendering coordinated.\nPrimary request: Depict the exact catalog brief: “Giver extending a book toward another person.” Show the teal-clothed giver on the left extending one closed, completely blank book outward toward the coral-clothed recipient on the right. The recipient reaches toward the book but has not yet taken it. Make the giver's outward arm and offering gesture the clearest action, opposite the receiver-led grasp in the ew-0073 paired scene.\nScene/backdrop: minimal pale neutral #F7F8FA background and a simple ground shadow; no setting clutter.\nSubject: the same two adults as Image 3, one blank book, one offering gesture.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, centered hands and book prominent and clear at mobile size, safe margins 10–15%, figures cropped only below the waist if needed.\nConstraints: no logos, writing, pseudo-text, extra books or objects, extra people, arrows, speech bubbles, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0074.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 1301326,
+            "sha256": "d09df451b8e5f9bdea9e5ca6eba6eb1db0a7586385edcff80c4df415a2e54d05"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0074 “give”, selected sense “давать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); Image 3 is the ew-0073 get scene, used only to keep the two adults, clothing palette, line weight, scale, and editorial rendering coordinated.\nPrimary request: Depict the exact catalog brief: “Giver extending a book toward another person.” Show the teal-clothed giver on the left extending one closed, completely blank book outward toward the coral-clothed recipient on the right. The recipient reaches toward the book but has not yet taken it. Make the giver's outward arm and offering gesture the clearest action, opposite the receiver-led grasp in the ew-0073 paired scene.\nScene/backdrop: minimal pale neutral #F7F8FA background and a simple ground shadow; no setting clutter.\nSubject: the same two adults as Image 3, one blank book, one offering gesture.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, centered hands and book prominent and clear at mobile size, safe margins 10–15%, figures cropped only below the waist if needed.\nConstraints: no logos, writing, pseudo-text, extra books or objects, extra people, arrows, speech bubbles, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0074.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1301326,
+          "sha256": "d09df451b8e5f9bdea9e5ca6eba6eb1db0a7586385edcff80c4df415a2e54d05"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0074.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 649655,
+          "sha256": "6430f6e86b595fe648297ca5822cb3feeeddcc15ec12357610ff2449bdccfb20",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0074.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 18404,
+          "sha256": "248c124a9362d651ceba06ac9dbb86ef7a5d4415b213bc59aafa57f62644af3b",
+          "budget": "17.97 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Отправитель слева протягивает пустую книгу; получатель тянется к ней."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Отправитель слева протягивает пустую книгу; получатель тянется к ней."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Отправитель слева протягивает пустую книгу; получатель тянется к ней."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Отправитель слева протягивает пустую книгу; получатель тянется к ней."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Отправитель слева протягивает пустую книгу; получатель тянется к ней.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0074.webp",
+        "reviewedFileSha256": "248c124a9362d651ceba06ac9dbb86ef7a5d4415b213bc59aafa57f62644af3b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0075",
+      "lemma": "take",
+      "translation": "брать",
+      "visualBrief": "Hand picking up a cup from a table",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-26da5086-5d8e-4c59-a5e0-d0cb741e0c06.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation with targeted ImageGen revisions; full prompts and output IDs are listed in provenance-prompts.json",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-71c26ddc-5124-4d25-9c29-000d1095c8a3.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0075 “take”, selected sense “брать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); use Image 2 especially for the cup’s calm semi-flat rendering, not as a copied scene.\nPrimary request: Depict the catalog brief: “Hand picking up a cup from a table.” Show one adult hand clearly grasping one simple ceramic cup and lifting it just above a tabletop. Leave a small visible gap or clear separation from the table so the upward pickup is immediately readable; the cup remains upright and empty.\nScene/backdrop: minimal pale neutral #F7F8FA, a simple table edge, subtle grounding shadow.\nSubject: one hand, one cup, one table; a single pickup action.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, soft upper-left light, gentle shading and shadow, muted natural colors.\nComposition/framing: square close view, centered and large, safe margins 10–15%, cup and hand unmistakable at mobile size.\nConstraints: no person’s face, no second hand, no liquid, no saucer, no extra objects, no arrows, no text, logos, watermark, frame, collage, photographic rendering, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/superseded/ew-0075-revision1.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 1170132,
+            "sha256": "0a26cac80a9a0476a93f5351c1499a99eaff8879ce929a4dff105ba879506fe2"
+          },
+          {
+            "revision": 2,
+            "outputId": "exec-26da5086-5d8e-4c59-a5e0-d0cb741e0c06.png",
+            "prompt": "Edit Image 1 only. Preserve its exact concept and approved Visual Style v1: a teal ceramic cup being lifted by one hand from a simple wooden table. Keep the same cup, hand, sleeve, color palette, outline, lighting, and visual rendering. Recompose by zooming out and reducing the existing scene scale so the complete hand, cup, and table surface fit comfortably inside the square. Add clear, continuous pale neutral background #F7F8FA margins on all four sides; especially leave at least 10% empty background below the table and at the lower corners. The table must end within the image, not touch any edge. Do not add objects or change the action. No text, arrows, logos, watermark, frame, or collage. Output one square sRGB PNG.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0075.png",
+            "authoringMethod": "built-in image_gen edit",
+            "bytes": 803933,
+            "sha256": "da47faa4d95b54e7e1120bb46e105e09128b96ee1da5c7ede5678a7b8baa4a90"
+          }
+        ]
+      },
+      "prompt": "Edit Image 1 only. Preserve its exact concept and approved Visual Style v1: a teal ceramic cup being lifted by one hand from a simple wooden table. Keep the same cup, hand, sleeve, color palette, outline, lighting, and visual rendering. Recompose by zooming out and reducing the existing scene scale so the complete hand, cup, and table surface fit comfortably inside the square. Add clear, continuous pale neutral background #F7F8FA margins on all four sides; especially leave at least 10% empty background below the table and at the lower corners. The table must end within the image, not touch any edge. Do not add objects or change the action. No text, arrows, logos, watermark, frame, or collage. Output one square sRGB PNG.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0075.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 803933,
+          "sha256": "da47faa4d95b54e7e1120bb46e105e09128b96ee1da5c7ede5678a7b8baa4a90"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0075.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 380820,
+          "sha256": "fc66e004fbd6499653e68935dc98e2fd3bb469aa11baccb90495edb571f4f9f9",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0075.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7234,
+          "sha256": "41ae7184fef6701883903e25ab7c6ecac2a0ffc19cc0f69b04b02c69b5396129",
+          "budget": "7.06 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Рука поднимает чашку над столом; зазор и тень отделяют её от поверхности."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Рука поднимает чашку над столом; зазор и тень отделяют её от поверхности."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Рука поднимает чашку над столом; зазор и тень отделяют её от поверхности."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Рука поднимает чашку над столом; зазор и тень отделяют её от поверхности."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Рука поднимает чашку над столом; зазор и тень отделяют её от поверхности.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0075.webp",
+        "reviewedFileSha256": "41ae7184fef6701883903e25ab7c6ecac2a0ffc19cc0f69b04b02c69b5396129",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0076",
+      "lemma": "make",
+      "translation": "готовить (еду)",
+      "visualBrief": "Person assembling a sandwich",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-5c09df46-482e-410b-9dd9-a44a7a3b02f9.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-5c09df46-482e-410b-9dd9-a44a7a3b02f9.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0076 “make”, selected sense “готовить (еду)”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); use them only for the approved editorial rendering and restrained visual detail.\nPrimary request: Depict the catalog brief: “Person assembling a sandwich.” Show one fully clothed adult at a simple counter, using both hands to assemble one sandwich from two slices of bread and a small, clear set of fillings such as lettuce and cheese. The top slice is being placed into position; the action is making/preparing food, not eating it.\nScene/backdrop: minimal pale neutral #F7F8FA with only a small section of counter.\nSubject: one adult, one partially assembled sandwich, one food-preparation action.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, soft upper-left light, subtle shadows, natural food colors.\nComposition/framing: square, centered hands and sandwich prominent, safe margins 10–15%, clear silhouette at mobile size.\nConstraints: no utensils, appliances, plates full of extra food, second person, text, pseudo-text, logo, watermark, frame, collage, photographic rendering, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0076.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 1241004,
+            "sha256": "beb57f7ca3eddb84aaec3dd5394705ddff43f2ebd956f65b63db4a9fac5197be"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0076 “make”, selected sense “готовить (еду)”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); use them only for the approved editorial rendering and restrained visual detail.\nPrimary request: Depict the catalog brief: “Person assembling a sandwich.” Show one fully clothed adult at a simple counter, using both hands to assemble one sandwich from two slices of bread and a small, clear set of fillings such as lettuce and cheese. The top slice is being placed into position; the action is making/preparing food, not eating it.\nScene/backdrop: minimal pale neutral #F7F8FA with only a small section of counter.\nSubject: one adult, one partially assembled sandwich, one food-preparation action.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, soft upper-left light, subtle shadows, natural food colors.\nComposition/framing: square, centered hands and sandwich prominent, safe margins 10–15%, clear silhouette at mobile size.\nConstraints: no utensils, appliances, plates full of extra food, second person, text, pseudo-text, logo, watermark, frame, collage, photographic rendering, or decorative clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0076.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1241004,
+          "sha256": "beb57f7ca3eddb84aaec3dd5394705ddff43f2ebd956f65b63db4a9fac5197be"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0076.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 779741,
+          "sha256": "2583ab32f6a85a539e57de7945281203156fa4bbfa31f351cfa2eb801ad3e198",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0076.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 16754,
+          "sha256": "12e16851790fb6094e09cbf0964775661d0526d1ceb785ea7e9afd0b43df66d2",
+          "budget": "16.36 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Человек собирает сэндвич, укладывая верхний ломтик; смысл приготовления читается."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Человек собирает сэндвич, укладывая верхний ломтик; смысл приготовления читается."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Человек собирает сэндвич, укладывая верхний ломтик; смысл приготовления читается."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Человек собирает сэндвич, укладывая верхний ломтик; смысл приготовления читается."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Человек собирает сэндвич, укладывая верхний ломтик; смысл приготовления читается.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0076.webp",
+        "reviewedFileSha256": "12e16851790fb6094e09cbf0964775661d0526d1ceb785ea7e9afd0b43df66d2",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0077",
+      "lemma": "do",
+      "translation": "делать",
+      "visualBrief": "Person completing homework at a desk, paper without legible text",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-d0887894-2d73-4ce2-8a7a-6affac3750ee.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-d0887894-2d73-4ce2-8a7a-6affac3750ee.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0077 “do”, selected sense “делать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references; match their semi-flat editorial rendering, restrained detail, and pale background.\nPrimary request: Depict the catalog brief: “Person completing homework at a desk, paper without legible text.” Show one fully clothed adult seated at a tidy desk, focused on completing homework with a pencil in hand, a blank worksheet and one open book. The person is actively working through the task; the paper contains only a few faint non-letter guide lines and no readable or pseudo-readable writing.\nScene/backdrop: minimal pale neutral #F7F8FA; desk and only the homework materials needed to establish context.\nSubject: one adult doing homework; one clear action.\nStyle/medium: approved Visual Style v1, rounded semi-flat editorial forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, centered adult and desk task, safe margins 10–15%, face, pencil, worksheet, and book readable at mobile size.\nConstraints: no extra people, legible text, letters, numbers, logos, screen, decorative objects, watermark, frame, collage, photorealism, or clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0077.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 1150099,
+            "sha256": "58712b84f59b8c63fe463c7d38af14d0e25abc516d525d56759a834515710445"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0077 “do”, selected sense “делать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references; match their semi-flat editorial rendering, restrained detail, and pale background.\nPrimary request: Depict the catalog brief: “Person completing homework at a desk, paper without legible text.” Show one fully clothed adult seated at a tidy desk, focused on completing homework with a pencil in hand, a blank worksheet and one open book. The person is actively working through the task; the paper contains only a few faint non-letter guide lines and no readable or pseudo-readable writing.\nScene/backdrop: minimal pale neutral #F7F8FA; desk and only the homework materials needed to establish context.\nSubject: one adult doing homework; one clear action.\nStyle/medium: approved Visual Style v1, rounded semi-flat editorial forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, centered adult and desk task, safe margins 10–15%, face, pencil, worksheet, and book readable at mobile size.\nConstraints: no extra people, legible text, letters, numbers, logos, screen, decorative objects, watermark, frame, collage, photorealism, or clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0077.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1150099,
+          "sha256": "58712b84f59b8c63fe463c7d38af14d0e25abc516d525d56759a834515710445"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0077.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 728096,
+          "sha256": "3804a6b43dfd3f28b3450e802da0c889ec4e074dfbe7dd862ba9e34ac85e8349",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0077.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 14940,
+          "sha256": "5fc5896b96f6c253320498e961b755c9a830df4b48dcc0b19802716c31e6aa7a",
+          "budget": "14.59 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Человек выполняет домашнее задание за столом с книгой и листом без текста; do остаётся контекстным значением."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Человек выполняет домашнее задание за столом с книгой и листом без текста; do остаётся контекстным значением."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Человек выполняет домашнее задание за столом с книгой и листом без текста; do остаётся контекстным значением."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Человек выполняет домашнее задание за столом с книгой и листом без текста; do остаётся контекстным значением."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Человек выполняет домашнее задание за столом с книгой и листом без текста; do остаётся контекстным значением.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0077.webp",
+        "reviewedFileSha256": "5fc5896b96f6c253320498e961b755c9a830df4b48dcc0b19802716c31e6aa7a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0078",
+      "lemma": "see",
+      "translation": "видеть",
+      "visualBrief": "Person noticing a bird within line of sight",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-ad3de504-d718-471f-b127-26ab69df15d5.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-ad3de504-d718-471f-b127-26ab69df15d5.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0078 “see”, selected sense “видеть”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references; match their semi-flat editorial rendering and restrained detail.\nPrimary request: Depict the catalog brief: “Person noticing a bird within line of sight.” Show one fully clothed adult in a relaxed standing pose with eyes naturally directed toward one small, clearly recognizable bird visible ahead in the open scene. The person has just noticed it, with a subtle attentive expression, but is not pointing, reaching, searching, or using a tool. Keep the bird visibly within the person's unobstructed line of sight.\nScene/backdrop: minimal pale neutral #F7F8FA with a simple ground shadow and open space between adult and bird.\nSubject: one adult and one bird; awareness/perception is the only idea.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, person and bird both fully visible and clearly separated; safe margins 10–15%; legible at mobile size.\nConstraints: no tree, branch, extra animals, binoculars, pointing, motion symbols, text, letters, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0078.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 849994,
+            "sha256": "7c495c0b768934b23ca2d60b511a19cd482b6133f09f37315211a60648845b48"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0078 “see”, selected sense “видеть”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references; match their semi-flat editorial rendering and restrained detail.\nPrimary request: Depict the catalog brief: “Person noticing a bird within line of sight.” Show one fully clothed adult in a relaxed standing pose with eyes naturally directed toward one small, clearly recognizable bird visible ahead in the open scene. The person has just noticed it, with a subtle attentive expression, but is not pointing, reaching, searching, or using a tool. Keep the bird visibly within the person's unobstructed line of sight.\nScene/backdrop: minimal pale neutral #F7F8FA with a simple ground shadow and open space between adult and bird.\nSubject: one adult and one bird; awareness/perception is the only idea.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, person and bird both fully visible and clearly separated; safe margins 10–15%; legible at mobile size.\nConstraints: no tree, branch, extra animals, binoculars, pointing, motion symbols, text, letters, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0078.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 849994,
+          "sha256": "7c495c0b768934b23ca2d60b511a19cd482b6133f09f37315211a60648845b48"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0078.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 290537,
+          "sha256": "eb828a01fed0a852f61b5fb3820e502c983bcfb6bcdd2fc95b20e4062781515f",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0078.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8852,
+          "sha256": "9fba7d12a7767d3d3e5af4501aef663707b96ff0218fa722f4ee50b34b9a5e1d",
+          "budget": "8.64 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Человек замечает птицу в прямом поле зрения; птица небольшая, но различима при 160 CSS px."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Человек замечает птицу в прямом поле зрения; птица небольшая, но различима при 160 CSS px."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Человек замечает птицу в прямом поле зрения; птица небольшая, но различима при 160 CSS px."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Человек замечает птицу в прямом поле зрения; птица небольшая, но различима при 160 CSS px."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Человек замечает птицу в прямом поле зрения; птица небольшая, но различима при 160 CSS px.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0078.webp",
+        "reviewedFileSha256": "9fba7d12a7767d3d3e5af4501aef663707b96ff0218fa722f4ee50b34b9a5e1d",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0079",
+      "lemma": "look",
+      "translation": "смотреть",
+      "visualBrief": "Person intentionally looking toward a tree",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-d344f307-9b8c-4757-bb25-9472e9fafea5.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0078"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-d344f307-9b8c-4757-bb25-9472e9fafea5.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0079 “look”, selected sense “смотреть”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is ew-0078 “see”, used only to match the same adult character and rendering for this related pair.\nPrimary request: Depict the catalog brief: “Person intentionally looking toward a tree.” Show the same adult character standing on the left and deliberately focusing their eyes and head toward one clearly recognizable tree on the right. Use a calm, purposeful posture and an unmistakable line of sight. A lightly raised hand shading the eyes may reinforce deliberate looking, but do not point or reach.\nScene/backdrop: minimal pale neutral #F7F8FA, one simple tree, quiet ground shadow.\nSubject: one adult intentionally directing their gaze toward one tree.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shading.\nComposition/framing: square, clear gap between adult and tree, both fully visible and large enough at mobile size, safe margins 10–15%.\nConstraints: no bird, extra people, binoculars, arrows, gaze lines, labels, text, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0079.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 938400,
+            "sha256": "e20c1148961ed9e1428e86af3bc924a97c03e29178346dae9b1a852cfefc859f"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0079 “look”, selected sense “смотреть”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is ew-0078 “see”, used only to match the same adult character and rendering for this related pair.\nPrimary request: Depict the catalog brief: “Person intentionally looking toward a tree.” Show the same adult character standing on the left and deliberately focusing their eyes and head toward one clearly recognizable tree on the right. Use a calm, purposeful posture and an unmistakable line of sight. A lightly raised hand shading the eyes may reinforce deliberate looking, but do not point or reach.\nScene/backdrop: minimal pale neutral #F7F8FA, one simple tree, quiet ground shadow.\nSubject: one adult intentionally directing their gaze toward one tree.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shading.\nComposition/framing: square, clear gap between adult and tree, both fully visible and large enough at mobile size, safe margins 10–15%.\nConstraints: no bird, extra people, binoculars, arrows, gaze lines, labels, text, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0079.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 938400,
+          "sha256": "e20c1148961ed9e1428e86af3bc924a97c03e29178346dae9b1a852cfefc859f"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0079.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 503080,
+          "sha256": "15ad6c06b107d4d47bb6026fc1f2584450fcfd459b990b4bb67435c76aae5f06",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0079.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 13178,
+          "sha256": "f081d9e1d678a0ca980c427f7670a547b1888a96f12f381eb10e87afbfce91ae",
+          "budget": "12.87 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Тот же персонаж намеренно смотрит на дерево и прикрывает глаза ладонью."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Тот же персонаж намеренно смотрит на дерево и прикрывает глаза ладонью."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Тот же персонаж намеренно смотрит на дерево и прикрывает глаза ладонью."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Тот же персонаж намеренно смотрит на дерево и прикрывает глаза ладонью."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Тот же персонаж намеренно смотрит на дерево и прикрывает глаза ладонью.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0079.webp",
+        "reviewedFileSha256": "f081d9e1d678a0ca980c427f7670a547b1888a96f12f381eb10e87afbfce91ae",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0080",
+      "lemma": "hear",
+      "translation": "слышать",
+      "visualBrief": "Person noticing a bird sound, simple sound arcs",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-c3850e99-cb55-48b7-9a87-d835efc2c072.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0078"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-c3850e99-cb55-48b7-9a87-d835efc2c072.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0080 “hear”, selected sense “слышать”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is ew-0078 “see”, used only for the same adult character and visual rendering, not its bird arrangement.\nPrimary request: Depict the catalog brief: “Person noticing a bird sound, simple sound arcs.” Show the same adult in a relaxed pose turning one ear toward a clearly visible small bird. Add only two or three simple curved sound arcs between the bird and the person's ear so the source is explicitly sound. The adult's expression is attentive but not intentionally searching or speaking.\nScene/backdrop: minimal pale neutral #F7F8FA with a small ground shadow; keep the space uncluttered.\nSubject: one adult hears one bird; sound arcs clarify hearing.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, adult, bird, and sound arcs all fully visible and large enough for mobile display, safe margins 10–15%.\nConstraints: no tree, branch, other animal, headphones, speech or music symbols, text, labels, arrows, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0080.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 845194,
+            "sha256": "8e4796cc6f741652ec0642c5bed83d988bb71971cbb8783ff412db088a160db8"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0080 “hear”, selected sense “слышать”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is ew-0078 “see”, used only for the same adult character and visual rendering, not its bird arrangement.\nPrimary request: Depict the catalog brief: “Person noticing a bird sound, simple sound arcs.” Show the same adult in a relaxed pose turning one ear toward a clearly visible small bird. Add only two or three simple curved sound arcs between the bird and the person's ear so the source is explicitly sound. The adult's expression is attentive but not intentionally searching or speaking.\nScene/backdrop: minimal pale neutral #F7F8FA with a small ground shadow; keep the space uncluttered.\nSubject: one adult hears one bird; sound arcs clarify hearing.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, adult, bird, and sound arcs all fully visible and large enough for mobile display, safe margins 10–15%.\nConstraints: no tree, branch, other animal, headphones, speech or music symbols, text, labels, arrows, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0080.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 845194,
+          "sha256": "8e4796cc6f741652ec0642c5bed83d988bb71971cbb8783ff412db088a160db8"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0080.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 317939,
+          "sha256": "c296368cc916ab8c30cfba8ba0b3f5832ec67d97bbc162bfc9767ed8242e3131",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0080.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 10558,
+          "sha256": "1d5071c5939c50d295b6735e08c2743a3ff2c4dc2f1937f92735d9026ec27996",
+          "budget": "10.31 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Дуги от птицы к уху однозначно обозначают слышимый звук."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Дуги от птицы к уху однозначно обозначают слышимый звук."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Дуги от птицы к уху однозначно обозначают слышимый звук."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Дуги от птицы к уху однозначно обозначают слышимый звук."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Дуги от птицы к уху однозначно обозначают слышимый звук.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0080.webp",
+        "reviewedFileSha256": "1d5071c5939c50d295b6735e08c2743a3ff2c4dc2f1937f92735d9026ec27996",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0081",
+      "lemma": "listen",
+      "translation": "слушать",
+      "visualBrief": "Person attentively listening to headphones",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-6ff1c763-b9ff-4810-b1c2-3602a7cfe994.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-6ff1c763-b9ff-4810-b1c2-3602a7cfe994.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0081 “listen”, selected sense “слушать”; 1024×1024 sRGB PNG.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup), used only for style.\nPrimary request: Depict the catalog brief: “Person attentively listening to headphones.” Show one fully clothed adult wearing simple over-ear headphones, with an attentive posture and gently focused expression. One hand may lightly rest on an earcup to reinforce active listening. Keep the action centered on receiving sound through headphones.\nScene/backdrop: minimal pale neutral #F7F8FA with subtle ground shadow.\nSubject: one adult attentively listening through headphones.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shading.\nComposition/framing: square, head and headphones prominent, upper body visible, safe margins 10–15%, recognizable at mobile size.\nConstraints: no phone, music player, musical notes, sound waves, text, letters, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0081.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 1062630,
+            "sha256": "a7340178702fd537f07ff6d95731f26b99da7c961a18c9021d768f9f4decf050"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0081 “listen”, selected sense “слушать”; 1024×1024 sRGB PNG.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup), used only for style.\nPrimary request: Depict the catalog brief: “Person attentively listening to headphones.” Show one fully clothed adult wearing simple over-ear headphones, with an attentive posture and gently focused expression. One hand may lightly rest on an earcup to reinforce active listening. Keep the action centered on receiving sound through headphones.\nScene/backdrop: minimal pale neutral #F7F8FA with subtle ground shadow.\nSubject: one adult attentively listening through headphones.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shading.\nComposition/framing: square, head and headphones prominent, upper body visible, safe margins 10–15%, recognizable at mobile size.\nConstraints: no phone, music player, musical notes, sound waves, text, letters, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0081.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1062630,
+          "sha256": "a7340178702fd537f07ff6d95731f26b99da7c961a18c9021d768f9f4decf050"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0081.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 616125,
+          "sha256": "f62dea02b80394fe403f5c597219d75f901dc6f88db97f9f550c62693fc4d073",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0081.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 13384,
+          "sha256": "0ad0a1f44ed18887610308160b55fe1698323913930adca3a9a42a501e768b86",
+          "budget": "13.07 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Наушники и внимательная поза показывают активное слушание."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Наушники и внимательная поза показывают активное слушание."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Наушники и внимательная поза показывают активное слушание."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Наушники и внимательная поза показывают активное слушание."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Наушники и внимательная поза показывают активное слушание.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0081.webp",
+        "reviewedFileSha256": "0ad0a1f44ed18887610308160b55fe1698323913930adca3a9a42a501e768b86",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0082",
+      "lemma": "say",
+      "translation": "говорить, произносить",
+      "visualBrief": "Person briefly greeting another person with a raised hand and a small empty speech bubble",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-046be347-57a2-49ba-a715-2d63d9496ce5.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0073"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-046be347-57a2-49ba-a715-2d63d9496ce5.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0082 “say”, selected sense “говорить, произносить”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is the coordinated two-adult character/style reference for the adjacent ew-0083 “speak” card.\nPrimary request: Depict the catalog brief: “Person briefly greeting another person with a raised hand and a small empty speech bubble.” Show the same blue-clothed adult on the left greeting the same coral-clothed adult on the right with one raised hand. Add one small, clearly empty speech bubble near the greeter's mouth. The other adult is listening. Make this a brief greeting, not an extended conversation.\nScene/backdrop: minimal pale neutral #F7F8FA with a simple ground shadow.\nSubject: exactly two adults; one short spoken greeting represented only by an empty bubble and raised hand.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, both faces and raised hand visible at mobile size, bubble small and empty, safe margins 10–15%.\nConstraints: no words, letters, punctuation, symbols, extra people, objects, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0082.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 1157884,
+            "sha256": "d261f076b9f6127bc1c552584d6762752dfa9d24ac6d005465ac89c4683abd68"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0082 “say”, selected sense “говорить, произносить”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is the coordinated two-adult character/style reference for the adjacent ew-0083 “speak” card.\nPrimary request: Depict the catalog brief: “Person briefly greeting another person with a raised hand and a small empty speech bubble.” Show the same blue-clothed adult on the left greeting the same coral-clothed adult on the right with one raised hand. Add one small, clearly empty speech bubble near the greeter's mouth. The other adult is listening. Make this a brief greeting, not an extended conversation.\nScene/backdrop: minimal pale neutral #F7F8FA with a simple ground shadow.\nSubject: exactly two adults; one short spoken greeting represented only by an empty bubble and raised hand.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, both faces and raised hand visible at mobile size, bubble small and empty, safe margins 10–15%.\nConstraints: no words, letters, punctuation, symbols, extra people, objects, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0082.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1157884,
+          "sha256": "d261f076b9f6127bc1c552584d6762752dfa9d24ac6d005465ac89c4683abd68"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0082.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 641504,
+          "sha256": "abd547be37a4204cce648e693d971ed192fc64ccaf6d25a68de9d402e6daf0f6",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0082.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 19092,
+          "sha256": "d2111fb1661cb56c634376bb2b00c6cdade9e349f6280f223f397d1bb1d7c324",
+          "budget": "18.64 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Короткое приветствие: поднятая рука и одно пустое облачко без символов."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Короткое приветствие: поднятая рука и одно пустое облачко без символов."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Короткое приветствие: поднятая рука и одно пустое облачко без символов."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Короткое приветствие: поднятая рука и одно пустое облачко без символов."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Короткое приветствие: поднятая рука и одно пустое облачко без символов.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0082.webp",
+        "reviewedFileSha256": "d2111fb1661cb56c634376bb2b00c6cdade9e349f6280f223f397d1bb1d7c324",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0083",
+      "lemma": "speak",
+      "translation": "говорить, разговаривать",
+      "visualBrief": "Two people in conversation, facing one another with natural speaking and listening gestures; no text or speech bubbles",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-00563a84-4f06-4116-a9bb-6c329dae51b1.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0082"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-00563a84-4f06-4116-a9bb-6c329dae51b1.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0083 “speak”, selected sense “говорить, разговаривать”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is ew-0082 “say”, used only to keep the two adults and visual style coordinated.\nPrimary request: Depict the catalog brief: “Two people in conversation, facing one another with natural speaking and listening gestures; no text or speech bubbles.” Show the same blue-clothed adult and coral-clothed adult from Image 3 facing one another in an ongoing conversation. One person is speaking with a natural open-mouth expression and a small hand gesture; the other is listening attentively and responding with a relaxed conversational posture. This should feel like an exchange, not a brief greeting.\nScene/backdrop: minimal pale neutral #F7F8FA and a simple ground shadow.\nSubject: exactly two adults engaged in conversation; no props.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, both faces and gestures visible, safe margins 10–15%, readable at mobile size.\nConstraints: absolutely no speech bubbles, text, letters, punctuation, extra people, props, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0083.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 1165286,
+            "sha256": "14fdeaf3a81a6ed2dfa2db2e7be15de7348cc2854bbf9e41647224a3d8128eb5"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0083 “speak”, selected sense “говорить, разговаривать”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is ew-0082 “say”, used only to keep the two adults and visual style coordinated.\nPrimary request: Depict the catalog brief: “Two people in conversation, facing one another with natural speaking and listening gestures; no text or speech bubbles.” Show the same blue-clothed adult and coral-clothed adult from Image 3 facing one another in an ongoing conversation. One person is speaking with a natural open-mouth expression and a small hand gesture; the other is listening attentively and responding with a relaxed conversational posture. This should feel like an exchange, not a brief greeting.\nScene/backdrop: minimal pale neutral #F7F8FA and a simple ground shadow.\nSubject: exactly two adults engaged in conversation; no props.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, both faces and gestures visible, safe margins 10–15%, readable at mobile size.\nConstraints: absolutely no speech bubbles, text, letters, punctuation, extra people, props, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0083.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1165286,
+          "sha256": "14fdeaf3a81a6ed2dfa2db2e7be15de7348cc2854bbf9e41647224a3d8128eb5"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0083.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 643651,
+          "sha256": "54274f48f89c7654a529e21599b60d5d56d3604917d931faaba0f428b5c84d81",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0083.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 19770,
+          "sha256": "f1c66c425389933e6aa84398ac7a432bdbb42abcbae167e9b41d660372b475c2",
+          "budget": "19.31 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Те же два персонажа обмениваются репликами жестами; текстовых облачков нет."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Те же два персонажа обмениваются репликами жестами; текстовых облачков нет."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Те же два персонажа обмениваются репликами жестами; текстовых облачков нет."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Те же два персонажа обмениваются репликами жестами; текстовых облачков нет."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Те же два персонажа обмениваются репликами жестами; текстовых облачков нет.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0083.webp",
+        "reviewedFileSha256": "f1c66c425389933e6aa84398ac7a432bdbb42abcbae167e9b41d660372b475c2",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0084",
+      "lemma": "read",
+      "translation": "читать",
+      "visualBrief": "Person reading an open book",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-ecdbca11-1f2d-4b11-b5e0-4bec32026bea.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-ecdbca11-1f2d-4b11-b5e0-4bec32026bea.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0084 “read”, selected sense “читать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup), used only for style.\nPrimary request: Depict the catalog brief: “Person reading an open book.” Show one fully clothed adult seated comfortably and looking down at one open book held in both hands. The page spread has only a few very faint, short, non-letter gray marks, not words or pseudo-writing; the person's eyes and posture make reading clear.\nScene/backdrop: minimal pale neutral #F7F8FA with no furniture beyond a simple seated suggestion and subtle shadow.\nSubject: one adult reading one open book.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, face and open book prominent, safe margins 10–15%, clearly recognizable at mobile size.\nConstraints: no other books, legible text, letters, numbers, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0084.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 1183764,
+            "sha256": "1c89aa29a4b4eaf8aaff27aa93f6b826cf40c5e11e157e3300124e3f4de62de3"
+          }
+        ]
+      },
+      "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0084 “read”, selected sense “читать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup), used only for style.\nPrimary request: Depict the catalog brief: “Person reading an open book.” Show one fully clothed adult seated comfortably and looking down at one open book held in both hands. The page spread has only a few very faint, short, non-letter gray marks, not words or pseudo-writing; the person's eyes and posture make reading clear.\nScene/backdrop: minimal pale neutral #F7F8FA with no furniture beyond a simple seated suggestion and subtle shadow.\nSubject: one adult reading one open book.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, face and open book prominent, safe margins 10–15%, clearly recognizable at mobile size.\nConstraints: no other books, legible text, letters, numbers, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0084.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1183764,
+          "sha256": "1c89aa29a4b4eaf8aaff27aa93f6b826cf40c5e11e157e3300124e3f4de62de3"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0084.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 725572,
+          "sha256": "851fe33d50cdb2fac9183323a50fae4535b9ceb6a1b0917ed38d20315d37538d",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0084.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 16796,
+          "sha256": "6ab52d7aa274c9e2fd7bc24a0302d7b56bbf312465bccdd14383b82506558f30",
+          "budget": "16.4 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Человек смотрит в открытую книгу; на страницах только короткие абстрактные штрихи."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Человек смотрит в открытую книгу; на страницах только короткие абстрактные штрихи."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Человек смотрит в открытую книгу; на страницах только короткие абстрактные штрихи."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Человек смотрит в открытую книгу; на страницах только короткие абстрактные штрихи."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Человек смотрит в открытую книгу; на страницах только короткие абстрактные штрихи.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0084.webp",
+        "reviewedFileSha256": "6ab52d7aa274c9e2fd7bc24a0302d7b56bbf312465bccdd14383b82506558f30",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    },
+    {
+      "id": "ew-0085",
+      "lemma": "write",
+      "translation": "писать",
+      "visualBrief": "Hand writing on blank paper with non-letter strokes",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-f9f0caa8-b1d3-4f90-9e70-fe0bd3050d39.png",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0085 revision2"
+        ],
+        "promptSource": "docs/content/B08_ACTIONS.md",
+        "modelVersion": "Built-in OpenAI ImageGen; version is not exposed by the tool response",
+        "authoringMethod": "Built-in image_gen generation with targeted ImageGen revisions; full prompts and output IDs are listed in provenance-prompts.json",
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-a4bea154-b5cd-4259-b174-95c8bb9c12ac.png",
+            "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0085 “write”, selected sense “писать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup), used only for rendering style.\nPrimary request: Depict the catalog brief: “Hand writing on blank paper with non-letter strokes.” Show one adult hand holding a simple pencil with its tip touching a clean sheet of paper on a plain desk. Include only three or four short, non-letter pen strokes already on the paper: simple straight dashes and one shallow curve, clearly not letters, numbers, words, or handwriting. The hand and pencil contact point make the act of writing unmistakable.\nScene/backdrop: minimal pale neutral #F7F8FA, just the paper and a small section of desk.\nSubject: one hand writing; one pencil; one blank sheet.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square close-up, hand, pencil tip, and strokes centered and large, safe margins 10–15%, mobile legibility.\nConstraints: absolutely no readable or pseudo-readable text, alphabetic shapes, numbers, extra writing tools, person’s face, extra objects, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+            "sourcePath": "assets/batches/B08/v1/source/superseded/ew-0085-revision1.png",
+            "authoringMethod": "built-in image_gen generation",
+            "bytes": 1551701,
+            "sha256": "b6c029a7aacfb8d1a22e1fff6912dbf827d39028d2dd1312adcb10b165a4c38c"
+          },
+          {
+            "revision": 2,
+            "outputId": "exec-be58040e-0cab-43f4-a235-94eb87ca3b1c.png",
+            "prompt": "Edit Image 1 only. Preserve its exact concept and approved Visual Style v1: a hand holding a pencil and writing several simple non-letter strokes on one sheet of paper. Keep the hand, pencil, strokes, paper, desk palette, outline, lighting, and rendering unchanged. Recompose by zooming out and reducing the existing scene scale so the complete hand, pencil, paper, and a small desk section fit within the square. Add clear, continuous pale neutral background #F7F8FA margins on all four sides; keep at least 10% empty background below the paper/desk and at both lower corners. Do not let the hand, sleeve, desk, or paper touch any image edge. Do not add marks, objects, text, or change the action. No letters, numbers, logos, watermark, frame, or collage. Output one square sRGB PNG.",
+            "sourcePath": "assets/batches/B08/v1/source/superseded/ew-0085-revision2.png",
+            "authoringMethod": "built-in image_gen edit",
+            "bytes": 857948,
+            "sha256": "b5775191d7537922f5f9fe9c711d9f82b190e1c5161ef4bbc4e0b1210f08b748"
+          },
+          {
+            "revision": 3,
+            "outputId": "exec-f9f0caa8-b1d3-4f90-9e70-fe0bd3050d39.png",
+            "prompt": "Edit Image 1 only. Preserve the current approved Visual Style v1, square framing, pale #F7F8FA background margins, hand, pencil, paper, and desk exactly. Change only the marks on the paper: remove the curved stroke and any arrangement that can read as a smiley face, symbol, letter, or drawing. Keep exactly three short, separate, plain straight non-letter strokes with slight natural variation, spaced irregularly on the page; the pencil tip may touch one of them. These marks must look like simple writing practice strokes, not a symbol or picture. Do not alter anything else. No text, letters, numbers, logos, watermark, frame, or collage. Output one square sRGB PNG.",
+            "sourcePath": "assets/batches/B08/v1/source/ew-0085.png",
+            "authoringMethod": "built-in image_gen edit",
+            "bytes": 809345,
+            "sha256": "b2b35df2e8b09b7fe8fa6351f11cb90f90a98756a2ea2aa55ada576c6a994dd0"
+          }
+        ]
+      },
+      "prompt": "Edit Image 1 only. Preserve the current approved Visual Style v1, square framing, pale #F7F8FA background margins, hand, pencil, paper, and desk exactly. Change only the marks on the paper: remove the curved stroke and any arrangement that can read as a smiley face, symbol, letter, or drawing. Keep exactly three short, separate, plain straight non-letter strokes with slight natural variation, spaced irregularly on the page; the pencil tip may touch one of them. These marks must look like simple writing practice strokes, not a symbol or picture. Do not alter anything else. No text, letters, numbers, logos, watermark, frame, or collage. Output one square sRGB PNG.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B08/v1/source/ew-0085.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 809345,
+          "sha256": "b2b35df2e8b09b7fe8fa6351f11cb90f90a98756a2ea2aa55ada576c6a994dd0"
+        },
+        "master": {
+          "path": "assets/batches/B08/v1/master/ew-0085.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 396592,
+          "sha256": "b3367f885238e43dbe5531a9a7b7f25fda73c79049704e6c133a0f95f6a4aef8",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B08/v1/review-webp/ew-0085.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 9464,
+          "sha256": "e6df1b3c8ff90f835c7024b43831a5cfe6a08372f9f3cb8eff100ce2b92aa59f",
+          "budget": "9.24 KiB; below 25–70 KiB target range, not padded, under 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "decodedBy": "scripts/prepare-batch-image.mjs and Chromium browser QA",
+        "sourceSrgbRgbPng": true,
+        "masterSrgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpStatic": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "backgroundWithinTolerance": true,
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true,
+          "note": "Рука держит карандаш у трёх отдельных прямых штрихов; знаков и псевдотекста нет."
+        },
+        {
+          "cssPx": 200,
+          "readable": true,
+          "note": "Рука держит карандаш у трёх отдельных прямых штрихов; знаков и псевдотекста нет."
+        },
+        {
+          "cssPx": 240,
+          "readable": true,
+          "note": "Рука держит карандаш у трёх отдельных прямых штрихов; знаков и псевдотекста нет."
+        },
+        {
+          "cssPx": 512,
+          "readable": true,
+          "note": "Рука держит карандаш у трёх отдельных прямых штрихов; знаков и псевдотекста нет."
+        }
+      ],
+      "dprReadability": [
+        {
+          "cssPx": 240,
+          "dpr": 2,
+          "physicalDisplaySizePx": 480,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 1.067,
+          "readable": true,
+          "note": "Исходника 512 px достаточно для 480 физических px."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 3,
+          "physicalDisplaySizePx": 720,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.711,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        },
+        {
+          "cssPx": 240,
+          "dpr": 4,
+          "physicalDisplaySizePx": 960,
+          "sourceSizePx": 512,
+          "sourceToPhysicalScale": 0.533,
+          "readable": true,
+          "note": "Есть небольшая мягкость масштабирования; силуэт и действие остаются ясными."
+        }
+      ],
+      "visualQa": "Рука держит карандаш у трёх отдельных прямых штрихов; знаков и псевдотекста нет.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B08/v1/review-webp/ew-0085.webp",
+        "reviewedFileSha256": "e6df1b3c8ff90f835c7024b43831a5cfe6a08372f9f3cb8eff100ce2b92aa59f",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z",
+        "decisionDocument": "docs/content/B08_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «ОК» в чате по всем 15 статическим WebP B08; решение привязано к этому файлу и SHA-256. Анимационные сцены не утверждались этим решением."
+      },
+      "independentReview": "accepted"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "datasetId", "redistributionStatus", "source", "conversion", "acceptance", "editorialReview", "entries"],
+  "properties": {
+    "schemaVersion": { "const": 2 },
+    "datasetId": { "type": "string", "minLength": 1 },
+    "redistributionStatus": { "enum": ["approved", "review-required"] },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["organization", "repository", "commit", "dictionaryPath", "dictionaryUrl", "dictionarySha256", "licenseUrl", "licensePath", "licenseSha256"],
+      "properties": {
+        "organization": { "type": "string", "minLength": 1 },
+        "repository": { "type": "string", "minLength": 1 },
+        "commit": { "type": "string", "pattern": "^[a-f0-9]{40}$" },
+        "dictionaryPath": { "type": "string", "minLength": 1 },
+        "dictionaryUrl": { "type": "string", "pattern": "^https://" },
+        "dictionarySha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "licenseUrl": { "type": "string", "pattern": "^https://" },
+        "licensePath": { "type": "string", "minLength": 1 },
+        "licenseSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "conversion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["locale", "notation", "mappingVersion", "primaryStress", "secondaryStress", "unstressedAH", "stressedAH", "unstressedER", "stressedER", "syllableBoundaries", "rhoticApproximant"],
+      "properties": {
+        "locale": { "type": "string", "minLength": 1 },
+        "notation": { "type": "string", "minLength": 1 },
+        "mappingVersion": { "type": "string", "minLength": 1 },
+        "primaryStress": { "type": "string", "minLength": 1 },
+        "secondaryStress": { "type": "string", "minLength": 1 },
+        "unstressedAH": { "type": "string", "minLength": 1 },
+        "stressedAH": { "type": "string", "minLength": 1 },
+        "unstressedER": { "type": "string", "minLength": 1 },
+        "stressedER": { "type": "string", "minLength": 1 },
+        "syllableBoundaries": { "type": "string", "minLength": 1 },
+        "rhoticApproximant": { "type": "string", "minLength": 1 }
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reviewer", "decidedAt", "referenceUrl", "candidateSha256", "sourceDictionarySha256"],
+      "properties": {
+        "status": { "const": "accepted-for-integration" },
+        "reviewer": { "type": "string", "minLength": 1 },
+        "decidedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "referenceUrl": { "type": "string", "pattern": "^https://" },
+        "candidateSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "sourceDictionarySha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "editorialReview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reviewer", "reviewedAt", "source"],
+      "properties": {
+        "reviewer": { "type": "string", "minLength": 1 },
+        "reviewedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+        "source": { "type": "string", "minLength": 1 }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "lemma", "partOfSpeech", "status", "phonemicIPA", "verificationStatus", "reviewConfidence", "editorialApproval"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^ew-[0-9]{4,}$" },
+          "lemma": { "type": "string", "minLength": 1 },
+          "partOfSpeech": { "type": "string", "minLength": 1 },
+          "status": { "enum": ["direct-cmudict-entry", "editorial-phrase-composition"] },
+          "phonemicIPA": { "type": "string", "pattern": "^/[^/]+/$" },
+          "verificationStatus": { "const": "verified" },
+          "reviewConfidence": { "enum": ["high", "medium"] },
+          "editorialApproval": { "const": "accepted" },
+          "selectedSource": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["key", "arpabet", "line", "url"],
+            "properties": {
+              "key": { "type": "string", "minLength": 1 },
+              "arpabet": { "type": "string", "minLength": 1 },
+              "line": { "type": "integer", "minimum": 1 },
+              "url": { "type": "string", "pattern": "^https://" }
+            }
+          },
+          "selectionRule": { "type": "string", "minLength": 1 },
+          "selectionReason": { "type": "string", "minLength": 1 },
+          "alternatives": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["key", "arpabet", "line", "url", "phonemicIPA"],
+              "properties": {
+                "key": { "type": "string", "minLength": 1 },
+                "arpabet": { "type": "string", "minLength": 1 },
+                "line": { "type": "integer", "minimum": 1 },
+                "url": { "type": "string", "pattern": "^https://" },
+                "phonemicIPA": { "type": "string", "pattern": "^/[^/]+/$" }
+              }
+            }
+          },
+          "sourceComponents": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["lemma", "source", "alternatives", "surfaceArpabet", "appliedContextRule", "phonemicIPA"],
+              "properties": {
+                "lemma": { "type": "string", "minLength": 1 },
+                "source": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["key", "arpabet", "line", "url"],
+                  "properties": {
+                    "key": { "type": "string", "minLength": 1 },
+                    "arpabet": { "type": "string", "minLength": 1 },
+                    "line": { "type": "integer", "minimum": 1 },
+                    "url": { "type": "string", "pattern": "^https://" }
+                  }
+                },
+                "alternatives": { "type": "array" },
+                "surfaceArpabet": { "type": "string", "minLength": 1 },
+                "appliedContextRule": { "type": ["string", "null"] },
+                "phonemicIPA": { "type": "string", "pattern": "^/[^/]+/$" }
+              }
+            }
+          },
+          "editorialNote": { "type": "string", "minLength": 1 }
+        },
+        "oneOf": [
+          {
+            "properties": {
+              "status": { "const": "direct-cmudict-entry" },
+              "verificationStatus": { "const": "verified" },
+              "phonemicIPA": { "type": "string", "pattern": "^/[^/]+/$" },
+              "reviewConfidence": { "enum": ["high", "medium"] },
+              "editorialApproval": { "const": "accepted" },
+              "sourceComponents": {},
+              "editorialNote": {},
+              "selectedSource": {},
+              "selectionRule": {},
+              "selectionReason": {},
+              "alternatives": {}
+            },
+            "required": ["selectedSource", "selectionRule", "selectionReason", "alternatives"]
+          },
+          {
+            "properties": {
+              "status": { "const": "editorial-phrase-composition" },
+              "verificationStatus": { "const": "verified" },
+              "phonemicIPA": { "type": "string", "pattern": "^/[^/]+/$" },
+              "reviewConfidence": { "enum": ["high", "medium"] },
+              "editorialApproval": { "const": "accepted" },
+              "selectedSource": {},
+              "selectionRule": {},
+              "selectionReason": {},
+              "alternatives": {},
+              "sourceComponents": {},
+              "editorialNote": {}
+            },
+            "required": ["sourceComponents", "editorialNote"]
+          }
+        ]
+      }
+    }
+  }
+}

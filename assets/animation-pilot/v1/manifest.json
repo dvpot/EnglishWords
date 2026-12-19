@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "task": "Task 002C-A",
+  "generatedAt": "2026-12-16T17:32:32.176Z",
+  "lifecycle": "только dev; не утверждено для production; вне app/public",
+  "timing": {
+    "autoplayDelayMs": 400,
+    "motionDurationMs": 1500,
+    "cyclePauseMs": 2000,
+    "framesPerSecond": 8
+  },
+  "entries": [
+    {
+      "id": "ew-0040",
+      "lemma": "clock",
+      "meaningRu": "часы",
+      "status": "animated",
+      "reason": "Второй пилот показывает движение стрелки; WebP и управляемый SVG-сценарий.",
+      "poster": {
+        "path": "assets/vocabulary/ew-0040.webp",
+        "sha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+        "width": 512,
+        "height": 512,
+        "approved": true
+      },
+      "prototypes": {
+        "raster": [
+          {
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "path": "assets/animation-pilot/v1/benchmark/animated/ew-0040-512-q82-8fps-pause2s.webp",
+            "sha256": "892135b9deb03f2232b934768c05bed20b0b9b8232903a75bc883f02b653fb4a",
+            "bytes": 23472,
+            "width": 512,
+            "height": 512,
+            "durationMs": 3500,
+            "motionDurationMs": 1500,
+            "cyclePauseMs": 2000,
+            "frameCount": 13,
+            "loopCount": 0,
+            "quality": 0.82
+          },
+          {
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "path": "assets/animation-pilot/v1/benchmark/animated/ew-0040-768-q82-8fps-pause2s.webp",
+            "sha256": "5c94061d5e8a47b25c58f37f887fe938f0c43cedfc1dc248fafc9f1e0be347f6",
+            "bytes": 33982,
+            "width": 768,
+            "height": 768,
+            "durationMs": 3500,
+            "motionDurationMs": 1500,
+            "cyclePauseMs": 2000,
+            "frameCount": 13,
+            "loopCount": 0,
+            "quality": 0.82
+          },
+          {
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "path": "assets/animation-pilot/v1/benchmark/animated/ew-0040-1024-q82-8fps-pause2s.webp",
+            "sha256": "ae4c611dc80ece94f2b936db9a02d88cd0071995d308826b133cb4651449c9fc",
+            "bytes": 46376,
+            "width": 1024,
+            "height": 1024,
+            "durationMs": 3500,
+            "motionDurationMs": 1500,
+            "cyclePauseMs": 2000,
+            "frameCount": 13,
+            "loopCount": 0,
+            "quality": 0.82
+          }
+        ],
+        "composition": {
+          "kind": "trusted-svg-scene-v1",
+          "scene": "clock",
+          "sourcePath": "assets/animation-pilot/v1/preview/scenes.js",
+          "sourceSha256": "6aaf6f9c1546c24cd7160d587bc896bdb067200fd44e9dde09b5039249ee241a",
+          "renderer": "Доверенная SVG-сцена из allowlist; content data не содержит SVG или JavaScript."
+        }
+      }
+    },
+    {
+      "id": "ew-0042",
+      "lemma": "eye",
+      "meaningRu": "глаз",
+      "status": "animated",
+      "reason": "Проверка слабого эффекта: пульсация выделения сравнивается с утверждённой стрелкой.",
+      "poster": {
+        "path": "assets/vocabulary/ew-0042.webp",
+        "sha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+        "width": 512,
+        "height": 512,
+        "approved": true
+      },
+      "prototypes": {
+        "raster": [
+          {
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "path": "assets/animation-pilot/v1/benchmark/animated/ew-0042-512-q82-8fps-pause2s.webp",
+            "sha256": "96609e2c468d71bd519905dc6b5c99dee024290a46f992c7f991c9792e64ef8f",
+            "bytes": 19084,
+            "width": 512,
+            "height": 512,
+            "durationMs": 3500,
+            "motionDurationMs": 1500,
+            "cyclePauseMs": 2000,
+            "frameCount": 13,
+            "loopCount": 0,
+            "quality": 0.82
+          },
+          {
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "path": "assets/animation-pilot/v1/benchmark/animated/ew-0042-768-q82-8fps-pause2s.webp",
+            "sha256": "09ec508e61304b6b2f6333c551a597d06eab0221211b00939e6abfa40f9c8e86",
+            "bytes": 28140,
+            "width": 768,
+            "height": 768,
+            "durationMs": 3500,
+            "motionDurationMs": 1500,
+            "cyclePauseMs": 2000,
+            "frameCount": 13,
+            "loopCount": 0,
+            "quality": 0.82
+          },
+          {
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "path": "assets/animation-pilot/v1/benchmark/animated/ew-0042-1024-q82-8fps-pause2s.webp",
+            "sha256": "ff584ef14e1d0a5046979f0da2c55dd5705604566c4c0370ca9215868c203f90",
+            "bytes": 39364,
+            "width": 1024,
+            "height": 1024,
+            "durationMs": 3500,
+            "motionDurationMs": 1500,
+            "cyclePauseMs": 2000,
+            "frameCount": 13,
+            "loopCount": 0,
+            "quality": 0.82
+          }
+        ],
+        "composition": {
+          "kind": "trusted-svg-scene-v1",
+          "scene": "eye",
+          "sourcePath": "assets/animation-pilot/v1/preview/scenes.js",
+          "sourceSha256": "6aaf6f9c1546c24cd7160d587bc896bdb067200fd44e9dde09b5039249ee241a",
+          "renderer": "Доверенная SVG-сцена из allowlist; content data не содержит SVG или JavaScript."
+        }
+      }
+    },
+    {
+      "id": "ew-0074",
+      "lemma": "give",
+      "meaningRu": "давать",
+      "status": "static-only",
+      "reason": "После SHA-bound принятия B08 static WebP для ew-0074 give; пилот 002C-A не создал анимационный арт для этого ID. В этом пилоте карточка остаётся static-only.",
+      "poster": {
+        "path": "assets/vocabulary/ew-0074.webp",
+        "sha256": "248c124a9362d651ceba06ac9dbb86ef7a5d4415b213bc59aafa57f62644af3b",
+        "width": 512,
+        "height": 512,
+        "approved": true
+      },
+      "prototypes": null
+    },
+    {
+      "id": "ew-0087",
+      "lemma": "drink",
+      "meaningRu": "пить",
+      "status": "static-only",
+      "reason": "Утверждённая композиция уже показывает человека со стаканом у рта; отдельное движение не добавлено.",
+      "poster": {
+        "path": "assets/vocabulary/ew-0087.webp",
+        "sha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+        "width": 512,
+        "height": 512,
+        "approved": true
+      },
+      "prototypes": null
+    },
+    {
+      "id": "ew-0089",
+      "lemma": "walk",
+      "meaningRu": "ходить пешком",
+      "status": "missing-artwork",
+      "reason": "На момент исходного пилота утверждённого artwork не было, поэтому сцена не прототипировалась. Позднее статический WebP B09 утверждён и импортирован; этот исторический v1 pilot не содержит анимационного прототипа для walk.",
+      "poster": null,
+      "prototypes": null
+    },
+    {
+      "id": "ew-0093",
+      "lemma": "open",
+      "meaningRu": "открывать",
+      "status": "missing-artwork",
+      "reason": "На момент исходного пилота утверждённого artwork не было, поэтому сцена не прототипировалась. Позднее статический WebP B09 утверждён и импортирован; этот исторический v1 pilot не содержит анимационного прототипа для open.",
+      "poster": null,
+      "prototypes": null
+    },
+    {
+      "id": "ew-0119",
+      "lemma": "full",
+      "meaningRu": "полный",
+      "status": "missing-artwork",
+      "reason": "Нет утверждённого постера и созданного пилотного исходника; действие не прототипировалось без исходного artwork.",
+      "poster": null,
+      "prototypes": null
+    },
+    {
+      "id": "ew-0133",
+      "lemma": "three",
+      "meaningRu": "три",
+      "status": "animated",
+      "reason": "Последовательная подсветка считает ровно три неподвижных яблока; WebP и управляемый SVG-сценарий.",
+      "poster": {
+        "path": "assets/vocabulary/ew-0133.webp",
+        "sha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+        "width": 512,
+        "height": 512,
+        "approved": true
+      },
+      "prototypes": {
+        "raster": [
+          {
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "path": "assets/animation-pilot/v1/benchmark/animated/ew-0133-512-q82-8fps-pause2s.webp",
+            "sha256": "b0405ac833f96b97bd9366993958c5d4675929cd31409c959219881b7e8f7ceb",
+            "bytes": 37500,
+            "width": 512,
+            "height": 512,
+            "durationMs": 3500,
+            "motionDurationMs": 1500,
+            "cyclePauseMs": 2000,
+            "frameCount": 13,
+            "loopCount": 0,
+            "quality": 0.82
+          },
+          {
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "path": "assets/animation-pilot/v1/benchmark/animated/ew-0133-768-q82-8fps-pause2s.webp",
+            "sha256": "f037cfc23c7cbe1ba8849dec1d3089d5882ff8984ea95fd830cc5ad40726edd0",
+            "bytes": 57966,
+            "width": 768,
+            "height": 768,
+            "durationMs": 3500,
+            "motionDurationMs": 1500,
+            "cyclePauseMs": 2000,
+            "frameCount": 13,
+            "loopCount": 0,
+            "quality": 0.82
+          },
+          {
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "path": "assets/animation-pilot/v1/benchmark/animated/ew-0133-1024-q82-8fps-pause2s.webp",
+            "sha256": "0af9c918af5b1f3861ac357621a0ce909a3902c55df8e22118d8819c5152b66b",
+            "bytes": 81260,
+            "width": 1024,
+            "height": 1024,
+            "durationMs": 3500,
+            "motionDurationMs": 1500,
+            "cyclePauseMs": 2000,
+            "frameCount": 13,
+            "loopCount": 0,
+            "quality": 0.82
+          }
+        ],
+        "composition": {
+          "kind": "trusted-svg-scene-v1",
+          "scene": "three",
+          "sourcePath": "assets/animation-pilot/v1/preview/scenes.js",
+          "sourceSha256": "6aaf6f9c1546c24cd7160d587bc896bdb067200fd44e9dde09b5039249ee241a",
+          "renderer": "Доверенная SVG-сцена из allowlist; content data не содержит SVG или JavaScript."
+        }
+      }
+    },
+    {
+      "id": "ew-0149",
+      "lemma": "up",
+      "meaningRu": "вверх",
+      "status": "missing-artwork",
+      "reason": "Нет утверждённого постера и созданного пилотного исходника; действие не прототипировалось без исходного artwork.",
+      "poster": null,
+      "prototypes": null
+    }
+  ]
+}

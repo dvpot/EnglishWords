@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "generatedOn": "2026-12-18",
+  "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+  "toolVersion": "Версия сервиса не предоставляется инструментом",
+  "styleVersion": "Visual Style v1",
+  "records": [
+    {
+      "id": "ew-0071",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "final": {
+        "outputId": "exec-0a55c492-6dd9-4cb8-a8c7-1a9c8afe53a5.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0071 “go”, selected sense “идти, направляться”; 1024×1024 sRGB PNG.\nInput images: Image 1 (approved Visual Style v1 reference: house); Image 2 (approved Visual Style v1 reference: cup). Use both only to match their approved semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, subtle shading, and pale background; do not copy either object.\nPrimary request: Depict the exact catalog brief: “Person walking away from a house toward a school, directional cue.” This is the “go” half of a coordinated go/come pair. Show one fully clothed adult walking from a simple house toward a small recognizable school building, with the person's back or three-quarter back visible and clear forward stride. Keep the two destinations modest and uncluttered; no signs or readable text. Use body orientation, walking posture, and a simple path to make travel away from the house toward the school clear. Match the counterpart’s planned palette and scene grammar: muted teal clothing, warm neutral buildings, same adult, similar scale and camera when creating ew-0072.\nScene/backdrop: clean pale neutral field #F7F8FA, minimal ground line/path.\nSubject: one adult walking away from a house toward a school; one action only.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, natural muted colors, gentle upper-left light, restrained #344054 outlines, rounded forms and subtle shadow.\nComposition/framing: square, centered main action, safe margins 10–15%, person and landmarks legible at small mobile size, no important detail near edges.\nConstraints: no arrows, no extra people, no vehicles, no extra actions, no letters, no legible or pseudo-legible text, no labels, logos, watermark, frame, collage, photographic rendering, or decorative clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0071.png",
+        "references": [
+          "ew-0011",
+          "ew-0036"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-0a55c492-6dd9-4cb8-a8c7-1a9c8afe53a5.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0071 “go”, selected sense “идти, направляться”; 1024×1024 sRGB PNG.\nInput images: Image 1 (approved Visual Style v1 reference: house); Image 2 (approved Visual Style v1 reference: cup). Use both only to match their approved semi-flat editorial rendering, soft rounded forms, restrained dark-slate outlines, subtle shading, and pale background; do not copy either object.\nPrimary request: Depict the exact catalog brief: “Person walking away from a house toward a school, directional cue.” This is the “go” half of a coordinated go/come pair. Show one fully clothed adult walking from a simple house toward a small recognizable school building, with the person's back or three-quarter back visible and clear forward stride. Keep the two destinations modest and uncluttered; no signs or readable text. Use body orientation, walking posture, and a simple path to make travel away from the house toward the school clear. Match the counterpart’s planned palette and scene grammar: muted teal clothing, warm neutral buildings, same adult, similar scale and camera when creating ew-0072.\nScene/backdrop: clean pale neutral field #F7F8FA, minimal ground line/path.\nSubject: one adult walking away from a house toward a school; one action only.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, natural muted colors, gentle upper-left light, restrained #344054 outlines, rounded forms and subtle shadow.\nComposition/framing: square, centered main action, safe margins 10–15%, person and landmarks legible at small mobile size, no important detail near edges.\nConstraints: no arrows, no extra people, no vehicles, no extra actions, no letters, no legible or pseudo-legible text, no labels, logos, watermark, frame, collage, photographic rendering, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0071.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0072",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036",
+        "ew-0071"
+      ],
+      "final": {
+        "outputId": "exec-dbde30be-d733-4694-b4a4-ae009f1ab9cd.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0072 “come”, selected sense “приходить”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); Image 3 is the coordinated ew-0071 “go” pair reference, used only for the same adult character design, muted teal outfit, rendering, and line weight.\nPrimary request: Depict the catalog brief: “Person approaching a waiting person, directional cue.” Show the same teal-clothed adult from Image 3 walking toward a second fully clothed adult who is waiting for them in the foreground. The walking person's face and forward stride should be visible; the waiting person's open posture and position make the direction toward them clear. Preserve Visual Style v1 and the restrained scene grammar of the pair.\nScene/backdrop: simple pale neutral #F7F8FA background with a minimal ground line and a small amount of negative space; no distracting building scenery.\nSubject: exactly two adults; one person approaches the waiting person.\nStyle/medium: approved semi-flat editorial illustration, rounded forms, restrained #344054 outlines, soft upper-left shading, subtle ground shadows, calm natural colors.\nComposition/framing: square, centered, safe margins 10–15%, both figures readable at mobile size; keep the approaching person dominant and the waiting person clearly identifiable as the destination.\nConstraints: no arrows, no extra people, no vehicles, no text or pseudo-text, no signs, no logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0072.png",
+        "references": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0071"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-dbde30be-d733-4694-b4a4-ae009f1ab9cd.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0072 “come”, selected sense “приходить”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); Image 3 is the coordinated ew-0071 “go” pair reference, used only for the same adult character design, muted teal outfit, rendering, and line weight.\nPrimary request: Depict the catalog brief: “Person approaching a waiting person, directional cue.” Show the same teal-clothed adult from Image 3 walking toward a second fully clothed adult who is waiting for them in the foreground. The walking person's face and forward stride should be visible; the waiting person's open posture and position make the direction toward them clear. Preserve Visual Style v1 and the restrained scene grammar of the pair.\nScene/backdrop: simple pale neutral #F7F8FA background with a minimal ground line and a small amount of negative space; no distracting building scenery.\nSubject: exactly two adults; one person approaches the waiting person.\nStyle/medium: approved semi-flat editorial illustration, rounded forms, restrained #344054 outlines, soft upper-left shading, subtle ground shadows, calm natural colors.\nComposition/framing: square, centered, safe margins 10–15%, both figures readable at mobile size; keep the approaching person dominant and the waiting person clearly identifiable as the destination.\nConstraints: no arrows, no extra people, no vehicles, no text or pseudo-text, no signs, no logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0072.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0073",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "final": {
+        "outputId": "exec-270e5d88-e488-41c4-bc82-763e7f757c3a.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0073 “get”, selected sense “получать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup), used only for style. Show the receiving role clearly.\nPrimary request: Depict the exact catalog brief: “Recipient taking a letter from a delivery person.” Show two fully clothed adults facing one another. The delivery person extends one plain, unmarked cream envelope; the recipient is clearly taking it, with their hand grasping the envelope closer to their own body. Make the transfer of possession and recipient's role the focal action.\nScene/backdrop: minimal pale neutral #F7F8FA background and a simple ground shadow; no setting clutter.\nSubject: one delivery person, one recipient, one blank envelope; one hand-to-hand transfer.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, centered, hands and envelope large enough to read at mobile size, safe margins 10–15%, figures cropped only below the waist if necessary.\nConstraints: no logos, uniform text, labels, stamp, writing, extra parcels, extra people, arrows, text, pseudo-text, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0073.png",
+        "references": [
+          "ew-0011",
+          "ew-0036"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-270e5d88-e488-41c4-bc82-763e7f757c3a.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0073 “get”, selected sense “получать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup), used only for style. Show the receiving role clearly.\nPrimary request: Depict the exact catalog brief: “Recipient taking a letter from a delivery person.” Show two fully clothed adults facing one another. The delivery person extends one plain, unmarked cream envelope; the recipient is clearly taking it, with their hand grasping the envelope closer to their own body. Make the transfer of possession and recipient's role the focal action.\nScene/backdrop: minimal pale neutral #F7F8FA background and a simple ground shadow; no setting clutter.\nSubject: one delivery person, one recipient, one blank envelope; one hand-to-hand transfer.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, centered, hands and envelope large enough to read at mobile size, safe margins 10–15%, figures cropped only below the waist if necessary.\nConstraints: no logos, uniform text, labels, stamp, writing, extra parcels, extra people, arrows, text, pseudo-text, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0073.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0074",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036",
+        "ew-0073"
+      ],
+      "final": {
+        "outputId": "exec-63ba390e-5c9d-4f6d-abbc-384542f620b9.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0074 “give”, selected sense “давать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); Image 3 is the ew-0073 get scene, used only to keep the two adults, clothing palette, line weight, scale, and editorial rendering coordinated.\nPrimary request: Depict the exact catalog brief: “Giver extending a book toward another person.” Show the teal-clothed giver on the left extending one closed, completely blank book outward toward the coral-clothed recipient on the right. The recipient reaches toward the book but has not yet taken it. Make the giver's outward arm and offering gesture the clearest action, opposite the receiver-led grasp in the ew-0073 paired scene.\nScene/backdrop: minimal pale neutral #F7F8FA background and a simple ground shadow; no setting clutter.\nSubject: the same two adults as Image 3, one blank book, one offering gesture.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, centered hands and book prominent and clear at mobile size, safe margins 10–15%, figures cropped only below the waist if needed.\nConstraints: no logos, writing, pseudo-text, extra books or objects, extra people, arrows, speech bubbles, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0074.png",
+        "references": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0073"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-63ba390e-5c9d-4f6d-abbc-384542f620b9.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0074 “give”, selected sense “давать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); Image 3 is the ew-0073 get scene, used only to keep the two adults, clothing palette, line weight, scale, and editorial rendering coordinated.\nPrimary request: Depict the exact catalog brief: “Giver extending a book toward another person.” Show the teal-clothed giver on the left extending one closed, completely blank book outward toward the coral-clothed recipient on the right. The recipient reaches toward the book but has not yet taken it. Make the giver's outward arm and offering gesture the clearest action, opposite the receiver-led grasp in the ew-0073 paired scene.\nScene/backdrop: minimal pale neutral #F7F8FA background and a simple ground shadow; no setting clutter.\nSubject: the same two adults as Image 3, one blank book, one offering gesture.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, centered hands and book prominent and clear at mobile size, safe margins 10–15%, figures cropped only below the waist if needed.\nConstraints: no logos, writing, pseudo-text, extra books or objects, extra people, arrows, speech bubbles, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0074.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0075",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "final": {
+        "outputId": "exec-26da5086-5d8e-4c59-a5e0-d0cb741e0c06.png",
+        "prompt": "Edit Image 1 only. Preserve its exact concept and approved Visual Style v1: a teal ceramic cup being lifted by one hand from a simple wooden table. Keep the same cup, hand, sleeve, color palette, outline, lighting, and visual rendering. Recompose by zooming out and reducing the existing scene scale so the complete hand, cup, and table surface fit comfortably inside the square. Add clear, continuous pale neutral background #F7F8FA margins on all four sides; especially leave at least 10% empty background below the table and at the lower corners. The table must end within the image, not touch any edge. Do not add objects or change the action. No text, arrows, logos, watermark, frame, or collage. Output one square sRGB PNG.",
+        "source": "assets/batches/B08/v1/source/ew-0075.png",
+        "references": [
+          "ew-0011",
+          "ew-0036"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-71c26ddc-5124-4d25-9c29-000d1095c8a3.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0075 “take”, selected sense “брать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); use Image 2 especially for the cup’s calm semi-flat rendering, not as a copied scene.\nPrimary request: Depict the catalog brief: “Hand picking up a cup from a table.” Show one adult hand clearly grasping one simple ceramic cup and lifting it just above a tabletop. Leave a small visible gap or clear separation from the table so the upward pickup is immediately readable; the cup remains upright and empty.\nScene/backdrop: minimal pale neutral #F7F8FA, a simple table edge, subtle grounding shadow.\nSubject: one hand, one cup, one table; a single pickup action.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, soft upper-left light, gentle shading and shadow, muted natural colors.\nComposition/framing: square close view, centered and large, safe margins 10–15%, cup and hand unmistakable at mobile size.\nConstraints: no person’s face, no second hand, no liquid, no saucer, no extra objects, no arrows, no text, logos, watermark, frame, collage, photographic rendering, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/superseded/ew-0075-revision1.png",
+          "authoringMethod": "built-in image_gen generation"
+        },
+        {
+          "revision": 2,
+          "outputId": "exec-26da5086-5d8e-4c59-a5e0-d0cb741e0c06.png",
+          "prompt": "Edit Image 1 only. Preserve its exact concept and approved Visual Style v1: a teal ceramic cup being lifted by one hand from a simple wooden table. Keep the same cup, hand, sleeve, color palette, outline, lighting, and visual rendering. Recompose by zooming out and reducing the existing scene scale so the complete hand, cup, and table surface fit comfortably inside the square. Add clear, continuous pale neutral background #F7F8FA margins on all four sides; especially leave at least 10% empty background below the table and at the lower corners. The table must end within the image, not touch any edge. Do not add objects or change the action. No text, arrows, logos, watermark, frame, or collage. Output one square sRGB PNG.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0075.png",
+          "authoringMethod": "built-in image_gen edit"
+        }
+      ]
+    },
+    {
+      "id": "ew-0076",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "final": {
+        "outputId": "exec-5c09df46-482e-410b-9dd9-a44a7a3b02f9.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0076 “make”, selected sense “готовить (еду)”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); use them only for the approved editorial rendering and restrained visual detail.\nPrimary request: Depict the catalog brief: “Person assembling a sandwich.” Show one fully clothed adult at a simple counter, using both hands to assemble one sandwich from two slices of bread and a small, clear set of fillings such as lettuce and cheese. The top slice is being placed into position; the action is making/preparing food, not eating it.\nScene/backdrop: minimal pale neutral #F7F8FA with only a small section of counter.\nSubject: one adult, one partially assembled sandwich, one food-preparation action.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, soft upper-left light, subtle shadows, natural food colors.\nComposition/framing: square, centered hands and sandwich prominent, safe margins 10–15%, clear silhouette at mobile size.\nConstraints: no utensils, appliances, plates full of extra food, second person, text, pseudo-text, logo, watermark, frame, collage, photographic rendering, or decorative clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0076.png",
+        "references": [
+          "ew-0011",
+          "ew-0036"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-5c09df46-482e-410b-9dd9-a44a7a3b02f9.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0076 “make”, selected sense “готовить (еду)”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup); use them only for the approved editorial rendering and restrained visual detail.\nPrimary request: Depict the catalog brief: “Person assembling a sandwich.” Show one fully clothed adult at a simple counter, using both hands to assemble one sandwich from two slices of bread and a small, clear set of fillings such as lettuce and cheese. The top slice is being placed into position; the action is making/preparing food, not eating it.\nScene/backdrop: minimal pale neutral #F7F8FA with only a small section of counter.\nSubject: one adult, one partially assembled sandwich, one food-preparation action.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, soft upper-left light, subtle shadows, natural food colors.\nComposition/framing: square, centered hands and sandwich prominent, safe margins 10–15%, clear silhouette at mobile size.\nConstraints: no utensils, appliances, plates full of extra food, second person, text, pseudo-text, logo, watermark, frame, collage, photographic rendering, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0076.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0077",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "final": {
+        "outputId": "exec-d0887894-2d73-4ce2-8a7a-6affac3750ee.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0077 “do”, selected sense “делать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references; match their semi-flat editorial rendering, restrained detail, and pale background.\nPrimary request: Depict the catalog brief: “Person completing homework at a desk, paper without legible text.” Show one fully clothed adult seated at a tidy desk, focused on completing homework with a pencil in hand, a blank worksheet and one open book. The person is actively working through the task; the paper contains only a few faint non-letter guide lines and no readable or pseudo-readable writing.\nScene/backdrop: minimal pale neutral #F7F8FA; desk and only the homework materials needed to establish context.\nSubject: one adult doing homework; one clear action.\nStyle/medium: approved Visual Style v1, rounded semi-flat editorial forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, centered adult and desk task, safe margins 10–15%, face, pencil, worksheet, and book readable at mobile size.\nConstraints: no extra people, legible text, letters, numbers, logos, screen, decorative objects, watermark, frame, collage, photorealism, or clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0077.png",
+        "references": [
+          "ew-0011",
+          "ew-0036"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-d0887894-2d73-4ce2-8a7a-6affac3750ee.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0077 “do”, selected sense “делать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references; match their semi-flat editorial rendering, restrained detail, and pale background.\nPrimary request: Depict the catalog brief: “Person completing homework at a desk, paper without legible text.” Show one fully clothed adult seated at a tidy desk, focused on completing homework with a pencil in hand, a blank worksheet and one open book. The person is actively working through the task; the paper contains only a few faint non-letter guide lines and no readable or pseudo-readable writing.\nScene/backdrop: minimal pale neutral #F7F8FA; desk and only the homework materials needed to establish context.\nSubject: one adult doing homework; one clear action.\nStyle/medium: approved Visual Style v1, rounded semi-flat editorial forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, centered adult and desk task, safe margins 10–15%, face, pencil, worksheet, and book readable at mobile size.\nConstraints: no extra people, legible text, letters, numbers, logos, screen, decorative objects, watermark, frame, collage, photorealism, or clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0077.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0078",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "final": {
+        "outputId": "exec-ad3de504-d718-471f-b127-26ab69df15d5.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0078 “see”, selected sense “видеть”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references; match their semi-flat editorial rendering and restrained detail.\nPrimary request: Depict the catalog brief: “Person noticing a bird within line of sight.” Show one fully clothed adult in a relaxed standing pose with eyes naturally directed toward one small, clearly recognizable bird visible ahead in the open scene. The person has just noticed it, with a subtle attentive expression, but is not pointing, reaching, searching, or using a tool. Keep the bird visibly within the person's unobstructed line of sight.\nScene/backdrop: minimal pale neutral #F7F8FA with a simple ground shadow and open space between adult and bird.\nSubject: one adult and one bird; awareness/perception is the only idea.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, person and bird both fully visible and clearly separated; safe margins 10–15%; legible at mobile size.\nConstraints: no tree, branch, extra animals, binoculars, pointing, motion symbols, text, letters, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0078.png",
+        "references": [
+          "ew-0011",
+          "ew-0036"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-ad3de504-d718-471f-b127-26ab69df15d5.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0078 “see”, selected sense “видеть”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references; match their semi-flat editorial rendering and restrained detail.\nPrimary request: Depict the catalog brief: “Person noticing a bird within line of sight.” Show one fully clothed adult in a relaxed standing pose with eyes naturally directed toward one small, clearly recognizable bird visible ahead in the open scene. The person has just noticed it, with a subtle attentive expression, but is not pointing, reaching, searching, or using a tool. Keep the bird visibly within the person's unobstructed line of sight.\nScene/backdrop: minimal pale neutral #F7F8FA with a simple ground shadow and open space between adult and bird.\nSubject: one adult and one bird; awareness/perception is the only idea.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, person and bird both fully visible and clearly separated; safe margins 10–15%; legible at mobile size.\nConstraints: no tree, branch, extra animals, binoculars, pointing, motion symbols, text, letters, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0078.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0079",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036",
+        "ew-0078"
+      ],
+      "final": {
+        "outputId": "exec-d344f307-9b8c-4757-bb25-9472e9fafea5.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0079 “look”, selected sense “смотреть”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is ew-0078 “see”, used only to match the same adult character and rendering for this related pair.\nPrimary request: Depict the catalog brief: “Person intentionally looking toward a tree.” Show the same adult character standing on the left and deliberately focusing their eyes and head toward one clearly recognizable tree on the right. Use a calm, purposeful posture and an unmistakable line of sight. A lightly raised hand shading the eyes may reinforce deliberate looking, but do not point or reach.\nScene/backdrop: minimal pale neutral #F7F8FA, one simple tree, quiet ground shadow.\nSubject: one adult intentionally directing their gaze toward one tree.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shading.\nComposition/framing: square, clear gap between adult and tree, both fully visible and large enough at mobile size, safe margins 10–15%.\nConstraints: no bird, extra people, binoculars, arrows, gaze lines, labels, text, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0079.png",
+        "references": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0078"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-d344f307-9b8c-4757-bb25-9472e9fafea5.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0079 “look”, selected sense “смотреть”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is ew-0078 “see”, used only to match the same adult character and rendering for this related pair.\nPrimary request: Depict the catalog brief: “Person intentionally looking toward a tree.” Show the same adult character standing on the left and deliberately focusing their eyes and head toward one clearly recognizable tree on the right. Use a calm, purposeful posture and an unmistakable line of sight. A lightly raised hand shading the eyes may reinforce deliberate looking, but do not point or reach.\nScene/backdrop: minimal pale neutral #F7F8FA, one simple tree, quiet ground shadow.\nSubject: one adult intentionally directing their gaze toward one tree.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shading.\nComposition/framing: square, clear gap between adult and tree, both fully visible and large enough at mobile size, safe margins 10–15%.\nConstraints: no bird, extra people, binoculars, arrows, gaze lines, labels, text, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0079.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0080",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036",
+        "ew-0078"
+      ],
+      "final": {
+        "outputId": "exec-c3850e99-cb55-48b7-9a87-d835efc2c072.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0080 “hear”, selected sense “слышать”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is ew-0078 “see”, used only for the same adult character and visual rendering, not its bird arrangement.\nPrimary request: Depict the catalog brief: “Person noticing a bird sound, simple sound arcs.” Show the same adult in a relaxed pose turning one ear toward a clearly visible small bird. Add only two or three simple curved sound arcs between the bird and the person's ear so the source is explicitly sound. The adult's expression is attentive but not intentionally searching or speaking.\nScene/backdrop: minimal pale neutral #F7F8FA with a small ground shadow; keep the space uncluttered.\nSubject: one adult hears one bird; sound arcs clarify hearing.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, adult, bird, and sound arcs all fully visible and large enough for mobile display, safe margins 10–15%.\nConstraints: no tree, branch, other animal, headphones, speech or music symbols, text, labels, arrows, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0080.png",
+        "references": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0078"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-c3850e99-cb55-48b7-9a87-d835efc2c072.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0080 “hear”, selected sense “слышать”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is ew-0078 “see”, used only for the same adult character and visual rendering, not its bird arrangement.\nPrimary request: Depict the catalog brief: “Person noticing a bird sound, simple sound arcs.” Show the same adult in a relaxed pose turning one ear toward a clearly visible small bird. Add only two or three simple curved sound arcs between the bird and the person's ear so the source is explicitly sound. The adult's expression is attentive but not intentionally searching or speaking.\nScene/backdrop: minimal pale neutral #F7F8FA with a small ground shadow; keep the space uncluttered.\nSubject: one adult hears one bird; sound arcs clarify hearing.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, adult, bird, and sound arcs all fully visible and large enough for mobile display, safe margins 10–15%.\nConstraints: no tree, branch, other animal, headphones, speech or music symbols, text, labels, arrows, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0080.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0081",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "final": {
+        "outputId": "exec-6ff1c763-b9ff-4810-b1c2-3602a7cfe994.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0081 “listen”, selected sense “слушать”; 1024×1024 sRGB PNG.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup), used only for style.\nPrimary request: Depict the catalog brief: “Person attentively listening to headphones.” Show one fully clothed adult wearing simple over-ear headphones, with an attentive posture and gently focused expression. One hand may lightly rest on an earcup to reinforce active listening. Keep the action centered on receiving sound through headphones.\nScene/backdrop: minimal pale neutral #F7F8FA with subtle ground shadow.\nSubject: one adult attentively listening through headphones.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shading.\nComposition/framing: square, head and headphones prominent, upper body visible, safe margins 10–15%, recognizable at mobile size.\nConstraints: no phone, music player, musical notes, sound waves, text, letters, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0081.png",
+        "references": [
+          "ew-0011",
+          "ew-0036"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-6ff1c763-b9ff-4810-b1c2-3602a7cfe994.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0081 “listen”, selected sense “слушать”; 1024×1024 sRGB PNG.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup), used only for style.\nPrimary request: Depict the catalog brief: “Person attentively listening to headphones.” Show one fully clothed adult wearing simple over-ear headphones, with an attentive posture and gently focused expression. One hand may lightly rest on an earcup to reinforce active listening. Keep the action centered on receiving sound through headphones.\nScene/backdrop: minimal pale neutral #F7F8FA with subtle ground shadow.\nSubject: one adult attentively listening through headphones.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shading.\nComposition/framing: square, head and headphones prominent, upper body visible, safe margins 10–15%, recognizable at mobile size.\nConstraints: no phone, music player, musical notes, sound waves, text, letters, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0081.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0082",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036",
+        "ew-0073"
+      ],
+      "final": {
+        "outputId": "exec-046be347-57a2-49ba-a715-2d63d9496ce5.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0082 “say”, selected sense “говорить, произносить”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is the coordinated two-adult character/style reference for the adjacent ew-0083 “speak” card.\nPrimary request: Depict the catalog brief: “Person briefly greeting another person with a raised hand and a small empty speech bubble.” Show the same blue-clothed adult on the left greeting the same coral-clothed adult on the right with one raised hand. Add one small, clearly empty speech bubble near the greeter's mouth. The other adult is listening. Make this a brief greeting, not an extended conversation.\nScene/backdrop: minimal pale neutral #F7F8FA with a simple ground shadow.\nSubject: exactly two adults; one short spoken greeting represented only by an empty bubble and raised hand.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, both faces and raised hand visible at mobile size, bubble small and empty, safe margins 10–15%.\nConstraints: no words, letters, punctuation, symbols, extra people, objects, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0082.png",
+        "references": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0073"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-046be347-57a2-49ba-a715-2d63d9496ce5.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0082 “say”, selected sense “говорить, произносить”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is the coordinated two-adult character/style reference for the adjacent ew-0083 “speak” card.\nPrimary request: Depict the catalog brief: “Person briefly greeting another person with a raised hand and a small empty speech bubble.” Show the same blue-clothed adult on the left greeting the same coral-clothed adult on the right with one raised hand. Add one small, clearly empty speech bubble near the greeter's mouth. The other adult is listening. Make this a brief greeting, not an extended conversation.\nScene/backdrop: minimal pale neutral #F7F8FA with a simple ground shadow.\nSubject: exactly two adults; one short spoken greeting represented only by an empty bubble and raised hand.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square, both faces and raised hand visible at mobile size, bubble small and empty, safe margins 10–15%.\nConstraints: no words, letters, punctuation, symbols, extra people, objects, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0082.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0083",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036",
+        "ew-0082"
+      ],
+      "final": {
+        "outputId": "exec-00563a84-4f06-4116-a9bb-6c329dae51b1.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0083 “speak”, selected sense “говорить, разговаривать”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is ew-0082 “say”, used only to keep the two adults and visual style coordinated.\nPrimary request: Depict the catalog brief: “Two people in conversation, facing one another with natural speaking and listening gestures; no text or speech bubbles.” Show the same blue-clothed adult and coral-clothed adult from Image 3 facing one another in an ongoing conversation. One person is speaking with a natural open-mouth expression and a small hand gesture; the other is listening attentively and responding with a relaxed conversational posture. This should feel like an exchange, not a brief greeting.\nScene/backdrop: minimal pale neutral #F7F8FA and a simple ground shadow.\nSubject: exactly two adults engaged in conversation; no props.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, both faces and gestures visible, safe margins 10–15%, readable at mobile size.\nConstraints: absolutely no speech bubbles, text, letters, punctuation, extra people, props, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0083.png",
+        "references": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0082"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-00563a84-4f06-4116-a9bb-6c329dae51b1.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0083 “speak”, selected sense “говорить, разговаривать”; 1024×1024 sRGB PNG.\nInput images: Images 1–2 are approved Visual Style v1 references; Image 3 is ew-0082 “say”, used only to keep the two adults and visual style coordinated.\nPrimary request: Depict the catalog brief: “Two people in conversation, facing one another with natural speaking and listening gestures; no text or speech bubbles.” Show the same blue-clothed adult and coral-clothed adult from Image 3 facing one another in an ongoing conversation. One person is speaking with a natural open-mouth expression and a small hand gesture; the other is listening attentively and responding with a relaxed conversational posture. This should feel like an exchange, not a brief greeting.\nScene/backdrop: minimal pale neutral #F7F8FA and a simple ground shadow.\nSubject: exactly two adults engaged in conversation; no props.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, both faces and gestures visible, safe margins 10–15%, readable at mobile size.\nConstraints: absolutely no speech bubbles, text, letters, punctuation, extra people, props, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0083.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0084",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036"
+      ],
+      "final": {
+        "outputId": "exec-ecdbca11-1f2d-4b11-b5e0-4bec32026bea.png",
+        "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0084 “read”, selected sense “читать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup), used only for style.\nPrimary request: Depict the catalog brief: “Person reading an open book.” Show one fully clothed adult seated comfortably and looking down at one open book held in both hands. The page spread has only a few very faint, short, non-letter gray marks, not words or pseudo-writing; the person's eyes and posture make reading clear.\nScene/backdrop: minimal pale neutral #F7F8FA with no furniture beyond a simple seated suggestion and subtle shadow.\nSubject: one adult reading one open book.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, face and open book prominent, safe margins 10–15%, clearly recognizable at mobile size.\nConstraints: no other books, legible text, letters, numbers, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+        "source": "assets/batches/B08/v1/source/ew-0084.png",
+        "references": [
+          "ew-0011",
+          "ew-0036"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-ecdbca11-1f2d-4b11-b5e0-4bec32026bea.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0084 “read”, selected sense “читать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup), used only for style.\nPrimary request: Depict the catalog brief: “Person reading an open book.” Show one fully clothed adult seated comfortably and looking down at one open book held in both hands. The page spread has only a few very faint, short, non-letter gray marks, not words or pseudo-writing; the person's eyes and posture make reading clear.\nScene/backdrop: minimal pale neutral #F7F8FA with no furniture beyond a simple seated suggestion and subtle shadow.\nSubject: one adult reading one open book.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light and subtle shadows.\nComposition/framing: square, face and open book prominent, safe margins 10–15%, clearly recognizable at mobile size.\nConstraints: no other books, legible text, letters, numbers, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0084.png",
+          "authoringMethod": "built-in image_gen generation"
+        }
+      ]
+    },
+    {
+      "id": "ew-0085",
+      "referenceIds": [
+        "ew-0011",
+        "ew-0036",
+        "ew-0085 revision2"
+      ],
+      "final": {
+        "outputId": "exec-f9f0caa8-b1d3-4f90-9e70-fe0bd3050d39.png",
+        "prompt": "Edit Image 1 only. Preserve the current approved Visual Style v1, square framing, pale #F7F8FA background margins, hand, pencil, paper, and desk exactly. Change only the marks on the paper: remove the curved stroke and any arrangement that can read as a smiley face, symbol, letter, or drawing. Keep exactly three short, separate, plain straight non-letter strokes with slight natural variation, spaced irregularly on the page; the pencil tip may touch one of them. These marks must look like simple writing practice strokes, not a symbol or picture. Do not alter anything else. No text, letters, numbers, logos, watermark, frame, or collage. Output one square sRGB PNG.",
+        "source": "assets/batches/B08/v1/source/ew-0085.png",
+        "references": [
+          "ew-0011",
+          "ew-0036",
+          "ew-0085 revision2"
+        ]
+      },
+      "revisions": [
+        {
+          "revision": 1,
+          "outputId": "exec-a4bea154-b5cd-4259-b174-95c8bb9c12ac.png",
+          "prompt": "Use case: illustration-story\nAsset type: square source illustration for the EnglishWords vocabulary flashcard ew-0085 “write”, selected sense “писать”; 1024×1024 sRGB PNG.\nInput images: Image 1 and Image 2 are approved Visual Style v1 references (house and cup), used only for rendering style.\nPrimary request: Depict the catalog brief: “Hand writing on blank paper with non-letter strokes.” Show one adult hand holding a simple pencil with its tip touching a clean sheet of paper on a plain desk. Include only three or four short, non-letter pen strokes already on the paper: simple straight dashes and one shallow curve, clearly not letters, numbers, words, or handwriting. The hand and pencil contact point make the act of writing unmistakable.\nScene/backdrop: minimal pale neutral #F7F8FA, just the paper and a small section of desk.\nSubject: one hand writing; one pencil; one blank sheet.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, rounded forms, restrained #344054 outlines, natural muted colors, soft upper-left light, subtle shadows.\nComposition/framing: square close-up, hand, pencil tip, and strokes centered and large, safe margins 10–15%, mobile legibility.\nConstraints: absolutely no readable or pseudo-readable text, alphabetic shapes, numbers, extra writing tools, person’s face, extra objects, logos, watermark, frame, collage, photorealism, or decorative clutter. Output one original image only.",
+          "sourcePath": "assets/batches/B08/v1/source/superseded/ew-0085-revision1.png",
+          "authoringMethod": "built-in image_gen generation"
+        },
+        {
+          "revision": 2,
+          "outputId": "exec-be58040e-0cab-43f4-a235-94eb87ca3b1c.png",
+          "prompt": "Edit Image 1 only. Preserve its exact concept and approved Visual Style v1: a hand holding a pencil and writing several simple non-letter strokes on one sheet of paper. Keep the hand, pencil, strokes, paper, desk palette, outline, lighting, and rendering unchanged. Recompose by zooming out and reducing the existing scene scale so the complete hand, pencil, paper, and a small desk section fit within the square. Add clear, continuous pale neutral background #F7F8FA margins on all four sides; keep at least 10% empty background below the paper/desk and at both lower corners. Do not let the hand, sleeve, desk, or paper touch any image edge. Do not add marks, objects, text, or change the action. No letters, numbers, logos, watermark, frame, or collage. Output one square sRGB PNG.",
+          "sourcePath": "assets/batches/B08/v1/source/superseded/ew-0085-revision2.png",
+          "authoringMethod": "built-in image_gen edit"
+        },
+        {
+          "revision": 3,
+          "outputId": "exec-f9f0caa8-b1d3-4f90-9e70-fe0bd3050d39.png",
+          "prompt": "Edit Image 1 only. Preserve the current approved Visual Style v1, square framing, pale #F7F8FA background margins, hand, pencil, paper, and desk exactly. Change only the marks on the paper: remove the curved stroke and any arrangement that can read as a smiley face, symbol, letter, or drawing. Keep exactly three short, separate, plain straight non-letter strokes with slight natural variation, spaced irregularly on the page; the pencil tip may touch one of them. These marks must look like simple writing practice strokes, not a symbol or picture. Do not alter anything else. No text, letters, numbers, logos, watermark, frame, or collage. Output one square sRGB PNG.",
+          "sourcePath": "assets/batches/B08/v1/source/ew-0085.png",
+          "authoringMethod": "built-in image_gen edit"
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,19 @@ import { validateContent } from '../scripts/content-validation.mjs';
 const rootDir = fileURLToPath(new URL('..', import.meta.url));
 const catalog = JSON.parse(readFileSync(new URL('../data/content/starter-v1.json', import.meta.url), 'utf8'));
 const manifest = JSON.parse(readFileSync(new URL('../data/content/assets-v1.json', import.meta.url), 'utf8'));
+const activeEvidence = JSON.parse(readFileSync(new URL('../data/content/pronunciation-evidence-v2.json', import.meta.url), 'utf8'));
+
+function validationEvidenceFor(catalogFixture) {
+  const evidence = structuredClone(activeEvidence);
+  evidence.datasetId = 'content-validation-fixture';
+  const catalogById = new Map(catalogFixture.entries.map((entry) => [entry.id, entry]));
+  for (const row of evidence.entries) {
+    const entry = catalogById.get(row.id);
+    row.lemma = entry.lemma;
+    row.partOfSpeech = entry.partOfSpeech;
+  }
+  return evidence;
+}
 
 test('general validation permits reordered IDs and equal glosses for different lemmas', async () => {
   const reordered = structuredClone(catalog);
@@ -16,7 +29,13 @@ test('general validation permits reordered IDs and equal glosses for different l
   second.lemma = 'review-fixture-lemma';
   second.meaning.ru = first.meaning.ru;
 
-  const result = await validateContent({ catalog: reordered, manifest, rootDir, mode: 'draft' });
+  const result = await validateContent({
+    catalog: reordered,
+    manifest,
+    pronunciationEvidence: validationEvidenceFor(reordered),
+    rootDir,
+    mode: 'draft',
+  });
   assert.equal(result.entryCount, catalog.entries.length);
 });
 

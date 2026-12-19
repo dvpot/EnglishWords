@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B12",
+  "revision": "1",
+  "generator": {
+    "tool": "Built-in image_gen.imagegen",
+    "version": "Version is not exposed by the tool response",
+    "model": null,
+    "mode": "edit",
+    "generatedOn": "2026-12-19"
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0121",
+      "path": "app/public/assets/vocabulary/ew-0121.webp",
+      "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38",
+      "role": "approved, immutable B12 palette and composition reference"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "ew-0122",
+      "lemma": "blue",
+      "targetHue": "#2563EB",
+      "generationOutputId": "exec-6e1eb9b9-58e9-46f2-b1f5-8e90fb04e972.png",
+      "sourcePath": "assets/batches/B12/v1/source/ew-0122.png",
+      "mode": "edit",
+      "inputImage": {
+        "role": "immutable approved color-series reference",
+        "id": "ew-0121",
+        "path": "app/public/assets/vocabulary/ew-0121.webp",
+        "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+      },
+      "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+      "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “blue”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched blue version for ew-0122. Change only the sphere’s main color to a clear, vivid, unmistakably blue target hue near #2563EB. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the blue sphere immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference.\nConstraints: retain the original image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square 1024×1024 sRGB PNG.\nAvoid: any change except sphere hue; purple or cyan cast; hue gradients that obscure the main blue color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+      "promptSha256": "d79599f845eeaa7bd5e91b87450d7e05b7bc747dcc90c62d66d09cbc3f0467f6",
+      "expected": {
+        "meaningRu": "синий",
+        "exampleEn": "The ball is blue.",
+        "visualBrief": "Plain blue sphere, neutral background"
+      }
+    },
+    {
+      "id": "ew-0123",
+      "lemma": "green",
+      "targetHue": "#249B50",
+      "generationOutputId": "exec-d7b11dd8-402b-4a4f-87b0-88dbda3147b8.png",
+      "sourcePath": "assets/batches/B12/v1/source/ew-0123.png",
+      "mode": "edit",
+      "inputImage": {
+        "role": "immutable approved color-series reference",
+        "id": "ew-0121",
+        "path": "app/public/assets/vocabulary/ew-0121.webp",
+        "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+      },
+      "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+      "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “green”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched green version for ew-0123. Change only the sphere’s main color to a clear, unmistakable green target hue near #249B50. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere clearly green, not teal or olive.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main green color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+      "promptSha256": "1b28193a3cc0479d3940d76fe59f4ee148b5a84413c1e16146b0dc1faeff3918",
+      "expected": {
+        "meaningRu": "зелёный",
+        "exampleEn": "The ball is green.",
+        "visualBrief": "Plain green sphere, neutral background"
+      }
+    },
+    {
+      "id": "ew-0124",
+      "lemma": "yellow",
+      "targetHue": "#FACC15",
+      "generationOutputId": "exec-8d0609cd-e3be-45e8-a2b7-be85893dd305.png",
+      "sourcePath": "assets/batches/B12/v1/source/ew-0124.png",
+      "mode": "edit",
+      "inputImage": {
+        "role": "immutable approved color-series reference",
+        "id": "ew-0121",
+        "path": "app/public/assets/vocabulary/ew-0121.webp",
+        "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+      },
+      "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+      "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “yellow”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched yellow version for ew-0124. Change only the sphere’s main color to a clear, unmistakable yellow target hue near #FACC15. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere clearly yellow, not pale cream.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main yellow color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+      "promptSha256": "4b7211163e5da46ca71b20943ec14de4a4c82411b8ee4fb648e96849bbf29bf7",
+      "expected": {
+        "meaningRu": "жёлтый",
+        "exampleEn": "The ball is yellow.",
+        "visualBrief": "Plain yellow sphere, neutral background"
+      }
+    },
+    {
+      "id": "ew-0125",
+      "lemma": "black",
+      "targetHue": "#202124",
+      "generationOutputId": "exec-c9456f49-1639-4889-aafe-11cc01b58496.png",
+      "sourcePath": "assets/batches/B12/v1/source/ew-0125.png",
+      "mode": "edit",
+      "inputImage": {
+        "role": "immutable approved color-series reference",
+        "id": "ew-0121",
+        "path": "app/public/assets/vocabulary/ew-0121.webp",
+        "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+      },
+      "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+      "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “black”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched black version for ew-0125. Change only the sphere’s main color to a clear, unmistakable black target hue near #202124. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere near #202124 without a brown cast; preserve a crisp silhouette against the pale background.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main black color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+      "promptSha256": "53ce0f1a7866e11ca76d238191626ccbe9e3588c49f8601d75628d86583802f6",
+      "expected": {
+        "meaningRu": "чёрный",
+        "exampleEn": "The ball is black.",
+        "visualBrief": "Plain black sphere, neutral background"
+      }
+    },
+    {
+      "id": "ew-0126",
+      "lemma": "white",
+      "targetHue": "#FFFFFF",
+      "generationOutputId": "exec-3e5e9b62-4388-4f3d-9ee9-c5cbd7ab6bc3.png",
+      "sourcePath": "assets/batches/B12/v1/source/ew-0126.png",
+      "mode": "edit",
+      "inputImage": {
+        "role": "immutable approved color-series reference",
+        "id": "ew-0121",
+        "path": "app/public/assets/vocabulary/ew-0121.webp",
+        "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+      },
+      "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+      "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “white”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched white version for ew-0126. Change only the sphere’s main color to a clear, unmistakable white target hue near #FFFFFF. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere surface bright white near #FFFFFF, not gray; retain a clearly visible dark outline and only the reference’s subtle modeling.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main white color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+      "promptSha256": "35018018e41b24ef64dfe24c0c70812d5677d75eebb7c254b2328fc6f5a86e77",
+      "expected": {
+        "meaningRu": "белый",
+        "exampleEn": "The ball is white.",
+        "visualBrief": "Plain white sphere with clearly visible outline, neutral background"
+      }
+    },
+    {
+      "id": "ew-0127",
+      "lemma": "brown",
+      "targetHue": "#795548",
+      "generationOutputId": "exec-a2559714-0b11-4108-8f98-bd381ad265a8.png",
+      "sourcePath": "assets/batches/B12/v1/source/ew-0127.png",
+      "mode": "edit",
+      "inputImage": {
+        "role": "immutable approved color-series reference",
+        "id": "ew-0121",
+        "path": "app/public/assets/vocabulary/ew-0121.webp",
+        "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+      },
+      "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+      "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “brown”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched brown version for ew-0127. Change only the sphere’s main color to a clear, unmistakable brown target hue near #795548. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere distinctly warm brown, clearly separate from near-black.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main brown color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+      "promptSha256": "33bb7e325a756a93587b5a24468e7d1473134e786576b3e719cf9284ece83d66",
+      "expected": {
+        "meaningRu": "коричневый",
+        "exampleEn": "The ball is brown.",
+        "visualBrief": "Plain brown sphere, neutral background"
+      }
+    },
+    {
+      "id": "ew-0128",
+      "lemma": "pink",
+      "targetHue": "#EC77AE",
+      "generationOutputId": "exec-d9d42f3f-9e23-4660-9b0e-e09ec2d77154.png",
+      "sourcePath": "assets/batches/B12/v1/source/ew-0128.png",
+      "mode": "edit",
+      "inputImage": {
+        "role": "immutable approved color-series reference",
+        "id": "ew-0121",
+        "path": "app/public/assets/vocabulary/ew-0121.webp",
+        "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+      },
+      "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+      "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “pink”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched pink version for ew-0128. Change only the sphere’s main color to a clear, unmistakable pink target hue near #EC77AE. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere clearly pink, not red or peach.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main pink color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+      "promptSha256": "c4209f91fa9ee44ab448d4ecdaff244d827ca83af8a7db5874cabec36276dcad",
+      "expected": {
+        "meaningRu": "розовый",
+        "exampleEn": "The ball is pink.",
+        "visualBrief": "Plain pink sphere, neutral background"
+      }
+    },
+    {
+      "id": "ew-0129",
+      "lemma": "orange",
+      "targetHue": "#F28C28",
+      "generationOutputId": "exec-2ea5db40-0ced-40a3-8c9a-a9f3a39cb249.png",
+      "sourcePath": "assets/batches/B12/v1/source/ew-0129.png",
+      "mode": "edit",
+      "inputImage": {
+        "role": "immutable approved color-series reference",
+        "id": "ew-0121",
+        "path": "app/public/assets/vocabulary/ew-0121.webp",
+        "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+      },
+      "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+      "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “orange”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched orange version for ew-0129. Change only the sphere’s main color to a clear, unmistakable orange target hue near #F28C28. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere orange, clearly separate from yellow.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main orange color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+      "promptSha256": "ef222c40665be57190a716da1d1a23a80183b29b79553433627cf1a3afac1448",
+      "expected": {
+        "meaningRu": "оранжевый",
+        "exampleEn": "The ball is orange.",
+        "visualBrief": "Plain orange sphere, neutral background"
+      }
+    },
+    {
+      "id": "ew-0130",
+      "lemma": "purple",
+      "targetHue": "#8446B8",
+      "generationOutputId": "exec-ffebdcba-852f-44ad-8d2d-5db63a7bb656.png",
+      "sourcePath": "assets/batches/B12/v1/source/ew-0130.png",
+      "mode": "edit",
+      "inputImage": {
+        "role": "immutable approved color-series reference",
+        "id": "ew-0121",
+        "path": "app/public/assets/vocabulary/ew-0121.webp",
+        "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+      },
+      "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+      "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “purple”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched purple version for ew-0130. Change only the sphere’s main color to a clear, unmistakable purple target hue near #8446B8. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere distinctly violet-purple, not blue.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main purple color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+      "promptSha256": "68bd4bbd85b36143e27ba4691709e689172438c886f393f77f42f92aa8833680",
+      "expected": {
+        "meaningRu": "фиолетовый",
+        "exampleEn": "The ball is purple.",
+        "visualBrief": "Plain purple sphere, neutral background"
+      }
+    }
+  ]
+}

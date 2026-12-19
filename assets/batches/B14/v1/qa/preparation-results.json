@@ -1,0 +1,1286 @@
+{
+  "batch": "B14",
+  "revision": 1,
+  "preparedAt": "2026-12-19T13:07:22.453Z",
+  "tool": "scripts/prepare-batch-image.mjs",
+  "results": [
+    {
+      "id": "ew-0141",
+      "source": {
+        "path": "assets/batches/B14/v1/source/ew-0141.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 913923,
+        "sha256": "cd8288e83bcd8d8a73f043bd6b3f4fe4a21ac244e15c9689b7334e3072a64b51"
+      },
+      "master": {
+        "path": "assets/batches/B14/v1/master/ew-0141.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 540381,
+        "sha256": "652ed5ff249684a4e8fba9d0b357cf73162dc053059d7bfaf9038e7935cca567",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0141",
+        "source": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-4PMKjX/ew-0141.png",
+        "output": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-4PMKjX/ew-0141.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 8650,
+        "kib": 8.45,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "43ec92ac21c6215d4290ca74641a9920aa9c8c9ea417914e7873c7d4ea03990b",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 622242
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0142",
+      "source": {
+        "path": "assets/batches/B14/v1/source/ew-0142.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 903825,
+        "sha256": "38d8174950e6241f2eca2752ea50197cca61ee767204b41ab2b3d29df84fdbdb"
+      },
+      "master": {
+        "path": "assets/batches/B14/v1/master/ew-0142.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 489977,
+        "sha256": "0d200d4b1b407f533fca406b0d015aa0fc18d9c6dd0429de9a94a5de3189ee98",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0142",
+        "source": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-pNX4l5/ew-0142.png",
+        "output": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-pNX4l5/ew-0142.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 7322,
+        "kib": 7.15,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "512b85ecd3d6b7d9710fbe5d336abde4f6cabe0d49a13081edb5e110cdf41742",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 657958
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0144",
+      "source": {
+        "path": "assets/batches/B14/v1/source/ew-0144.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 753345,
+        "sha256": "aef00cf3e85d6215a2f8e9c025c99a00400a334a129dca1883ff95ebcccb7a2f"
+      },
+      "master": {
+        "path": "assets/batches/B14/v1/master/ew-0144.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 314650,
+        "sha256": "ea7b0a77b93ade45e8bc4e99aa8ecba7d7e550769b13d0517d84d1fa6e28527f",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0144",
+        "source": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-rX9Bgs/ew-0144.png",
+        "output": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-rX9Bgs/ew-0144.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5506,
+        "kib": 5.38,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "d6fe5a6ba9d83fd0dfde21da0cf9c67992bb5279c5f081cfe9c02248a444d3d3",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 808491
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0145",
+      "source": {
+        "path": "assets/batches/B14/v1/source/ew-0145.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 858250,
+        "sha256": "20e1a3bb45ecd2ef58d8cd4e3305a0c9eaf68d320375bb4413ac94556d029f9c"
+      },
+      "master": {
+        "path": "assets/batches/B14/v1/master/ew-0145.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 480934,
+        "sha256": "e01a5bd165be2a21f543497170b40d6aaa230b06b5683d40ed6b4a87b0f2eee5",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0145",
+        "source": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-YMV8VH/ew-0145.png",
+        "output": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-YMV8VH/ew-0145.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 6430,
+        "kib": 6.28,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "cbaf31460b0f132335cc14925e9e3f7ebd21ad63c60a5c290a2adf6fb1bdddbb",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 663733
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0146",
+      "source": {
+        "path": "assets/batches/B14/v1/source/ew-0146.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 881937,
+        "sha256": "a84987838d1134ab8332e98d6d654b9a6eb13f91e988a8128fe984fa9bed627c"
+      },
+      "master": {
+        "path": "assets/batches/B14/v1/master/ew-0146.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 505241,
+        "sha256": "05f7e95799ba334a802c5300a90721595f329fda3a544c0d376060d5043dd3cd",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0146",
+        "source": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-BFUhk0/ew-0146.png",
+        "output": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-BFUhk0/ew-0146.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 7784,
+        "kib": 7.6,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "ec594bb5154f1ac4ebe0ce4c63598a68901bd0f7ed20fe210e068a7ea2c06950",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 646239
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0147",
+      "source": {
+        "path": "assets/batches/B14/v1/source/ew-0147.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 741849,
+        "sha256": "7a2f0f15eb136f98ecf3330e9ebad2d6d2021095558dbd9373c9b0d4b498f33f"
+      },
+      "master": {
+        "path": "assets/batches/B14/v1/master/ew-0147.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 313598,
+        "sha256": "bd2bee8e7b2ff7b4dd2a528daadd96dbbce9f866171da7a6ebd190a33b28d020",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0147",
+        "source": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-IDHpn8/ew-0147.png",
+        "output": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-IDHpn8/ew-0147.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5766,
+        "kib": 5.63,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "769f28858e5d6518c548fed86701a6f118d3aa5dad4304d6d39070e8f9b506b9",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 822650
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0148",
+      "source": {
+        "path": "assets/batches/B14/v1/source/ew-0148.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 764194,
+        "sha256": "1043ea5343c5c84761d713579a07f5ae261791de22a83a905d7deca239da77e5"
+      },
+      "master": {
+        "path": "assets/batches/B14/v1/master/ew-0148.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 390281,
+        "sha256": "dcd5ea6eb95da64158c57bfc763763ad9819ba6a420ebbfa4ae02f09c3535433",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0148",
+        "source": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-tNMn9i/ew-0148.png",
+        "output": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-tNMn9i/ew-0148.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5608,
+        "kib": 5.48,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "4a842756543ae88ed70c203b787dc2af86d63f97236d57cd1c3127420e6413fe",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 739209
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0149",
+      "source": {
+        "path": "assets/batches/B14/v1/source/ew-0149.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 756458,
+        "sha256": "df1db13a5160533c59ba7c1161ec650dc2d959d97765fa366f8a1f28d2ae45af"
+      },
+      "master": {
+        "path": "assets/batches/B14/v1/master/ew-0149.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 315130,
+        "sha256": "a1ec7c3696c81867f80b0c3552df576074e1e0cd1f2f59e129d5b03bf4cd1b24",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0149",
+        "source": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-IuWDZa/ew-0149.png",
+        "output": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-IuWDZa/ew-0149.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5498,
+        "kib": 5.37,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 796234
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0150",
+      "source": {
+        "path": "assets/batches/B14/v1/source/ew-0150.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 854609,
+        "sha256": "5380002f43f4cf0dca2b755b15bd0f32f0166b452aa01a02f542ac8fb316ad3b"
+      },
+      "master": {
+        "path": "assets/batches/B14/v1/master/ew-0150.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 362058,
+        "sha256": "92e7f3614711fc7f5e6c1fc0371ba668aa7a6aae602f094531bb34d93458d410",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0150",
+        "source": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-kODKMn/ew-0150.png",
+        "output": "/home/dvpot/projects/github/EnglishWords/assets/batches/.staging-kODKMn/ew-0150.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5792,
+        "kib": 5.66,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "975e9c4ffaa8535613f1cdd8bf1f5d30afe71c70e4dc3d8cbd38da3c358fdbdc",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 756758
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    }
+  ]
+}

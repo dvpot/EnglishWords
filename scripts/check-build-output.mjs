@@ -12,6 +12,7 @@ const cliSchemaPath = resolve(rootDir, 'node_modules/@tgcloud/cli/schema/tgcloud
 const config = JSON.parse(readFileSync(resolve(rootDir, 'tgcloud.jsonc'), 'utf8'));
 const cliSchema = JSON.parse(readFileSync(cliSchemaPath, 'utf8'));
 const manifest = JSON.parse(readFileSync(resolve(rootDir, 'data/content/assets-v1.json'), 'utf8'));
+const animationManifest = JSON.parse(readFileSync(resolve(rootDir, 'data/content/animations-v1.json'), 'utf8'));
 const ajv = new Ajv2020({ allErrors: true, strict: true, validateFormats: false });
 const validateConfig = ajv.compile(cliSchema);
 
@@ -54,7 +55,7 @@ function buildDraft() {
     throw new Error(`Vite draft build failed with exit code ${result.status}`);
   }
   process.stdout.write(result.stdout);
-  return validateStaticPayload(outputDir, manifest);
+  return validateStaticPayload(outputDir, manifest, animationManifest);
 }
 
 const first = buildDraft();

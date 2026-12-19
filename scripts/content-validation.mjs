@@ -3,14 +3,20 @@ import { createHash } from 'node:crypto';
 import { existsSync, lstatSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { CMUDICT_LICENSE_SHA256, CMUDICT_REVISION, CMUDICT_SHA256, rebuildCandidateIPA } from './cmudict-ipa.mjs';
+import { assertEvidenceMatchesCandidate } from './cmudict-evidence.mjs';
 import { decodeWebpBuffers } from './webp-decoder.mjs';
 
 const here = fileURLToPath(new URL('../', import.meta.url));
 const catalogSchema = JSON.parse(readFileSync(join(here, 'data/content/starter-v1.schema.json'), 'utf8'));
 const assetSchema = JSON.parse(readFileSync(join(here, 'data/content/assets-v1.schema.json'), 'utf8'));
+const pronunciationEvidenceSchema = JSON.parse(readFileSync(join(here, 'data/content/pronunciation-evidence-v2.schema.json'), 'utf8'));
+const animationManifestSchema = JSON.parse(readFileSync(join(here, 'data/content/animations-v1.schema.json'), 'utf8'));
 const ajv = new Ajv2020({ allErrors: true, strict: true, validateFormats: false });
 const validateCatalogSchema = ajv.compile(catalogSchema);
 const validateAssetSchema = ajv.compile(assetSchema);
+const validatePronunciationEvidenceSchema = ajv.compile(pronunciationEvidenceSchema);
+const validateAnimationManifestSchema = ajv.compile(animationManifestSchema);
 
 const MAX_ASSET_BYTES = 100 * 1024;
 
@@ -128,16 +134,54 @@ export function inspectWebp(bytes) {
   return dimensions;
 }
 
-async function validateDraftSemantics(catalog, manifest, rootDir, mode) {
+async function validateDraftSemantics(catalog, manifest, pronunciationEvidence, rootDir, mode, acceptedSourceContext, animationManifest = null) {
   const errors = [];
   const entries = catalog.entries;
   const assets = manifest.assets;
+  const evidenceRows = pronunciationEvidence.entries;
   const categoryCounts = countBy(Object.entries(Object.groupBy(entries, (entry) => entry.category))
     .map(([key, value]) => [key, value.length]));
   const partOfSpeechCounts = countBy(Object.entries(Object.groupBy(entries, (entry) => entry.partOfSpeech))
     .map(([key, value]) => [key, value.length]));
 
+  if (mode === 'release' && pronunciationEvidence.redistributionStatus !== 'approved') {
+    errors.push('pronunciation data redistribution and license compatibility review is not approved');
+  }
+  if (mode === 'release' && pronunciationEvidence.datasetId !== 'cmudict-en-us-ipa-v1') {
+    errors.push('release requires the accepted CMUdict IPA dataset');
+  }
+  if (pronunciationEvidence.datasetId === 'cmudict-en-us-ipa-v1') {
+    if (pronunciationEvidence.source.commit !== CMUDICT_REVISION
+      || pronunciationEvidence.source.dictionarySha256 !== CMUDICT_SHA256
+      || pronunciationEvidence.source.licenseSha256 !== CMUDICT_LICENSE_SHA256) {
+      errors.push('active CMUdict evidence does not match the pinned source and license');
+    }
+    if (!acceptedSourceContext) {
+      errors.push('pinned CMUdict candidate or acceptance decision is unavailable');
+    } else {
+      try {
+        assertEvidenceMatchesCandidate(
+          pronunciationEvidence,
+          acceptedSourceContext.candidate,
+          acceptedSourceContext.acceptance,
+          acceptedSourceContext.candidateBytes,
+        );
+      } catch (error) {
+        errors.push(error.message);
+      }
+    }
+  }
+
   if (assets.length !== entries.length) errors.push(`manifest must contain one asset per entry; found ${assets.length} rows`);
+  if (evidenceRows.length !== entries.length) errors.push(`pronunciation evidence must contain one row per entry; found ${evidenceRows.length} rows`);
+
+  const pronunciationById = new Map();
+  const evidenceIds = new Set();
+  for (const evidence of evidenceRows) {
+    if (evidenceIds.has(evidence.id)) errors.push(`duplicate pronunciation evidence ID ${evidence.id}`);
+    evidenceIds.add(evidence.id);
+    pronunciationById.set(evidence.id, evidence);
+  }
 
   const entryById = new Map();
   const meaningKeys = new Set();
@@ -151,9 +195,51 @@ async function validateDraftSemantics(catalog, manifest, rootDir, mode) {
     if (meaningKeys.has(meaningKey)) errors.push(`duplicate lemma, part of speech, and Russian meaning at ${entry.id}`);
     meaningKeys.add(meaningKey);
     if (entry.visual.assetId !== entry.id) errors.push(`visual asset reference must match catalog ID at ${entry.id}`);
+    const pronunciationEvidenceForEntry = pronunciationById.get(entry.id);
+    const sourceEvidence = pronunciationEvidenceForEntry?.selectedSource ?? pronunciationEvidenceForEntry?.sourceComponents;
+    if (!pronunciationEvidenceForEntry) errors.push(`IPA source or documented source gap is missing at ${entry.id}`);
+    else if (pronunciationEvidenceForEntry.verificationStatus !== entry.pronunciation.verificationStatus
+      || pronunciationEvidenceForEntry.reviewConfidence !== entry.pronunciation.reviewConfidence) {
+      errors.push(`pronunciation status/confidence do not match the evidence ledger at ${entry.id}`);
+    }
+    if (pronunciationEvidenceForEntry
+      && (pronunciationEvidenceForEntry.lemma !== entry.lemma
+        || pronunciationEvidenceForEntry.partOfSpeech !== entry.partOfSpeech)) {
+      errors.push(`CMUdict evidence identity does not match catalog at ${entry.id}`);
+    }
+    if (entry.editorialStatus === 'reviewed'
+      && pronunciationEvidence.datasetId === 'cmudict-en-us-ipa-v1'
+      && JSON.stringify(entry.editorialReview) !== JSON.stringify(pronunciationEvidence.editorialReview)) {
+      errors.push(`editorial review evidence does not match the accepted card review at ${entry.id}`);
+    }
+    if (entry.pronunciation.verificationStatus === 'verified') {
+      if (!sourceEvidence || !pronunciationEvidenceForEntry?.phonemicIPA) {
+        errors.push(`verified IPA at ${entry.id} requires an ARPAbet source record and converted IPA`);
+      } else if (pronunciationEvidenceForEntry.phonemicIPA !== entry.pronunciation.ipa) {
+        errors.push(`catalog IPA does not match its CMUdict evidence at ${entry.id}`);
+      } else if (pronunciationEvidence.datasetId === 'cmudict-en-us-ipa-v1'
+        && rebuildCandidateIPA(pronunciationEvidenceForEntry) !== entry.pronunciation.ipa) {
+        errors.push(`converted IPA does not reproduce from the recorded ARPAbet at ${entry.id}`);
+      }
+    }
+    if (entry.pronunciation.verificationStatus === 'verified'
+      && (!entry.pronunciation.ipa || !sourceEvidence || !entry.pronunciation.reviewConfidence)) {
+      errors.push(`verified IPA at ${entry.id} requires a transcription, source evidence, and separate linguistic confidence`);
+    }
+    if (entry.pronunciation.verificationStatus === 'verified' && entry.pronunciation.reviewConfidence === 'low') {
+      errors.push(`verified IPA at ${entry.id} cannot have low linguistic confidence`);
+    }
+    if (entry.pronunciation.verificationStatus === 'pending'
+      && (entry.pronunciation.ipa !== null || entry.pronunciation.reviewConfidence !== null)) {
+      errors.push(`pending IPA at ${entry.id} must remain null and must not claim linguistic confidence`);
+    }
     if (mode === 'release') {
       if (entry.editorialStatus !== 'reviewed') errors.push(`entry ${entry.id} is ${entry.editorialStatus}; release requires reviewed editorial content`);
       if (entry.pronunciation.ipa === null) errors.push(`entry ${entry.id} has no reviewed IPA; release requires pronunciation QA`);
+      if (entry.pronunciation.verificationStatus !== 'verified' || !sourceEvidence
+        || !entry.pronunciation.reviewConfidence) {
+        errors.push(`entry ${entry.id} is missing independently recorded IPA verification, source, or linguistic confidence`);
+      }
       if (!entry.editorialReview?.reviewer || !entry.editorialReview?.source || !entry.editorialReview?.reviewedAt) {
         errors.push(`entry ${entry.id} is missing editorial review evidence (reviewer, source, and date)`);
       } else if (Number.isNaN(Date.parse(entry.editorialReview.reviewedAt))) {
@@ -162,11 +248,32 @@ async function validateDraftSemantics(catalog, manifest, rootDir, mode) {
     }
   }
 
+  for (const id of evidenceIds) {
+    if (!entryIds.has(id)) errors.push(`pronunciation evidence ID ${id} has no catalog entry`);
+  }
+
   const assetById = new Map();
   const manifestIds = new Set();
   const manifestPaths = new Set();
   const publicRoot = resolve(rootDir, 'app/public');
   const approvedImageBuffers = [];
+  const licensePath = resolve(publicRoot, 'licenses/CMUDICT-LICENSE.txt');
+  if (!isWithin(publicRoot, licensePath) || !existsSync(licensePath)) {
+    errors.push('missing public CMUdict license notice');
+  } else {
+    const licenseStat = lstatSync(licensePath);
+    if (!licenseStat.isFile() || licenseStat.isSymbolicLink()) {
+      errors.push('public CMUdict license notice is not a regular file');
+    } else {
+      const licenseHash = createHash('sha256').update(readFileSync(licensePath)).digest('hex');
+      if (licenseHash !== CMUDICT_LICENSE_SHA256) errors.push('public CMUdict license notice does not match the pinned source license');
+    }
+  }
+  const dataLicensePath = resolve(rootDir, 'data/content/CMUDICT-LICENSE.txt');
+  if (!existsSync(dataLicensePath)
+    || createHash('sha256').update(readFileSync(dataLicensePath)).digest('hex') !== CMUDICT_LICENSE_SHA256) {
+    errors.push('data CMUdict license notice does not match the pinned source license');
+  }
   for (const asset of assets) {
     if (manifestIds.has(asset.id)) errors.push(`duplicate manifest ID ${asset.id}`);
     if (manifestPaths.has(asset.path)) errors.push(`duplicate manifest path ${asset.path}`);
@@ -223,14 +330,57 @@ async function validateDraftSemantics(catalog, manifest, rootDir, mode) {
     if (entryById.get(asset.id).visual.assetId !== asset.id) errors.push(`asset ${asset.id} is not mapped one-to-one to its catalog visual`);
   }
 
+  const approvedAnimationFiles = new Map();
+  if (animationManifest) {
+    const staticManifestPath = resolve(rootDir, 'data/content/assets-v1.json');
+    if (!existsSync(staticManifestPath)
+      || createHash('sha256').update(readFileSync(staticManifestPath)).digest('hex') !== animationManifest.staticManifestSha256) {
+      errors.push('animation manifest does not bind the unchanged static asset manifest');
+    }
+    for (const animation of animationManifest.entries ?? []) {
+      const staticPoster = assetById.get(animation.candidateId);
+      if (animation.status !== 'approved' || !staticPoster || staticPoster.status !== 'approved'
+        || staticPoster.path !== animation.poster.path || staticPoster.sha256 !== animation.poster.sha256) {
+        errors.push(`animation ${animation.candidateId} is not bound to its approved static poster`);
+      }
+      const animationPath = animation.animation.path;
+      const fullPath = resolve(publicRoot, animationPath);
+      if (!isWithin(publicRoot, fullPath)) {
+        errors.push(`animation ${animation.candidateId} resolves outside app/public`);
+        continue;
+      }
+      approvedAnimationFiles.set(animationPath, animation.animation.sha256);
+      if (!existsSync(fullPath)) {
+        errors.push(`approved animation ${animation.candidateId} is missing its SVG file`);
+        continue;
+      }
+      const stat = lstatSync(fullPath);
+      if (!stat.isFile() || stat.isSymbolicLink()) {
+        errors.push(`approved animation ${animation.candidateId} is not a regular file`);
+        continue;
+      }
+      const bytes = readFileSync(fullPath);
+      if (bytes.length !== animation.animation.bytes
+        || createHash('sha256').update(bytes).digest('hex') !== animation.animation.sha256) {
+        errors.push(`approved animation ${animation.candidateId} does not match its manifest size or SHA-256`);
+      }
+    }
+  }
+
   for (const file of walkFiles(publicRoot)) {
     if (file.unsafe) {
       errors.push(`unsafe static asset path ${relative(publicRoot, file.path)}`);
       continue;
     }
     const path = relative(publicRoot, file.path).split(sep).join('/');
+    if (path === 'licenses/CMUDICT-LICENSE.txt') continue;
     const asset = assets.find((candidate) => candidate.path === path);
-    if (!asset) errors.push(`unexpected public file ${path}; only approved catalog assets may be deployed`);
+    const animationSha = approvedAnimationFiles.get(path);
+    if (!asset && animationSha) {
+      if (createHash('sha256').update(readFileSync(file.path)).digest('hex') !== animationSha) {
+        errors.push(`public animation ${path} does not match its approved manifest SHA-256`);
+      }
+    } else if (!asset) errors.push(`unexpected public file ${path}; only approved catalog assets or separately approved animations may be deployed`);
     else if (asset.status !== 'approved') errors.push(`public file ${path} is not approved in the manifest`);
   }
 
@@ -261,24 +411,56 @@ async function validateDraftSemantics(catalog, manifest, rootDir, mode) {
       assetCount: assets.length,
       draftEntryCount: entries.filter((entry) => entry.editorialStatus === 'draft').length,
       nullIpaCount: entries.filter((entry) => entry.pronunciation.ipa === null).length,
+      verifiedIpaCount: entries.filter((entry) => entry.pronunciation.verificationStatus === 'verified').length,
+      pendingIpaCount: entries.filter((entry) => entry.pronunciation.verificationStatus === 'pending').length,
       plannedAssetCount: assets.filter((asset) => asset.status === 'planned').length,
       approvedAssetCount: assets.filter((asset) => asset.status === 'approved').length,
+      approvedAnimationCount: animationManifest?.entries?.filter((entry) => entry.status === 'approved').length ?? 0,
       categoryCounts,
       partOfSpeechCounts,
     },
   };
 }
 
-export async function validateContent({ catalog, manifest, rootDir = here, mode = 'draft' }) {
+export async function validateContent({ catalog, manifest, pronunciationEvidence, animationManifest: suppliedAnimationManifest, rootDir = here, mode = 'draft' }) {
   if (!['draft', 'release'].includes(mode)) throw new Error(`Unknown content validation mode: ${mode}`);
+  const resolvedRoot = resolve(rootDir);
+  const evidence = pronunciationEvidence ?? loadJson(join(resolvedRoot, 'data/content/pronunciation-evidence-v2.json'));
+  const animationManifestPath = join(resolvedRoot, 'data/content/animations-v1.json');
+  let animationManifest = suppliedAnimationManifest ?? null;
+  let animationManifestLoadError = null;
+  if (!animationManifest && existsSync(animationManifestPath)) {
+    try { animationManifest = loadJson(animationManifestPath); }
+    catch (error) { animationManifestLoadError = error.message; }
+  }
 
   const errors = [
     ...schemaErrors(validateCatalogSchema, catalog, 'catalog'),
     ...schemaErrors(validateAssetSchema, manifest, 'asset manifest'),
+    ...schemaErrors(validatePronunciationEvidenceSchema, evidence, 'pronunciation evidence'),
+    ...(animationManifest ? schemaErrors(validateAnimationManifestSchema, animationManifest, 'animation manifest') : []),
+    ...(animationManifestLoadError ? [`unable to load animation manifest: ${animationManifestLoadError}`] : []),
   ];
   if (errors.length) throw new ContentValidationError(errors);
 
-  const result = await validateDraftSemantics(catalog, manifest, resolve(rootDir), mode);
+  let acceptedSourceContext = null;
+  if (evidence.datasetId === 'cmudict-en-us-ipa-v1') {
+    try {
+      const candidateRoot = existsSync(join(resolvedRoot, 'data/content/cmudict-ipa-candidate-v1.json'))
+        ? resolvedRoot
+        : here;
+      const candidateBytes = readFileSync(join(candidateRoot, 'data/content/cmudict-ipa-candidate-v1.json'));
+      acceptedSourceContext = {
+        candidateBytes,
+        candidate: JSON.parse(candidateBytes.toString('utf8')),
+        acceptance: loadJson(join(candidateRoot, 'data/content/cmudict-ipa-acceptance-v1.json')),
+      };
+    } catch (error) {
+      throw new ContentValidationError([`unable to load pinned CMUdict candidate and acceptance: ${error.message}`]);
+    }
+  }
+
+  const result = await validateDraftSemantics(catalog, manifest, evidence, resolvedRoot, mode, acceptedSourceContext, animationManifest);
   if (result.errors.length) throw new ContentValidationError(result.errors);
   return result.summary;
 }
@@ -294,12 +476,13 @@ async function runCli() {
     const summary = await validateContent({
       catalog: loadJson(join(here, 'data/content/starter-v1.json')),
       manifest: loadJson(join(here, 'data/content/assets-v1.json')),
+      pronunciationEvidence: loadJson(join(here, 'data/content/pronunciation-evidence-v2.json')),
       rootDir: here,
       mode,
     });
-    console.log(`Content validation (${mode}) passed: ${summary.entryCount} entries, ${summary.assetCount} assets.`);
+    console.log(`Content validation (${mode}) passed: ${summary.entryCount} entries, ${summary.assetCount} static assets, ${summary.approvedAnimationCount} approved animations.`);
     if (mode === 'draft') {
-      console.log(`${summary.draftEntryCount} draft entries, ${summary.nullIpaCount} unreviewed IPA fields, ${summary.plannedAssetCount} planned assets.`);
+      console.log(`${summary.draftEntryCount} draft entries, ${summary.verifiedIpaCount} source-verified IPA, ${summary.pendingIpaCount} pending IPA, ${summary.plannedAssetCount} planned assets.`);
     }
   } catch (error) {
     if (error instanceof ContentValidationError) {
