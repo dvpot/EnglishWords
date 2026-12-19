@@ -8,6 +8,7 @@
 254379540e15aaa5a9b8f46980eac00d45a6ceef84ee5beb6e98e4c0d7fdb83e  assets/batches/B14/v1/prepare-candidates.mjs
 2563de5a55054bb4c587cb40bc38bf7ebba857a1a3bbb76a19c5cda41a283a86  assets/batches/B14/v1/provenance.json
 2822118122e880d0a6cf97481a4d67c390b550063a71e807fb9bcadddcbca411  assets/pilot/v1/master/ew-0121.png
+2d1d15f5fd2d973b451122810ca69b3350cb019d760ed389f1cfa503978a2028  docs/content/B14_REVIEW.md
 38d8174950e6241f2eca2752ea50197cca61ee767204b41ab2b3d29df84fdbdb  assets/batches/B14/v1/source/ew-0142.png
 3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca  assets/batches/B14/v1/review-webp/ew-0149.webp
 4203777aef9507a6530175a68314180c397d8655255b6e331ee25743be917567  assets/batches/B14/v1/qa/browser-qa.mjs
@@ -42,5 +43,4 @@ df1db13a5160533c59ba7c1161ec650dc2d959d97765fa366f8a1f28d2ae45af  assets/batches
 e01a5bd165be2a21f543497170b40d6aaa230b06b5683d40ed6b4a87b0f2eee5  assets/batches/B14/v1/master/ew-0145.png
 ea7b0a77b93ade45e8bc4e99aa8ecba7d7e550769b13d0517d84d1fa6e28527f  assets/batches/B14/v1/master/ew-0144.png
 ec594bb5154f1ac4ebe0ce4c63598a68901bd0f7ed20fe210e068a7ea2c06950  assets/batches/B14/v1/review-webp/ew-0146.webp
-f090e1bed3d688b6022d2cd4c70beadd91a26ab51fc3c6284111a3b5420708f0  docs/content/B14_REVIEW.md
 fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0  assets/batches/B14/v1/prompts.md

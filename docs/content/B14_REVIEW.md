@@ -56,7 +56,7 @@
 
 Снимки сетки: [160px DPR2](../../assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr2.png), [160px DPR3](../../assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr3.png), [160px DPR4](../../assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr4.png), [200px DPR3](../../assets/batches/B14/v1/qa/screenshots/gallery-200css-dpr3.png), [240px DPR3](../../assets/batches/B14/v1/qa/screenshots/gallery-240css-dpr3.png). Полный отчёт — [browser-results.json](../../assets/batches/B14/v1/qa/browser-results.json); контрольная копия production manifest до B14 — [pre-b14-production-manifest.json](../../assets/batches/B14/v1/qa/pre-b14-production-manifest.json). CI проверяет наличие пяти снимков и повторно выполняет viewport QA; сами PNG не входят в checksum inventory, так как байты экранного рендеринга различаются между локальной системой и GitHub runner. SHA источников, мастеров, WebP, скриптов, manifest и результатов QA фиксируются и проверяются.
 
-Полный контрольный список содержимого находится в [SHA256SUMS](../../assets/batches/B14/v1/SHA256SUMS). Локальные команды проверки: `npm run assets:b14:qa` и `npm run assets:b14:verify`; обе включены в `npm run check`.
+Полный контрольный список содержимого находится в [SHA256SUMS](../../assets/batches/B14/v1/SHA256SUMS). Локальные команды проверки: `npm run assets:b14:qa` и `npm run assets:b14:verify`; обе включены в `npm run check`. GitHub Push CI [#332](https://github.com/dvpot/EnglishWords/actions/runs/50494493793) и PR CI [#333](https://github.com/dvpot/EnglishWords/actions/runs/50494498414) завершились успешно на Node.js 26.15.0 для candidate commit `c76909c0bc6466e4d938ac89b0c9132a2ca58fc3`.
 
 ## Граница решения
 
