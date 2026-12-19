@@ -16,7 +16,7 @@ ChatGPT принял визуальную серию **ACCEPT 9/9** на HEAD `a
 - Фактические SHA **27/27** source/master/WebP ресурсов совпали с manifest, provenance и `SHA256SUMS`; девять WebP SHA в галерее совпали с manifest.
 - Регрессионные тесты покрывают pre/post lifecycle, неподтверждённые решения и SHA, подмену импортированных байтов, частичный импорт и последующее одобрение заранее запланированной строки.
 - Исходная проверка сохранена неизменной: [sha256-verification.json](../../assets/batches/B13/v1/qa/sha256-verification.json), SHA-256 `01fb20081c2fa088e15998236bfd0ed1cf49c436195056a3b654a1ea41674596`. Immutable production baseline сохранён в `qa/pre-b13-production-manifest.json`, SHA-256 `94261ca5c9a8fb4e94cdcb7b22a5c6b15455c03480f178a167ad86240a3f1f89`.
-- Актуальная проверка охватывает 27 candidate source/master/WebP ресурсов, девять production-копий, решения и checksum inventory. Результат: [sha256-lifecycle-post-import.json](../../assets/batches/B13/v1/qa/sha256-lifecycle-post-import.json).
+- Актуальная проверка на import HEAD `530ae0286ca10528e2e1135cc72edbfd7206a2be` охватывает 27 candidate source/master/WebP ресурсов, девять production-копий, решения и checksum inventory: **55/55** записей. [Post-import lifecycle result](../../assets/batches/B13/v1/qa/sha256-lifecycle-post-import.json), SHA-256 `9a8cdc3e6ce01f2cbe7e3be48f5bab1af9f5dc78f4513b0155e5509b6f85d760`. Production manifest SHA-256 — `ccdc8f1bd37b271307ededd334faf9a517da4fc21457560febc80f59ff17c49e`.
 
 ## Результаты
 
@@ -90,7 +90,9 @@ ChatGPT принял визуальную серию **ACCEPT 9/9** на HEAD `a
 
 Штатный `assets:batch:import` выполнил dry-run для девяти ID, затем импортировал 9/9. Повторный запуск вернул все девять в `alreadyImported`, не изменив файлы. Production manifest содержит 150 строк: 141 approved / 9 planned. Все прежние 132 approved строки сохранены побайтно; production-копии совпадают с одобренными SHA. `ew-0133 three` static WebP и SVG-анимация сохранены.
 
-Полный локальный `npm run check` прошёл на Node.js 26.15.0: lifecycle SHA check — 27/27 candidate resources, 9/9 production copies и 55/55 inventory entries; тесты — 112/112; content validation — 150 entries и 150 static rows; animation validators v1/v2 и 002C-B успешны; legacy baseline — 82/82. Два draft build воспроизводимы, итоговый payload SHA-256 `135f125267b333be2229e0b6670e8715a3139764cfe6d5d55d03989774da911c`; Browser QA прошёл. Animation QA v1 — 9 assertions / 15 viewport / 9 resolution samples; v2 — 15 / 15 / 9; 002C-B — 10 checks / 126 mobile samples. Push/PR CI запускаются для импортированного состояния и будут добавлены после завершения.
+Полный локальный `npm run check` прошёл на Node.js 26.15.0: lifecycle SHA check — 27/27 candidate resources, 9/9 production copies и 55/55 inventory entries; тесты — 112/112; content validation — 150 entries и 150 static rows; animation validators v1/v2 и 002C-B успешны; legacy baseline — 82/82. Два draft build воспроизводимы, итоговый payload SHA-256 `135f125267b333be2229e0b6670e8715a3139764cfe6d5d55d03989774da911c`; Browser QA прошёл. Animation QA v1 — 9 assertions / 15 viewport / 9 resolution samples; v2 — 15 / 15 / 9; 002C-B — 10 checks / 126 mobile samples.
+
+Push CI [#50487786236](https://github.com/dvpot/EnglishWords/actions/runs/50487786236) и PR CI [#50487794242](https://github.com/dvpot/EnglishWords/actions/runs/50487794242) завершились success на import HEAD `530ae0286ca10528e2e1135cc72edbfd7206a2be`.
 
 Следующий gate — независимый post-import Review ChatGPT. B14 пока не активна.
 
