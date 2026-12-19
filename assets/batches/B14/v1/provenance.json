@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B14",
+  "revision": "1",
+  "creationMethod": "model",
+  "generator": {
+    "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+    "version": "Версия сервиса не предоставляется инструментом",
+    "model": null,
+    "mode": "generate",
+    "generatedOn": "2026-12-19"
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0143",
+      "path": "assets/pilot/v1/master/ew-0143.png",
+      "sha256": "05854db44e3014c86d0bdf8ccb8b49cb62980893ff952cabe19d42b77b6e5912",
+      "role": "утверждённый пилот under; стиль, красный шар и синий предмет"
+    },
+    {
+      "id": "ew-0121",
+      "path": "assets/pilot/v1/master/ew-0121.png",
+      "sha256": "2822118122e880d0a6cf97481a4d67c390b550063a71e807fb9bcadddcbca411",
+      "role": "утверждённая статическая сфера из серии цветов"
+    }
+  ],
+  "promptFile": {
+    "path": "assets/batches/B14/v1/prompts.md",
+    "sha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0"
+  },
+  "processing": {
+    "source": "Отдельный PNG из встроенного ImageGen; оригинал 1254×1254 сохранён без правок.",
+    "master": "scripts/prepare-batch-image.mjs; Chromium sRGB canvas; edge-connected flood fill до #F7F8FA; 1024×1024 RGB PNG.",
+    "webp": "512×512 static opaque WebP, q0.82, метаданные удалены, background и декодирование проверены Chromium.",
+    "outputDirectory": "assets/batches/B14/v1; вне app/public."
+  },
+  "animation": {
+    "created": false,
+    "assessmentDocument": "docs/content/B14_ANIMATION_ASSESSMENT.md"
+  },
+  "candidates": [
+    {
+      "id": "ew-0141",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-c260fa9e-7852-4e77-8795-1be36da251fd.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0141.png",
+      "sourceSha256": "cd8288e83bcd8d8a73f043bd6b3f4fe4a21ac244e15c9689b7334e3072a64b51",
+      "masterPath": "assets/batches/B14/v1/master/ew-0141.png",
+      "masterSha256": "652ed5ff249684a4e8fba9d0b357cf73162dc053059d7bfaf9038e7935cca567",
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0141.webp",
+      "reviewWebpSha256": "43ec92ac21c6215d4290ca74641a9920aa9c8c9ea417914e7873c7d4ea03990b"
+    },
+    {
+      "id": "ew-0142",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-42e5dd60-b7ba-4144-b146-8e9e80e61402.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0142.png",
+      "sourceSha256": "38d8174950e6241f2eca2752ea50197cca61ee767204b41ab2b3d29df84fdbdb",
+      "masterPath": "assets/batches/B14/v1/master/ew-0142.png",
+      "masterSha256": "0d200d4b1b407f533fca406b0d015aa0fc18d9c6dd0429de9a94a5de3189ee98",
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0142.webp",
+      "reviewWebpSha256": "512b85ecd3d6b7d9710fbe5d336abde4f6cabe0d49a13081edb5e110cdf41742"
+    },
+    {
+      "id": "ew-0144",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-dfafe0b8-f1ec-48d7-9989-c12d30351c5e.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0144.png",
+      "sourceSha256": "aef00cf3e85d6215a2f8e9c025c99a00400a334a129dca1883ff95ebcccb7a2f",
+      "masterPath": "assets/batches/B14/v1/master/ew-0144.png",
+      "masterSha256": "ea7b0a77b93ade45e8bc4e99aa8ecba7d7e550769b13d0517d84d1fa6e28527f",
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0144.webp",
+      "reviewWebpSha256": "d6fe5a6ba9d83fd0dfde21da0cf9c67992bb5279c5f081cfe9c02248a444d3d3"
+    },
+    {
+      "id": "ew-0145",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-3516d4b6-c837-4526-b146-6556a7957f59.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0145.png",
+      "sourceSha256": "20e1a3bb45ecd2ef58d8cd4e3305a0c9eaf68d320375bb4413ac94556d029f9c",
+      "masterPath": "assets/batches/B14/v1/master/ew-0145.png",
+      "masterSha256": "e01a5bd165be2a21f543497170b40d6aaa230b06b5683d40ed6b4a87b0f2eee5",
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0145.webp",
+      "reviewWebpSha256": "cbaf31460b0f132335cc14925e9e3f7ebd21ad63c60a5c290a2adf6fb1bdddbb"
+    },
+    {
+      "id": "ew-0146",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-1fb19ade-6a61-4e67-a5fd-530c2b7df65f.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0146.png",
+      "sourceSha256": "a84987838d1134ab8332e98d6d654b9a6eb13f91e988a8128fe984fa9bed627c",
+      "masterPath": "assets/batches/B14/v1/master/ew-0146.png",
+      "masterSha256": "05f7e95799ba334a802c5300a90721595f329fda3a544c0d376060d5043dd3cd",
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0146.webp",
+      "reviewWebpSha256": "ec594bb5154f1ac4ebe0ce4c63598a68901bd0f7ed20fe210e068a7ea2c06950"
+    },
+    {
+      "id": "ew-0147",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-185185b3-1920-46e7-b87c-5968bd47783b.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0147.png",
+      "sourceSha256": "7a2f0f15eb136f98ecf3330e9ebad2d6d2021095558dbd9373c9b0d4b498f33f",
+      "masterPath": "assets/batches/B14/v1/master/ew-0147.png",
+      "masterSha256": "bd2bee8e7b2ff7b4dd2a528daadd96dbbce9f866171da7a6ebd190a33b28d020",
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0147.webp",
+      "reviewWebpSha256": "769f28858e5d6518c548fed86701a6f118d3aa5dad4304d6d39070e8f9b506b9"
+    },
+    {
+      "id": "ew-0148",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-43f7606b-402a-411a-8c3f-221192eb2d35.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0148.png",
+      "sourceSha256": "1043ea5343c5c84761d713579a07f5ae261791de22a83a905d7deca239da77e5",
+      "masterPath": "assets/batches/B14/v1/master/ew-0148.png",
+      "masterSha256": "dcd5ea6eb95da64158c57bfc763763ad9819ba6a420ebbfa4ae02f09c3535433",
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0148.webp",
+      "reviewWebpSha256": "4a842756543ae88ed70c203b787dc2af86d63f97236d57cd1c3127420e6413fe"
+    },
+    {
+      "id": "ew-0149",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-f9ac94a5-6b04-41a0-9060-332e7515adb8.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0149.png",
+      "sourceSha256": "df1db13a5160533c59ba7c1161ec650dc2d959d97765fa366f8a1f28d2ae45af",
+      "masterPath": "assets/batches/B14/v1/master/ew-0149.png",
+      "masterSha256": "a1ec7c3696c81867f80b0c3552df576074e1e0cd1f2f59e129d5b03bf4cd1b24",
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0149.webp",
+      "reviewWebpSha256": "3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca"
+    },
+    {
+      "id": "ew-0150",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-3078b657-5e39-4919-8fad-42d634b79c90.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0150.png",
+      "sourceSha256": "5380002f43f4cf0dca2b755b15bd0f32f0166b452aa01a02f542ac8fb316ad3b",
+      "masterPath": "assets/batches/B14/v1/master/ew-0150.png",
+      "masterSha256": "92e7f3614711fc7f5e6c1fc0371ba668aa7a6aae602f094531bb34d93458d410",
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0150.webp",
+      "reviewWebpSha256": "975e9c4ffaa8535613f1cdd8bf1f5d30afe71c70e4dc3d8cbd38da3c358fdbdc"
+    }
+  ],
+  "qa": {
+    "preparationResults": "assets/batches/B14/v1/qa/preparation-results.json",
+    "browserResults": "assets/batches/B14/v1/qa/browser-results.json",
+    "screenshotPaths": [
+      "assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr2.png",
+      "assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr3.png",
+      "assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr4.png",
+      "assets/batches/B14/v1/qa/screenshots/gallery-200css-dpr3.png",
+      "assets/batches/B14/v1/qa/screenshots/gallery-240css-dpr3.png"
+    ],
+    "cssSizes": [
+      160,
+      200,
+      240
+    ],
+    "devicePixelRatios": [
+      2,
+      3,
+      4
+    ],
+    "viewportSamples": 9,
+    "nearNextToGapComparison": {
+      "near": {
+        "ball": {
+          "minX": 327,
+          "maxX": 459,
+          "minY": 197,
+          "maxY": 332
+        },
+        "box": {
+          "minX": 42,
+          "maxX": 282,
+          "minY": 165,
+          "maxY": 335
+        },
+        "horizontalGapPx": 44
+      },
+      "nextTo": {
+        "ball": {
+          "minX": 310,
+          "maxX": 462,
+          "minY": 182,
+          "maxY": 341
+        },
+        "box": {
+          "minX": 43,
+          "maxX": 322,
+          "minY": 152,
+          "maxY": 344
+        },
+        "horizontalGapPx": -13
+      },
+      "reviewRule": "near gap is at least 32 source px and at least 32 px larger than next-to gap"
+    },
+    "productionManifestBaseline": "assets/batches/B14/v1/qa/pre-b14-production-manifest.json"
+  }
+}

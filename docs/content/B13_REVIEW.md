@@ -1,6 +1,6 @@
 # B13 Numbers — пакет независимого Review
 
-**Статус:** visual Review и окончательный технический Review ChatGPT — ACCEPT 9/9; владелец утвердил девять точных WebP SHA и решение записано в [PR #2 comment 7866774977](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7866774977). Штатный импорт выполнен и проверен на идемпотентность. Production manifest: 141 approved / 9 planned. Независимый post-import Review ожидается; до его ACCEPT B14 не активировать.
+**Статус:** static Review, SHA-bound решение владельца, импорт и независимый post-import Review завершены. Post-import Review — ACCEPT 9/9 на HEAD `4c83e5a95a7332932ee5a0683917198fc63473c4`, [PR #2 comment 7867294988](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7867294988). Результат зарегистрирован в [B13 post-import Review](../../codex/reviews/002b-b13-import-review.md). Production manifest: 141 approved / 9 planned. Владелец разрешил активировать B14; активное задание — [002B-B14](../../codex/tasks/002b-b14-position.md).
 
 ## Владелец / контекст
 
@@ -88,14 +88,16 @@ ChatGPT принял визуальную серию **ACCEPT 9/9** на HEAD `a
 
 Независимый технический Review ChatGPT — ACCEPT 9/9, комментарий PR #2 [7866367124](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7866367124). Владелец утвердил ровно девять перечисленных WebP по SHA из этого Review: [B13_OWNER_DECISION.md](B13_OWNER_DECISION.md), [PR #2 comment 7866774977](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7866774977).
 
+Независимый post-import Review — ACCEPT 9/9 на import HEAD `4c83e5a95a7332932ee5a0683917198fc63473c4`; владелец зарегистрировал результат и разрешил активировать B14 в [PR #2 comment 7867294988](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7867294988). Результат записан в [002b-b13-import-review.md](../../codex/reviews/002b-b13-import-review.md). В этой ревизии production manifest содержит 141 approved / 9 planned; 132 ранее approved rows неизменны.
+
 Штатный `assets:batch:import` выполнил dry-run для девяти ID, затем импортировал 9/9. Повторный запуск вернул все девять в `alreadyImported`, не изменив файлы. Production manifest содержит 150 строк: 141 approved / 9 planned. Все прежние 132 approved строки сохранены побайтно; production-копии совпадают с одобренными SHA. `ew-0133 three` static WebP и SVG-анимация сохранены.
 
 Полный локальный `npm run check` прошёл на Node.js 26.15.0: lifecycle SHA check — 27/27 candidate resources, 9/9 production copies и 55/55 inventory entries; тесты — 112/112; content validation — 150 entries и 150 static rows; animation validators v1/v2 и 002C-B успешны; legacy baseline — 82/82. Два draft build воспроизводимы, итоговый payload SHA-256 `135f125267b333be2229e0b6670e8715a3139764cfe6d5d55d03989774da911c`; Browser QA прошёл. Animation QA v1 — 9 assertions / 15 viewport / 9 resolution samples; v2 — 15 / 15 / 9; 002C-B — 10 checks / 126 mobile samples.
 
 Push CI [#50487786236](https://github.com/dvpot/EnglishWords/actions/runs/50487786236) и PR CI [#50487794242](https://github.com/dvpot/EnglishWords/actions/runs/50487794242) завершились success на import HEAD `530ae0286ca10528e2e1135cc72edbfd7206a2be`.
 
-Следующий gate — независимый post-import Review ChatGPT. B14 пока не активна.
+Историческая точка до post-import Review: следующим gate был независимый post-import Review ChatGPT, а B14 ожидала его принятия. Review завершён ACCEPT 9/9; владелец разрешил активировать B14.
 
-## Обязательное решение Review
+## Требования к post-import Review (выполнено)
 
-Для post-import Review сверить все девять production-файлов с одобренными SHA и candidate WebP, подтвердить 141/9, неизменность прежних 132 строк и `ew-0133`, изучить lifecycle report, regression tests, CI и ограничения QA. Review привязать к import HEAD из PR #2; при изменении ресурсов или production manifest заново определить объём проверки. До независимого post-import ACCEPT B14 не активировать.
+Post-import Review должен был сверить девять production-файлов с одобренными SHA и candidate WebP, подтвердить 141/9, неизменность прежних 132 строк и `ew-0133`, изучить lifecycle report, regression tests, CI и ограничения QA. Владелец зарегистрировал ACCEPT 9/9 на import HEAD `4c83e5a95a7332932ee5a0683917198fc63473c4`; [Review record](../../codex/reviews/002b-b13-import-review.md) сохраняет результат. После этого B14 разрешена и активирована.

@@ -1,6 +1,6 @@
 # Task 002B-B13 — числительные
 
-Статус: B13 v1 импортирована после финального технического Review ACCEPT 9/9 ([PR #2 comment 7866367124](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7866367124)) и SHA-bound решения владельца ([PR #2 comment 7866774977](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7866774977)). B13-T01 устранён lifecycle-aware SHA verifier и regression tests. Штатные dry-run/import/повторный idempotency call завершились успешно; production manifest — 141 approved / 9 planned. Следующий gate — независимый post-import Review ChatGPT. B14 до его ACCEPT не активировать. Визуальный Review — ACCEPT 9/9, comment 7853576918; основание активации — B12 post-import ACCEPT и разрешение владельца, comment 7852097881.
+Статус: B13 v1 импортирована и завершена после независимого post-import Review ChatGPT ACCEPT 9/9 на `4c83e5a95a7332932ee5a0683917198fc63473c4` ([PR #2 comment 7867294988](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7867294988)); решение зарегистрировано в [Review record](../reviews/002b-b13-import-review.md). Активное следующее задание — [B14 position](002b-b14-position.md), запущено по разрешению владельца из того же комментария. Production manifest — 141 approved / 9 planned.
 
 ## До начала
 
