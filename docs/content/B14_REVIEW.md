@@ -1,8 +1,8 @@
 # B14 — пакет независимого Review
 
 **Партия:** B14, revision 1, девять статических кандидатов.
-**Статус:** независимый визуальный и технический Review ожидается. Кандидаты не утверждены владельцем и не импортированы.
-**Производственный manifest:** 141 `approved` / 9 `planned`; его байты совпадают с сохранённой pre-B14 копией.
+**Статус:** независимый pre-import Review ACCEPT 9/9; владелец утвердил все девять SHA, импорт выполнен. Ожидается независимый итоговый post-import Review ChatGPT.
+**Производственный manifest:** 150 `approved` / 0 `planned`; 141 ранее утверждённая строка и её ресурсные байты сохранены.
 **Решение о запуске партии:** B14 активирована после post-import Review B13 ACCEPT 9/9 и разрешения владельца в [комментарии PR #2 №7867294988](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7867294988).
 
 ## Галерея кандидатов
@@ -56,8 +56,12 @@
 
 Снимки сетки: [160px DPR2](../../assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr2.png), [160px DPR3](../../assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr3.png), [160px DPR4](../../assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr4.png), [200px DPR3](../../assets/batches/B14/v1/qa/screenshots/gallery-200css-dpr3.png), [240px DPR3](../../assets/batches/B14/v1/qa/screenshots/gallery-240css-dpr3.png). Полный отчёт — [browser-results.json](../../assets/batches/B14/v1/qa/browser-results.json); контрольная копия production manifest до B14 — [pre-b14-production-manifest.json](../../assets/batches/B14/v1/qa/pre-b14-production-manifest.json). CI проверяет наличие пяти снимков и повторно выполняет viewport QA; сами PNG не входят в checksum inventory, так как байты экранного рендеринга различаются между локальной системой и GitHub runner. SHA источников, мастеров, WebP, скриптов, manifest и результатов QA фиксируются и проверяются.
 
-Полный контрольный список содержимого находится в [SHA256SUMS](../../assets/batches/B14/v1/SHA256SUMS). Локальные команды проверки: `npm run assets:b14:qa` и `npm run assets:b14:verify`; обе включены в `npm run check`. GitHub Push CI [#332](https://github.com/dvpot/EnglishWords/actions/runs/50494493793) и PR CI [#333](https://github.com/dvpot/EnglishWords/actions/runs/50494498414) завершились успешно на Node.js 26.15.0 для candidate commit `c76909c0bc6466e4d938ac89b0c9132a2ca58fc3`.
+Полный контрольный список содержимого находится в [SHA256SUMS](../../assets/batches/B14/v1/SHA256SUMS). Локальные команды проверки: `npm run assets:b14:qa` и `npm run assets:b14:verify`; обе включены в `npm run check`. Исторические pre-import manifest, checksum inventory и animation manifest побайтно закреплены в [post-import lifecycle audit](../../assets/batches/B14/v1/qa/lifecycle-post-import.json).
 
-## Граница решения
+## Решение владельца и импорт
 
-Этот пакет запрашивает независимое Review кандидатов и технической цепочки. Он не является утверждением владельца по точным SHA и не даёт разрешения на импорт. Все девять строк B14 остаются `planned`; импорт возможен только после отдельного решения владельца по точным SHA. Merge, Release, Deploy и публикация не выполняются.
+Владелец утвердил B14 v1 целиком по SHA из Review в [PR #2 comment 7891562691](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7891562691), привязанном к candidate HEAD `d7009410b5e29de9a1b5eb508ddf5471d0cb0f72`. Полное решение и таблица точных SHA: [B14_OWNER_DECISION.md](B14_OWNER_DECISION.md). Pre-import visual/technical Review ACCEPT 9/9 записан в [PR #2 comment 7891439586](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7891439586).
+
+Штатный batch importer прошёл dry-run 9/9, импортировал 9/9 точных WebP; повторный вызов вернул все девять ID как `alreadyImported`. Production manifest теперь 150 approved / 0 planned. Проверка B14 подтверждает совпадение всех девяти public-файлов с одобренными SHA и байтами кандидатов, неизменность 141 предыдущего approved WebP, двух production SVG-анимаций и их poster-файлов. Исторические pre-import manifest, 46-строчный SHA inventory и animation manifest сохранены под закреплёнными SHA-256. Lifecycle verifier покрыт регрессионными тестами для до- и послеимпортного состояний, изменения старых строк и частичного импорта.
+
+Итоговый пакет фактического импорта, локальных проверок и CI: [отчёт производства Task 002](../../codex/reports/002-content-production-final.md) и [запрос итогового Review](../../codex/reviews/002b-b14-import-review.md). PR #2 остаётся open/draft. Merge, release, deploy и публикация в Telegram не выполнялись.

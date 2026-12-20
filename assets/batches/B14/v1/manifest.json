@@ -3,7 +3,7 @@
   "batchId": "B14",
   "batchName": "position",
   "revision": "1",
-  "status": "candidate-review-pending",
+  "status": "imported",
   "generatedOn": "2026-12-19",
   "styleVersion": "Visual Style v1",
   "generator": {
@@ -29,27 +29,115 @@
   ],
   "productionManifestBaselineSha256": "ccdc8f1bd37b271307ededd334faf9a517da4fc21457560febc80f59ff17c49e",
   "productionState": {
-    "approved": 141,
-    "planned": 9,
-    "b14Imported": false
+    "approved": 150,
+    "planned": 0,
+    "b14Imported": true
   },
   "staticOwnerDecision": {
-    "status": "pending",
-    "approvedCandidateCount": 0,
-    "importAllowed": false
+    "status": "approved",
+    "reviewer": "Владелец проекта",
+    "approvedAt": "2026-12-20T17:50:36Z",
+    "approvedHead": "d7009410b5e29de9a1b5eb508ddf5471d0cb0f72",
+    "approvalComment": "https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7891562691",
+    "reviewComment": "https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7891439586",
+    "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+    "approvedCandidateCount": 9,
+    "importAllowed": true,
+    "candidates": [
+      {
+        "id": "ew-0141",
+        "webpSha256": "43ec92ac21c6215d4290ca74641a9920aa9c8c9ea417914e7873c7d4ea03990b"
+      },
+      {
+        "id": "ew-0142",
+        "webpSha256": "512b85ecd3d6b7d9710fbe5d336abde4f6cabe0d49a13081edb5e110cdf41742"
+      },
+      {
+        "id": "ew-0144",
+        "webpSha256": "d6fe5a6ba9d83fd0dfde21da0cf9c67992bb5279c5f081cfe9c02248a444d3d3"
+      },
+      {
+        "id": "ew-0145",
+        "webpSha256": "cbaf31460b0f132335cc14925e9e3f7ebd21ad63c60a5c290a2adf6fb1bdddbb"
+      },
+      {
+        "id": "ew-0146",
+        "webpSha256": "ec594bb5154f1ac4ebe0ce4c63598a68901bd0f7ed20fe210e068a7ea2c06950"
+      },
+      {
+        "id": "ew-0147",
+        "webpSha256": "769f28858e5d6518c548fed86701a6f118d3aa5dad4304d6d39070e8f9b506b9"
+      },
+      {
+        "id": "ew-0148",
+        "webpSha256": "4a842756543ae88ed70c203b787dc2af86d63f97236d57cd1c3127420e6413fe"
+      },
+      {
+        "id": "ew-0149",
+        "webpSha256": "3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca"
+      },
+      {
+        "id": "ew-0150",
+        "webpSha256": "975e9c4ffaa8535613f1cdd8bf1f5d30afe71c70e4dc3d8cbd38da3c358fdbdc"
+      }
+    ]
   },
   "independentReview": {
-    "status": "pending",
+    "status": "accepted",
     "reviewer": "ChatGPT",
-    "reviewedHead": null,
+    "reviewedHead": "d7009410b5e29de9a1b5eb508ddf5471d0cb0f72",
+    "reviewDocument": "codex/reviews/002b-b14-static-review.md",
     "reviewPackage": "docs/content/B14_REVIEW.md",
-    "candidates": []
+    "candidates": [
+      {
+        "id": "ew-0141",
+        "webpSha256": "43ec92ac21c6215d4290ca74641a9920aa9c8c9ea417914e7873c7d4ea03990b"
+      },
+      {
+        "id": "ew-0142",
+        "webpSha256": "512b85ecd3d6b7d9710fbe5d336abde4f6cabe0d49a13081edb5e110cdf41742"
+      },
+      {
+        "id": "ew-0144",
+        "webpSha256": "d6fe5a6ba9d83fd0dfde21da0cf9c67992bb5279c5f081cfe9c02248a444d3d3"
+      },
+      {
+        "id": "ew-0145",
+        "webpSha256": "cbaf31460b0f132335cc14925e9e3f7ebd21ad63c60a5c290a2adf6fb1bdddbb"
+      },
+      {
+        "id": "ew-0146",
+        "webpSha256": "ec594bb5154f1ac4ebe0ce4c63598a68901bd0f7ed20fe210e068a7ea2c06950"
+      },
+      {
+        "id": "ew-0147",
+        "webpSha256": "769f28858e5d6518c548fed86701a6f118d3aa5dad4304d6d39070e8f9b506b9"
+      },
+      {
+        "id": "ew-0148",
+        "webpSha256": "4a842756543ae88ed70c203b787dc2af86d63f97236d57cd1c3127420e6413fe"
+      },
+      {
+        "id": "ew-0149",
+        "webpSha256": "3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca"
+      },
+      {
+        "id": "ew-0150",
+        "webpSha256": "975e9c4ffaa8535613f1cdd8bf1f5d30afe71c70e4dc3d8cbd38da3c358fdbdc"
+      }
+    ]
   },
   "summary": {
     "candidateCount": 9,
     "animationCandidates": 0,
-    "productionApproved": 141,
-    "productionPlanned": 9
+    "productionApproved": 150,
+    "productionPlanned": 0,
+    "newlyApproved": 9,
+    "previousApprovedUnchanged": 141,
+    "ownerApprovalRequired": false,
+    "ownerApprovalStatus": "approved",
+    "independentReview": "accepted",
+    "importStatus": "imported"
   },
   "processing": {
     "source": "Отдельный PNG из встроенного ImageGen; оригинал 1254×1254 сохранён без правок.",
@@ -124,15 +212,15 @@
       "meaningRu": "в, внутри",
       "visualBrief": "Red ball visibly inside an open blue box",
       "example": "The ball is in the box.",
-      "status": "candidate-review-pending",
+      "status": "approved-by-owner",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0141.webp",
+        "reviewedFileSha256": "43ec92ac21c6215d4290ca74641a9920aa9c8c9ea417914e7873c7d4ea03990b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
       },
       "creationMethod": "model",
       "generation": {
@@ -309,15 +397,15 @@
       "meaningRu": "на",
       "visualBrief": "Red ball resting on top of a closed blue box",
       "example": "The ball is on the box.",
-      "status": "candidate-review-pending",
+      "status": "approved-by-owner",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0142.webp",
+        "reviewedFileSha256": "512b85ecd3d6b7d9710fbe5d336abde4f6cabe0d49a13081edb5e110cdf41742",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
       },
       "creationMethod": "model",
       "generation": {
@@ -494,15 +582,15 @@
       "meaningRu": "недалеко от",
       "visualBrief": "Red ball a short visible distance from blue box",
       "example": "The ball is near the box.",
-      "status": "candidate-review-pending",
+      "status": "approved-by-owner",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0144.webp",
+        "reviewedFileSha256": "d6fe5a6ba9d83fd0dfde21da0cf9c67992bb5279c5f081cfe9c02248a444d3d3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
       },
       "creationMethod": "model",
       "generation": {
@@ -679,15 +767,15 @@
       "meaningRu": "за, позади",
       "visualBrief": "Red ball partly occluded behind blue box",
       "example": "The ball is behind the box.",
-      "status": "candidate-review-pending",
+      "status": "approved-by-owner",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0145.webp",
+        "reviewedFileSha256": "cbaf31460b0f132335cc14925e9e3f7ebd21ad63c60a5c290a2adf6fb1bdddbb",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
       },
       "creationMethod": "model",
       "generation": {
@@ -864,15 +952,15 @@
       "meaningRu": "перед",
       "visualBrief": "Red ball clearly in foreground in front of blue box",
       "example": "The ball is in front of the box.",
-      "status": "candidate-review-pending",
+      "status": "approved-by-owner",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0146.webp",
+        "reviewedFileSha256": "ec594bb5154f1ac4ebe0ce4c63598a68901bd0f7ed20fe210e068a7ea2c06950",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
       },
       "creationMethod": "model",
       "generation": {
@@ -1049,15 +1137,15 @@
       "meaningRu": "между",
       "visualBrief": "Red ball centered between two blue boxes",
       "example": "The ball is between the boxes.",
-      "status": "candidate-review-pending",
+      "status": "approved-by-owner",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0147.webp",
+        "reviewedFileSha256": "769f28858e5d6518c548fed86701a6f118d3aa5dad4304d6d39070e8f9b506b9",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
       },
       "creationMethod": "model",
       "generation": {
@@ -1234,15 +1322,15 @@
       "meaningRu": "непосредственно рядом с",
       "visualBrief": "Red ball immediately beside blue box",
       "example": "The ball is next to the box.",
-      "status": "candidate-review-pending",
+      "status": "approved-by-owner",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0148.webp",
+        "reviewedFileSha256": "4a842756543ae88ed70c203b787dc2af86d63f97236d57cd1c3127420e6413fe",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
       },
       "creationMethod": "model",
       "generation": {
@@ -1419,15 +1507,15 @@
       "meaningRu": "вверх",
       "visualBrief": "Red ball moving upward, simple upward arrow",
       "example": "The ball goes up.",
-      "status": "candidate-review-pending",
+      "status": "approved-by-owner",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0149.webp",
+        "reviewedFileSha256": "3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
       },
       "creationMethod": "model",
       "generation": {
@@ -1604,15 +1692,15 @@
       "meaningRu": "вниз",
       "visualBrief": "Red ball moving downward, simple downward arrow",
       "example": "The ball goes down.",
-      "status": "candidate-review-pending",
+      "status": "approved-by-owner",
       "ownerReview": {
-        "status": "pending",
-        "reviewedFilePath": null,
-        "reviewedFileSha256": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "decisionDocument": null,
-        "notes": null
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0150.webp",
+        "reviewedFileSha256": "975e9c4ffaa8535613f1cdd8bf1f5d30afe71c70e4dc3d8cbd38da3c358fdbdc",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
       },
       "creationMethod": "model",
       "generation": {

@@ -1,7 +1,7 @@
 {
   "task": "Task 002C-A",
   "revision": "v2",
-  "generatedAt": "2026-12-16T20:23:35.155Z",
+  "generatedAt": "2026-12-20T18:11:42.431Z",
   "browser": {
     "engine": "Chromium",
     "version": "160.0.8195.19",
@@ -34,21 +34,21 @@
       "browserMeasure": {
         "width": 512,
         "height": 512,
-        "fetchDecodeMedianMs": 13.300000000279397,
-        "fetchDecodeP95Ms": 26.40000000037253,
+        "fetchDecodeMedianMs": 10.799999999813735,
+        "fetchDecodeP95Ms": 22.600000000093132,
         "repetitions": 7,
         "decoder": {
           "supported": true,
           "frameCount": 5,
           "decodedFrames": 5,
-          "frameDecodeMedianMs": 2.3000000002793968,
-          "frameDecodeP95Ms": 5.899999999906868,
+          "frameDecodeMedianMs": 1.6999999997206032,
+          "frameDecodeP95Ms": 4.599999999627471,
           "frameDecodeMs": [
-            1.5,
-            2.2999999998137355,
-            2.3000000002793968,
-            5,
-            5.899999999906868
+            1.2000000001862645,
+            1.2000000001862645,
+            1.6999999997206032,
+            3.5,
+            4.599999999627471
           ]
         }
       }
@@ -78,21 +78,21 @@
       "browserMeasure": {
         "width": 768,
         "height": 768,
-        "fetchDecodeMedianMs": 15.299999999813735,
-        "fetchDecodeP95Ms": 19.200000000186265,
+        "fetchDecodeMedianMs": 12.399999999906868,
+        "fetchDecodeP95Ms": 15.200000000186265,
         "repetitions": 7,
         "decoder": {
           "supported": true,
           "frameCount": 5,
           "decodedFrames": 5,
-          "frameDecodeMedianMs": 3.5,
-          "frameDecodeP95Ms": 8.399999999906868,
+          "frameDecodeMedianMs": 2.3999999999068677,
+          "frameDecodeP95Ms": 6,
           "frameDecodeMs": [
-            3,
-            3.1999999997206032,
-            3.5,
-            7,
-            8.399999999906868
+            1.8999999999068677,
+            2.3999999999068677,
+            2.3999999999068677,
+            4.600000000093132,
+            6
           ]
         }
       }
@@ -122,21 +122,21 @@
       "browserMeasure": {
         "width": 1024,
         "height": 1024,
-        "fetchDecodeMedianMs": 16.399999999906868,
-        "fetchDecodeP95Ms": 21.59999999962747,
+        "fetchDecodeMedianMs": 13.800000000279397,
+        "fetchDecodeP95Ms": 17.800000000279397,
         "repetitions": 7,
         "decoder": {
           "supported": true,
           "frameCount": 5,
           "decodedFrames": 5,
-          "frameDecodeMedianMs": 6.5,
-          "frameDecodeP95Ms": 14.300000000279397,
+          "frameDecodeMedianMs": 5.5,
+          "frameDecodeP95Ms": 12.100000000093132,
           "frameDecodeMs": [
-            4.099999999627471,
-            4.2000000001862645,
-            6.5,
-            11.399999999906868,
-            14.300000000279397
+            5.199999999720603,
+            5.399999999906868,
+            5.5,
+            10.299999999813735,
+            12.100000000093132
           ]
         }
       }
@@ -165,20 +165,20 @@
       "browserMeasure": {
         "width": 512,
         "height": 512,
-        "fetchDecodeMedianMs": 11,
-        "fetchDecodeP95Ms": 12.600000000093132,
+        "fetchDecodeMedianMs": 10.400000000372529,
+        "fetchDecodeP95Ms": 13.399999999906868,
         "repetitions": 7,
         "decoder": {
           "supported": true,
           "frameCount": 4,
           "decodedFrames": 4,
-          "frameDecodeMedianMs": 7.599999999627471,
-          "frameDecodeP95Ms": 7.7000000001862645,
+          "frameDecodeMedianMs": 8.299999999813735,
+          "frameDecodeP95Ms": 8.400000000372529,
           "frameDecodeMs": [
-            3.8999999999068677,
+            6.099999999627471,
             6.2999999998137355,
-            7.599999999627471,
-            7.7000000001862645
+            8.299999999813735,
+            8.400000000372529
           ]
         }
       }
@@ -207,20 +207,20 @@
       "browserMeasure": {
         "width": 512,
         "height": 512,
-        "fetchDecodeMedianMs": 9.600000000093132,
-        "fetchDecodeP95Ms": 10.600000000093132,
+        "fetchDecodeMedianMs": 7.599999999627471,
+        "fetchDecodeP95Ms": 9.900000000372529,
         "repetitions": 7,
         "decoder": {
           "supported": true,
           "frameCount": 4,
           "decodedFrames": 4,
-          "frameDecodeMedianMs": 5.7999999998137355,
-          "frameDecodeP95Ms": 5.7999999998137355,
+          "frameDecodeMedianMs": 4.800000000279397,
+          "frameDecodeP95Ms": 5.199999999720603,
           "frameDecodeMs": [
-            4.300000000279397,
-            5,
-            5.7999999998137355,
-            5.7999999998137355
+            2.5,
+            4.399999999906868,
+            4.800000000279397,
+            5.199999999720603
           ]
         }
       }
@@ -249,20 +249,20 @@
       "browserMeasure": {
         "width": 512,
         "height": 512,
-        "fetchDecodeMedianMs": 8,
-        "fetchDecodeP95Ms": 10,
+        "fetchDecodeMedianMs": 6.800000000279397,
+        "fetchDecodeP95Ms": 10.200000000186265,
         "repetitions": 7,
         "decoder": {
           "supported": true,
           "frameCount": 4,
           "decodedFrames": 4,
-          "frameDecodeMedianMs": 5,
-          "frameDecodeP95Ms": 9,
+          "frameDecodeMedianMs": 4,
+          "frameDecodeP95Ms": 6,
           "frameDecodeMs": [
-            2.5,
-            5,
-            5,
-            9
+            2.8999999999068677,
+            3,
+            4,
+            6
           ]
         }
       }
@@ -291,20 +291,20 @@
       "browserMeasure": {
         "width": 512,
         "height": 512,
-        "fetchDecodeMedianMs": 9.200000000186265,
-        "fetchDecodeP95Ms": 10.099999999627471,
+        "fetchDecodeMedianMs": 11.100000000093132,
+        "fetchDecodeP95Ms": 12.899999999906868,
         "repetitions": 7,
         "decoder": {
           "supported": true,
           "frameCount": 4,
           "decodedFrames": 4,
-          "frameDecodeMedianMs": 2.5,
-          "frameDecodeP95Ms": 2.8999999999068677,
+          "frameDecodeMedianMs": 1.6000000000931323,
+          "frameDecodeP95Ms": 2.6999999997206032,
           "frameDecodeMs": [
-            2.2000000001862645,
-            2.3999999999068677,
-            2.5,
-            2.8999999999068677
+            1.3000000002793968,
+            1.3999999999068677,
+            1.6000000000931323,
+            2.6999999997206032
           ]
         }
       }
@@ -333,20 +333,20 @@
       "browserMeasure": {
         "width": 768,
         "height": 768,
-        "fetchDecodeMedianMs": 15.299999999813735,
-        "fetchDecodeP95Ms": 18.40000000037253,
+        "fetchDecodeMedianMs": 13.300000000279397,
+        "fetchDecodeP95Ms": 17.100000000093132,
         "repetitions": 7,
         "decoder": {
           "supported": true,
           "frameCount": 4,
           "decodedFrames": 4,
-          "frameDecodeMedianMs": 3.7000000001862645,
-          "frameDecodeP95Ms": 5.699999999720603,
+          "frameDecodeMedianMs": 5.400000000372529,
+          "frameDecodeP95Ms": 8.600000000093132,
           "frameDecodeMs": [
-            3.2000000001862645,
-            3.3999999999068677,
-            3.7000000001862645,
-            5.699999999720603
+            3.8999999999068677,
+            4.699999999720603,
+            5.400000000372529,
+            8.600000000093132
           ]
         }
       }
@@ -375,20 +375,20 @@
       "browserMeasure": {
         "width": 1024,
         "height": 1024,
-        "fetchDecodeMedianMs": 18.700000000186265,
-        "fetchDecodeP95Ms": 21.399999999906868,
+        "fetchDecodeMedianMs": 16.800000000279397,
+        "fetchDecodeP95Ms": 30,
         "repetitions": 7,
         "decoder": {
           "supported": true,
           "frameCount": 4,
           "decodedFrames": 4,
-          "frameDecodeMedianMs": 9.600000000093132,
-          "frameDecodeP95Ms": 13.399999999906868,
+          "frameDecodeMedianMs": 9.100000000093132,
+          "frameDecodeP95Ms": 14.400000000372529,
           "frameDecodeMs": [
-            7.5,
-            8.600000000093132,
-            9.600000000093132,
-            13.399999999906868
+            7.2999999998137355,
+            8,
+            9.100000000093132,
+            14.400000000372529
           ]
         }
       }
@@ -417,20 +417,20 @@
       "browserMeasure": {
         "width": 512,
         "height": 512,
-        "fetchDecodeMedianMs": 9.200000000186265,
-        "fetchDecodeP95Ms": 10.100000000093132,
+        "fetchDecodeMedianMs": 12,
+        "fetchDecodeP95Ms": 14.899999999906868,
         "repetitions": 7,
         "decoder": {
           "supported": true,
           "frameCount": 4,
           "decodedFrames": 4,
-          "frameDecodeMedianMs": 2.3999999999068677,
-          "frameDecodeP95Ms": 2.6999999997206032,
+          "frameDecodeMedianMs": 2,
+          "frameDecodeP95Ms": 4.2000000001862645,
           "frameDecodeMs": [
+            1.3999999999068677,
+            1.3999999999068677,
             2,
-            2.1000000000931323,
-            2.3999999999068677,
-            2.6999999997206032
+            4.2000000001862645
           ]
         }
       }
@@ -450,8 +450,8 @@
       "browserMeasure": {
         "width": 2048,
         "height": 512,
-        "fetchDecodeMedianMs": 24.199999999720603,
-        "fetchDecodeP95Ms": 26.700000000186265,
+        "fetchDecodeMedianMs": 24,
+        "fetchDecodeP95Ms": 25.899999999906868,
         "repetitions": 7,
         "decoder": {
           "supported": false,
@@ -474,8 +474,8 @@
       "browserMeasure": {
         "width": 2048,
         "height": 512,
-        "fetchDecodeMedianMs": 17.800000000279397,
-        "fetchDecodeP95Ms": 21.100000000093132,
+        "fetchDecodeMedianMs": 15.399999999906868,
+        "fetchDecodeP95Ms": 21.600000000093132,
         "repetitions": 7,
         "decoder": {
           "supported": false,
@@ -498,8 +498,8 @@
       "browserMeasure": {
         "width": 2048,
         "height": 512,
-        "fetchDecodeMedianMs": 17.799999999813735,
-        "fetchDecodeP95Ms": 19.5,
+        "fetchDecodeMedianMs": 19,
+        "fetchDecodeP95Ms": 26.300000000279397,
         "repetitions": 7,
         "decoder": {
           "supported": false,
@@ -522,8 +522,8 @@
       "browserMeasure": {
         "width": 2048,
         "height": 512,
-        "fetchDecodeMedianMs": 16.700000000186265,
-        "fetchDecodeP95Ms": 21.899999999906868,
+        "fetchDecodeMedianMs": 15.5,
+        "fetchDecodeP95Ms": 19.200000000186265,
         "repetitions": 7,
         "decoder": {
           "supported": false,
@@ -562,9 +562,9 @@
     "animatedWebp": {
       "path": "assets/animation-pilot/v2/animated/ew-0074-512-q82-one-shot.webp",
       "bytes": 71076,
-      "firstFrameFetchDecodeMedianMs": 11,
-      "frameDecodeMedianMs": 7.599999999627471,
-      "frameDecodeP95Ms": 7.7000000001862645,
+      "firstFrameFetchDecodeMedianMs": 10.400000000372529,
+      "frameDecodeMedianMs": 8.299999999813735,
+      "frameDecodeP95Ms": 8.400000000372529,
       "decodedFrameMiB": 1,
       "allFramesDecodedUpperBoundMiB": 4,
       "loopCount": 1,
@@ -578,7 +578,7 @@
     "cssSprite": {
       "path": "assets/animation-pilot/v2/sprites/ew-0074-4frame-sprite.webp",
       "bytes": 68544,
-      "firstFrameFetchDecodeMedianMs": 24.199999999720603,
+      "firstFrameFetchDecodeMedianMs": 24,
       "decodedImageMiB": 4,
       "frameCount": 4,
       "loopCount": 1,
@@ -598,17 +598,17 @@
   },
   "payload": {
     "uniqueRuntimeResourceCount": 23,
-    "uniqueRuntimeBytes": 578664,
+    "uniqueRuntimeBytes": 581340,
     "storedRasterBytesAcrossAllSizes": 351542,
     "storedSpriteBytes": 137326,
-    "approvedPosterBytes": 45294,
-    "generatedPosterBytes": 44502,
+    "approvedPosterBytes": 50792,
+    "generatedPosterBytes": 41680,
     "selectedRasterBytesAt240CssPxDpr2": 185850,
     "selectedRasterBytesAt240CssPxDpr4": 236858,
     "retainedFramePngCount": 29,
     "retainedFramePngBytes": 3914300,
     "retainedStoryboardPngCount": 10,
     "retainedStoryboardPngBytes": 11252658,
-    "fullDevImageBytes": 15745622
+    "fullDevImageBytes": 15748298
   }
 }

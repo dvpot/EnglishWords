@@ -15,13 +15,13 @@ import {
 
 const root = resolve(new URL('..', import.meta.url).pathname);
 const originalBatch = JSON.parse(readFileSync(resolve(root, 'assets/batches/B13/v1/manifest.json'), 'utf8'));
-const originalProduction = JSON.parse(readFileSync(resolve(root, 'data/content/assets-v1.json'), 'utf8'));
+const productionAtB13Import = JSON.parse(readFileSync(resolve(root, 'assets/batches/B14/v1/qa/pre-b14-production-manifest.json'), 'utf8'));
 const originalBaseline = JSON.parse(readFileSync(resolve(root, 'assets/batches/B13/v1/qa/pre-b13-production-manifest.json'), 'utf8'));
 
 function makeFixture(imported = false) {
   const manifest = structuredClone(originalBatch);
   const baselineManifest = structuredClone(originalBaseline);
-  const productionManifest = structuredClone(originalProduction);
+  const productionManifest = structuredClone(productionAtB13Import);
   const decisions = B13_IDS.map((id) => ({ id, webpSha256: B13_CANDIDATE_SHA256[id] }));
 
   manifest.independentReview = {

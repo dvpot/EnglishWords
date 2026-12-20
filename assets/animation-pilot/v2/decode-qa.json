@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:23:35.155Z",
+  "generatedAt": "2026-12-20T18:11:42.431Z",
   "browser": {
     "engine": "Chromium",
     "version": "160.0.8195.19",
@@ -21,9 +21,9 @@
         1000
       ],
       "decodedFrames": 5,
-      "firstFrameDecodeMs": 13.300000000279397,
-      "frameDecodeMedianMs": 2.3000000002793968,
-      "frameDecodeP95Ms": 5.899999999906868,
+      "firstFrameDecodeMs": 10.799999999813735,
+      "frameDecodeMedianMs": 1.6999999997206032,
+      "frameDecodeP95Ms": 4.599999999627471,
       "supported": true
     },
     {
@@ -40,9 +40,9 @@
         1000
       ],
       "decodedFrames": 5,
-      "firstFrameDecodeMs": 15.299999999813735,
-      "frameDecodeMedianMs": 3.5,
-      "frameDecodeP95Ms": 8.399999999906868,
+      "firstFrameDecodeMs": 12.399999999906868,
+      "frameDecodeMedianMs": 2.3999999999068677,
+      "frameDecodeP95Ms": 6,
       "supported": true
     },
     {
@@ -59,9 +59,9 @@
         1000
       ],
       "decodedFrames": 5,
-      "firstFrameDecodeMs": 16.399999999906868,
-      "frameDecodeMedianMs": 6.5,
-      "frameDecodeP95Ms": 14.300000000279397,
+      "firstFrameDecodeMs": 13.800000000279397,
+      "frameDecodeMedianMs": 5.5,
+      "frameDecodeP95Ms": 12.100000000093132,
       "supported": true
     },
     {
@@ -77,9 +77,9 @@
         1400
       ],
       "decodedFrames": 4,
-      "firstFrameDecodeMs": 11,
-      "frameDecodeMedianMs": 7.599999999627471,
-      "frameDecodeP95Ms": 7.7000000001862645,
+      "firstFrameDecodeMs": 10.400000000372529,
+      "frameDecodeMedianMs": 8.299999999813735,
+      "frameDecodeP95Ms": 8.400000000372529,
       "supported": true
     },
     {
@@ -95,9 +95,9 @@
         350
       ],
       "decodedFrames": 4,
-      "firstFrameDecodeMs": 9.600000000093132,
-      "frameDecodeMedianMs": 5.7999999998137355,
-      "frameDecodeP95Ms": 5.7999999998137355,
+      "firstFrameDecodeMs": 7.599999999627471,
+      "frameDecodeMedianMs": 4.800000000279397,
+      "frameDecodeP95Ms": 5.199999999720603,
       "supported": true
     },
     {
@@ -113,9 +113,9 @@
         1400
       ],
       "decodedFrames": 4,
-      "firstFrameDecodeMs": 8,
-      "frameDecodeMedianMs": 5,
-      "frameDecodeP95Ms": 9,
+      "firstFrameDecodeMs": 6.800000000279397,
+      "frameDecodeMedianMs": 4,
+      "frameDecodeP95Ms": 6,
       "supported": true
     },
     {
@@ -131,9 +131,9 @@
         1200
       ],
       "decodedFrames": 4,
-      "firstFrameDecodeMs": 9.200000000186265,
-      "frameDecodeMedianMs": 2.5,
-      "frameDecodeP95Ms": 2.8999999999068677,
+      "firstFrameDecodeMs": 11.100000000093132,
+      "frameDecodeMedianMs": 1.6000000000931323,
+      "frameDecodeP95Ms": 2.6999999997206032,
       "supported": true
     },
     {
@@ -149,9 +149,9 @@
         1200
       ],
       "decodedFrames": 4,
-      "firstFrameDecodeMs": 15.299999999813735,
-      "frameDecodeMedianMs": 3.7000000001862645,
-      "frameDecodeP95Ms": 5.699999999720603,
+      "firstFrameDecodeMs": 13.300000000279397,
+      "frameDecodeMedianMs": 5.400000000372529,
+      "frameDecodeP95Ms": 8.600000000093132,
       "supported": true
     },
     {
@@ -167,9 +167,9 @@
         1200
       ],
       "decodedFrames": 4,
-      "firstFrameDecodeMs": 18.700000000186265,
-      "frameDecodeMedianMs": 9.600000000093132,
-      "frameDecodeP95Ms": 13.399999999906868,
+      "firstFrameDecodeMs": 16.800000000279397,
+      "frameDecodeMedianMs": 9.100000000093132,
+      "frameDecodeP95Ms": 14.400000000372529,
       "supported": true
     },
     {
@@ -185,9 +185,9 @@
         1400
       ],
       "decodedFrames": 4,
-      "firstFrameDecodeMs": 9.200000000186265,
-      "frameDecodeMedianMs": 2.3999999999068677,
-      "frameDecodeP95Ms": 2.6999999997206032,
+      "firstFrameDecodeMs": 12,
+      "frameDecodeMedianMs": 2,
+      "frameDecodeP95Ms": 4.2000000001862645,
       "supported": true
     }
   ]

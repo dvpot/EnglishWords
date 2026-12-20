@@ -1,6 +1,6 @@
 {
   "task": "Task 002C-A",
-  "generatedAt": "2026-12-16T17:38:38.374Z",
+  "generatedAt": "2026-12-20T18:22:14.123Z",
   "browser": {
     "engine": "Chromium",
     "version": "160.0.8195.19"
@@ -56,14 +56,14 @@
           "height": 23.1875
         }
       },
-      "request": "http://127.0.0.1:44785/assets/animation-pilot/v1/benchmark/animated/ew-0040-768-q82-8fps-pause2s.webp"
+      "request": "http://127.0.0.1:45703/assets/animation-pilot/v1/benchmark/animated/ew-0040-768-q82-8fps-pause2s.webp"
     },
     {
       "name": "pause-replay-stop-and-svg-composition",
       "passed": true
     },
     {
-      "name": "static-only-and-missing-artwork-fallback",
+      "name": "static-only-production-poster-and-no-animation-request",
       "passed": true
     },
     {

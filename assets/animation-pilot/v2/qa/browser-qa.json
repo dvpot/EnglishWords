@@ -1,7 +1,7 @@
 {
   "task": "Task 002C-A",
   "revision": "v2",
-  "generatedAt": "2026-12-18T08:58:05.550Z",
+  "generatedAt": "2026-12-20T18:22:55.863Z",
   "browser": {
     "engine": "Chromium",
     "version": "160.0.8195.19"
@@ -417,18 +417,18 @@
   "totalBrowserErrors": 0,
   "expectedNetworkFailureEvents": [
     {
-      "url": "http://127.0.0.1:36933/assets/animation-pilot/v2/animated/ew-0149-512-q82-one-shot.webp",
+      "url": "http://127.0.0.1:43043/assets/animation-pilot/v2/animated/ew-0149-512-q82-one-shot.webp",
       "reason": "net::ERR_ABORTED"
     },
     {
-      "url": "http://127.0.0.1:36933/assets/animation-pilot/v2/animated/ew-0149-512-q82-one-shot.webp",
+      "url": "http://127.0.0.1:43043/assets/animation-pilot/v2/animated/ew-0149-512-q82-one-shot.webp",
       "reason": "net::ERR_FAILED"
     },
     {
       "console": "Failed to load resource: net::ERR_FAILED"
     },
     {
-      "url": "http://127.0.0.1:36933/assets/animation-pilot/v2/animated/ew-0149-512-q82-one-shot.webp",
+      "url": "http://127.0.0.1:43043/assets/animation-pilot/v2/animated/ew-0149-512-q82-one-shot.webp",
       "reason": "net::ERR_FAILED"
     },
     {

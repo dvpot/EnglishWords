@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { resolveGeneratedEntryStatus } from './animation-pilot-v2-status.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = (path) => JSON.parse(readFileSync(resolve(root, path), 'utf8'));
@@ -26,6 +27,8 @@ const build = readJson('assets/animation-pilot/v2/asset-build.json').entries;
 const configDoc = readJson('assets/animation-pilot/v2/scene-config.json');
 const configs = new Map(configDoc.scenes.map((scene) => [scene.id, scene]));
 const prompts = readJson('assets/animation-pilot/v2/generation-prompts.json').attempts;
+const previousManifest = readJson('assets/animation-pilot/v2/manifest.json');
+const previousEntries = new Map(previousManifest.entries.map((entry) => [entry.id, entry]));
 const pilotIds = ['ew-0040', 'ew-0042', 'ew-0074', 'ew-0087', 'ew-0089', 'ew-0093', 'ew-0119', 'ew-0133', 'ew-0149'];
 const statusById = new Map([
   ['ew-0040', 'candidate-animation'],
@@ -58,8 +61,15 @@ function resource(record, extra = {}) {
 function buildEntry(id) {
   const word = catalog.get(id);
   const config = configs.get(id);
-  const status = statusById.get(id);
-  if (!word || !config || !status) throw new Error(`${id}: missing canonical catalog/config/status`);
+  const generatedStatus = statusById.get(id);
+  if (!word || !config || !generatedStatus) throw new Error(`${id}: missing canonical catalog/config/status`);
+  const previousEntry = previousEntries.get(id);
+  const resolvedStatus = resolveGeneratedEntryStatus(previousEntry, {
+    status: generatedStatus,
+    reason: decisions[id],
+  });
+  if (resolvedStatus.preservePrevious) return structuredClone(previousEntry);
+  const { status, reason } = resolvedStatus;
   const approved = production.get(id);
   const generated = build[id];
   let poster;
@@ -113,7 +123,7 @@ function buildEntry(id) {
       sourceFrames: frameSources.map(({ path, sha256: digest, bytes, width, height }) => ({ path, sha256: digest, bytes, width, height })) };
   }
 
-  return { id, lemma: word.lemma, meaningRu: word.meaning.ru, status, reason: decisions[id],
+  return { id, lemma: word.lemma, meaningRu: word.meaning.ru, status, reason,
     poster, sceneId: config.sceneId, sceneRevision: config.revision, sceneConfigSha256: sha256(Buffer.from(stableStringify(config))),
     sceneConfigPath: 'assets/animation-pilot/v2/scene-config.json', sourceArtworkPath: config.sourceArtworkPath ?? null,
     sourceArtworkSha256: config.sourceArtworkPath ? hashFile(config.sourceArtworkPath) : null,

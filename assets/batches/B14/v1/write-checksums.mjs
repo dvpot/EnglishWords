@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -16,9 +16,14 @@ const paths = new Set([
   'assets/batches/B14/v1/write-checksums.mjs',
   'assets/batches/B14/v1/qa/browser-qa.mjs',
   'assets/batches/B14/v1/verify-candidates.mjs',
+  'assets/batches/B14/v1/b14-lifecycle.mjs',
+  'assets/batches/B14/v1/record-import-state.mjs',
   'assets/batches/B14/v1/qa/preparation-results.json',
   'assets/batches/B14/v1/qa/browser-results.json',
   'assets/batches/B14/v1/qa/pre-b14-production-manifest.json',
+  'assets/batches/B14/v1/qa/pre-import-manifest.json',
+  'assets/batches/B14/v1/qa/pre-import-SHA256SUMS',
+  'assets/batches/B14/v1/qa/pre-b14-animations-v1.json',
   'assets/batches/B14/v1/manifest.json',
   'assets/batches/B14/v1/provenance.json',
   'assets/pilot/v1/master/ew-0143.png',
@@ -29,7 +34,12 @@ const paths = new Set([
   'docs/content/B14_POSITION.md',
   'docs/content/B14_ANIMATION_ASSESSMENT.md',
   'docs/content/B14_REVIEW.md',
+  'docs/content/B14_OWNER_DECISION.md',
+  'codex/reviews/002b-b14-static-review.md',
+  'tests/b14-lifecycle.test.mjs',
 ]);
+const lifecycleAudit = 'assets/batches/B14/v1/qa/lifecycle-post-import.json';
+if (existsSync(resolve(root, lifecycleAudit))) paths.add(lifecycleAudit);
 
 const lines = [...paths]
   .map((path) => `${createHash('sha256').update(readFileSync(resolve(root, path))).digest('hex')}  ${path}`)

@@ -1,6 +1,6 @@
 # Производство иллюстраций — Task 002B
 
-Статус на 19.12.2026: B13 импортирована и прошла независимый post-import Review ACCEPT 9/9; владелец разрешил активировать B14 в [PR #2 comment 7867294988](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7867294988). B14 position подготовлена к независимому Review: девять static candidates `ew-0141`, `ew-0142`, `ew-0144`–`ew-0150`; `ew-0143 under` уже утверждён в пилоте. Полный локальный `npm run check` прошёл; GitHub Push CI #332 и PR CI #333 успешны на Node 26.15.0, commit `c76909c0bc6466e4d938ac89b0c9132a2ca58fc3`. Подробности: [задание B14](../../codex/tasks/002b-b14-position.md), [brief](B14_POSITION.md), [Review package](B14_REVIEW.md), [оценка анимации](B14_ANIMATION_ASSESSMENT.md) и [отчёт](../../codex/reports/002b-b14.md). Production manifest — 141 approved / 9 planned; до отдельного SHA-bound решения владельца кандидаты остаются вне `app/public`. Публикация требует отдельного разрешения владельца. Состав и группы ID берутся из `starter-v1.json` и `data/content/production-batches-v1.json`.
+Текущая контрольная точка на 21.12.2026 UTC: B14 v1 утверждена владельцем по точным SHA из Review ([PR #2 comment 7891562691](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7891562691)), dry-run и импорт 9/9 завершены, повторный import подтвердил идемпотентность. Production manifest — **150 approved / 0 planned**. B14-T01 lifecycle verifier исправлен с сохранением исторических контрольных сумм; регрессионные тесты добавлены. Проверка охватывает 150 static WebP и сохранность прежних ресурсов и двух SVG-анимаций. Итоговый post-import Review ChatGPT ожидается; merge/release/deploy и публикация не выполняются. См. [задачу B14](../../codex/tasks/002b-b14-position.md), [Review package](B14_REVIEW.md), [решение владельца](B14_OWNER_DECISION.md), [итоговый отчёт производства](../../codex/reports/002-content-production-final.md) и [пакет итогового Review](../../codex/reviews/002b-b14-import-review.md). Состав и группы ID берутся из `starter-v1.json` и `data/content/production-batches-v1.json`.
 
 ## Этапы
 1. Решение владельца об утверждении общего стиля Visual Style v1 записано в `docs/content/IMAGE_STYLE_GUIDE.md` и Task 002.
@@ -27,6 +27,10 @@
 | B12 | colors | 9 | 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0129, 0130 |
 | B13 | numbers | 9 | 0131, 0132, 0134, 0135, 0136, 0137, 0138, 0139, 0140 |
 | B14 | position | 9 | 0141, 0142, 0144, 0145, 0146, 0147, 0148, 0149, 0150 |
+
+## Итоговая контрольная точка — B14 импортирована (21.12.2026 UTC)
+
+B14 v1 утверждена владельцем по девяти точным SHA ([PR #2 comment 7891562691](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7891562691)). Dry-run, штатный импорт и повторный запуск выполнены; результат — 150 approved / 0 planned. Lifecycle-aware verifier исправлен, сохранены исторические контрольные суммы, добавлены регрессионные тесты. Проверены все production WebP, прежние 141 ресурсы, две SVG-анимации и их posters. Независимый post-import Review ChatGPT ожидается; итоговые check/CI и exact HEAD записываются в [отчёт](../../codex/reports/002-content-production-final.md). PR #2 остаётся draft; merge/release/deploy/публикации нет.
 
 Контроль покрытия: 8 эталонов + 142 последующих = 150 уникальных ID. Машинная проекция соответствует таблице; P02 и preflight P03 приняты. После импорта B07 v1: 75 approved, 75 planned; все 66 предыдущих approved rows сохранены. Task 002C-A/B и post-import Review B06 завершены; CI push #214 / PR #215 успешны. B07 v1 принята после импорта; активна B08. Для каждого ID статический ресурс обязателен, динамика — только при обоснованной пользе и в границах соответствующего решения.
 

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "kind": "approved-animation-manifest",
+  "staticManifestSha256": "ccdc8f1bd37b271307ededd334faf9a517da4fc21457560febc80f59ff17c49e",
+  "entries": [
+    {
+      "candidateId": "ew-0040",
+      "lemma": "clock",
+      "meaningRu": "часы",
+      "status": "approved",
+      "scene": {
+        "id": "clock-tick-v2",
+        "revision": "2.1.0"
+      },
+      "poster": {
+        "path": "assets/vocabulary/ew-0040.webp",
+        "sha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+        "width": 512,
+        "height": 512
+      },
+      "animation": {
+        "path": "assets/animations/ew-0040-clock.svg",
+        "format": "image/svg+xml",
+        "sha256": "932e722d3689c5c19fa2256689e7b228ac02f0dd5bc1607a40dfc245dcb2f6e9",
+        "bytes": 792,
+        "width": 512,
+        "height": 512
+      },
+      "timeline": {
+        "autoplayDelayMs": 400,
+        "transitionDurationMs": 1000,
+        "terminalHoldMs": 1000,
+        "loopCount": 1,
+        "repeatPolicy": "Один автоматический проход; затем финальное состояние сохраняется. Автоматического цикла нет; Replay доступен по нажатию."
+      },
+      "review": {
+        "result": "ACCEPT",
+        "path": "codex/reviews/002c-b-svg-review.md"
+      },
+      "ownerApproval": {
+        "documentPath": "docs/content/ANIMATION_OWNER_DECISION.md",
+        "acceptedOn": "2026-12-17",
+        "candidateSha256": "932e722d3689c5c19fa2256689e7b228ac02f0dd5bc1607a40dfc245dcb2f6e9"
+      }
+    },
+    {
+      "candidateId": "ew-0133",
+      "lemma": "three",
+      "meaningRu": "три",
+      "status": "approved",
+      "scene": {
+        "id": "three-count-v2",
+        "revision": "2.0.0"
+      },
+      "poster": {
+        "path": "assets/vocabulary/ew-0133.webp",
+        "sha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+        "width": 512,
+        "height": 512
+      },
+      "animation": {
+        "path": "assets/animations/ew-0133-three.svg",
+        "format": "image/svg+xml",
+        "sha256": "b4e2e4aa74302ab995acffdd50167366b2ac1de2b4a86a8dde12889c14631a77",
+        "bytes": 1467,
+        "width": 512,
+        "height": 512
+      },
+      "timeline": {
+        "autoplayDelayMs": 400,
+        "transitionDurationMs": 1200,
+        "terminalHoldMs": 1200,
+        "loopCount": 1,
+        "repeatPolicy": "Один автоматический проход; три рамки остаются видимыми. Автоматического цикла нет; Replay доступен по нажатию."
+      },
+      "review": {
+        "result": "ACCEPT",
+        "path": "codex/reviews/002c-b-svg-review.md"
+      },
+      "ownerApproval": {
+        "documentPath": "docs/content/ANIMATION_OWNER_DECISION.md",
+        "acceptedOn": "2026-12-17",
+        "candidateSha256": "b4e2e4aa74302ab995acffdd50167366b2ac1de2b4a86a8dde12889c14631a77"
+      }
+    }
+  ]
+}

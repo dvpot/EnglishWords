@@ -5,10 +5,10 @@
   "generatedAt": "2026-12-17T00:00:00Z",
   "lifecycle": "Только dev; не утверждено для production; все кандидаты вне app/public.",
   "baseline": {
-    "approvedStaticCount": 141,
-    "plannedCount": 9,
+    "approvedStaticCount": 150,
+    "plannedCount": 0,
     "pilotRosterCount": 9,
-    "staticManifestSha256": "ccdc8f1bd37b271307ededd334faf9a517da4fc21457560febc80f59ff17c49e",
+    "staticManifestSha256": "902706b826612dc17b912728687b2a990ec26b8b6726a877b0325ef1c6b443f1",
     "approvedStaticResourcesUnchanged": true
   },
   "budgets": {
@@ -878,15 +878,15 @@
       "status": "candidate-animation",
       "reason": "Кандидат: исходный сгенерированный красный мяч перемещается относительно неподвижной платформы; второй storyboard отклонён из-за подмены мяча яблоком.",
       "poster": {
-        "authority": "generated-candidate",
-        "path": "assets/animation-pilot/v2/posters/ew-0149.webp",
-        "sha256": "9321c089ebd6fe6c3a103a489a61f4226dafa8f6e5c9053facd44af4ca5f62ae",
-        "bytes": 2822,
+        "authority": "approved-production",
+        "path": "app/public/assets/vocabulary/ew-0149.webp",
+        "sha256": "3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca",
+        "bytes": 5498,
         "width": 512,
         "height": 512,
         "sourceArtworkPath": "assets/animation-pilot/v2/source/attempt-1/ew-0149-storyboard.png",
         "sourceArtworkSha256": "e9b7ad57645a6999c60c252a812e5b70a0c5b55f16d0ce8f016a44b6fa9f7fa4",
-        "revision": "1.0.0"
+        "revision": "approved-static-v1"
       },
       "sceneId": "up-ball-translation-v1",
       "sceneRevision": "1.0.0",
