@@ -1,12 +1,23 @@
 # EnglishWords — правила для AI-агентов
 
-## Язык (обязательное требование владельца)
-- Codex и ChatGPT общаются с владельцем **на русском языке**: ответы, вопросы, объяснения, промежуточные результаты и итоговые отчёты.
-- Вся авторская документация проекта в GitHub (README, docs, задания, отчёты, review, ADR), описания Issue и PR, сообщения новых коммитов — на русском языке.
-- Имена файлов, идентификаторы, API, код, команды, журналы и машинные форматы сохраняют оригинальный технический язык. Английские учебные слова, примеры и промпты генерации изображений остаются на английском, русские переводы — на русском. Сторонний оригинальный SDK reference и лицензии не переводить вместо оригинала.
-- Перевод старой документации не должен менять смысл, исторические результаты, ссылки, SHA, критерии или правила безопасности. Не выдавать перевод за новое выполнение работы.
+## Язык и документация
 
-## Работа
-Перед изменениями читать README.md, docs/WORKFLOW.md, docs/ROADMAP.md, docs/ARCHITECTURE.md, docs/DATA_MIGRATION.md, docs/TELEGRAM_SERVERLESS.md и активное задание. Для контента читать docs/content/CONTENT_STRATEGY.md, IMAGE_STYLE_GUIDE.md, CONTENT_PIPELINE.md, REFERENCE_PROMPTS.md и data/content/PRONUNCIATION_ATTRIBUTION.md.
-Источник истины — dvpot/EnglishWords, main. Работать в отдельной ветке через PR, синхронизировать GitHub, не перезаписывать чужие изменения, не делать force-push. Не включать приватный код других проектов. Не заявлять о невыполненных проверках. Не хранить секреты и личные данные в репозитории. Тесты вне tgcloud/. Не публиковать в Telegram без отдельного разрешения владельца и проверенного App ID, payload и preflight.
-Task 001 принят и объединён в main; Task 002A, pilot, B01–B14 и Task 002C-A/B приняты по производству статического контента. Владелец утвердил B14 v1 целиком по SHA из Review в PR #2 comment [7891562691](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7891562691). B14-T01 устранён lifecycle-aware verifier-ом с regression tests и сохранением исторических checksum snapshots. Штатный dry-run/import/repeat завершены 9/9; production manifest — **150 approved / 0 planned**. Проверены 150 static assets, сохранность прежних 141 изображений, двух SVG-анимаций и poster-файлов. Полный `npm run check`, CI и итоговый независимый Review задокументированы в [итоговом отчёте](codex/reports/002-content-production-final.md) и [пакете Review](codex/reviews/002b-b14-import-review.md). `ew-0133 three` и его SVG неизменны; B11 Animated WebP `fast/slow` остаются вне production до отдельной поддержки схемы/runtime. PR #2 open/draft; итоговый post-import Review ожидается; merge/release/deploy и Telegram publication не выполнялись.
+- Общаться с владельцем и писать авторскую документацию проекта по-русски.
+- Сохранять технический язык кода, API, имён, команд, логов и машинных форматов; английские учебные примеры и оригинальный сторонний SDK reference не переводить.
+- Переводить существующие документы без изменения исходного смысла, результатов, ссылок, SHA, критериев и ограничений.
+
+## Работа с репозиторием
+
+- Перед изменениями прочитать README.md, docs/WORKFLOW.md, docs/ROADMAP.md, docs/ARCHITECTURE.md, docs/DATA_MIGRATION.md, docs/TELEGRAM_SERVERLESS.md и текущее задание. Для работы с контентом также прочитать правила и атрибуцию из docs/content/ и data/content/.
+- Источник истины — dvpot/EnglishWords, main. Работать в ветке через PR, сверять актуальные GitHub HEAD и CI, не перезаписывать чужие изменения и не делать force-push.
+- В репозитории не хранить секреты, личные данные, генерируемую сборку или приватный код других проектов. Тесты и вспомогательные файлы размещать вне tgcloud/.
+- Записывать только реально выполненные проверки и решения. Команды Telegram Serverless, которые могут затронуть настоящую БД или вызвать Bot API, не запускать без отдельного разрешения.
+
+## Текущий статус
+
+- Task 001 принят и объединён в main.
+- Статический контент Task 002: 150/150 IPA с источниками и 150/150 approved иллюстраций. Итоговый B14 post-import Review — ACCEPT 9/9 на HEAD 075b1e6, PR #2 comment [7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814).
+- Остатки Task 002C описаны в Roadmap и отчёте закрытия: импортированные SVG ещё не подключены к runtime; B11 Animated WebP fast/slow остаются вне production до поддержки схемы и runtime.
+- Task 003 подробно специфицирован, но не активирован. Не начинать реализацию до отдельного решения владельца.
+
+Подробные текущие статусы: [ROADMAP](docs/ROADMAP.md), [WORKFLOW](docs/WORKFLOW.md), [отчёт закрытия Task 002](codex/reports/002-final-closure.md), [спецификация Task 003](codex/tasks/003-telegram-progress.md).

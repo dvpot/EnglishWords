@@ -1,7 +1,7 @@
 # Итоговый отчёт производства иллюстраций — Task 002
 
 **Дата:** 21.12.2026 UTC.
-**Статус:** все 150 статических иллюстраций утверждены и находятся в production manifest; независимый итоговый post-import Review ChatGPT ожидается.
+**Статус:** статическое производство завершено; post-import Review B14 — ACCEPT 9/9 на exact HEAD 075b1e635ea6616801106b319cd6d914631989af, [PR #2 comment 7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814).
 **Production manifest:** 150 `approved` / 0 `planned`.
 
 ## B14 approval и импорт
@@ -47,6 +47,10 @@ Production animation manifest сохранил прежние `entries`. Поб�
 
 Подробные выводы по B14 и материалы независимой визуальной проверки: [B14 Review package](../../docs/content/B14_REVIEW.md), [отчёт B14](002b-b14.md), [решение владельца](../../docs/content/B14_OWNER_DECISION.md) и [запрос итогового post-import Review](../reviews/002b-b14-import-review.md).
 
-## Release boundary
+## Итоговый Review и release boundary
 
-PR #2 остаётся open/draft. Merge, Release, Deploy и публикация в Telegram не выполнялись. До независимого итогового Review и отдельного разрешения владельца production release не запускать.
+Итоговый post-import Review B14 завершён ACCEPT 9/9 на exact HEAD 075b1e635ea6616801106b319cd6d914631989af. Решение и сверки reviewer зафиксированы в [PR #2 comment 7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814). Reviewer подтвердил 9/9 byte matches, прежние 141 static assets, manifest SHA, lifecycle guards и CI #338/#339 success. Полный локальный повтор Review не запускался; приняты сохранённые 119/119 результаты, audit и CI.
+
+Статика Task 002 принята. Imported SVG остаются без app runtime, B11 Animated WebP fast/slow остаются вне production schema/runtime. Их продолжение вынесено в отдельные будущие задания и не входит в завершение статического производства.
+
+PR #2 остаётся open до итоговой приёмки всей обновлённой редакции PR. Локальная payload validation и зелёный CI сами по себе не разрешают Merge, Release, Deploy, миграцию или публикацию в Telegram.
