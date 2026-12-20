@@ -22,3 +22,8 @@
 - Task 003 не включает motion. SVG `ew-0040`/`ew-0133` runtime и B11 Animated WebP `fast/slow` остаются отдельными animation gates.
 
 Подробные статусы: [ROADMAP](docs/ROADMAP.md), [WORKFLOW](docs/WORKFLOW.md) и [архитектура](docs/ARCHITECTURE.md).
+
+
+## Актуальная контрольная точка — Task 004
+
+Task 003 закрыт в локальном scope, PR #3 merged (`77701e3a230bf45bde86fdf2e4ff5a85dfae844f`). Task 004 активирован владельцем, ветка `task/004-learning-modes`, спецификация `codex/tasks/004-learning-modes.md`. Учебные режимы и animation runtime входят в Task 004; Animated WebP import требует SHA-bound Review. Эта контрольная точка заменяет прежние статусы. Production privacy, account-switch и remote QA остаются gates; внешние действия требуют отдельного разрешения.
