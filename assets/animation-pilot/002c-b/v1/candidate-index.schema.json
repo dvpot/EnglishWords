@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://englishwords.invalid/schemas/002c-b-candidate-index-v1.json",
+  "title": "Индекс исходных SVG-анимаций 002C-B и их production-импортов",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "kind",
+    "task",
+    "status",
+    "baselineStaticManifestSha256",
+    "approvedStaticCount",
+    "plannedCount",
+    "entries"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "kind": {
+      "const": "candidate-index"
+    },
+    "task": {
+      "const": "Task 002C-B"
+    },
+    "status": {
+      "const": "reviewed sources; exact candidates approved and imported separately"
+    },
+    "baselineStaticManifestSha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "approvedStaticCount": { "type": "integer", "minimum": 0 },
+    "plannedCount": { "type": "integer", "minimum": 0 },
+    "entries": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "candidateId",
+          "lemma",
+          "meaningRu",
+          "sceneId",
+          "sceneRevision",
+          "manifestPath",
+          "manifestSha256",
+          "provenancePath",
+          "provenanceSha256",
+          "candidatePath",
+          "candidateSha256",
+          "posterPath",
+          "posterSha256"
+        ],
+        "properties": {
+          "candidateId": {
+            "enum": [
+              "ew-0040",
+              "ew-0133"
+            ]
+          },
+          "lemma": {
+            "enum": [
+              "clock",
+              "three"
+            ]
+          },
+          "meaningRu": {
+            "enum": [
+              "часы",
+              "три"
+            ]
+          },
+          "sceneId": {
+            "enum": [
+              "clock-tick-v2",
+              "three-count-v2"
+            ]
+          },
+          "sceneRevision": {
+            "enum": [
+              "2.1.0",
+              "2.0.0"
+            ]
+          },
+          "manifestPath": {
+            "enum": [
+              "assets/animation-pilot/002c-b/v1/ew-0040-clock/manifest.json",
+              "assets/animation-pilot/002c-b/v1/ew-0133-three/manifest.json"
+            ]
+          },
+          "manifestSha256": {
+            "$ref": "#/$defs/sha256"
+          },
+          "provenancePath": {
+            "enum": [
+              "assets/animation-pilot/002c-b/v1/ew-0040-clock/provenance.json",
+              "assets/animation-pilot/002c-b/v1/ew-0133-three/provenance.json"
+            ]
+          },
+          "provenanceSha256": {
+            "$ref": "#/$defs/sha256"
+          },
+          "candidatePath": {
+            "enum": [
+              "assets/animation-pilot/002c-b/v1/ew-0040-clock/clock-tick.svg",
+              "assets/animation-pilot/002c-b/v1/ew-0133-three/three-count.svg"
+            ]
+          },
+          "candidateSha256": {
+            "$ref": "#/$defs/sha256"
+          },
+          "posterPath": {
+            "enum": [
+              "app/public/assets/vocabulary/ew-0040.webp",
+              "app/public/assets/vocabulary/ew-0133.webp"
+            ]
+          },
+          "posterSha256": {
+            "$ref": "#/$defs/sha256"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="presentation" aria-hidden="true" focusable="false" class="ew-svg-scene ew-svg-scene--go" data-scene-id="ew-0071-go-v1">
+  <style>
+    .motion { transform: translateX(0); }
+    .is-playing .motion { animation: ew-go-travel 1500ms cubic-bezier(.2,.65,.35,1) 1 forwards; }
+    @keyframes ew-go-travel { to { transform: translateX(145px); } }
+    @media (prefers-reduced-motion: reduce) { .is-playing .motion { animation: none !important; transform: none; } }
+  </style>
+  <rect width="512" height="512" fill="#F7F8FA" />
+  <path d="M34 414H478" fill="none" stroke="#C8CDD3" stroke-width="5" stroke-linecap="round" />
+  <g transform="translate(73 255)">
+    <path d="M0 69 63 20l63 49v86H0z" fill="#F0D5B6" stroke="#344054" stroke-width="7" stroke-linejoin="round" />
+    <path d="m-7 72 70-57 70 57" fill="none" stroke="#C97552" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M48 105h29v50H48z" fill="#638875" stroke="#344054" stroke-width="5" />
+    <path d="M15 89h24v23H15z" fill="#CFE5F3" stroke="#344054" stroke-width="4" />
+  </g>
+  <g transform="translate(394 244)">
+    <path d="M0 78h91v84H0z" fill="#F1D7B9" stroke="#344054" stroke-width="7" />
+    <path d="m-12 81 57-58 58 58" fill="#D17D5B" stroke="#344054" stroke-width="7" stroke-linejoin="round" />
+    <path d="M35 113h22v49H35z" fill="#638875" stroke="#344054" stroke-width="5" />
+    <path d="M14 96h18v18H14zM62 96h18v18H62z" fill="#CFE5F3" stroke="#344054" stroke-width="4" />
+    <path d="M47 23V-3" stroke="#344054" stroke-width="5" stroke-linecap="round" />
+    <path d="M49-1h31v18H49z" fill="#D77857" stroke="#344054" stroke-width="4" stroke-linejoin="round" />
+  </g>
+  <g class="motion" transform="translate(0 0)">
+    <g transform="translate(196 326)">
+      <circle cx="0" cy="0" r="19" fill="#E9B999" stroke="#344054" stroke-width="6" />
+      <path d="M-18-3c2-17 10-25 20-25 11 0 18 8 18 18-9-5-19-6-38 7z" fill="#5A463E" stroke="#344054" stroke-width="5" stroke-linejoin="round" />
+      <path d="M0 22v53" stroke="#4F897F" stroke-width="25" stroke-linecap="round" />
+      <path d="m-1 72-19 36M4 72l21 30" stroke="#344054" stroke-width="11" stroke-linecap="round" />
+      <path d="m-24 110-11 1M22 103l10 4" stroke="#45556A" stroke-width="9" stroke-linecap="round" />
+      <path d="M-12 38 8 51" stroke="#344054" stroke-width="5" stroke-linecap="round" />
+    </g>
+  </g>
+</svg>

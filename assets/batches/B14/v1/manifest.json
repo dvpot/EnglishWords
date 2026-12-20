@@ -1,0 +1,1875 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B14",
+  "batchName": "position",
+  "revision": "1",
+  "status": "imported",
+  "generatedOn": "2026-12-19",
+  "styleVersion": "Visual Style v1",
+  "generator": {
+    "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+    "version": "Версия сервиса не предоставляется инструментом",
+    "model": null,
+    "mode": "generate",
+    "generatedOn": "2026-12-19"
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0143",
+      "path": "assets/pilot/v1/master/ew-0143.png",
+      "sha256": "05854db44e3014c86d0bdf8ccb8b49cb62980893ff952cabe19d42b77b6e5912",
+      "role": "утверждённый пилот under; стиль, красный шар и синий предмет"
+    },
+    {
+      "id": "ew-0121",
+      "path": "assets/pilot/v1/master/ew-0121.png",
+      "sha256": "2822118122e880d0a6cf97481a4d67c390b550063a71e807fb9bcadddcbca411",
+      "role": "утверждённая статическая сфера из серии цветов"
+    }
+  ],
+  "productionManifestBaselineSha256": "ccdc8f1bd37b271307ededd334faf9a517da4fc21457560febc80f59ff17c49e",
+  "productionState": {
+    "approved": 150,
+    "planned": 0,
+    "b14Imported": true
+  },
+  "staticOwnerDecision": {
+    "status": "approved",
+    "reviewer": "Владелец проекта",
+    "approvedAt": "2026-12-20T17:50:36Z",
+    "approvedHead": "d7009410b5e29de9a1b5eb508ddf5471d0cb0f72",
+    "approvalComment": "https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7891562691",
+    "reviewComment": "https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7891439586",
+    "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+    "approvedCandidateCount": 9,
+    "importAllowed": true,
+    "candidates": [
+      {
+        "id": "ew-0141",
+        "webpSha256": "43ec92ac21c6215d4290ca74641a9920aa9c8c9ea417914e7873c7d4ea03990b"
+      },
+      {
+        "id": "ew-0142",
+        "webpSha256": "512b85ecd3d6b7d9710fbe5d336abde4f6cabe0d49a13081edb5e110cdf41742"
+      },
+      {
+        "id": "ew-0144",
+        "webpSha256": "d6fe5a6ba9d83fd0dfde21da0cf9c67992bb5279c5f081cfe9c02248a444d3d3"
+      },
+      {
+        "id": "ew-0145",
+        "webpSha256": "cbaf31460b0f132335cc14925e9e3f7ebd21ad63c60a5c290a2adf6fb1bdddbb"
+      },
+      {
+        "id": "ew-0146",
+        "webpSha256": "ec594bb5154f1ac4ebe0ce4c63598a68901bd0f7ed20fe210e068a7ea2c06950"
+      },
+      {
+        "id": "ew-0147",
+        "webpSha256": "769f28858e5d6518c548fed86701a6f118d3aa5dad4304d6d39070e8f9b506b9"
+      },
+      {
+        "id": "ew-0148",
+        "webpSha256": "4a842756543ae88ed70c203b787dc2af86d63f97236d57cd1c3127420e6413fe"
+      },
+      {
+        "id": "ew-0149",
+        "webpSha256": "3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca"
+      },
+      {
+        "id": "ew-0150",
+        "webpSha256": "975e9c4ffaa8535613f1cdd8bf1f5d30afe71c70e4dc3d8cbd38da3c358fdbdc"
+      }
+    ]
+  },
+  "independentReview": {
+    "status": "accepted",
+    "reviewer": "ChatGPT",
+    "reviewedHead": "d7009410b5e29de9a1b5eb508ddf5471d0cb0f72",
+    "reviewDocument": "codex/reviews/002b-b14-static-review.md",
+    "reviewPackage": "docs/content/B14_REVIEW.md",
+    "candidates": [
+      {
+        "id": "ew-0141",
+        "webpSha256": "43ec92ac21c6215d4290ca74641a9920aa9c8c9ea417914e7873c7d4ea03990b"
+      },
+      {
+        "id": "ew-0142",
+        "webpSha256": "512b85ecd3d6b7d9710fbe5d336abde4f6cabe0d49a13081edb5e110cdf41742"
+      },
+      {
+        "id": "ew-0144",
+        "webpSha256": "d6fe5a6ba9d83fd0dfde21da0cf9c67992bb5279c5f081cfe9c02248a444d3d3"
+      },
+      {
+        "id": "ew-0145",
+        "webpSha256": "cbaf31460b0f132335cc14925e9e3f7ebd21ad63c60a5c290a2adf6fb1bdddbb"
+      },
+      {
+        "id": "ew-0146",
+        "webpSha256": "ec594bb5154f1ac4ebe0ce4c63598a68901bd0f7ed20fe210e068a7ea2c06950"
+      },
+      {
+        "id": "ew-0147",
+        "webpSha256": "769f28858e5d6518c548fed86701a6f118d3aa5dad4304d6d39070e8f9b506b9"
+      },
+      {
+        "id": "ew-0148",
+        "webpSha256": "4a842756543ae88ed70c203b787dc2af86d63f97236d57cd1c3127420e6413fe"
+      },
+      {
+        "id": "ew-0149",
+        "webpSha256": "3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca"
+      },
+      {
+        "id": "ew-0150",
+        "webpSha256": "975e9c4ffaa8535613f1cdd8bf1f5d30afe71c70e4dc3d8cbd38da3c358fdbdc"
+      }
+    ]
+  },
+  "summary": {
+    "candidateCount": 9,
+    "animationCandidates": 0,
+    "productionApproved": 150,
+    "productionPlanned": 0,
+    "newlyApproved": 9,
+    "previousApprovedUnchanged": 141,
+    "ownerApprovalRequired": false,
+    "ownerApprovalStatus": "approved",
+    "independentReview": "accepted",
+    "importStatus": "imported"
+  },
+  "processing": {
+    "source": "Отдельный PNG из встроенного ImageGen; оригинал 1254×1254 сохранён без правок.",
+    "master": "scripts/prepare-batch-image.mjs; Chromium sRGB canvas; edge-connected flood fill до #F7F8FA; 1024×1024 RGB PNG.",
+    "webp": "512×512 static opaque WebP, q0.82, метаданные удалены, background и декодирование проверены Chromium.",
+    "outputDirectory": "assets/batches/B14/v1; вне app/public."
+  },
+  "animation": {
+    "created": false,
+    "assessmentDocument": "docs/content/B14_ANIMATION_ASSESSMENT.md"
+  },
+  "qa": {
+    "preparationResults": "assets/batches/B14/v1/qa/preparation-results.json",
+    "browserResults": "assets/batches/B14/v1/qa/browser-results.json",
+    "screenshotPaths": [
+      "assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr2.png",
+      "assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr3.png",
+      "assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr4.png",
+      "assets/batches/B14/v1/qa/screenshots/gallery-200css-dpr3.png",
+      "assets/batches/B14/v1/qa/screenshots/gallery-240css-dpr3.png"
+    ],
+    "cssSizes": [
+      160,
+      200,
+      240
+    ],
+    "devicePixelRatios": [
+      2,
+      3,
+      4
+    ],
+    "viewportSamples": 9,
+    "nearNextToGapComparison": {
+      "near": {
+        "ball": {
+          "minX": 327,
+          "maxX": 459,
+          "minY": 197,
+          "maxY": 332
+        },
+        "box": {
+          "minX": 42,
+          "maxX": 282,
+          "minY": 165,
+          "maxY": 335
+        },
+        "horizontalGapPx": 44
+      },
+      "nextTo": {
+        "ball": {
+          "minX": 310,
+          "maxX": 462,
+          "minY": 182,
+          "maxY": 341
+        },
+        "box": {
+          "minX": 43,
+          "maxX": 322,
+          "minY": 152,
+          "maxY": 344
+        },
+        "horizontalGapPx": -13
+      },
+      "reviewRule": "near gap is at least 32 source px and at least 32 px larger than next-to gap"
+    },
+    "productionManifestBaseline": "assets/batches/B14/v1/qa/pre-b14-production-manifest.json"
+  },
+  "candidates": [
+    {
+      "id": "ew-0141",
+      "lemma": "in",
+      "meaningRu": "в, внутри",
+      "visualBrief": "Red ball visibly inside an open blue box",
+      "example": "The ball is in the box.",
+      "status": "approved-by-owner",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0141.webp",
+        "reviewedFileSha256": "43ec92ac21c6215d4290ca74641a9920aa9c8c9ea417914e7873c7d4ea03990b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
+      },
+      "creationMethod": "model",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-c260fa9e-7852-4e77-8795-1be36da251fd.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0141.png",
+      "sourceSha256": "cd8288e83bcd8d8a73f043bd6b3f4fe4a21ac244e15c9689b7334e3072a64b51",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "masterPath": "assets/batches/B14/v1/master/ew-0141.png",
+      "masterSha256": "652ed5ff249684a4e8fba9d0b357cf73162dc053059d7bfaf9038e7935cca567",
+      "masterWidth": 1024,
+      "masterHeight": 1024,
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0141.webp",
+      "reviewWebpSha256": "43ec92ac21c6215d4290ca74641a9920aa9c8c9ea417914e7873c7d4ea03990b",
+      "reviewWebpBytes": 8650,
+      "reviewWebpKiB": 8.45,
+      "reviewWebpWidth": 512,
+      "reviewWebpHeight": 512,
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 622242
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "outputId": "exec-c260fa9e-7852-4e77-8795-1be36da251fd.png",
+        "referenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ],
+        "promptSource": "docs/content/B14_POSITION.md",
+        "modelVersion": "Версия модели не предоставляется инструментом"
+      },
+      "prompt": "Use case: educational flashcard illustration.\nAsset type: one square static image for the EnglishWords vocabulary card “in”.\nInput images: Image 1 is an approved style and object-design reference for the red ball, blue object, outline, lighting and pale background only; do not copy its “under” arrangement. Image 2 is an approved style reference for the red sphere only.\nPrimary request: Create one original square illustration of a red ball in a blue box.\nScene/backdrop: Plain pale neutral #F7F8FA background, no room or horizon.\nSubject: One glossy red ball clearly inside one open blue rectangular box. The ball rests in the box and is visible above the front rim; show the open top so the containment relation reads immediately. The box is completely visible.\nStyle/medium: Match approved Visual Style v1 from the references: semi-flat editorial illustration, rounded geometry, restrained dark-slate #344054 outlines, soft upper-left light, subtle grounded shadows, natural saturated blue and red.\nComposition/framing: Center both objects, consistent three-quarter view, 10–15% safe margins, focal group about 70% of the square. Keep the ball distinct from the rim at small size.\nLighting/mood: Soft upper-left studio light, calm and clear.\nText (verbatim): none.\nConstraints: Depict exactly one red ball and one blue open box. No other countable objects. No labels or numerals. One finished image, no collage.\nAvoid: Text, letters, logos, watermarks, frames, decorative elements, photorealism, extra balls, extra boxes, a closed lid, a ball outside the box, or an ambiguous “on” arrangement.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B14/v1/source/ew-0141.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "cd8288e83bcd8d8a73f043bd6b3f4fe4a21ac244e15c9689b7334e3072a64b51",
+          "bytes": 913923
+        },
+        "master": {
+          "path": "assets/batches/B14/v1/master/ew-0141.png",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "652ed5ff249684a4e8fba9d0b357cf73162dc053059d7bfaf9038e7935cca567",
+          "bytes": 540381
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B14/v1/review-webp/ew-0141.webp",
+          "width": 512,
+          "height": 512,
+          "sha256": "43ec92ac21c6215d4290ca74641a9920aa9c8c9ea417914e7873c7d4ea03990b",
+          "bytes": 8650,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "quality": 0.82,
+          "inPublic": false,
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      }
+    },
+    {
+      "id": "ew-0142",
+      "lemma": "on",
+      "meaningRu": "на",
+      "visualBrief": "Red ball resting on top of a closed blue box",
+      "example": "The ball is on the box.",
+      "status": "approved-by-owner",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0142.webp",
+        "reviewedFileSha256": "512b85ecd3d6b7d9710fbe5d336abde4f6cabe0d49a13081edb5e110cdf41742",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
+      },
+      "creationMethod": "model",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-42e5dd60-b7ba-4144-b146-8e9e80e61402.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0142.png",
+      "sourceSha256": "38d8174950e6241f2eca2752ea50197cca61ee767204b41ab2b3d29df84fdbdb",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "masterPath": "assets/batches/B14/v1/master/ew-0142.png",
+      "masterSha256": "0d200d4b1b407f533fca406b0d015aa0fc18d9c6dd0429de9a94a5de3189ee98",
+      "masterWidth": 1024,
+      "masterHeight": 1024,
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0142.webp",
+      "reviewWebpSha256": "512b85ecd3d6b7d9710fbe5d336abde4f6cabe0d49a13081edb5e110cdf41742",
+      "reviewWebpBytes": 7322,
+      "reviewWebpKiB": 7.15,
+      "reviewWebpWidth": 512,
+      "reviewWebpHeight": 512,
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 657958
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "outputId": "exec-42e5dd60-b7ba-4144-b146-8e9e80e61402.png",
+        "referenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ],
+        "promptSource": "docs/content/B14_POSITION.md",
+        "modelVersion": "Версия модели не предоставляется инструментом"
+      },
+      "prompt": "Use case: educational flashcard illustration. Asset type: one square static image for the EnglishWords vocabulary card “on”.\nInput images: Image 1 is an approved Visual Style v1 reference for the red ball and blue object only; Image 2 is a reference for the red sphere only. Do not copy Image 1’s “under” relation.\nPrimary request: Show one glossy red ball resting on top of one closed blue rectangular box.\nScene/backdrop: Plain pale neutral #F7F8FA, no room or horizon.\nSubject: The ball touches the upper face of the closed box and is visibly supported by it. Keep the full ball above the top plane; no lid, table, or other objects.\nStyle/medium: Match the references: semi-flat editorial illustration, rounded forms, restrained #344054 dark-slate outline, soft upper-left light, subtle ground shadow, natural saturated red and blue.\nComposition/framing: Center the ball and box in a consistent three-quarter view, group about 70% of the frame, 10–15% safe margins. Make the contact point obvious at 160 CSS px.\nLighting/mood: Soft upper-left light.\nText (verbatim): none.\nConstraints: Exactly one ball and one box; one finished illustration, not a collage. No extra countable objects.\nAvoid: Text, labels, logos, watermarks, frames, decorations, photorealism, a box lid, a ball inside/behind/beside the box, a gap beneath the ball, or an ambiguous “in” composition.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B14/v1/source/ew-0142.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "38d8174950e6241f2eca2752ea50197cca61ee767204b41ab2b3d29df84fdbdb",
+          "bytes": 903825
+        },
+        "master": {
+          "path": "assets/batches/B14/v1/master/ew-0142.png",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "0d200d4b1b407f533fca406b0d015aa0fc18d9c6dd0429de9a94a5de3189ee98",
+          "bytes": 489977
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B14/v1/review-webp/ew-0142.webp",
+          "width": 512,
+          "height": 512,
+          "sha256": "512b85ecd3d6b7d9710fbe5d336abde4f6cabe0d49a13081edb5e110cdf41742",
+          "bytes": 7322,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "quality": 0.82,
+          "inPublic": false,
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      }
+    },
+    {
+      "id": "ew-0144",
+      "lemma": "near",
+      "meaningRu": "недалеко от",
+      "visualBrief": "Red ball a short visible distance from blue box",
+      "example": "The ball is near the box.",
+      "status": "approved-by-owner",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0144.webp",
+        "reviewedFileSha256": "d6fe5a6ba9d83fd0dfde21da0cf9c67992bb5279c5f081cfe9c02248a444d3d3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
+      },
+      "creationMethod": "model",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-dfafe0b8-f1ec-48d7-9989-c12d30351c5e.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0144.png",
+      "sourceSha256": "aef00cf3e85d6215a2f8e9c025c99a00400a334a129dca1883ff95ebcccb7a2f",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "masterPath": "assets/batches/B14/v1/master/ew-0144.png",
+      "masterSha256": "ea7b0a77b93ade45e8bc4e99aa8ecba7d7e550769b13d0517d84d1fa6e28527f",
+      "masterWidth": 1024,
+      "masterHeight": 1024,
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0144.webp",
+      "reviewWebpSha256": "d6fe5a6ba9d83fd0dfde21da0cf9c67992bb5279c5f081cfe9c02248a444d3d3",
+      "reviewWebpBytes": 5506,
+      "reviewWebpKiB": 5.38,
+      "reviewWebpWidth": 512,
+      "reviewWebpHeight": 512,
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 808491
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "outputId": "exec-dfafe0b8-f1ec-48d7-9989-c12d30351c5e.png",
+        "referenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ],
+        "promptSource": "docs/content/B14_POSITION.md",
+        "modelVersion": "Версия модели не предоставляется инструментом"
+      },
+      "prompt": "Use case: educational flashcard illustration. Asset type: replacement static image for EnglishWords vocabulary card “near”; the previous draft was rejected because its gap disappeared at phone size.\nInput images: Image 1 is an approved Visual Style v1 reference for red ball and blue object design only; Image 2 is a reference for the red sphere. Do not copy Image 1’s “under” relation.\nPrimary request: Show one red ball near, but visibly separated from, one blue closed rectangular box.\nScene/backdrop: Plain pale neutral #F7F8FA.\nSubject: Put the box on the left and the ball on the right on one ground plane. Leave an empty pale-background gap between their closest outlines at least 0.35 times the ball diameter, with clearly separate shadows. They are near each other but do not touch or overlap. Do not use another object as a distance reference.\nStyle/medium: Match approved Visual Style v1: semi-flat editorial illustration, rounded forms, restrained #344054 dark-slate outlines, soft upper-left light, subtle separate shadows, saturated red and blue.\nComposition/framing: Keep the group centered with 10–15% safe margins. Reduce box width if needed so the ball and box fit while preserving a clearly visible gap. In the final 512 px review image displayed at 160 CSS px, the empty gap must remain at least 10 CSS px. Keep both objects large enough to recognize.\nLighting/mood: Soft upper-left light.\nText (verbatim): none.\nConstraints: Exactly one red ball and one blue closed box; both fully visible, same depth, no contact. One finished square image, not a collage.\nAvoid: Text, labels, logos, watermarks, frames, decoration, photorealism, touching objects, tiny gap, merged shadows, large distant spacing, overlap, extra objects, arrows, or a ball on/in/behind/under the box.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B14/v1/source/ew-0144.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "aef00cf3e85d6215a2f8e9c025c99a00400a334a129dca1883ff95ebcccb7a2f",
+          "bytes": 753345
+        },
+        "master": {
+          "path": "assets/batches/B14/v1/master/ew-0144.png",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "ea7b0a77b93ade45e8bc4e99aa8ecba7d7e550769b13d0517d84d1fa6e28527f",
+          "bytes": 314650
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B14/v1/review-webp/ew-0144.webp",
+          "width": 512,
+          "height": 512,
+          "sha256": "d6fe5a6ba9d83fd0dfde21da0cf9c67992bb5279c5f081cfe9c02248a444d3d3",
+          "bytes": 5506,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "quality": 0.82,
+          "inPublic": false,
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      }
+    },
+    {
+      "id": "ew-0145",
+      "lemma": "behind",
+      "meaningRu": "за, позади",
+      "visualBrief": "Red ball partly occluded behind blue box",
+      "example": "The ball is behind the box.",
+      "status": "approved-by-owner",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0145.webp",
+        "reviewedFileSha256": "cbaf31460b0f132335cc14925e9e3f7ebd21ad63c60a5c290a2adf6fb1bdddbb",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
+      },
+      "creationMethod": "model",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-3516d4b6-c837-4526-b146-6556a7957f59.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0145.png",
+      "sourceSha256": "20e1a3bb45ecd2ef58d8cd4e3305a0c9eaf68d320375bb4413ac94556d029f9c",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "masterPath": "assets/batches/B14/v1/master/ew-0145.png",
+      "masterSha256": "e01a5bd165be2a21f543497170b40d6aaa230b06b5683d40ed6b4a87b0f2eee5",
+      "masterWidth": 1024,
+      "masterHeight": 1024,
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0145.webp",
+      "reviewWebpSha256": "cbaf31460b0f132335cc14925e9e3f7ebd21ad63c60a5c290a2adf6fb1bdddbb",
+      "reviewWebpBytes": 6430,
+      "reviewWebpKiB": 6.28,
+      "reviewWebpWidth": 512,
+      "reviewWebpHeight": 512,
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 663733
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "outputId": "exec-3516d4b6-c837-4526-b146-6556a7957f59.png",
+        "referenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ],
+        "promptSource": "docs/content/B14_POSITION.md",
+        "modelVersion": "Версия модели не предоставляется инструментом"
+      },
+      "prompt": "Use case: educational flashcard illustration. Asset type: one square static image for the EnglishWords vocabulary card “behind”.\nInput images: Image 1 is an approved Visual Style v1 reference for the red ball and blue object only; Image 2 is a reference for the red sphere only. Do not copy Image 1’s “under” relation.\nPrimary request: Show one red ball behind one closed blue rectangular box.\nScene/backdrop: Plain pale neutral #F7F8FA.\nSubject: Place the red ball directly behind the blue box on the same floor plane. The box is in front and clearly occludes the lower third of the ball; the upper portion of the ball remains visible above the box’s far top edge. The ball must not touch or sit on the box.\nStyle/medium: Match approved Visual Style v1: semi-flat editorial illustration, rounded forms, restrained #344054 dark-slate outlines, soft upper-left light, subtle shadows, natural saturated red and blue.\nComposition/framing: Center the pair, consistent three-quarter view. The box and visible ball together occupy about 70% of the square, with 10–15% safe margins. Make front/back layering unmistakable at 160 CSS px.\nLighting/mood: Soft upper-left light.\nText (verbatim): none.\nConstraints: Exactly one ball and one closed box, fully within frame. One finished image, not a collage.\nAvoid: Text, labels, logos, watermarks, frames, decoration, photorealism, a ball in front/on/under/in the box, a second ball, or ambiguous depth.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B14/v1/source/ew-0145.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "20e1a3bb45ecd2ef58d8cd4e3305a0c9eaf68d320375bb4413ac94556d029f9c",
+          "bytes": 858250
+        },
+        "master": {
+          "path": "assets/batches/B14/v1/master/ew-0145.png",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "e01a5bd165be2a21f543497170b40d6aaa230b06b5683d40ed6b4a87b0f2eee5",
+          "bytes": 480934
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B14/v1/review-webp/ew-0145.webp",
+          "width": 512,
+          "height": 512,
+          "sha256": "cbaf31460b0f132335cc14925e9e3f7ebd21ad63c60a5c290a2adf6fb1bdddbb",
+          "bytes": 6430,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "quality": 0.82,
+          "inPublic": false,
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      }
+    },
+    {
+      "id": "ew-0146",
+      "lemma": "in front of",
+      "meaningRu": "перед",
+      "visualBrief": "Red ball clearly in foreground in front of blue box",
+      "example": "The ball is in front of the box.",
+      "status": "approved-by-owner",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0146.webp",
+        "reviewedFileSha256": "ec594bb5154f1ac4ebe0ce4c63598a68901bd0f7ed20fe210e068a7ea2c06950",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
+      },
+      "creationMethod": "model",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-1fb19ade-6a61-4e67-a5fd-530c2b7df65f.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0146.png",
+      "sourceSha256": "a84987838d1134ab8332e98d6d654b9a6eb13f91e988a8128fe984fa9bed627c",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "masterPath": "assets/batches/B14/v1/master/ew-0146.png",
+      "masterSha256": "05f7e95799ba334a802c5300a90721595f329fda3a544c0d376060d5043dd3cd",
+      "masterWidth": 1024,
+      "masterHeight": 1024,
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0146.webp",
+      "reviewWebpSha256": "ec594bb5154f1ac4ebe0ce4c63598a68901bd0f7ed20fe210e068a7ea2c06950",
+      "reviewWebpBytes": 7784,
+      "reviewWebpKiB": 7.6,
+      "reviewWebpWidth": 512,
+      "reviewWebpHeight": 512,
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 646239
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "outputId": "exec-1fb19ade-6a61-4e67-a5fd-530c2b7df65f.png",
+        "referenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ],
+        "promptSource": "docs/content/B14_POSITION.md",
+        "modelVersion": "Версия модели не предоставляется инструментом"
+      },
+      "prompt": "Use case: educational flashcard illustration. Asset type: one square static image for the EnglishWords vocabulary card “in front of”.\nInput images: Image 1 is an approved Visual Style v1 reference for the red ball and blue object only; Image 2 is a reference for the red sphere only. Do not copy Image 1’s “under” relation.\nPrimary request: Show one red ball in front of one closed blue rectangular box.\nScene/backdrop: Plain pale neutral #F7F8FA.\nSubject: Place the red ball on the same floor plane in the foreground, clearly closer to the viewer than the box. The ball is fully visible and overlaps the lower front silhouette of the blue box by about one quarter of its diameter, visibly covering part of the box edge. The ball must not sit on, inside or behind the box.\nStyle/medium: Match approved Visual Style v1: semi-flat editorial illustration, rounded forms, restrained #344054 dark-slate outlines, soft upper-left light, subtle shadows, natural saturated red and blue.\nComposition/framing: Center the pair, consistent three-quarter view, about 70% square coverage, 10–15% safe margins. Keep the red ball large and the foreground overlap unmistakable at 160 CSS px.\nLighting/mood: Soft upper-left light.\nText (verbatim): none.\nConstraints: Exactly one red ball and one closed blue box; clear front-to-back layering, both recognizable.\nAvoid: Text, labels, logos, watermarks, frames, decoration, photorealism, a second ball or box, a ball on top of the box, a ball hidden behind the box, or ambiguous depth.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B14/v1/source/ew-0146.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "a84987838d1134ab8332e98d6d654b9a6eb13f91e988a8128fe984fa9bed627c",
+          "bytes": 881937
+        },
+        "master": {
+          "path": "assets/batches/B14/v1/master/ew-0146.png",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "05f7e95799ba334a802c5300a90721595f329fda3a544c0d376060d5043dd3cd",
+          "bytes": 505241
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B14/v1/review-webp/ew-0146.webp",
+          "width": 512,
+          "height": 512,
+          "sha256": "ec594bb5154f1ac4ebe0ce4c63598a68901bd0f7ed20fe210e068a7ea2c06950",
+          "bytes": 7784,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "quality": 0.82,
+          "inPublic": false,
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      }
+    },
+    {
+      "id": "ew-0147",
+      "lemma": "between",
+      "meaningRu": "между",
+      "visualBrief": "Red ball centered between two blue boxes",
+      "example": "The ball is between the boxes.",
+      "status": "approved-by-owner",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0147.webp",
+        "reviewedFileSha256": "769f28858e5d6518c548fed86701a6f118d3aa5dad4304d6d39070e8f9b506b9",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
+      },
+      "creationMethod": "model",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-185185b3-1920-46e7-b87c-5968bd47783b.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0147.png",
+      "sourceSha256": "7a2f0f15eb136f98ecf3330e9ebad2d6d2021095558dbd9373c9b0d4b498f33f",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "masterPath": "assets/batches/B14/v1/master/ew-0147.png",
+      "masterSha256": "bd2bee8e7b2ff7b4dd2a528daadd96dbbce9f866171da7a6ebd190a33b28d020",
+      "masterWidth": 1024,
+      "masterHeight": 1024,
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0147.webp",
+      "reviewWebpSha256": "769f28858e5d6518c548fed86701a6f118d3aa5dad4304d6d39070e8f9b506b9",
+      "reviewWebpBytes": 5766,
+      "reviewWebpKiB": 5.63,
+      "reviewWebpWidth": 512,
+      "reviewWebpHeight": 512,
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 822650
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "outputId": "exec-185185b3-1920-46e7-b87c-5968bd47783b.png",
+        "referenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ],
+        "promptSource": "docs/content/B14_POSITION.md",
+        "modelVersion": "Версия модели не предоставляется инструментом"
+      },
+      "prompt": "Use case: educational flashcard illustration. Asset type: one square static image for the EnglishWords vocabulary card “between”.\nInput images: Image 1 is an approved Visual Style v1 reference for red ball and blue object design only; Image 2 is a reference for the red sphere. Do not copy Image 1’s “under” relation.\nPrimary request: Show one red ball between two identical blue closed rectangular boxes.\nScene/backdrop: Plain pale neutral #F7F8FA.\nSubject: Place two matching blue boxes left and right on the same ground plane, at equal depth and spacing. Put one red ball precisely centered in the open gap between them. The ball is fully visible, with a clear small gap on both sides; it must not overlap either box.\nStyle/medium: Match approved Visual Style v1: semi-flat editorial illustration, rounded forms, restrained #344054 dark-slate outlines, soft upper-left light, subtle shadows, saturated red and blue.\nComposition/framing: Symmetric centered three-object group, consistent three-quarter view, group about 75% of the square, 10–15% safe margins. Ensure the ball is large enough and the two boxes remain clearly separate at 160 CSS px.\nLighting/mood: Soft upper-left light.\nText (verbatim): none.\nConstraints: Exactly one red ball and exactly two matching blue boxes. One finished square image, not a collage.\nAvoid: Text, labels, logos, watermarks, frames, decoration, photorealism, extra objects, unequal boxes, ball touching either box, or a ball beside only one box rather than between both.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B14/v1/source/ew-0147.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "7a2f0f15eb136f98ecf3330e9ebad2d6d2021095558dbd9373c9b0d4b498f33f",
+          "bytes": 741849
+        },
+        "master": {
+          "path": "assets/batches/B14/v1/master/ew-0147.png",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "bd2bee8e7b2ff7b4dd2a528daadd96dbbce9f866171da7a6ebd190a33b28d020",
+          "bytes": 313598
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B14/v1/review-webp/ew-0147.webp",
+          "width": 512,
+          "height": 512,
+          "sha256": "769f28858e5d6518c548fed86701a6f118d3aa5dad4304d6d39070e8f9b506b9",
+          "bytes": 5766,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "quality": 0.82,
+          "inPublic": false,
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      }
+    },
+    {
+      "id": "ew-0148",
+      "lemma": "next to",
+      "meaningRu": "непосредственно рядом с",
+      "visualBrief": "Red ball immediately beside blue box",
+      "example": "The ball is next to the box.",
+      "status": "approved-by-owner",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0148.webp",
+        "reviewedFileSha256": "4a842756543ae88ed70c203b787dc2af86d63f97236d57cd1c3127420e6413fe",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
+      },
+      "creationMethod": "model",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-43f7606b-402a-411a-8c3f-221192eb2d35.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0148.png",
+      "sourceSha256": "1043ea5343c5c84761d713579a07f5ae261791de22a83a905d7deca239da77e5",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "masterPath": "assets/batches/B14/v1/master/ew-0148.png",
+      "masterSha256": "dcd5ea6eb95da64158c57bfc763763ad9819ba6a420ebbfa4ae02f09c3535433",
+      "masterWidth": 1024,
+      "masterHeight": 1024,
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0148.webp",
+      "reviewWebpSha256": "4a842756543ae88ed70c203b787dc2af86d63f97236d57cd1c3127420e6413fe",
+      "reviewWebpBytes": 5608,
+      "reviewWebpKiB": 5.48,
+      "reviewWebpWidth": 512,
+      "reviewWebpHeight": 512,
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 739209
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "outputId": "exec-43f7606b-402a-411a-8c3f-221192eb2d35.png",
+        "referenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ],
+        "promptSource": "docs/content/B14_POSITION.md",
+        "modelVersion": "Версия модели не предоставляется инструментом"
+      },
+      "prompt": "Use case: educational flashcard illustration. Asset type: one square static image for the EnglishWords vocabulary card “next to”.\nInput images: Image 1 is an approved Visual Style v1 reference for red ball and blue object design only; Image 2 is a reference for the red sphere. Do not copy Image 1’s “under” relation.\nPrimary request: Show one red ball immediately next to one blue closed rectangular box.\nScene/backdrop: Plain pale neutral #F7F8FA.\nSubject: Place the red ball and blue box side by side on the same ground plane, at the same depth. The ball touches the box’s vertical side at one clear tangent point. There is no gap and no overlap; both shapes remain fully recognizable.\nStyle/medium: Match approved Visual Style v1: semi-flat editorial illustration, rounded forms, restrained #344054 dark-slate outlines, soft upper-left light, subtle shadows, saturated red and blue.\nComposition/framing: Center the side-by-side pair, consistent three-quarter view, together filling about 70% of the square with 10–15% safe margins. Make contact at the sides obvious at 160 CSS px.\nLighting/mood: Soft upper-left light.\nText (verbatim): none.\nConstraints: Exactly one red ball and one blue closed box, both fully visible and resting on one baseline. One finished square image, not a collage.\nAvoid: Text, labels, logos, watermarks, frames, decoration, photorealism, any visible gap, overlap, a ball on/inside/behind/under the box, extra objects, or an ambiguous “near” composition.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B14/v1/source/ew-0148.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "1043ea5343c5c84761d713579a07f5ae261791de22a83a905d7deca239da77e5",
+          "bytes": 764194
+        },
+        "master": {
+          "path": "assets/batches/B14/v1/master/ew-0148.png",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "dcd5ea6eb95da64158c57bfc763763ad9819ba6a420ebbfa4ae02f09c3535433",
+          "bytes": 390281
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B14/v1/review-webp/ew-0148.webp",
+          "width": 512,
+          "height": 512,
+          "sha256": "4a842756543ae88ed70c203b787dc2af86d63f97236d57cd1c3127420e6413fe",
+          "bytes": 5608,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "quality": 0.82,
+          "inPublic": false,
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      }
+    },
+    {
+      "id": "ew-0149",
+      "lemma": "up",
+      "meaningRu": "вверх",
+      "visualBrief": "Red ball moving upward, simple upward arrow",
+      "example": "The ball goes up.",
+      "status": "approved-by-owner",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0149.webp",
+        "reviewedFileSha256": "3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
+      },
+      "creationMethod": "model",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-f9ac94a5-6b04-41a0-9060-332e7515adb8.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0149.png",
+      "sourceSha256": "df1db13a5160533c59ba7c1161ec650dc2d959d97765fa366f8a1f28d2ae45af",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "masterPath": "assets/batches/B14/v1/master/ew-0149.png",
+      "masterSha256": "a1ec7c3696c81867f80b0c3552df576074e1e0cd1f2f59e129d5b03bf4cd1b24",
+      "masterWidth": 1024,
+      "masterHeight": 1024,
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0149.webp",
+      "reviewWebpSha256": "3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca",
+      "reviewWebpBytes": 5498,
+      "reviewWebpKiB": 5.37,
+      "reviewWebpWidth": 512,
+      "reviewWebpHeight": 512,
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 796234
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "outputId": "exec-f9ac94a5-6b04-41a0-9060-332e7515adb8.png",
+        "referenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ],
+        "promptSource": "docs/content/B14_POSITION.md",
+        "modelVersion": "Версия модели не предоставляется инструментом"
+      },
+      "prompt": "Use case: educational flashcard illustration. Asset type: one square static image for the EnglishWords vocabulary card “up”.\nInput images: Image 1 is an approved Visual Style v1 reference for the red ball and illustration language; Image 2 is a reference for the red sphere. Do not copy the “under” scene.\nPrimary request: Communicate upward movement of one red ball with a simple upward arrow.\nScene/backdrop: Plain pale neutral #F7F8FA.\nSubject: One glossy red ball in the lower half of the image and one clear upward-pointing arrow beside it. The arrow has a dark-slate #344054 shaft and simple filled arrowhead, points vertically up, and is large enough to read on a phone. The ball is the only countable object; do not show a second position of the ball.\nStyle/medium: Match approved Visual Style v1: semi-flat editorial illustration, rounded forms, restrained #344054 outline, soft upper-left light, subtle shadow, natural saturated red. Keep arrow clean and simple, without decoration.\nComposition/framing: Centered square composition with the ball and arrow grouped together, 10–15% safe margins. Keep both large and separated; arrow length about one ball diameter.\nLighting/mood: Soft upper-left light.\nText (verbatim): none.\nConstraints: Exactly one red ball and one single upward arrow. Still illustration of direction, no animation frames. One finished image, not a collage.\nAvoid: Text, labels, logos, watermarks, frames, decoration, photorealism, extra balls, blue box/table, downward arrow, curved arrow, motion blur, or a second implied ball position.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B14/v1/source/ew-0149.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "df1db13a5160533c59ba7c1161ec650dc2d959d97765fa366f8a1f28d2ae45af",
+          "bytes": 756458
+        },
+        "master": {
+          "path": "assets/batches/B14/v1/master/ew-0149.png",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "a1ec7c3696c81867f80b0c3552df576074e1e0cd1f2f59e129d5b03bf4cd1b24",
+          "bytes": 315130
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B14/v1/review-webp/ew-0149.webp",
+          "width": 512,
+          "height": 512,
+          "sha256": "3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca",
+          "bytes": 5498,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "quality": 0.82,
+          "inPublic": false,
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      }
+    },
+    {
+      "id": "ew-0150",
+      "lemma": "down",
+      "meaningRu": "вниз",
+      "visualBrief": "Red ball moving downward, simple downward arrow",
+      "example": "The ball goes down.",
+      "status": "approved-by-owner",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B14/v1/review-webp/ew-0150.webp",
+        "reviewedFileSha256": "975e9c4ffaa8535613f1cdd8bf1f5d30afe71c70e4dc3d8cbd38da3c358fdbdc",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z",
+        "decisionDocument": "docs/content/B14_OWNER_DECISION.md",
+        "notes": "Утверждено по SHA из независимого Review B14 v1."
+      },
+      "creationMethod": "model",
+      "generation": {
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "serviceVersion": "Версия сервиса не предоставляется инструментом",
+        "model": null,
+        "mode": "built-in image_gen.imagegen",
+        "generatedOutputId": "exec-3078b657-5e39-4919-8fad-42d634b79c90.png",
+        "promptPath": "assets/batches/B14/v1/prompts.md",
+        "promptSha256": "fcc3341cb350d2b88735e76be114a47070a6c0a712ef43065c9ef1131ed204e0",
+        "styleReferenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ]
+      },
+      "sourcePath": "assets/batches/B14/v1/source/ew-0150.png",
+      "sourceSha256": "5380002f43f4cf0dca2b755b15bd0f32f0166b452aa01a02f542ac8fb316ad3b",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "masterPath": "assets/batches/B14/v1/master/ew-0150.png",
+      "masterSha256": "92e7f3614711fc7f5e6c1fc0371ba668aa7a6aae602f094531bb34d93458d410",
+      "masterWidth": 1024,
+      "masterHeight": 1024,
+      "reviewWebpPath": "assets/batches/B14/v1/review-webp/ew-0150.webp",
+      "reviewWebpSha256": "975e9c4ffaa8535613f1cdd8bf1f5d30afe71c70e4dc3d8cbd38da3c358fdbdc",
+      "reviewWebpBytes": 5792,
+      "reviewWebpKiB": 5.66,
+      "reviewWebpWidth": 512,
+      "reviewWebpHeight": 512,
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 756758
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "outputId": "exec-3078b657-5e39-4919-8fad-42d634b79c90.png",
+        "referenceIds": [
+          "ew-0143",
+          "ew-0121"
+        ],
+        "promptSource": "docs/content/B14_POSITION.md",
+        "modelVersion": "Версия модели не предоставляется инструментом"
+      },
+      "prompt": "Use case: educational flashcard illustration. Asset type: one square static image for the EnglishWords vocabulary card “down”.\nInput images: Image 1 is an approved Visual Style v1 reference for the red ball and illustration language; Image 2 is a reference for the red sphere. Do not copy the “under” scene.\nPrimary request: Communicate downward movement of one red ball with a simple downward arrow.\nScene/backdrop: Plain pale neutral #F7F8FA.\nSubject: One glossy red ball in the upper half of the image and one clear downward-pointing arrow beside it. The arrow has a dark-slate #344054 shaft and simple filled arrowhead, points vertically down, and is large enough to read on a phone. The ball is the only countable object; do not show a second position of the ball.\nStyle/medium: Match approved Visual Style v1: semi-flat editorial illustration, rounded forms, restrained #344054 outline, soft upper-left light, subtle shadow, natural saturated red. Keep arrow clean and simple, without decoration.\nComposition/framing: Centered square composition with the ball and arrow grouped together, 10–15% safe margins. Keep both large and separated; arrow length about one ball diameter.\nLighting/mood: Soft upper-left light.\nText (verbatim): none.\nConstraints: Exactly one red ball and one single downward arrow. Still illustration of direction, no animation frames. One finished image, not a collage.\nAvoid: Text, labels, logos, watermarks, frames, decoration, photorealism, extra balls, blue box/table, upward arrow, curved arrow, motion blur, or a second implied ball position.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B14/v1/source/ew-0150.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "5380002f43f4cf0dca2b755b15bd0f32f0166b452aa01a02f542ac8fb316ad3b",
+          "bytes": 854609
+        },
+        "master": {
+          "path": "assets/batches/B14/v1/master/ew-0150.png",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "92e7f3614711fc7f5e6c1fc0371ba668aa7a6aae602f094531bb34d93458d410",
+          "bytes": 362058
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B14/v1/review-webp/ew-0150.webp",
+          "width": 512,
+          "height": 512,
+          "sha256": "975e9c4ffaa8535613f1cdd8bf1f5d30afe71c70e4dc3d8cbd38da3c358fdbdc",
+          "bytes": 5792,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "quality": 0.82,
+          "inPublic": false,
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      }
+    }
+  ]
+}

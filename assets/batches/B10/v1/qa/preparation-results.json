@@ -1,0 +1,2142 @@
+{
+  "generatedAt": "2026-12-18T11:13:48.281Z",
+  "batchId": "B10",
+  "revision": "v1",
+  "generator": "Built-in image_gen.imagegen",
+  "processing": "scripts/prepare-batch-image.mjs; Playwright Chromium sRGB canvas; WebP quality 0.82",
+  "candidateCount": 15,
+  "candidates": [
+    {
+      "id": "ew-0102",
+      "source": {
+        "path": "assets/batches/B10/v1/source/ew-0102.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 761901,
+        "sha256": "df2cfd6e81fa9898afef54814b719b38948f6dd8344454b4c1170b52afef8358"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0102.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 352727,
+        "sha256": "8f16492b39a20a3ec9fdd7a187c0c0ae755e54fd5960b15b95ead615ddcbedda",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0102",
+        "source": "assets/batches/B10/v1/master/ew-0102.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0102.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5172,
+        "kib": 5.05,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "974316ebd1f983dc45110fe1e59e44f762fd02893b244df15072c07d18667e27",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 779617
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0103",
+      "source": {
+        "path": "assets/batches/B10/v1/source/revisions/ew-0103-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 664224,
+        "sha256": "2321cb9f9dc67b81e4aa4498869f3dbdcfe914803937931e3d64d21ce40f4c3f"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0103.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 192208,
+        "sha256": "fb3c62aae442167dedf54e32507443ebdb452ba1a80daf7854bdbabaa1c6f08b",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0103",
+        "source": "assets/batches/B10/v1/master/ew-0103.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0103.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5024,
+        "kib": 4.91,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "7861403feb566cea3078cda8d68d2443819e153e623a592752c24d3f6145c77f",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 943693
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0104",
+      "source": {
+        "path": "assets/batches/B10/v1/source/revisions/ew-0104-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 612541,
+        "sha256": "883a09adffc08701bbc07a3990bf5716f04cac379e07e556c0cf7873b863e033"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0104.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 130316,
+        "sha256": "fb97b5dfbf9ed9dfed603d64d04688cce79fa3efd8643755b3d162b61331dca3",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0104",
+        "source": "assets/batches/B10/v1/master/ew-0104.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0104.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 3556,
+        "kib": 3.47,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "ff9f4950e8d4f3ab684de62f929c239b5f600ec4dc5cd9caeabeaa45d597bd5b",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 983821
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0105",
+      "source": {
+        "path": "assets/batches/B10/v1/source/ew-0105.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 953641,
+        "sha256": "0e28009a72ac81be90be56f305eceef4a1438b5ceaa4060ea9592f1a67ecd95e"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0105.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 516581,
+        "sha256": "c19c5d9b2980c1ff3f5c834c62f62ff83f9e9ea93a87897f31ed0253ecee39a2",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0105",
+        "source": "assets/batches/B10/v1/master/ew-0105.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0105.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 8130,
+        "kib": 7.94,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "de6e89d29be00d8bf18ed3fa9c213ebb1092ec5de91839a0ce6e71dfe3df6f18",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 691074
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0106",
+      "source": {
+        "path": "assets/batches/B10/v1/source/ew-0106.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 959491,
+        "sha256": "559766973027ec352c12f7942af756ae4ba84504c698b4f52e4b803035239494"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0106.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 549730,
+        "sha256": "bd4d5155f6e0597ce80b24e59f2f562bed82197be7b225374492e14f8c405dab",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0106",
+        "source": "assets/batches/B10/v1/master/ew-0106.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0106.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 8578,
+        "kib": 8.38,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "01a630027844e05fb09abede26f640c8262dd3859713eb15b6a240110ae19377",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 692135
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0107",
+      "source": {
+        "path": "assets/batches/B10/v1/source/ew-0107.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 988577,
+        "sha256": "3eb6550193fc83426b4fb255cce8c8804d4060688e50b36e8a47fed89c99579a"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0107.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 500330,
+        "sha256": "d4ad8d614a0185185df639a418485572a9b8c2770501e7d3f557fecf79a17477",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0107",
+        "source": "assets/batches/B10/v1/master/ew-0107.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0107.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 8100,
+        "kib": 7.91,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "9f12d830ef38008e350b0c240b35005df19c0ce9b0cd26bf59a6d3e3fc65921b",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 699528
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0108",
+      "source": {
+        "path": "assets/batches/B10/v1/source/ew-0108.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 997988,
+        "sha256": "9fd481fdbc3e7ffb6228aa55f2d7a52c7d41d83636f0e3f4740f4cdd70895e6c"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0108.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 478135,
+        "sha256": "53fbfd6858203ce370d06c741b9898feeb1b7467ffa50a8e0cd4d7155540ef48",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0108",
+        "source": "assets/batches/B10/v1/master/ew-0108.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0108.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 8098,
+        "kib": 7.91,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "bc5b86618ff27d0977b36c4a286a4a9a33d3419692a3ce77669d9cadc27b9d88",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 711327
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0109",
+      "source": {
+        "path": "assets/batches/B10/v1/source/revisions/ew-0109-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 808833,
+        "sha256": "b525133d87767765b16cee2aa7249c4ea5bd1c4f1cfd3c00143822e4a2fa7add"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0109.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 351701,
+        "sha256": "34273e67fa9349c02a510fae2db5ba6ac00a20fb2433fa1f68dcb2767caa0ec5",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0109",
+        "source": "assets/batches/B10/v1/master/ew-0109.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0109.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 7572,
+        "kib": 7.39,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "a4754e3d8b532af33c18c51a932f99e1054ee3fc76df8a6da32e81eed34fc403",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 797442
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0110",
+      "source": {
+        "path": "assets/batches/B10/v1/source/ew-0110.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 873659,
+        "sha256": "43e02e3aa723f1dba236f96daf3f24b70cc52ddd45927746e7c6647cf3d470ff"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0110.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 445229,
+        "sha256": "268b81b2be4126e544e4dae337a1e1263cab375334f9a2d633925f491b059205",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0110",
+        "source": "assets/batches/B10/v1/master/ew-0110.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0110.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 9832,
+        "kib": 9.6,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "6febebc53f8df6d31206d5170ab2dc063c39fb867954658c361fb431c313a4b9",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 724823
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0111",
+      "source": {
+        "path": "assets/batches/B10/v1/source/revisions/ew-0111-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 942962,
+        "sha256": "0a1a4aec8706c26d749c3de2e608d75cc2d06fcc376ab5d003b3d0827ea05a41"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0111.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 511007,
+        "sha256": "16b7570b2dfb9e2f94ebb3cbdcca91e84acd65fb39b3fac13b724a12dfeb2328",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0111",
+        "source": "assets/batches/B10/v1/master/ew-0111.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0111.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 11962,
+        "kib": 11.68,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "e773027b739e5c944173300414b038393dc1cd2942a5f4c7918dfe6095b67e77",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 668815
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0112",
+      "source": {
+        "path": "assets/batches/B10/v1/source/revisions/ew-0112-v3.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 944300,
+        "sha256": "745839b00a6414cd0cfd76c6defacd0e31e4b22b14d07e9f8418c9924173ec5b"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0112.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 511863,
+        "sha256": "4d076fb1eb31adccee85fdc06cdf9a55a75647c4784b413b2e091226c7c38061",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0112",
+        "source": "assets/batches/B10/v1/master/ew-0112.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0112.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 11474,
+        "kib": 11.21,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "2b206fe7571610705b10c83e69a5160d41cf410950c4905e280080fee0a85016",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 668734
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0113",
+      "source": {
+        "path": "assets/batches/B10/v1/source/revisions/ew-0113-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 801352,
+        "sha256": "919081678edf1dd03ad5202de705d801de4cadf648869ab5d3df395ad9790811"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0113.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 378839,
+        "sha256": "4ef75e02ba9bd37d363ab1bbb8a21393c6ce3dffae9cc4f78bd215ecf9d7e0af",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0113",
+        "source": "assets/batches/B10/v1/master/ew-0113.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0113.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5448,
+        "kib": 5.32,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "b0339d1d09af0174052680edf0b0463b758b76da47dc01b904eb7c0959d87827",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 745820
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0114",
+      "source": {
+        "path": "assets/batches/B10/v1/source/revisions/ew-0114-v3.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 775074,
+        "sha256": "e5d74d23b9cb7a422fcb546c7c1d3ade19c0b4741d1e0240a4e33e3d58c8fa47"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0114.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 375972,
+        "sha256": "113457aad392cb5fd305c8aeb2c58ec450e97a5352b8b62fe73538045985a9bf",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0114",
+        "source": "assets/batches/B10/v1/master/ew-0114.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0114.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 6666,
+        "kib": 6.51,
+        "budget": "below-target-no-padding",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "930736df8fff7c6f137a12ed02ab20e782602b99ac4d656ecb56167ec4f44ef3",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 761457
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "selectedRevision": "source/revisions/ew-0114-v3.png",
+      "revisionNote": "The first candidate WebP/master were retained under revisions; v3 is the selected source for this SHA review."
+    },
+    {
+      "id": "ew-0115",
+      "source": {
+        "path": "assets/batches/B10/v1/source/revisions/ew-0115-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 798462,
+        "sha256": "03688e3af8eed52227274c81262076df91d95fbe824f4791bee6e904c6b21581"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0115.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 413573,
+        "sha256": "5cc729cf413c39b936c0cf71fd9334f7fe2605e01355d4903f49366a72a2e129",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0115",
+        "source": "assets/batches/B10/v1/master/ew-0115.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0115.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 7958,
+        "kib": 7.77,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "4796f5794a1d5aeaef086f2ecdc3092decf190b9d50e1bcbd2e9d279acf32ae5",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 698233
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    },
+    {
+      "id": "ew-0116",
+      "source": {
+        "path": "assets/batches/B10/v1/source/revisions/ew-0116-v2.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 835468,
+        "sha256": "a48074d3f49513e7734d29cfdc367a1264ef5e765e29036a1d24d50706a9f08f"
+      },
+      "master": {
+        "path": "assets/batches/B10/v1/master/ew-0116.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 401688,
+        "sha256": "3f3e4d546020624e9f94fa173dcfce927a53c4acb2fac81f97bacee1766f2bf2",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0116",
+        "source": "assets/batches/B10/v1/master/ew-0116.png",
+        "output": "assets/batches/B10/v1/review-webp/ew-0116.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 9446,
+        "kib": 9.22,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "5e913a24e87612d7a93c4497e57cac70c960ea95b1f88e23ad03ec4963159236",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 760470
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,1499 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B12",
+  "revision": "1",
+  "generatedAt": "2026-12-18T18:47:52.234Z",
+  "generator": {
+    "tool": "Built-in image_gen.imagegen",
+    "version": "Version is not exposed by the tool response",
+    "model": null,
+    "mode": "edit",
+    "generatedOn": "2026-12-19"
+  },
+  "reference": {
+    "id": "ew-0121",
+    "path": "app/public/assets/vocabulary/ew-0121.webp",
+    "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38",
+    "role": "approved, immutable B12 palette and composition reference"
+  },
+  "processing": "scripts/prepare-batch-image.mjs; Playwright Chromium sRGB canvas; flood-fill normalization to #F7F8FA; 1024×1024 RGB PNG master; 512×512 static opaque WebP q0.82",
+  "candidateCount": 9,
+  "candidates": [
+    {
+      "id": "ew-0122",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0122.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 946215,
+        "sha256": "9c6e84dce3fd52e710a91e503c71c53b507ca976d1525bc74431a091d51d8620"
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0122.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 488859,
+        "sha256": "f6a1fce4d8cc78bafe2d316ae29b5b80509069f233b4ed6b7d67d3d12b436aa9",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0122",
+        "source": "assets/batches/B12/v1/master/ew-0122.png",
+        "output": "assets/batches/B12/v1/review-webp/ew-0122.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5998,
+        "kib": 5.86,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "afff93d10c03598a0a0c708ed9280dc02d2e904e6cbac2daa513a7cb64c69ee0",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 576294
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              252
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "id": "ew-0122",
+        "lemma": "blue",
+        "targetHue": "#2563EB",
+        "generationOutputId": "exec-6e1eb9b9-58e9-46f2-b1f5-8e90fb04e972.png",
+        "sourcePath": "assets/batches/B12/v1/source/ew-0122.png",
+        "mode": "edit",
+        "inputImage": {
+          "role": "immutable approved color-series reference",
+          "id": "ew-0121",
+          "path": "app/public/assets/vocabulary/ew-0121.webp",
+          "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+        },
+        "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+        "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “blue”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched blue version for ew-0122. Change only the sphere’s main color to a clear, vivid, unmistakably blue target hue near #2563EB. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the blue sphere immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference.\nConstraints: retain the original image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square 1024×1024 sRGB PNG.\nAvoid: any change except sphere hue; purple or cyan cast; hue gradients that obscure the main blue color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+        "promptSha256": "d79599f845eeaa7bd5e91b87450d7e05b7bc747dcc90c62d66d09cbc3f0467f6",
+        "expected": {
+          "meaningRu": "синий",
+          "exampleEn": "The ball is blue.",
+          "visualBrief": "Plain blue sphere, neutral background"
+        }
+      }
+    },
+    {
+      "id": "ew-0123",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0123.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 910494,
+        "sha256": "a140d484aca3327cf14bae31e98367dc64f144b64e46158376b27133fb123c1a"
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0123.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 480033,
+        "sha256": "9bee1d2e4d1b17a6d1b5b854dcccb49d6d29e6f86ec516c07da8b7fad5f59406",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0123",
+        "source": "assets/batches/B12/v1/master/ew-0123.png",
+        "output": "assets/batches/B12/v1/review-webp/ew-0123.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 6014,
+        "kib": 5.87,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "d352b2dd6b5e592204c28729d4ca8561301c9562ad31e1cd941183a95cd18afd",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 577124
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "id": "ew-0123",
+        "lemma": "green",
+        "targetHue": "#249B50",
+        "generationOutputId": "exec-d7b11dd8-402b-4a4f-87b0-88dbda3147b8.png",
+        "sourcePath": "assets/batches/B12/v1/source/ew-0123.png",
+        "mode": "edit",
+        "inputImage": {
+          "role": "immutable approved color-series reference",
+          "id": "ew-0121",
+          "path": "app/public/assets/vocabulary/ew-0121.webp",
+          "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+        },
+        "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+        "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “green”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched green version for ew-0123. Change only the sphere’s main color to a clear, unmistakable green target hue near #249B50. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere clearly green, not teal or olive.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main green color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+        "promptSha256": "1b28193a3cc0479d3940d76fe59f4ee148b5a84413c1e16146b0dc1faeff3918",
+        "expected": {
+          "meaningRu": "зелёный",
+          "exampleEn": "The ball is green.",
+          "visualBrief": "Plain green sphere, neutral background"
+        }
+      }
+    },
+    {
+      "id": "ew-0124",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0124.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 883520,
+        "sha256": "a897d3ff3052d466d6c5333288ae141f8dcb42ca29b857d1a86b63b2c827f018"
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0124.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 458316,
+        "sha256": "c4b355d441ecfa494b34bfe6d87c5d00ff7c544d8970617bb66352294401b6f1",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0124",
+        "source": "assets/batches/B12/v1/master/ew-0124.png",
+        "output": "assets/batches/B12/v1/review-webp/ew-0124.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 7532,
+        "kib": 7.36,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "4a89ade5deddf11e3f6f926a1ded871ef7dff9a6d3e868f9c5e0a3f5a4fb53a4",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 577653
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              252
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "id": "ew-0124",
+        "lemma": "yellow",
+        "targetHue": "#FACC15",
+        "generationOutputId": "exec-8d0609cd-e3be-45e8-a2b7-be85893dd305.png",
+        "sourcePath": "assets/batches/B12/v1/source/ew-0124.png",
+        "mode": "edit",
+        "inputImage": {
+          "role": "immutable approved color-series reference",
+          "id": "ew-0121",
+          "path": "app/public/assets/vocabulary/ew-0121.webp",
+          "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+        },
+        "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+        "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “yellow”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched yellow version for ew-0124. Change only the sphere’s main color to a clear, unmistakable yellow target hue near #FACC15. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere clearly yellow, not pale cream.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main yellow color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+        "promptSha256": "4b7211163e5da46ca71b20943ec14de4a4c82411b8ee4fb648e96849bbf29bf7",
+        "expected": {
+          "meaningRu": "жёлтый",
+          "exampleEn": "The ball is yellow.",
+          "visualBrief": "Plain yellow sphere, neutral background"
+        }
+      }
+    },
+    {
+      "id": "ew-0125",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0125.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 761163,
+        "sha256": "bc19055c73bc67dfe45525fae14c4258019955103f16bf020997033967cf298f"
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0125.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 373112,
+        "sha256": "b42a3f8ee5ae62120825900b7e0b409b9263929247751fe93e0bc053c13df968",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0125",
+        "source": "assets/batches/B12/v1/master/ew-0125.png",
+        "output": "assets/batches/B12/v1/review-webp/ew-0125.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 4948,
+        "kib": 4.83,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "88ea07ef173623a509015791ba35dc1a6ba2ce0bf5592a922e8c0a49a9796107",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 577116
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              252
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "id": "ew-0125",
+        "lemma": "black",
+        "targetHue": "#202124",
+        "generationOutputId": "exec-c9456f49-1639-4889-aafe-11cc01b58496.png",
+        "sourcePath": "assets/batches/B12/v1/source/ew-0125.png",
+        "mode": "edit",
+        "inputImage": {
+          "role": "immutable approved color-series reference",
+          "id": "ew-0121",
+          "path": "app/public/assets/vocabulary/ew-0121.webp",
+          "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+        },
+        "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+        "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “black”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched black version for ew-0125. Change only the sphere’s main color to a clear, unmistakable black target hue near #202124. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere near #202124 without a brown cast; preserve a crisp silhouette against the pale background.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main black color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+        "promptSha256": "53ce0f1a7866e11ca76d238191626ccbe9e3588c49f8601d75628d86583802f6",
+        "expected": {
+          "meaningRu": "чёрный",
+          "exampleEn": "The ball is black.",
+          "visualBrief": "Plain black sphere, neutral background"
+        }
+      }
+    },
+    {
+      "id": "ew-0126",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0126.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 677169,
+        "sha256": "80d477285c432c269f1d67da22a0f385006b2da686a61a78d50449c03f83e8f1"
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0126.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 288066,
+        "sha256": "00c35db5fbbdd398d82ebaf461af162f2f1aaf0f2102941a38ade108d0cdde2c",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0126",
+        "source": "assets/batches/B12/v1/master/ew-0126.png",
+        "output": "assets/batches/B12/v1/review-webp/ew-0126.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5500,
+        "kib": 5.37,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "116deacf40993e3a1bc57ed190d6841822a18c949af381ebd4596a7c5874e4f5",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 577934
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              252
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "id": "ew-0126",
+        "lemma": "white",
+        "targetHue": "#FFFFFF",
+        "generationOutputId": "exec-3e5e9b62-4388-4f3d-9ee9-c5cbd7ab6bc3.png",
+        "sourcePath": "assets/batches/B12/v1/source/ew-0126.png",
+        "mode": "edit",
+        "inputImage": {
+          "role": "immutable approved color-series reference",
+          "id": "ew-0121",
+          "path": "app/public/assets/vocabulary/ew-0121.webp",
+          "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+        },
+        "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+        "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “white”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched white version for ew-0126. Change only the sphere’s main color to a clear, unmistakable white target hue near #FFFFFF. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere surface bright white near #FFFFFF, not gray; retain a clearly visible dark outline and only the reference’s subtle modeling.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main white color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+        "promptSha256": "35018018e41b24ef64dfe24c0c70812d5677d75eebb7c254b2328fc6f5a86e77",
+        "expected": {
+          "meaningRu": "белый",
+          "exampleEn": "The ball is white.",
+          "visualBrief": "Plain white sphere with clearly visible outline, neutral background"
+        }
+      }
+    },
+    {
+      "id": "ew-0127",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0127.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 893189,
+        "sha256": "e32823c2af22967adae0bc53cf03003d5c5a4cb3849a35fe0c806a9506c0efa8"
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0127.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 435004,
+        "sha256": "9217e9b18074a1fec7eab315e1aa10f78225136a7fdcf6b93c9bd172224a4f31",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0127",
+        "source": "assets/batches/B12/v1/master/ew-0127.png",
+        "output": "assets/batches/B12/v1/review-webp/ew-0127.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5286,
+        "kib": 5.16,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "9688c7ac6a2245fed34661f8f2b73a9ec9847f20b29372c337338ed54e5e046b",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 577726
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              252
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "id": "ew-0127",
+        "lemma": "brown",
+        "targetHue": "#795548",
+        "generationOutputId": "exec-a2559714-0b11-4108-8f98-bd381ad265a8.png",
+        "sourcePath": "assets/batches/B12/v1/source/ew-0127.png",
+        "mode": "edit",
+        "inputImage": {
+          "role": "immutable approved color-series reference",
+          "id": "ew-0121",
+          "path": "app/public/assets/vocabulary/ew-0121.webp",
+          "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+        },
+        "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+        "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “brown”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched brown version for ew-0127. Change only the sphere’s main color to a clear, unmistakable brown target hue near #795548. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere distinctly warm brown, clearly separate from near-black.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main brown color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+        "promptSha256": "33bb7e325a756a93587b5a24468e7d1473134e786576b3e719cf9284ece83d66",
+        "expected": {
+          "meaningRu": "коричневый",
+          "exampleEn": "The ball is brown.",
+          "visualBrief": "Plain brown sphere, neutral background"
+        }
+      }
+    },
+    {
+      "id": "ew-0128",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0128.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 873648,
+        "sha256": "f789118335aaca7144a7ce748c93a9eadcf034ff49d8a49a3d76037e1d5e3564"
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0128.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 488226,
+        "sha256": "2649aa19159a2a98fc518b2506013c19047d4bb5f896d82a6634208cc33a7c10",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0128",
+        "source": "assets/batches/B12/v1/master/ew-0128.png",
+        "output": "assets/batches/B12/v1/review-webp/ew-0128.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 6178,
+        "kib": 6.03,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "34d8a914122f3961f38d87ba1f1a560ade3e18cc5815c85c71e87ddaff9c9d39",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 577906
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "id": "ew-0128",
+        "lemma": "pink",
+        "targetHue": "#EC77AE",
+        "generationOutputId": "exec-d9d42f3f-9e23-4660-9b0e-e09ec2d77154.png",
+        "sourcePath": "assets/batches/B12/v1/source/ew-0128.png",
+        "mode": "edit",
+        "inputImage": {
+          "role": "immutable approved color-series reference",
+          "id": "ew-0121",
+          "path": "app/public/assets/vocabulary/ew-0121.webp",
+          "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+        },
+        "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+        "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “pink”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched pink version for ew-0128. Change only the sphere’s main color to a clear, unmistakable pink target hue near #EC77AE. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere clearly pink, not red or peach.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main pink color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+        "promptSha256": "c4209f91fa9ee44ab448d4ecdaff244d827ca83af8a7db5874cabec36276dcad",
+        "expected": {
+          "meaningRu": "розовый",
+          "exampleEn": "The ball is pink.",
+          "visualBrief": "Plain pink sphere, neutral background"
+        }
+      }
+    },
+    {
+      "id": "ew-0129",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0129.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 874837,
+        "sha256": "8a3e9740fb17a38b4ecb56076a6879140f1b49a00ac4d7308d08236de216d9ad"
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0129.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 462999,
+        "sha256": "caf01e4df9fbe712df59357d01523c24f40a11336bd5c200b124747707e9dedb",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0129",
+        "source": "assets/batches/B12/v1/master/ew-0129.png",
+        "output": "assets/batches/B12/v1/review-webp/ew-0129.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 7142,
+        "kib": 6.97,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "a6aebc90597ef30971152e353f21298bc4a0cdf3631ffc2e2ed006ac3c44341e",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 578324
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "id": "ew-0129",
+        "lemma": "orange",
+        "targetHue": "#F28C28",
+        "generationOutputId": "exec-2ea5db40-0ced-40a3-8c9a-a9f3a39cb249.png",
+        "sourcePath": "assets/batches/B12/v1/source/ew-0129.png",
+        "mode": "edit",
+        "inputImage": {
+          "role": "immutable approved color-series reference",
+          "id": "ew-0121",
+          "path": "app/public/assets/vocabulary/ew-0121.webp",
+          "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+        },
+        "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+        "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “orange”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched orange version for ew-0129. Change only the sphere’s main color to a clear, unmistakable orange target hue near #F28C28. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere orange, clearly separate from yellow.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main orange color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+        "promptSha256": "ef222c40665be57190a716da1d1a23a80183b29b79553433627cf1a3afac1448",
+        "expected": {
+          "meaningRu": "оранжевый",
+          "exampleEn": "The ball is orange.",
+          "visualBrief": "Plain orange sphere, neutral background"
+        }
+      }
+    },
+    {
+      "id": "ew-0130",
+      "source": {
+        "path": "assets/batches/B12/v1/source/ew-0130.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 919834,
+        "sha256": "5301960a8f3f95307b6f46ccb8a99cfa19263ddb88eb57a49551f436f310a741"
+      },
+      "master": {
+        "path": "assets/batches/B12/v1/master/ew-0130.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 487917,
+        "sha256": "c3e2652033ed82be5b9d43e636cd7ccea5401ae9a02f90a5669eee6063e80e68",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "webp": {
+        "id": "ew-0130",
+        "source": "assets/batches/B12/v1/master/ew-0130.png",
+        "output": "assets/batches/B12/v1/review-webp/ew-0130.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1024,
+        "width": 512,
+        "height": 512,
+        "format": "webp",
+        "colorSpace": "sRGB",
+        "metadata": "stripped",
+        "bytes": 5664,
+        "kib": 5.53,
+        "budget": "below-target",
+        "targetRangeKib": [
+          25,
+          70
+        ],
+        "hardMaximumBytes": 102400,
+        "sha256": "a526cec51008fd30c7daec4821379d3b2c395e855203ed29317db4a7e8ca7a5c",
+        "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+      },
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 577886
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              252
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "provenance": {
+        "id": "ew-0130",
+        "lemma": "purple",
+        "targetHue": "#8446B8",
+        "generationOutputId": "exec-ffebdcba-852f-44ad-8d2d-5db63a7bb656.png",
+        "sourcePath": "assets/batches/B12/v1/source/ew-0130.png",
+        "mode": "edit",
+        "inputImage": {
+          "role": "immutable approved color-series reference",
+          "id": "ew-0121",
+          "path": "app/public/assets/vocabulary/ew-0121.webp",
+          "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38"
+        },
+        "promptSource": "assets/batches/B12/v1/create-provenance.mjs",
+        "finalPrompt": "Use case: precise-object-edit.\nAsset type: original educational vocabulary flashcard illustration for the color adjective “purple”.\nInput image: Image 1 is the approved, immutable ew-0121 red color-series reference.\nPrimary request: Create the matched purple version for ew-0130. Change only the sphere’s main color to a clear, unmistakable purple target hue near #8446B8. Preserve the exact same single perfectly round sphere, its scale and centered position, camera angle, outline color and thickness, upper-left highlight shape and position, restrained shading, soft ground shadow, and pale neutral background #F7F8FA. Keep the target color immediately recognizable at 160 CSS pixels and clearly distinct from the approved red reference and adjacent color candidates.\nConstraints: retain the reference image’s Visual Style v1 semi-flat editorial forms, dark-slate #344054 outline, soft upper-left light, compact shadow, safe margins, and exact composition. Output one square sRGB PNG.\nSpecial color constraints: keep the sphere distinctly violet-purple, not blue.\nAvoid: any change except sphere hue; hue gradients or casts that obscure the main purple color; new objects, text, letters, labels, logos, watermark, frame, collage, photorealism, glossy 3D, or background changes.",
+        "promptSha256": "68bd4bbd85b36143e27ba4691709e689172438c886f393f77f42f92aa8833680",
+        "expected": {
+          "meaningRu": "фиолетовый",
+          "exampleEn": "The ball is purple.",
+          "visualBrief": "Plain purple sphere, neutral background"
+        }
+      }
+    }
+  ]
+}

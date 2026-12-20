@@ -1,0 +1,1862 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B10",
+  "batchName": "qualities",
+  "revision": "1",
+  "status": "imported-to-production",
+  "generatedOn": "2026-12-18",
+  "styleVersion": "Visual Style v1",
+  "generator": {
+    "tool": "Built-in image_gen.imagegen",
+    "version": "Version is not exposed by the tool response",
+    "mode": "generate",
+    "model": null
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0011",
+      "path": "app/public/assets/vocabulary/ew-0011.webp",
+      "sha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
+      "role": "approved Visual Style v1 reference only"
+    },
+    {
+      "id": "ew-0036",
+      "path": "app/public/assets/vocabulary/ew-0036.webp",
+      "sha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
+      "role": "approved Visual Style v1 reference only"
+    },
+    {
+      "id": "ew-0101",
+      "path": "app/public/assets/vocabulary/ew-0101.webp",
+      "sha256": "ce3270d6f6a86dcf0f738b3e7d85eb80eee0f5a847070a40aa617752495fd674",
+      "role": "approved semantic and size-pair reference for small"
+    }
+  ],
+  "processing": {
+    "source": "Selected original image generation outputs. Superseded attempts are excluded from the candidate package.",
+    "master": "scripts/prepare-batch-image.mjs; Chromium sRGB canvas; normalized and scaled to 1024x1024 RGB PNG.",
+    "webp": "512x512 static opaque WebP, quality 0.82; metadata stripped; decoded and pixel-checked in Chromium 160 / Playwright 1.66.",
+    "outputDirectory": "All candidate source, master, review WebP, prompts, provenance and QA remain under assets/batches/B10/v1, outside app/public. No production catalog or manifest was changed."
+  },
+  "independentReview": {
+    "status": "accepted",
+    "reviewer": "ChatGPT Review (визуальная оценка отдельным этапом)",
+    "reviewedHead": "e7588a021340241c1d795826c442e939a7c8e7de",
+    "reviewDocument": "codex/reviews/002b-b10-static-review.md",
+    "reviewedOn": "2026-12-18",
+    "candidates": [
+      {
+        "id": "ew-0102",
+        "webpSha256": "974316ebd1f983dc45110fe1e59e44f762fd02893b244df15072c07d18667e27",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0103",
+        "webpSha256": "7861403feb566cea3078cda8d68d2443819e153e623a592752c24d3f6145c77f",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0104",
+        "webpSha256": "ff9f4950e8d4f3ab684de62f929c239b5f600ec4dc5cd9caeabeaa45d597bd5b",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0105",
+        "webpSha256": "de6e89d29be00d8bf18ed3fa9c213ebb1092ec5de91839a0ce6e71dfe3df6f18",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0106",
+        "webpSha256": "01a630027844e05fb09abede26f640c8262dd3859713eb15b6a240110ae19377",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0107",
+        "webpSha256": "9f12d830ef38008e350b0c240b35005df19c0ce9b0cd26bf59a6d3e3fc65921b",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0108",
+        "webpSha256": "bc5b86618ff27d0977b36c4a286a4a9a33d3419692a3ce77669d9cadc27b9d88",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0109",
+        "webpSha256": "a4754e3d8b532af33c18c51a932f99e1054ee3fc76df8a6da32e81eed34fc403",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0110",
+        "webpSha256": "6febebc53f8df6d31206d5170ab2dc063c39fb867954658c361fb431c313a4b9",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0111",
+        "webpSha256": "e773027b739e5c944173300414b038393dc1cd2942a5f4c7918dfe6095b67e77",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0112",
+        "webpSha256": "2b206fe7571610705b10c83e69a5160d41cf410950c4905e280080fee0a85016",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0113",
+        "webpSha256": "b0339d1d09af0174052680edf0b0463b758b76da47dc01b904eb7c0959d87827",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0114",
+        "webpSha256": "930736df8fff7c6f137a12ed02ab20e782602b99ac4d656ecb56167ec4f44ef3",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0115",
+        "webpSha256": "4796f5794a1d5aeaef086f2ecdc3092decf190b9d50e1bcbd2e9d279acf32ae5",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0116",
+        "webpSha256": "5e913a24e87612d7a93c4497e57cac70c960ea95b1f88e23ad03ec4963159236",
+        "decision": "ACCEPT"
+      }
+    ]
+  },
+  "summary": {
+    "candidateCount": 15,
+    "newlyApproved": 15,
+    "productionApproved": 119,
+    "productionPlanned": 31,
+    "previousApprovedUnchanged": 104,
+    "ownerApprovalRequired": true,
+    "ownerApprovalStatus": "approved",
+    "importStatus": "imported"
+  },
+  "qa": {
+    "preparationResults": "assets/batches/B10/v1/qa/preparation-results.json",
+    "staticBrowserResults": "assets/batches/B10/v1/qa/browser-results.json",
+    "playwright": "1.66.0",
+    "browser": "Chromium 160.0.8195.19"
+  },
+  "provenance": "assets/batches/B10/v1/provenance-prompts.json",
+  "candidates": [
+    {
+      "id": "ew-0102",
+      "lemma": "small",
+      "translation": "маленький",
+      "visualBrief": "Same balls, small target foreground and larger reference",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/ew-0102.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 761901,
+          "sha256": "df2cfd6e81fa9898afef54814b719b38948f6dd8344454b4c1170b52afef8358"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0102.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 352727,
+          "sha256": "8f16492b39a20a3ec9fdd7a187c0c0ae755e54fd5960b15b95ead615ddcbedda"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0102.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 5172,
+          "sha256": "974316ebd1f983dc45110fe1e59e44f762fd02893b244df15072c07d18667e27"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Красная модель мяча согласуется с утверждённым ew-0101. Ближний маленький мяч различим рядом с крупным при 160 CSS px; сравнение дополнительно проверено бок о бок.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0101",
+          "relation": "small compared with approved big"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Размерное сравнение полностью читается в статике; движение мяча не добавляет смысла.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: illustration-story\nAsset type: original square source illustration for the EnglishWords vocabulary card ew-0102, “small”.\nInput images: Image 1 is the already approved ew-0101 “big” illustration and is the exact semantic and scale-pair reference: preserve its same red spherical ball model, outline, highlights, pale background, and restrained shadow. Images 2 and 3 are approved Visual Style v1 references only; match their semi-flat editorial rendering, rounded forms, restrained #344054 outlines, gentle upper-left light, and clean pale neutral background; do not copy their subjects.\nPrimary request: Create the complementary “small” card: a small red sphere of exactly the same model as Image 1 is the featured foreground object, clearly visible beside one much larger sphere of the same model used only for size comparison. Make the small sphere the focal subject by placing it centrally in the foreground and keeping the large comparison sphere secondary and behind it. The contrast must read without words at 160 CSS px.\nScene/backdrop: flat solid #F7F8FA background, subtle soft ground shadows only.\nSubject: exactly two red spherical balls, one small foreground focal ball and one substantially larger comparison ball.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, smooth rounded forms, restrained dark-slate outline #344054, subtle upper-left highlights/shading, clean and friendly for a broad audience.\nComposition/framing: square 1024x1024 source, centered group, main small ball clear and prominent, both balls fully inside the central 70–80%, 10–15% safe margins.\nConstraints: no text, letters, labels, symbols, logos, watermark, frame, extra objects, texture, collage, photorealism, or changes to the approved reference itself. Output one separate original image only.",
+      "provenance": {
+        "outputId": "exec-dcdd6523-9218-45c4-a640-8da40692fe31.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "504fe608fc70c48b32605ac08f6247a39b28e40e1e24aa98323b7fd300bd2ef3",
+        "mode": "generate",
+        "referenceIds": [
+          "ew-0101",
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-dcdd6523-9218-45c4-a640-8da40692fe31.png",
+            "sourcePath": "assets/batches/B10/v1/source/ew-0102.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0102.webp",
+        "reviewedFileSha256": "974316ebd1f983dc45110fe1e59e44f762fd02893b244df15072c07d18667e27",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0103",
+      "lemma": "long",
+      "translation": "длинный",
+      "visualBrief": "Long pencil and shorter reference, same orientation",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/revisions/ew-0103-v2.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 664224,
+          "sha256": "2321cb9f9dc67b81e4aa4498869f3dbdcfe914803937931e3d64d21ce40f4c3f"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0103.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 192208,
+          "sha256": "fb3c62aae442167dedf54e32507443ebdb452ba1a80daf7854bdbabaa1c6f08b"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0103.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 5024,
+          "sha256": "7861403feb566cea3078cda8d68d2443819e153e623a592752c24d3f6145c77f"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Длинный карандаш полностью помещается в кадр; пара с ew-0104 читается по длине при малом размере.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0104",
+          "relation": "long/short"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Длина карандаша выражена композицией; движение не требуется.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: selected square source illustration revision for EnglishWords card ew-0103, “long”.\nInput image: Image 1 is the selected long pencil candidate. Keep its exact pencil design and rendering.\nPrimary request: Recompose only by zooming out and centering the complete existing pencil scene. Uniformly reduce the entire pencil and its shadow so the pencil spans about 76–80% of the square diagonal and has at least 11% pale neutral safe margin on every side. Preserve the exact same long yellow pencil, pink eraser, sharpened graphite tip, proportions, angle, colors, outlines, highlights, shading, and shadow. Do not shorten or redesign the pencil.\nStyle/medium: approved Visual Style v1, semi-flat editorial illustration, restrained #344054 outline, pale #F7F8FA background.\nConstraints: change composition scale only; no objects, text, labels, symbols, frame, collage, photorealism, or watermark. Output one square image.",
+      "provenance": {
+        "outputId": "exec-f1827965-9576-4164-bda8-be170a7d3ac2.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "a2174b3b319b532e28726fa9f5f826d5ebcfc21bd4999252cb6039ab1f0962ea",
+        "mode": "edit",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 2,
+            "outputId": "exec-f1827965-9576-4164-bda8-be170a7d3ac2.png",
+            "sourcePath": "assets/batches/B10/v1/source/revisions/ew-0103-v2.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0103.webp",
+        "reviewedFileSha256": "7861403feb566cea3078cda8d68d2443819e153e623a592752c24d3f6145c77f",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0104",
+      "lemma": "short",
+      "translation": "короткий",
+      "visualBrief": "Short pencil and longer reference, same orientation",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/revisions/ew-0104-v2.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 612541,
+          "sha256": "883a09adffc08701bbc07a3990bf5716f04cac379e07e556c0cf7873b863e033"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0104.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 130316,
+          "sha256": "fb97b5dfbf9ed9dfed603d64d04688cce79fa3efd8643755b3d162b61331dca3"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0104.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 3556,
+          "sha256": "ff9f4950e8d4f3ab684de62f929c239b5f600ec4dc5cd9caeabeaa45d597bd5b"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Короткий карандаш сохраняет модель и ракурс ew-0103; разница длины ясна без подписей.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0103",
+          "relation": "short/long"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Короткая длина и парный контраст уже ясны без движения.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: original square source illustration for EnglishWords card ew-0104, “short”, matched to ew-0103 “long”.\nInput image: Image 1 is the revised long-pencilled counterpart. Use its exact pencil design, view, angle, palette, line weight, lighting, and background.\nPrimary request: Create the short counterpart by changing only pencil length: show the same yellow pencil with the same pink eraser and graphite tip, but make the total pencil about 55% as long as the pencil in Image 1. Keep the same thickness and diagonal angle; center the complete shortened pencil in the same square scene with clear pale margins. The difference in length must be unmistakable when the cards are viewed side by side at 160 CSS px.\nScene/backdrop: same flat pale neutral background and subtle shadow as Image 1.\nConstraints: keep all other details unchanged; no ruler, comparison object, text, marks, logos, frame, collage, photorealism, or watermark. Output one square image.",
+      "provenance": {
+        "outputId": "exec-a90c2b8b-9981-479d-884a-8a1c0185e6f8.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "e56959d9d28dd6a1b239ed4e15beb3ecaab7b84ec4c6254880636af5e42c1116",
+        "mode": "edit",
+        "referenceIds": [
+          "ew-0103",
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 2,
+            "outputId": "exec-a90c2b8b-9981-479d-884a-8a1c0185e6f8.png",
+            "sourcePath": "assets/batches/B10/v1/source/revisions/ew-0104-v2.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0104.webp",
+        "reviewedFileSha256": "ff9f4950e8d4f3ab684de62f929c239b5f600ec4dc5cd9caeabeaa45d597bd5b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0105",
+      "lemma": "new",
+      "translation": "новый",
+      "visualBrief": "Pristine unused book contrasted with lightly worn reference",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/ew-0105.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 953641,
+          "sha256": "0e28009a72ac81be90be56f305eceef4a1438b5ceaa4060ea9592f1a67ecd95e"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0105.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 516581,
+          "sha256": "c19c5d9b2980c1ff3f5c834c62f62ff83f9e9ea93a87897f31ed0253ecee39a2"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0105.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8130,
+          "sha256": "de6e89d29be00d8bf18ed3fa9c213ebb1092ec5de91839a0ce6e71dfe3df6f18"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Книга выглядит чистой и неиспользованной; обложка не содержит текста и символов.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0106",
+          "relation": "new/old"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Новизна передана чистыми краями и состоянием книги; анимация не уточняет значение.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: illustration-story\nAsset type: original square source illustration for EnglishWords vocabulary card ew-0105, “new”.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup); match only their semi-flat editorial rendering, rounded forms, restrained #344054 outline, muted natural colors, gentle upper-left light, subtle shading, and pale neutral background. Do not copy their subjects.\nPrimary request: One pristine new hardback book, closed and unmarked, with clean crisp cover edges and fresh pages. Use a simple solid muted teal-green cover with no title, writing, symbols, or labels. Center one book, alone.\nScene/backdrop: flat pale neutral #F7F8FA background with a subtle ground shadow only.\nStyle/medium: approved Visual Style v1, friendly for a broad audience, clean semi-flat editorial illustration, smooth rounded forms, restrained dark-slate #344054 outlines, soft upper-left shading.\nComposition/framing: square 1024x1024 source, one centered main object filling about 65–75% of the frame, 10–15% safe margins, clearly readable at 160 CSS px.\nConstraints: one object and one separate image only; no comparison object unless explicitly specified, no text, letters, labels, symbols, logos, watermark, frame, collage, extra props, decorative noise, or photorealism.",
+      "provenance": {
+        "outputId": "exec-6a63cc2f-50d2-4023-be42-0ff00334f448.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "5167b8ef7296b04d07b1410239f65a43ffd35de52a03993d8554dc061ef153ab",
+        "mode": "generate",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-6a63cc2f-50d2-4023-be42-0ff00334f448.png",
+            "sourcePath": "assets/batches/B10/v1/source/ew-0105.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0105.webp",
+        "reviewedFileSha256": "de6e89d29be00d8bf18ed3fa9c213ebb1092ec5de91839a0ce6e71dfe3df6f18",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0106",
+      "lemma": "old",
+      "translation": "старый",
+      "visualBrief": "Worn book contrasted with pristine reference",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/ew-0106.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 959491,
+          "sha256": "559766973027ec352c12f7942af756ae4ba84504c698b4f52e4b803035239494"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0106.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 549730,
+          "sha256": "bd4d5155f6e0597ce80b24e59f2f562bed82197be7b225374492e14f8c405dab"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0106.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8578,
+          "sha256": "01a630027844e05fb09abede26f640c8262dd3859713eb15b6a240110ae19377"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Возраст показан мягким выцветанием и закруглёнными уголками. Книга остаётся целой и чистой; различие с ew-0105 умеренное и намеренно не преувеличено.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0105",
+          "relation": "old/new"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Возраст передан устойчивыми визуальными признаками; движение не нужно.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: original square source illustration for EnglishWords vocabulary card ew-0106, “old”, a matched pair counterpart.\nInput images: Image 1 is the approved/selected B10 counterpart ew-0105; preserve its Visual Style v1 rendering, composition, palette, and line weight, changing only the requested property.\nPrimary request: Change only the book's age: make this same hardback book gently and visibly old, with mildly faded muted green cover color, softly rounded worn cover corners, slightly softened edges, and subtly yellowed page edges. Keep it clean, intact, and usable; do not make it dirty, torn, broken, moldy, or heavily damaged. Preserve the exact same book shape, view, placement, scale, line weight, lighting, shadow, and pale background. No text, title, symbols, or labels.\nStyle/medium: approved Visual Style v1, clean semi-flat editorial illustration, smooth rounded forms, restrained #344054 outlines, subtle upper-left lighting and soft shadow, pale #F7F8FA background.\nComposition/framing: square image, centered subject, full silhouette visible, 10–15% safe margins, readable at 160 CSS px.\nConstraints: keep all unmentioned visual details unchanged; no text, letters, labels, symbols, logos, watermark, frame, collage, photorealism, extra objects, or unrelated decoration. Output one separate original image.",
+      "provenance": {
+        "outputId": "exec-b398a8c4-5769-4d22-ae0f-0747de8a3b03.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "3943ee208acf529ff648cdd3b0f784913e78afa4533df02a4db1cf866cab9641",
+        "mode": "edit",
+        "referenceIds": [
+          "ew-0105",
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-b398a8c4-5769-4d22-ae0f-0747de8a3b03.png",
+            "sourcePath": "assets/batches/B10/v1/source/ew-0106.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0106.webp",
+        "reviewedFileSha256": "01a630027844e05fb09abede26f640c8262dd3859713eb15b6a240110ae19377",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0107",
+      "lemma": "good",
+      "translation": "хороший",
+      "visualBrief": "Fresh sound apple contrasted with bruised reference",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/ew-0107.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 988577,
+          "sha256": "3eb6550193fc83426b4fb255cce8c8804d4060688e50b36e8a47fed89c99579a"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0107.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 500330,
+          "sha256": "d4ad8d614a0185185df639a418485572a9b8c2770501e7d3f557fecf79a17477"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0107.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8100,
+          "sha256": "9f12d830ef38008e350b0c240b35005df19c0ce9b0cd26bf59a6d3e3fc65921b"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Яблоко выглядит свежим и целым; объект крупный и центрированный.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0108",
+          "relation": "good/bad"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Состояние свежего яблока статично и понятно.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: illustration-story\nAsset type: original square source illustration for EnglishWords vocabulary card ew-0107, “good”.\nInput images: Images 1 and 2 are approved Visual Style v1 references (house and cup); match only their semi-flat editorial rendering, rounded forms, restrained #344054 outline, muted natural colors, gentle upper-left light, subtle shading, and pale neutral background. Do not copy their subjects.\nPrimary request: One healthy, ripe, appealing red apple with a fresh green leaf, intact skin, and natural highlights. Center the apple alone; convey good quality through healthy ripeness, not through a person or a symbol.\nScene/backdrop: flat pale neutral #F7F8FA background with a subtle ground shadow only.\nStyle/medium: approved Visual Style v1, friendly for a broad audience, clean semi-flat editorial illustration, smooth rounded forms, restrained dark-slate #344054 outlines, soft upper-left shading.\nComposition/framing: square 1024x1024 source, one centered main object filling about 65–75% of the frame, 10–15% safe margins, clearly readable at 160 CSS px.\nConstraints: one object and one separate image only; no comparison object unless explicitly specified, no text, letters, labels, symbols, logos, watermark, frame, collage, extra props, decorative noise, or photorealism.",
+      "provenance": {
+        "outputId": "exec-0cf15ade-4d10-468a-bee5-a2bc21a7c3f4.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "6a732e023784e104936c431d716a302a68d746046c3fd388e856ffd70b1bb905",
+        "mode": "generate",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-0cf15ade-4d10-468a-bee5-a2bc21a7c3f4.png",
+            "sourcePath": "assets/batches/B10/v1/source/ew-0107.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0107.webp",
+        "reviewedFileSha256": "9f12d830ef38008e350b0c240b35005df19c0ce9b0cd26bf59a6d3e3fc65921b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0108",
+      "lemma": "bad",
+      "translation": "плохой",
+      "visualBrief": "Bruised spoiled apple contrasted with fresh reference",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/ew-0108.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 997988,
+          "sha256": "9fd481fdbc3e7ffb6228aa55f2d7a52c7d41d83636f0e3f4740f4cdd70895e6c"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0108.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 478135,
+          "sha256": "53fbfd6858203ce370d06c741b9898feeb1b7467ffa50a8e0cd4d7155540ef48"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0108.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8098,
+          "sha256": "bc5b86618ff27d0977b36c4a286a4a9a33d3419692a3ce77669d9cadc27b9d88"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Пятно порчи на яблоке заметно рядом со свежим ew-0107 и остаётся не натуралистичным.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0107",
+          "relation": "bad/good"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Пятно порчи достаточно для значения; движение может отвлечь от состояния предмета.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: original square source illustration for EnglishWords vocabulary card ew-0108, “bad”, a matched pair counterpart.\nInput images: Image 1 is the approved/selected B10 counterpart ew-0107; preserve its Visual Style v1 rendering, composition, palette, and line weight, changing only the requested property.\nPrimary request: Change only the apple's quality: keep this exact same red apple, leaf, view, shape, size, placement, outlines, lighting, and background, but make it visibly spoiled with one clear but moderate brown soft rotten patch and a slightly wilted leaf. The spoiled state must read at 160 CSS px, yet remain friendly and not frightening or photorealistic. Do not make it merely dirty or broken. No extra object or symbol.\nStyle/medium: approved Visual Style v1, clean semi-flat editorial illustration, smooth rounded forms, restrained #344054 outlines, subtle upper-left lighting and soft shadow, pale #F7F8FA background.\nComposition/framing: square image, centered subject, full silhouette visible, 10–15% safe margins, readable at 160 CSS px.\nConstraints: keep all unmentioned visual details unchanged; no text, letters, labels, symbols, logos, watermark, frame, collage, photorealism, extra objects, or unrelated decoration. Output one separate original image.",
+      "provenance": {
+        "outputId": "exec-c554c466-56ce-43cd-b2b0-24ab163d8cb8.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "00bc55d99c3c7c114889bd1bdbad6dfa68bfe2f2eb6432c25fdd664b1f331657",
+        "mode": "edit",
+        "referenceIds": [
+          "ew-0107",
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-c554c466-56ce-43cd-b2b0-24ab163d8cb8.png",
+            "sourcePath": "assets/batches/B10/v1/source/ew-0108.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0108.webp",
+        "reviewedFileSha256": "bc5b86618ff27d0977b36c4a286a4a9a33d3419692a3ce77669d9cadc27b9d88",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0109",
+      "lemma": "hot",
+      "translation": "горячий",
+      "visualBrief": "Cup with prominent steam",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/revisions/ew-0109-v2.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 808833,
+          "sha256": "b525133d87767765b16cee2aa7249c4ea5bd1c4f1cfd3c00143822e4a2fa7add"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0109.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 351701,
+          "sha256": "34273e67fa9349c02a510fae2db5ba6ac00a20fb2433fa1f68dcb2767caa0ec5"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0109.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7572,
+          "sha256": "a4754e3d8b532af33c18c51a932f99e1054ee3fc76df8a6da32e81eed34fc403"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Пар над чашкой читается при малом размере и не закрывает предмет.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0110",
+          "relation": "hot/cold"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "medium",
+        "reason": "Пар мог бы двигаться, но нынешний силуэт уже однозначно показывает горячее; отдельный прототип не обоснован.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: selected composition revision for EnglishWords vocabulary card ew-0109, “hot”.\nInput image: Image 1 is the selected B10 candidate. Recompose only by uniformly rescaling the complete illustration around its center.\nPrimary request: Uniformly scale down and center the entire existing hot-tea composition, including the steam and its soft shadow, to about 88% of its current size. Preserve the exact terracotta cup, amber tea, handle, three thin steam curls, shape, angle, colors, line weight and lighting. Ensure the highest steam curl and cup have at least 11% clear pale background margin. Do not remove steam or alter the concept.\nStyle/medium: preserve approved Visual Style v1, semi-flat editorial rendering, restrained #344054 outlines, subtle shading, flat pale #F7F8FA background.\nComposition/framing: square image, all objects fully visible, minimum 11% safe margins, subject remains readable at 160 CSS px.\nConstraints: change only scene scale and centering; do not change object design, count, meaning, details, color, or relative arrangement. No text, logos, watermark, frame, collage, or new objects. Output one square image.",
+      "provenance": {
+        "outputId": "exec-5b45134e-f518-41ac-a78c-75d72faf84cd.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "0b857b54112a897cc5fcf785ef5fd28448fb5ea71b71fc5920f94b5d3e068f83",
+        "mode": "edit",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 2,
+            "outputId": "exec-5b45134e-f518-41ac-a78c-75d72faf84cd.png",
+            "sourcePath": "assets/batches/B10/v1/source/revisions/ew-0109-v2.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0109.webp",
+        "reviewedFileSha256": "a4754e3d8b532af33c18c51a932f99e1054ee3fc76df8a6da32e81eed34fc403",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0110",
+      "lemma": "cold",
+      "translation": "холодный",
+      "visualBrief": "Glass with ice cubes and condensation",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/ew-0110.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 873659,
+          "sha256": "43e02e3aa723f1dba236f96daf3f24b70cc52ddd45927746e7c6647cf3d470ff"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0110.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 445229,
+          "sha256": "268b81b2be4126e544e4dae337a1e1263cab375334f9a2d633925f491b059205"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0110.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 9832,
+          "sha256": "6febebc53f8df6d31206d5170ab2dc063c39fb867954658c361fb431c313a4b9"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Прозрачный стакан и несколько кубиков льда различимы; пар отсутствует.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0109",
+          "relation": "cold/hot"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Лёд в прозрачном стакане уже показывает холод; движение не требуется.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: original square source illustration for EnglishWords vocabulary card ew-0110, “cold”, a matched pair counterpart.\nInput images: Image 1 is the approved/selected B10 counterpart ew-0109; preserve its Visual Style v1 rendering, composition, palette, and line weight, changing only the requested property.\nPrimary request: Replace only the hot tea cup scene with the exact brief for “cold”: one clear transparent tumbler glass filled with cold water and three large simple ice cubes visible in the water. Match the reference's overall centered scale, gentle three-quarter view, line weight, highlights, lighting, subtle shadow, and pale background. Remove the tea, ceramic cup, handle, and all steam completely. The glass must read clearly as transparent and cold without frost, snow, blue arrows, or text.\nStyle/medium: approved Visual Style v1, clean semi-flat editorial illustration, smooth rounded forms, restrained #344054 outlines, subtle upper-left lighting and soft shadow, pale #F7F8FA background.\nComposition/framing: square image, centered subject, full silhouette visible, 10–15% safe margins, readable at 160 CSS px.\nConstraints: keep all unmentioned visual details unchanged; no text, letters, labels, symbols, logos, watermark, frame, collage, photorealism, extra objects, or unrelated decoration. Output one separate original image.",
+      "provenance": {
+        "outputId": "exec-bd22c596-8a91-4052-9b18-8838fd1fe1b2.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "474a23802230d8be248481a3ebfe36a6a62653527f262b46ec42bb52f11179f3",
+        "mode": "edit",
+        "referenceIds": [
+          "ew-0109",
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 1,
+            "outputId": "exec-bd22c596-8a91-4052-9b18-8838fd1fe1b2.png",
+            "sourcePath": "assets/batches/B10/v1/source/ew-0110.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0110.webp",
+        "reviewedFileSha256": "6febebc53f8df6d31206d5170ab2dc063c39fb867954658c361fb431c313a4b9",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0111",
+      "lemma": "happy",
+      "translation": "радостный",
+      "visualBrief": "Neutral character with joyful expression",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/revisions/ew-0111-v2.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 942962,
+          "sha256": "0a1a4aec8706c26d749c3de2e608d75cc2d06fcc376ab5d003b3d0827ea05a41"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0111.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 511007,
+          "sha256": "16b7570b2dfb9e2f94ebb3cbdcca91e84acd65fb39b3fac13b724a12dfeb2328"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0111.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 11962,
+          "sha256": "e773027b739e5c944173300414b038393dc1cd2942a5f4c7918dfe6095b67e77"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Радостное выражение читается по бровям и улыбке; персонаж центрирован.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0112",
+          "relation": "happy/sad"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Радостное выражение ясно по лицу в неподвижном кадре.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: selected composition revision for EnglishWords vocabulary card ew-0111, “happy”.\nInput image: Image 1 is the selected B10 candidate.\nPrimary request: Uniformly scale down and center the complete existing adult portrait, including hair, shoulders, and soft shadow, to about 94% of its current size. Preserve the same happy expression, character design, skin tone, hair, clothes, crop, line work, colors, and lighting; only add a little more pale background around the portrait. Ensure at least 10% safe margin at top and bottom.\nStyle/medium: preserve approved Visual Style v1, semi-flat editorial illustration, restrained #344054 outline, subtle shading, flat pale #F7F8FA background.\nComposition/framing: square image, all important details fully visible, required safe margins, subject readable at 160 CSS px.\nConstraints: change only overall scale and centering; preserve all object details and semantic content. No text, logos, watermark, frame, collage, photorealism, or new objects. Output one square image.",
+      "provenance": {
+        "outputId": "exec-ed0b28d0-34b7-40d9-96c0-601f396422a1.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "4b1f5e532c60cf2f526ea2f7d1f5e70d25fc90c7bf4bf9dfdb5bd88df55592e8",
+        "mode": "edit",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 2,
+            "outputId": "exec-ed0b28d0-34b7-40d9-96c0-601f396422a1.png",
+            "sourcePath": "assets/batches/B10/v1/source/revisions/ew-0111-v2.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0111.webp",
+        "reviewedFileSha256": "e773027b739e5c944173300414b038393dc1cd2942a5f4c7918dfe6095b67e77",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0112",
+      "lemma": "sad",
+      "translation": "грустный",
+      "visualBrief": "Neutral character with mild sad expression",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/revisions/ew-0112-v3.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 944300,
+          "sha256": "745839b00a6414cd0cfd76c6defacd0e31e4b22b14d07e9f8418c9924173ec5b"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0112.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 511863,
+          "sha256": "4d076fb1eb31adccee85fdc06cdf9a55a75647c4784b413b2e091226c7c38061"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0112.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 11474,
+          "sha256": "2b206fe7571610705b10c83e69a5160d41cf410950c4905e280080fee0a85016"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Грустное выражение читается по наклону бровей и рту; персонаж, кроп и одежда согласуются с ew-0111.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0111",
+          "relation": "sad/happy"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Грустное выражение ясно по лицу в неподвижном кадре.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: matched counterpart source illustration for EnglishWords vocabulary card ew-0112, “sad”.\nInput image: Image 1 is the selected ew-0111 “happy” illustration and the exact character/crop reference.\nPrimary request: Change only this exact adult character's facial expression to clearly sad: angle the inner eyebrows upward toward the center, make a small downward-curved mouth, and let the eyes look gently downcast. Preserve the same face, hair silhouette and part, skin tone, clothing, shoulders, crop, scale, lighting, outline, and background pixel-for-pixel in spirit; this must unmistakably be the same person. Keep sadness restrained, readable at 160 CSS px, and free of tears or distress.\nStyle/medium: preserve approved Visual Style v1 semi-flat editorial rendering, restrained #344054 outlines, pale #F7F8FA background.\nComposition/framing: match Image 1 exactly; retain its centered shoulders-up portrait and safe margins.\nConstraints: change expression only; no text, symbols, additional objects, watermark, frame, collage, or photorealism. Output one square image.",
+      "provenance": {
+        "outputId": "exec-c264f495-6998-4530-82fb-83b624b4abe1.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "c66d90db60910bfbf567badd7b04b3e24b5d94f33b857f380fc30cf940ee1dcd",
+        "mode": "edit",
+        "referenceIds": [
+          "ew-0111",
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 3,
+            "outputId": "exec-c264f495-6998-4530-82fb-83b624b4abe1.png",
+            "sourcePath": "assets/batches/B10/v1/source/revisions/ew-0112-v3.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0112.webp",
+        "reviewedFileSha256": "2b206fe7571610705b10c83e69a5160d41cf410950c4905e280080fee0a85016",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0113",
+      "lemma": "clean",
+      "translation": "чистый",
+      "visualBrief": "Spotless plate contrasted with a plate bearing crumbs",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/revisions/ew-0113-v2.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 801352,
+          "sha256": "919081678edf1dd03ad5202de705d801de4cadf648869ab5d3df395ad9790811"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0113.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 378839,
+          "sha256": "4ef75e02ba9bd37d363ab1bbb8a21393c6ce3dffae9cc4f78bd215ecf9d7e0af"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0113.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 5448,
+          "sha256": "b0339d1d09af0174052680edf0b0463b758b76da47dc01b904eb7c0959d87827"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Чистая тарелка имеет ясные блики и ровную поверхность.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0114",
+          "relation": "clean/dirty"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Чистота тарелки видна по её поверхности и бликам.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: selected composition revision for EnglishWords vocabulary card ew-0113, “clean”.\nInput image: Image 1 is the selected B10 candidate. Recompose only by uniformly rescaling the complete illustration around its center.\nPrimary request: Uniformly scale down and center the entire existing clean-plate composition, including its soft shadow, to about 88% of its current size. Preserve the exact spotless white ceramic plate, three-quarter view, clear highlights, outline and lighting. Ensure at least 11% clear pale background margin at left and right; keep the plate large and unmistakably clean.\nStyle/medium: preserve approved Visual Style v1, semi-flat editorial rendering, restrained #344054 outlines, subtle shading, flat pale #F7F8FA background.\nComposition/framing: square image, all objects fully visible, minimum 11% safe margins, subject remains readable at 160 CSS px.\nConstraints: change only scene scale and centering; do not change object design, count, meaning, details, color, or relative arrangement. No text, logos, watermark, frame, collage, or new objects. Output one square image.",
+      "provenance": {
+        "outputId": "exec-7704349b-9433-4adc-a417-4f8471957c67.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "d9e831b27eef44dac246d4c2d4d301990b65f9a5f6558aefc01c364fc50170a9",
+        "mode": "edit",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 2,
+            "outputId": "exec-7704349b-9433-4adc-a417-4f8471957c67.png",
+            "sourcePath": "assets/batches/B10/v1/source/revisions/ew-0113-v2.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0113.webp",
+        "reviewedFileSha256": "b0339d1d09af0174052680edf0b0463b758b76da47dc01b904eb7c0959d87827",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0114",
+      "lemma": "dirty",
+      "translation": "грязный",
+      "visualBrief": "Plate with food crumbs contrasted with clean reference",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/revisions/ew-0114-v3.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 775074,
+          "sha256": "e5d74d23b9cb7a422fcb546c7c1d3ade19c0b4741d1e0240a4e33e3d58c8fa47"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0114.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 375972,
+          "sha256": "113457aad392cb5fd305c8aeb2c58ec450e97a5352b8b62fe73538045985a9bf"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0114.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 6666,
+          "sha256": "930736df8fff7c6f137a12ed02ab20e782602b99ac4d656ecb56167ec4f44ef3"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Остатки еды и следы соуса усилены относительно раннего варианта; контраст с ew-0113 виден при 160 CSS px, сцена остаётся аккуратной и неотталкивающей.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0113",
+          "relation": "dirty/clean"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Следы еды дают нужный контраст без анимации.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: selected B10 source revision for EnglishWords vocabulary card ew-0114, “dirty”.\nInput image: Image 1 is the selected dirty-plate candidate. Preserve its exact plate and composition.\nPrimary request: Make only the food residue a little more distinct at a 160 CSS px display. Keep the same white ceramic plate, view, size, position, reflections, background, shadow, and restrained Visual Style v1. Strengthen the two existing light-brown sauce smears modestly and make the three tiny food remnants slightly larger and more visible, while keeping them small and tidy. The dirty state should be unmistakable beside the clean plate without looking gross.\nConstraints: no more than three small remnants and two or three light sauce marks, all on the plate; no mold, grease, bugs, large food portions, photorealistic texture, extra objects, text, symbols, watermark, or frame. Output one square image.",
+      "provenance": {
+        "outputId": "exec-8a235708-510b-40bd-bd8e-f35a67c99701.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "61efd4e64a793ad5d7cc2633cd981eb074dac1529948a403153ce91633afa6ac",
+        "mode": "edit",
+        "referenceIds": [
+          "ew-0113",
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 3,
+            "outputId": "exec-8a235708-510b-40bd-bd8e-f35a67c99701.png",
+            "sourcePath": "assets/batches/B10/v1/source/revisions/ew-0114-v3.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0114.webp",
+        "reviewedFileSha256": "930736df8fff7c6f137a12ed02ab20e782602b99ac4d656ecb56167ec4f44ef3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0115",
+      "lemma": "easy",
+      "translation": "лёгкий, простой",
+      "visualBrief": "Simple shape puzzle with one obvious matching piece",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/revisions/ew-0115-v2.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 798462,
+          "sha256": "03688e3af8eed52227274c81262076df91d95fbe824f4791bee6e904c6b21581"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0115.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 413573,
+          "sha256": "5cc729cf413c39b936c0cf71fd9334f7fe2605e01355d4903f49366a72a2e129"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0115.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7958,
+          "sha256": "4796f5794a1d5aeaef086f2ecdc3092decf190b9d50e1bcbd2e9d279acf32ae5"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Простая головоломка имеет крупные элементы и очевидное свободное место для детали.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0116",
+          "relation": "easy/difficult"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Низкая сложность считывается по нескольким крупным деталям.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: selected composition revision for EnglishWords vocabulary card ew-0115, “easy”.\nInput image: Image 1 is the selected B10 candidate.\nPrimary request: Uniformly scale down and center the entire simple jigsaw composition, including its separate matching piece and soft shadows, to about 88% of current size. Preserve exactly the four large puzzle pieces (three in the board and one separate), clear missing slot, tree-and-sky picture, colors, layout, line work, and light. Ensure at least 11% safe margins on every side.\nStyle/medium: preserve approved Visual Style v1, semi-flat editorial illustration, restrained #344054 outline, subtle shading, flat pale #F7F8FA background.\nComposition/framing: square image, all important details fully visible, required safe margins, subject readable at 160 CSS px.\nConstraints: change only overall scale and centering; preserve all object details and semantic content. No text, logos, watermark, frame, collage, photorealism, or new objects. Output one square image.",
+      "provenance": {
+        "outputId": "exec-591d74ca-3d2f-45a3-b967-d0566efba292.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "f90ae6dac69147271ac3bd78cadbc40e8383d887c7dd0b4da7e72a2f8a31ae38",
+        "mode": "edit",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 2,
+            "outputId": "exec-591d74ca-3d2f-45a3-b967-d0566efba292.png",
+            "sourcePath": "assets/batches/B10/v1/source/revisions/ew-0115-v2.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0115.webp",
+        "reviewedFileSha256": "4796f5794a1d5aeaef086f2ecdc3092decf190b9d50e1bcbd2e9d279acf32ae5",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    },
+    {
+      "id": "ew-0116",
+      "lemma": "difficult",
+      "translation": "трудный, сложный",
+      "visualBrief": "More complex shape puzzle with several pieces",
+      "status": "approved-by-owner",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B10/v1/source/revisions/ew-0116-v2.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 835468,
+          "sha256": "a48074d3f49513e7734d29cfdc367a1264ef5e765e29036a1d24d50706a9f08f"
+        },
+        "master": {
+          "path": "assets/batches/B10/v1/master/ew-0116.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 401688,
+          "sha256": "3f3e4d546020624e9f94fa173dcfce927a53c4acb2fac81f97bacee1766f2bf2"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B10/v1/review-webp/ew-0116.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 9446,
+          "sha256": "5e913a24e87612d7a93c4497e57cac70c960ea95b1f88e23ad03ec4963159236"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "srgbRgbPng": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "staticWebp": true,
+        "backgroundTarget": "#F7F8FA",
+        "backgroundWithin3Rgb": true,
+        "dimensions": {
+          "source": "1254x1254",
+          "master": "1024x1024",
+          "reviewWebp": "512x512"
+        },
+        "webpBytesUnder100KiB": true,
+        "targetBudget": "below-target-no-padding",
+        "uniqueHashes": true
+      },
+      "visualQa": {
+        "reviewStatus": "independent ChatGPT Review ACCEPT; owner SHA-bound approved; imported; post-import Review ACCEPT",
+        "notes": "Более сложная головоломка сохраняет тему и композицию ew-0115, но использует сетку из 12 частей; отличие читается при малом размере.",
+        "readableCssPx": [
+          160,
+          200,
+          240,
+          512
+        ],
+        "dprChecks": [
+          {
+            "cssPx": 240,
+            "dpr": 2,
+            "displayPixels": 480
+          },
+          {
+            "cssPx": 240,
+            "dpr": 3,
+            "displayPixels": 720
+          },
+          {
+            "cssPx": 240,
+            "dpr": 4,
+            "displayPixels": 960
+          }
+        ],
+        "pair": {
+          "id": "ew-0115",
+          "relation": "difficult/easy"
+        }
+      },
+      "animationAssessment": {
+        "mapPriority": "low",
+        "movementUsefulness": "low",
+        "reason": "Число деталей и сетка выражают сложность; анимация отвлекала бы от сравнения.",
+        "prototypeCreated": false
+      },
+      "prompt": "Use case: precise-object-edit\nAsset type: selected composition revision for EnglishWords vocabulary card ew-0116, “difficult”.\nInput image: Image 1 is the selected B10 candidate.\nPrimary request: Uniformly scale down and center the entire difficult jigsaw composition, including its separate matching piece and soft shadows, to about 88% of current size. Preserve exactly the more complex 12-piece 4-by-3 board, one clear missing slot, one matching piece beside it, tree-and-sky picture, colors, layout, line work, and light. Keep every small piece readable and ensure at least 11% safe margins on every side.\nStyle/medium: preserve approved Visual Style v1, semi-flat editorial illustration, restrained #344054 outline, subtle shading, flat pale #F7F8FA background.\nComposition/framing: square image, all important details fully visible, required safe margins, subject readable at 160 CSS px.\nConstraints: change only overall scale and centering; preserve all object details and semantic content. No text, logos, watermark, frame, collage, photorealism, or new objects. Output one square image.",
+      "provenance": {
+        "outputId": "exec-b7595977-792a-489e-adc6-cd9c241f65cf.png",
+        "promptSource": "docs/content/B10_QUALITIES.md",
+        "promptSha256": "02fce31357f1378697f86255821d9a74f238f58db5d783dec6d8d0eeb36d2279",
+        "mode": "edit",
+        "referenceIds": [
+          "ew-0115",
+          "ew-0011",
+          "ew-0036"
+        ],
+        "revisionHistory": [
+          {
+            "revision": 2,
+            "outputId": "exec-b7595977-792a-489e-adc6-cd9c241f65cf.png",
+            "sourcePath": "assets/batches/B10/v1/source/revisions/ew-0116-v2.png",
+            "selected": true
+          }
+        ]
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B10/v1/review-webp/ew-0116.webp",
+        "reviewedFileSha256": "5e913a24e87612d7a93c4497e57cac70c960ea95b1f88e23ad03ec4963159236",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z",
+        "decisionDocument": "docs/content/B10_OWNER_DECISION.md",
+        "notes": "Владелец подтвердил «Утверждаю B10 v1 целиком по SHA из Review» в чате; решение относится только к WebP с указанным путём и SHA-256, анимации не утверждались."
+      }
+    }
+  ]
+}

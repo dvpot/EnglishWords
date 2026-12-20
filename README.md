@@ -1,20 +1,35 @@
 # EnglishWords
 
-English–Russian vocabulary learning as a Telegram Mini App.
+Мини-приложение Telegram для изучения английских слов с русским переводом. Статическая часть содержит 150 учебных единиц, проверенную en-US IPA и утверждённые WebP. Telegram Serverless выбран целевой платформой для Mini App, бота и будущего серверного прогресса.
 
-## Development
+## Текущее состояние
 
-GitHub is the source of truth. Telegram Serverless is the sole intended production hosting and execution platform. The redesign is in review; no deployment has been performed.
+Статическое производство Task 002 завершено: 150/150 записей и иллюстраций приняты. Итоговый post-import Review B14 — ACCEPT 9/9 на точном HEAD 075b1e635ea6616801106b319cd6d914631989af, PR #2 comment [7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814). PR #2 готовится к итоговой приёмке и Merge; Merge, Release, Deploy и публикация в Telegram не выполнялись.
 
-Pinned local toolchain: Node.js 26.15.0 LTS, Vite 8.4.3, Ajv 8.20.0, `@tgcloud/cli` 0.3.0, and Playwright 1.66.0 for browser QA. The lockfile pins transitive dependencies. The official `@tgcloud/create-bot` 0.1.1 scaffold was checked in a temporary directory; its CLI 0.3.0 SDK reference is saved at [docs/tgcloud-sdk.md](docs/tgcloud-sdk.md).
+Task 003 — спецификация SQLite-прогресса и Serverless API — подготовлена, но пока не активна. Импортированные SVG-анимации пока не проигрываются приложением. B11 Animated WebP fast/slow остаются кандидатами вне production до отдельной поддержки формата и runtime.
 
-Run `npm ci`, `npx playwright install chromium`, `npm run check`, and `npm run dev`. The development catalog is intentionally marked as draft and shows a neutral placeholder for each planned illustration. `npm run build` writes a local QA build to `dist-draft/`, outside Telegram's configured deployment folder. `npm run build:release` clears stale `dist/`, validates into `.release-staging/`, checks the exact payload and publishes `dist/` only on success. It fails closed until editorial review, verified IPA, and all approved illustrations pass validation.
+## Разработка
 
-- [Architecture](docs/ARCHITECTURE.md)
-- [Data migration](docs/DATA_MIGRATION.md)
-- [Roadmap](docs/ROADMAP.md)
-- [Workflow](docs/WORKFLOW.md)
-- [Task 001](codex/tasks/001-serverless-foundation.md)
-- [Deployment](docs/TELEGRAM_SERVERLESS.md)
+Окружение закреплено: Node.js 26.15.0, npm 11.21.3, Vite 8.4.3, Ajv 8.20.0, <code>@tgcloud/cli</code> 0.3.0 и Playwright 1.66.0.
 
-The sole runtime content source is `data/content/starter-v1.json` (150 original draft entries) with `data/content/assets-v1.json`. The earlier `data/catalog.json` remains a historical migration fixture and is not imported by the app. The 44 legacy images remain recoverable from Git history and are removed from the new static payload. See [content strategy](docs/content/CONTENT_STRATEGY.md), [illustration guide](docs/content/IMAGE_STYLE_GUIDE.md) and [content pipeline](docs/content/CONTENT_PIPELINE.md). Preserve stable sense IDs and validate all changes. No live credentials, account data or generated deployment artifacts belong in Git.
+Установить зависимости командой <code>npm ci</code>, Chromium при необходимости — <code>npx playwright install chromium</code>. <code>npm run check</code> запускает полный локальный набор проверок. <code>npm run dev</code> запускает черновое приложение. <code>npm run build</code> создаёт только <code>dist-draft/</code>. <code>npm run build:release</code> локально формирует и проверяет <code>dist/</code>; это не публикация и не Deploy. Не выполнять <code>tgcloud push</code>, <code>migrate</code> или <code>run</code> без отдельного разрешения владельца.
+
+<code>data/content/starter-v1.json</code> — единственный авторский каталог; <code>data/content/assets-v1.json</code> — манифест статики. <code>data/catalog.json</code> является историческим fixture. В рабочей сборке draft неподготовленные ресурсы заменяются явными заглушками. Сборка <code>dist/</code> не добавляется в Git.
+
+## Документы
+
+- [Правила AI-агентов](AGENTS.md)
+- [Порядок работы](docs/WORKFLOW.md)
+- [План развития](docs/ROADMAP.md)
+- [Архитектура](docs/ARCHITECTURE.md)
+- [Telegram Serverless](docs/TELEGRAM_SERVERLESS.md)
+- [Перенос данных](docs/DATA_MIGRATION.md)
+- [Задание и критерии Task 002](codex/tasks/002-content-production.md)
+- [Итоговое закрытие Task 002](codex/reports/002-final-closure.md)
+- [Спецификация Task 003 — Telegram Bot, Serverless API и SQLite](codex/tasks/003-telegram-progress.md)
+- [Итоговый отчёт производства 150 иллюстраций](codex/reports/002-content-production-final.md)
+- [Результат B14 post-import Review](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814)
+- [Стратегия контента](docs/content/CONTENT_STRATEGY.md)
+- [Атрибуция произношения](data/content/PRONUNCIATION_ATTRIBUTION.md)
+
+Авторская документация и общение с владельцем ведутся на русском языке. Оригинальные технические справочники и лицензии сохраняются на исходном языке.

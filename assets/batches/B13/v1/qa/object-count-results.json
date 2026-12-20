@@ -1,0 +1,461 @@
+{
+  "passed": true,
+  "expected": 9,
+  "checked": 9,
+  "candidates": [
+    {
+      "id": "ew-0131",
+      "lemma": "one",
+      "expectedAppleCount": 1,
+      "detectedForegroundComponents": 1,
+      "appleLikeComponents": [
+        {
+          "area": 25880,
+          "x": 171,
+          "y": 153,
+          "width": 169,
+          "height": 207
+        }
+      ],
+      "countPassed": true,
+      "method": "8-connected foreground segmentation in decoded 512×512 candidate WebP; #F7F8FA background, per-channel delta >18, apple component area >=1500 px and bounds >=30×30 px."
+    },
+    {
+      "id": "ew-0132",
+      "lemma": "two",
+      "expectedAppleCount": 2,
+      "detectedForegroundComponents": 2,
+      "appleLikeComponents": [
+        {
+          "area": 25878,
+          "x": 78,
+          "y": 153,
+          "width": 169,
+          "height": 207
+        },
+        {
+          "area": 25871,
+          "x": 265,
+          "y": 153,
+          "width": 169,
+          "height": 207
+        }
+      ],
+      "countPassed": true,
+      "method": "8-connected foreground segmentation in decoded 512×512 candidate WebP; #F7F8FA background, per-channel delta >18, apple component area >=1500 px and bounds >=30×30 px."
+    },
+    {
+      "id": "ew-0134",
+      "lemma": "four",
+      "expectedAppleCount": 4,
+      "detectedForegroundComponents": 4,
+      "appleLikeComponents": [
+        {
+          "area": 19815,
+          "x": 99,
+          "y": 267,
+          "width": 148,
+          "height": 181
+        },
+        {
+          "area": 19814,
+          "x": 99,
+          "y": 64,
+          "width": 148,
+          "height": 181
+        },
+        {
+          "area": 19812,
+          "x": 264,
+          "y": 64,
+          "width": 148,
+          "height": 181
+        },
+        {
+          "area": 19809,
+          "x": 264,
+          "y": 267,
+          "width": 148,
+          "height": 181
+        }
+      ],
+      "countPassed": true,
+      "method": "8-connected foreground segmentation in decoded 512×512 candidate WebP; #F7F8FA background, per-channel delta >18, apple component area >=1500 px and bounds >=30×30 px."
+    },
+    {
+      "id": "ew-0135",
+      "lemma": "five",
+      "expectedAppleCount": 5,
+      "detectedForegroundComponents": 6,
+      "appleLikeComponents": [
+        {
+          "area": 17063,
+          "x": 110,
+          "y": 267,
+          "width": 137,
+          "height": 168
+        },
+        {
+          "area": 17058,
+          "x": 264,
+          "y": 267,
+          "width": 137,
+          "height": 168
+        },
+        {
+          "area": 17057,
+          "x": 341,
+          "y": 78,
+          "width": 137,
+          "height": 168
+        },
+        {
+          "area": 17053,
+          "x": 33,
+          "y": 78,
+          "width": 137,
+          "height": 168
+        },
+        {
+          "area": 17042,
+          "x": 187,
+          "y": 78,
+          "width": 137,
+          "height": 168
+        }
+      ],
+      "countPassed": true,
+      "method": "8-connected foreground segmentation in decoded 512×512 candidate WebP; #F7F8FA background, per-channel delta >18, apple component area >=1500 px and bounds >=30×30 px."
+    },
+    {
+      "id": "ew-0136",
+      "lemma": "six",
+      "expectedAppleCount": 6,
+      "detectedForegroundComponents": 7,
+      "appleLikeComponents": [
+        {
+          "area": 17067,
+          "x": 341,
+          "y": 267,
+          "width": 137,
+          "height": 168
+        },
+        {
+          "area": 17064,
+          "x": 33,
+          "y": 267,
+          "width": 137,
+          "height": 168
+        },
+        {
+          "area": 17056,
+          "x": 341,
+          "y": 78,
+          "width": 137,
+          "height": 168
+        },
+        {
+          "area": 17049,
+          "x": 33,
+          "y": 78,
+          "width": 137,
+          "height": 168
+        },
+        {
+          "area": 17049,
+          "x": 187,
+          "y": 78,
+          "width": 137,
+          "height": 168
+        },
+        {
+          "area": 17047,
+          "x": 187,
+          "y": 267,
+          "width": 137,
+          "height": 168
+        }
+      ],
+      "countPassed": true,
+      "method": "8-connected foreground segmentation in decoded 512×512 candidate WebP; #F7F8FA background, per-channel delta >18, apple component area >=1500 px and bounds >=30×30 px."
+    },
+    {
+      "id": "ew-0137",
+      "lemma": "seven",
+      "expectedAppleCount": 7,
+      "detectedForegroundComponents": 8,
+      "appleLikeComponents": [
+        {
+          "area": 9089,
+          "x": 379,
+          "y": 124,
+          "width": 100,
+          "height": 122
+        },
+        {
+          "area": 9088,
+          "x": 206,
+          "y": 266,
+          "width": 100,
+          "height": 123
+        },
+        {
+          "area": 9086,
+          "x": 321,
+          "y": 266,
+          "width": 100,
+          "height": 123
+        },
+        {
+          "area": 9081,
+          "x": 90,
+          "y": 266,
+          "width": 100,
+          "height": 123
+        },
+        {
+          "area": 9078,
+          "x": 148,
+          "y": 124,
+          "width": 100,
+          "height": 122
+        },
+        {
+          "area": 9078,
+          "x": 264,
+          "y": 124,
+          "width": 100,
+          "height": 122
+        },
+        {
+          "area": 9077,
+          "x": 32,
+          "y": 124,
+          "width": 101,
+          "height": 122
+        }
+      ],
+      "countPassed": true,
+      "method": "8-connected foreground segmentation in decoded 512×512 candidate WebP; #F7F8FA background, per-channel delta >18, apple component area >=1500 px and bounds >=30×30 px."
+    },
+    {
+      "id": "ew-0138",
+      "lemma": "eight",
+      "expectedAppleCount": 8,
+      "detectedForegroundComponents": 12,
+      "appleLikeComponents": [
+        {
+          "area": 9088,
+          "x": 379,
+          "y": 124,
+          "width": 100,
+          "height": 122
+        },
+        {
+          "area": 9087,
+          "x": 32,
+          "y": 266,
+          "width": 101,
+          "height": 123
+        },
+        {
+          "area": 9083,
+          "x": 264,
+          "y": 266,
+          "width": 100,
+          "height": 123
+        },
+        {
+          "area": 9082,
+          "x": 32,
+          "y": 124,
+          "width": 101,
+          "height": 122
+        },
+        {
+          "area": 9081,
+          "x": 148,
+          "y": 124,
+          "width": 100,
+          "height": 122
+        },
+        {
+          "area": 9079,
+          "x": 264,
+          "y": 124,
+          "width": 100,
+          "height": 122
+        },
+        {
+          "area": 9074,
+          "x": 148,
+          "y": 266,
+          "width": 100,
+          "height": 123
+        },
+        {
+          "area": 9074,
+          "x": 379,
+          "y": 266,
+          "width": 100,
+          "height": 123
+        }
+      ],
+      "countPassed": true,
+      "method": "8-connected foreground segmentation in decoded 512×512 candidate WebP; #F7F8FA background, per-channel delta >18, apple component area >=1500 px and bounds >=30×30 px."
+    },
+    {
+      "id": "ew-0139",
+      "lemma": "nine",
+      "expectedAppleCount": 9,
+      "detectedForegroundComponents": 11,
+      "appleLikeComponents": [
+        {
+          "area": 8110,
+          "x": 99,
+          "y": 198,
+          "width": 94,
+          "height": 116
+        },
+        {
+          "area": 8110,
+          "x": 318,
+          "y": 198,
+          "width": 95,
+          "height": 116
+        },
+        {
+          "area": 8108,
+          "x": 209,
+          "y": 198,
+          "width": 94,
+          "height": 116
+        },
+        {
+          "area": 8106,
+          "x": 318,
+          "y": 63,
+          "width": 95,
+          "height": 116
+        },
+        {
+          "area": 8106,
+          "x": 318,
+          "y": 334,
+          "width": 95,
+          "height": 115
+        },
+        {
+          "area": 8103,
+          "x": 99,
+          "y": 334,
+          "width": 94,
+          "height": 115
+        },
+        {
+          "area": 8102,
+          "x": 209,
+          "y": 63,
+          "width": 94,
+          "height": 116
+        },
+        {
+          "area": 8092,
+          "x": 99,
+          "y": 63,
+          "width": 94,
+          "height": 116
+        },
+        {
+          "area": 8087,
+          "x": 209,
+          "y": 334,
+          "width": 94,
+          "height": 115
+        }
+      ],
+      "countPassed": true,
+      "method": "8-connected foreground segmentation in decoded 512×512 candidate WebP; #F7F8FA background, per-channel delta >18, apple component area >=1500 px and bounds >=30×30 px."
+    },
+    {
+      "id": "ew-0140",
+      "lemma": "ten",
+      "expectedAppleCount": 10,
+      "detectedForegroundComponents": 14,
+      "appleLikeComponents": [
+        {
+          "area": 8112,
+          "x": 99,
+          "y": 198,
+          "width": 94,
+          "height": 116
+        },
+        {
+          "area": 8111,
+          "x": 263,
+          "y": 63,
+          "width": 95,
+          "height": 116
+        },
+        {
+          "area": 8110,
+          "x": 318,
+          "y": 334,
+          "width": 95,
+          "height": 115
+        },
+        {
+          "area": 8107,
+          "x": 318,
+          "y": 198,
+          "width": 95,
+          "height": 116
+        },
+        {
+          "area": 8106,
+          "x": 373,
+          "y": 63,
+          "width": 95,
+          "height": 116
+        },
+        {
+          "area": 8106,
+          "x": 209,
+          "y": 198,
+          "width": 94,
+          "height": 116
+        },
+        {
+          "area": 8101,
+          "x": 154,
+          "y": 63,
+          "width": 94,
+          "height": 116
+        },
+        {
+          "area": 8099,
+          "x": 44,
+          "y": 63,
+          "width": 95,
+          "height": 116
+        },
+        {
+          "area": 8094,
+          "x": 99,
+          "y": 334,
+          "width": 94,
+          "height": 115
+        },
+        {
+          "area": 8094,
+          "x": 208,
+          "y": 334,
+          "width": 95,
+          "height": 115
+        }
+      ],
+      "countPassed": true,
+      "method": "8-connected foreground segmentation in decoded 512×512 candidate WebP; #F7F8FA background, per-channel delta >18, apple component area >=1500 px and bounds >=30×30 px."
+    }
+  ]
+}

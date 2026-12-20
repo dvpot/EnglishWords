@@ -1,0 +1,987 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B02",
+  "batchName": "home",
+  "revision": "1",
+  "status": "imported-to-production",
+  "generatedOn": "2026-12-15",
+  "styleVersion": "Visual Style v1",
+  "generator": {
+    "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+    "version": "Версия сервиса не предоставляется инструментом",
+    "mode": "generate",
+    "model": null
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0033",
+      "path": "assets/pilot/v1/master/ew-0033.png",
+      "sha256": "33dbc9b65c483ab0bdc7188156fa40001f30c94b60a4dfe5531bc75ac8d6701d",
+      "use": "Стиль простых объектов; не копировать книгу",
+      "usedBy": [
+        "ew-0011",
+        "ew-0013",
+        "ew-0014",
+        "ew-0020"
+      ]
+    },
+    {
+      "id": "ew-0143",
+      "path": "assets/pilot/v1/master/ew-0143.png",
+      "sha256": "05854db44e3014c86d0bdf8ccb8b49cb62980893ff952cabe19d42b77b6e5912",
+      "use": "Только стиль мебели; не копировать шар, стол или действие",
+      "usedBy": [
+        "ew-0015",
+        "ew-0016",
+        "ew-0017",
+        "ew-0012",
+        "ew-0018"
+      ]
+    }
+  ],
+  "processing": {
+    "master": "PNG 1024x1024; Chromium canvas, sRGB, high-quality resize",
+    "backgroundNormalization": "Краевой flood fill заменяет только соединённые с границей пиксели в пределах ±12 по каждому sRGB-каналу на #F7F8FA",
+    "webp": "512x512; Playwright 1.66.0 / Chromium 160.0.8195.19; quality 0.82; metadata chunks stripped and validated",
+    "outputDirectory": "Вне app/public; B02 кандидаты не включены в production manifest"
+  },
+  "independentReview": {
+    "status": "accepted",
+    "reviewer": "ChatGPT",
+    "reviewedHead": "75caff417dc88aa153b8626732b594ab339457a2",
+    "reviewDocument": "codex/reviews/002-b02-review.md",
+    "reviewedOn": "2026-12-15",
+    "candidates": [
+      {
+        "id": "ew-0011",
+        "webpSha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb"
+      },
+      {
+        "id": "ew-0012",
+        "webpSha256": "49dba6308a4d248ffa86f913d7934a23c730011e78fdb917bdddb15e2bd643cd"
+      },
+      {
+        "id": "ew-0013",
+        "webpSha256": "e1eeb956ef12e5df62e26152588fbce284b2a2032977ae950ea5f4aee5011ced"
+      },
+      {
+        "id": "ew-0014",
+        "webpSha256": "52ad2b86eb3656f5116a22e7eb1a654fb52e61e8350a5e68655779fe10cbb639"
+      },
+      {
+        "id": "ew-0015",
+        "webpSha256": "215eee28c33f85efae110a6a8f4470d809c2310a1308429c1ad383eb35b8c84d"
+      },
+      {
+        "id": "ew-0016",
+        "webpSha256": "a056ab5515e6758a29e7cfb4a2d501569d825fbbec44553382867dd5d10be8bc"
+      },
+      {
+        "id": "ew-0017",
+        "webpSha256": "67eb7e2bbb69de188908a0aaf0345a3696f70e5a307d159a9c9ca974c2673494"
+      },
+      {
+        "id": "ew-0018",
+        "webpSha256": "feccde31951ee8fb205dfc4a29cd88c5011251d8b28e1ff1d83d8aa45502f147"
+      },
+      {
+        "id": "ew-0019",
+        "webpSha256": "53558ff86eea98356d41ff27b3113870b700f14a1a96ff7a5915a0c7dc2e11c7"
+      },
+      {
+        "id": "ew-0020",
+        "webpSha256": "5bbfcc279ff1193bdaef69230c259845dbf7d00d9199ffba8436b3122c3d16db"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "id": "ew-0011",
+      "lemma": "house",
+      "translation": "дом",
+      "visualBrief": "A small detached house",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-2699b718-b97d-48d1-a04c-370f224b1e51.png",
+        "referenceId": "ew-0033",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "One square EnglishWords flashcard illustration: exactly one small detached house, three-quarter exterior view, pitched roof, front door, two windows; no other buildings, people, fence, or garden. Recognizable as the whole home, not a room. Match the attached approved ew-0033 style only: clean semi-flat editorial forms, restrained dark slate #344054 outlines, rounded geometry, soft upper-left light, subtle shadow, pale neutral #F7F8FA background, centered, 10–15% safe margins. No text, letters, digits, logos, watermark, frames, photorealism, clutter, or collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0011.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1068213,
+          "sha256": "624c7930724829c56284882037fdaa3a7bd33d9f1f4d4b043209af1076de292b"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0011.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 677649,
+          "sha256": "811a3759ccc5e8ac3e12f78b6fe3535a2d1ac57ce502d86cd6da21792c5317b6"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0011.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 13484,
+          "sha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Отдельно стоящий дом в ракурсе три четверти; видны скатная крыша, входная дверь и два окна. В кадре нет людей, ограждения или другого дома.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0011.webp",
+        "reviewedFileSha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0012",
+      "lemma": "room",
+      "translation": "комната",
+      "visualBrief": "Cutaway of one simple furnished room",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-3798e3a6-de79-4db3-ad69-dce481db46cc.png",
+        "referenceId": "ew-0143",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "EnglishWords Visual Style v1 square flashcard for ew-0012 room. Open-front cutaway of one living room with two plain walls and a floor, one compact sofa and one small empty side table. No other furniture or decor. Use attached approved ew-0143 under only as a furniture style reference; do not copy the table or red ball. Clean semi-flat editorial shapes, soft cool off-white background, bold dark navy outlines, restrained blue accents, gentle natural shadows, centered, readable at thumbnail size.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0012.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 992874,
+          "sha256": "27dcf25e02db37660f0bc416bded8ad954b212f6834103b029657882514588a6"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0012.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 584190,
+          "sha256": "f187b095ebd017be47f6c20a14edeccd6329a043a8db6358a59d9b27e15dddc7"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0012.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7036,
+          "sha256": "49dba6308a4d248ffa86f913d7934a23c730011e78fdb917bdddb15e2bd643cd",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Лаконичный открытый срез одной гостиной: пол, две стены, компактный диван и небольшой пустой столик. Дополнительного декора нет; сцена комнаты целиком остаётся главным объектом.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0012.webp",
+        "reviewedFileSha256": "49dba6308a4d248ffa86f913d7934a23c730011e78fdb917bdddb15e2bd643cd",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0013",
+      "lemma": "door",
+      "translation": "дверь",
+      "visualBrief": "A single closed wooden door",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-05031378-bdc9-4618-a272-25df8309ab1f.png",
+        "referenceId": "ew-0033",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "One original square EnglishWords Visual Style v1 educational flashcard illustration for ew-0013 door. Use approved ew-0033 book only as a style reference; do not copy the book. Show one closed wooden interior door in a simple matching door frame, visible handle, front or slight three-quarter view. No wall decoration, no second door, no person, no window in the door. Pale neutral #F7F8FA background, clean semi-flat editorial shapes, restrained dark slate #344054 outlines, rounded forms, subtle upper-left light, minimal soft shadows. Centered with 10–15% safe margins. No text, lettering, digits, logos, watermark, frame, photorealism, clutter or collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0013.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 969974,
+          "sha256": "2af767ea5c397593659aba8655dc9a7f99b5725a43cf5c81645cee31df18ecec"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0013.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 519115,
+          "sha256": "68e3f85c8dbc718acc1103fc3269a3a452fe6d9f66e9e48134a0800b9791e6cf"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0013.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 4170,
+          "sha256": "e1eeb956ef12e5df62e26152588fbce284b2a2032977ae950ea5f4aee5011ced",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Одна закрытая деревянная дверь, в кадре различимы ручка и простая рама; лишних объектов и окон нет.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0013.webp",
+        "reviewedFileSha256": "e1eeb956ef12e5df62e26152588fbce284b2a2032977ae950ea5f4aee5011ced",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0014",
+      "lemma": "window",
+      "translation": "окно",
+      "visualBrief": "A simple four-pane window",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-321c88ac-4256-4075-849a-f8764d32184e.png",
+        "referenceId": "ew-0033",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "One original square EnglishWords Visual Style v1 educational flashcard illustration for ew-0014 window. Use approved ew-0033 book only as style reference. Show one simple four-pane window in a frame, a clear two-by-two division, pale blue glass with restrained reflections. No wall scene, curtains, writing or distracting objects; the window itself is the subject. Pale neutral #F7F8FA background; clean semi-flat editorial forms; restrained dark slate #344054 outlines; subtle upper-left light; minimal soft shadows. Centered with 10–15% safe margins. Clearly a window, not a door. No text, lettering, digits, logos, watermark, frame, photorealism, clutter or collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0014.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 978178,
+          "sha256": "72ff330681f336bff67214e50fb5f6187b436ac93b0f82e590d56f2ae05074df"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0014.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 578462,
+          "sha256": "34502a2815f11aff0a741b97408156c2f7f8a6acbfdb67114b213a065ba8d33b"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0014.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 4166,
+          "sha256": "52ad2b86eb3656f5116a22e7eb1a654fb52e61e8350a5e68655779fe10cbb639",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Одно окно с чёткой сеткой 2×2 и светло-голубыми стёклами; зелёная рама заметна, предмет однозначно читается как окно.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0014.webp",
+        "reviewedFileSha256": "52ad2b86eb3656f5116a22e7eb1a654fb52e61e8350a5e68655779fe10cbb639",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0015",
+      "lemma": "table",
+      "translation": "стол",
+      "visualBrief": "One dining table",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-f1cd3959-f01d-4d09-8f54-45fca3b2f0b8.png",
+        "referenceId": "ew-0143",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "One original square EnglishWords Visual Style v1 flashcard illustration for ID ew-0015 table. Use approved ew-0143 under only as a style reference for simple furniture; do not copy the blue table or red ball. Show one plain rectangular dining table with four legs and empty top in a clear three-quarter view. No chairs, dishes, food or other objects. Clear distinct table silhouette. Clean semi-flat editorial illustration, restrained dark slate #344054 outlines, rounded forms, subtle upper-left light, minimal soft shadows, pale neutral #F7F8FA background, centered with 10–15% safe margins. No text, lettering, digits, logos, watermark, frame, photorealism, clutter or collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0015.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 853149,
+          "sha256": "ee012554345204d012b7b501c3ada4278d9465a5b4ec4a1e269fb1c323172cee"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0015.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 483596,
+          "sha256": "f53b3fb6f35840ab2463d414462e0cfd37349612ceaa3e430cfc35cb99dbfbfe"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0015.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8026,
+          "sha256": "215eee28c33f85efae110a6a8f4470d809c2310a1308429c1ad383eb35b8c84d",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Один пустой прямоугольный стол в ракурсе три четверти; четыре ножки различимы, стульев и предметов на столе нет.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0015.webp",
+        "reviewedFileSha256": "215eee28c33f85efae110a6a8f4470d809c2310a1308429c1ad383eb35b8c84d",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0016",
+      "lemma": "chair",
+      "translation": "стул",
+      "visualBrief": "One wooden chair",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-f310c016-fbf8-411d-a0bf-2f9b873f6c2c.png",
+        "referenceId": "ew-0143",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "One original square EnglishWords Visual Style v1 flashcard illustration for ID ew-0016 chair. Use approved ew-0143 under only as a furniture-style reference; do not include a table or ball. Show one simple wooden chair in three-quarter view with a clear seat, backrest and four legs. No person, table, upholstery clutter or extra chair. Clean semi-flat editorial forms, restrained dark slate #344054 outlines, rounded geometry, subtle upper-left light, minimal soft shadows, pale neutral #F7F8FA background, centered with 10–15% safe margins. No text, lettering, digits, logos, watermark, frame, photorealism or collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0016.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1203355,
+          "sha256": "d6aa959e7c9f60c0689a53bc5df50ab7e56e72be16659705cbf595d581a2abb6"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0016.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 505362,
+          "sha256": "2e2a62f7393188140b8a7c9b8ac1cb0c7aa2b0d4239a59c331d3f51584b498a1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0016.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 11292,
+          "sha256": "a056ab5515e6758a29e7cfb4a2d501569d825fbbec44553382867dd5d10be8bc",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Один деревянный стул; отдельно читаются сиденье, спинка и четыре ножки, второго стула или стола нет.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0016.webp",
+        "reviewedFileSha256": "a056ab5515e6758a29e7cfb4a2d501569d825fbbec44553382867dd5d10be8bc",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0017",
+      "lemma": "bed",
+      "translation": "кровать",
+      "visualBrief": "A single made bed",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-3041bc0d-b225-42d1-a8e1-1685e6216e21.png",
+        "referenceId": "ew-0143",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "One original square EnglishWords Visual Style v1 flashcard illustration for ID ew-0017 bed. Use approved ew-0143 under only as a furniture style reference; do not copy its table or ball. Show one made single bed with headboard, one pillow and a neatly arranged blanket, three-quarter view. No sleeping person, bedroom furniture or surrounding room. Readable at small size. Clean semi-flat editorial forms, restrained dark slate #344054 outlines, rounded shapes, subtle upper-left light, minimal soft shadows, pale neutral #F7F8FA background; centered with 10–15% safe margins. No extra objects, text, lettering, digits, logos, watermark, frame, photorealism, clutter or collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0017.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 876461,
+          "sha256": "0f3349beb486572e6ebb515396c73737f4ef1d5830cbaeceeb3d5f52294f1d94"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0017.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 486122,
+          "sha256": "3303eac037aae47296a29248f8d74c06a6b6721921691ef81d2850b63c42bc01"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0017.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 10204,
+          "sha256": "67eb7e2bbb69de188908a0aaf0345a3696f70e5a307d159a9c9ca974c2673494",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Одна застеленная односпальная кровать с изголовьем, одной подушкой и аккуратно уложенным покрывалом; людей и комнаты нет.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0017.webp",
+        "reviewedFileSha256": "67eb7e2bbb69de188908a0aaf0345a3696f70e5a307d159a9c9ca974c2673494",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0018",
+      "lemma": "kitchen",
+      "translation": "кухня",
+      "visualBrief": "Simple kitchen with sink and cabinets",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-ee0a673c-bc17-43a1-8ea0-90d69d1b02da.png",
+        "referenceId": "ew-0143",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "EnglishWords Visual Style v1 square flashcard, ew-0018 kitchen. Use the attached approved under illustration only as a style reference; do not include its table or ball. Clear open-front cutaway of one simple kitchen: two plain walls, visible floor, one continuous counter with a sink, lower cabinets, and one recognizable stove. Sparse composition, the kitchen itself is unmistakably the subject. No people, food, words, labels, or extra clutter. Clean semi-flat editorial illustration, soft cool off-white background, bold dark navy outlines, restrained blue accents, gentle natural shadows, centered, readable at thumbnail size.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0018.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1529337,
+          "sha256": "8fc7de6282468a9933ceb6e90d48b6e6c740dc3cf1f2e34eaf4c337179df30f9"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0018.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 768546,
+          "sha256": "335dbd0109f8d451d0ca1f954902756ecab0176c3c1c29fde04f41e003b99ac1"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0018.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8878,
+          "sha256": "feccde31951ee8fb205dfc4a29cd88c5011251d8b28e1ff1d83d8aa45502f147",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Открытый срез кухни с двумя стенами и полом; отдельно различимы столешница, раковина, нижние шкафы и плита. Простая композиция без еды, людей, подписей и лишнего декора.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0018.webp",
+        "reviewedFileSha256": "feccde31951ee8fb205dfc4a29cd88c5011251d8b28e1ff1d83d8aa45502f147",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0019",
+      "lemma": "bathroom",
+      "translation": "ванная комната",
+      "visualBrief": "Bathroom with sink and bathtub",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-da262687-f22b-4679-9375-6719bf3a314c.png",
+        "referenceId": null,
+        "referenceNote": "Кандидат создан встроенным ImageGen по текстовому Visual Style v1 без прикреплённой картинки-референса: повторные вызовы сцены bathroom с утверждённым референсом завершались timeout.",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "Square educational flashcard illustration for EnglishWords ID ew-0019 bathroom. Show one clean bathroom as an open-front cutaway room with visible floor and two walls, one clearly recognizable bathtub and one sink. The whole bathroom is the subject. Simple light tile or wall treatment. No people, toiletries, kitchen items, text, or extra prominent fixtures. Visual Style v1: clean semi-flat editorial illustration, restrained dark slate #344054 outlines, rounded shapes, soft upper-left light, minimal shadow, pale neutral #F7F8FA background, centered and uncluttered with safe margins. No letters, digits, logos, watermark, frame, photorealism, or collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0019.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1352890,
+          "sha256": "f46f0e102f187ce7a7d7cbfbd0961f8163a23e046d40bdebe1eeea27f79a26d8"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0019.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 808982,
+          "sha256": "cbeeeebcd063a007d8106e11fa05b77a339f18ada9c2f1f5cc202fd1e4024427"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0019.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8884,
+          "sha256": "53558ff86eea98356d41ff27b3113870b700f14a1a96ff7a5915a0c7dc2e11c7",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Открытый срез чистой ванной; ванна и отдельная раковина отчётливо различимы на фоне светлой плитки. Посторонних предметов и текста нет.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0019.webp",
+        "reviewedFileSha256": "53558ff86eea98356d41ff27b3113870b700f14a1a96ff7a5915a0c7dc2e11c7",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    },
+    {
+      "id": "ew-0020",
+      "lemma": "lamp",
+      "translation": "лампа",
+      "visualBrief": "One illuminated table lamp",
+      "status": "approved-by-owner",
+      "provenance": {
+        "outputId": "exec-0ef86f9f-fb6f-443e-9cb3-8806c979314a.png",
+        "referenceId": "ew-0033",
+        "promptSource": "docs/content/B02_HOME.md",
+        "modelVersion": "не предоставлена"
+      },
+      "prompt": "One original square EnglishWords Visual Style v1 flashcard illustration for ID ew-0020 lamp. Use approved ew-0033 book only as a simple-object style reference; do not copy the book. Show one switched-on table lamp with a recognizable shade, upright stem and stable base, gentle contained warm glow. No table, room, wires, other lights or person. Preserve pale neutral #F7F8FA background outside the glow. Clean semi-flat editorial forms, restrained dark slate #344054 outlines, rounded shape, subtle upper-left light, minimal shadow; centered with 10–15% safe margins. No text, lettering, digits, logos, watermark, frame, photorealism, clutter or collage.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/source/ew-0020.png",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 1049457,
+          "sha256": "a97499865c3815e00f490655f6a7e5c54f901655b7b733f7ba9099cac62bbbd2"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/master/ew-0020.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 483521,
+          "sha256": "a47044329d106d23038934bf5502c04bfb26c5e49ea98d061d7de1604496fba3"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/review-webp/ew-0020.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7064,
+          "sha256": "5bbfcc279ff1193bdaef69230c259845dbf7d00d9199ffba8436b3122c3d16db",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "pngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            252
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "allHashesUnique": true
+      },
+      "visualQa": "Одна включённая настольная лампа с различимыми абажуром, стойкой и основанием; тёплое свечение локальное, фон остаётся светлым.",
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B02/v1/review-webp/ew-0020.webp",
+        "reviewedFileSha256": "5bbfcc279ff1193bdaef69230c259845dbf7d00d9199ffba8436b3122c3d16db",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z",
+        "decisionDocument": "docs/content/B02_OWNER_DECISION.md",
+        "notes": "Утверждено владельцем по независимому Review B02. reviewedAt — время регистрации решения, не точное время сообщения."
+      }
+    }
+  ],
+  "supersededCandidates": [
+    {
+      "id": "ew-0012",
+      "outputId": "exec-15d0cf33-449e-4372-8da6-ca3d54db4a3a.png",
+      "status": "superseded-before-owner-review",
+      "reason": "Заменён более лаконичным вариантом, созданным с approved style reference ew-0143; прежние файлы сохранены.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/superseded/ew-0012-v1-source.png",
+          "bytes": 928336,
+          "sha256": "214cc7da87adae29e073352210736223c5e1ceb548a55381d85cd11f6f7c7a5b"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/superseded/ew-0012-v1-master.png",
+          "bytes": 610210,
+          "sha256": "4a12ba3d11ccc61c69d174019d620f85baf182ceab695944a1642e9dbc8db6f5"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/superseded/ew-0012-v1-review.webp",
+          "bytes": 11878,
+          "sha256": "82a540daf8aeffed2fe62a3648fc0bc4a3137ab9bd703c0312971776838da255"
+        }
+      }
+    },
+    {
+      "id": "ew-0018",
+      "outputId": "exec-516fb0db-b814-4624-9379-30a845cb102a.png",
+      "status": "superseded-before-owner-review",
+      "reason": "Заменён вариантом кухни, созданным с approved style reference ew-0143; прежние файлы сохранены.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B02/v1/superseded/ew-0018-v1-source.png",
+          "bytes": 995674,
+          "sha256": "b2ea8141172065531a241276615f15195bb68614978aa71da4e1517341e07532"
+        },
+        "master": {
+          "path": "assets/batches/B02/v1/superseded/ew-0018-v1-master.png",
+          "bytes": 736032,
+          "sha256": "0f6718c552c9da9ba2d961322f7d4c41b100f5dad4c6ec8baa6b4494094cee9d"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B02/v1/superseded/ew-0018-v1-review.webp",
+          "bytes": 11356,
+          "sha256": "195597ef49696e448f9cd28a7510637759cb776ba78352f31fb6846335239a45"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "candidateCount": 10,
+    "productionApproved": 10,
+    "productionPlanned": 122,
+    "previousApprovedUnchanged": 18,
+    "ownerApprovalRequired": true,
+    "ownerApprovalStatus": "approved",
+    "importStatus": "completed"
+  }
+}

@@ -1,1506 +1,2706 @@
 {
   "schemaVersion": 1,
-  "styleVersion": "1.0-draft",
+  "styleVersion": "1.0",
   "assets": [
     {
       "id": "ew-0001",
       "path": "assets/vocabulary/ew-0001.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "f07b66a7d5fba9d394270bdefb7d97515f412c27d11c9c55990835d9386447ff",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-e8ffe14b-2a10-4a7c-995c-f598161674a8.png",
+        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0001; sha256=41585f03631f716852ad5d6facb2b12efd149c98453e91ca98ddd3371be21e80",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z"
+      }
     },
     {
       "id": "ew-0002",
       "path": "assets/vocabulary/ew-0002.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "4c8d23d5382cfb27a09395048596b93acdc0abad735650d0af76fe2e5af083a4",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-3d835591-a7fc-49e2-b287-1f56634859f4.png",
+        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0002; sha256=ab6939a3b453ba5dd07dfff956ba256740262c9bfd661285918b8ca13c6f2e4b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z"
+      }
     },
     {
       "id": "ew-0003",
       "path": "assets/vocabulary/ew-0003.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "716be0d267b55ba2bab55ce42e903383c81deea618775c3d496b83d350b0c820",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-c351133a-512a-4a7f-b6cb-6e6e0349e229.png",
+        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0003; sha256=2fd48939a03d5a96276589790c5dfc2c91553b916896f4a3296814efc6b177fb",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z"
+      }
     },
     {
       "id": "ew-0004",
       "path": "assets/vocabulary/ew-0004.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "064520ba6809c8ce21f94d55bd6dcd7e1df3d63b6fb841fe4468ff0b49846aa3",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-39686e4a-86fc-42df-9017-a430ae1120ab.png",
+        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0004; sha256=a799c8f20a2b77c4507541c54b6f29f510607a1383bd0b89a3f5c095534fcda3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z"
+      }
     },
     {
       "id": "ew-0005",
       "path": "assets/vocabulary/ew-0005.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "068c365b603ae18d6196248c9d6298945c87d68b81caa348e2ae3635e0b9a6f8",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-c8c4a4f7-27c6-4917-9a51-648584cc59d2.png",
+        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0005; sha256=f63eba641550acb428f478f187bac608f602b093eeb01908c29119e15b07be13",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z"
+      }
     },
     {
       "id": "ew-0006",
       "path": "assets/vocabulary/ew-0006.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "996ffbd07f09f1bcb2c41acf79c104d0559f7e01939a35e222e239f9d92be358",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-464ff066-5e70-4f37-aa00-a5902bfdb6a6.png",
+        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0006; sha256=202df9c26efac853979e4d15af2308e5b66ce7188efe8db3aa15b92b41eccfbc",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z"
+      }
     },
     {
       "id": "ew-0007",
       "path": "assets/vocabulary/ew-0007.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "845720e8754a16ebc062e743262c41e29b8fd1f204c86ab3940949940aad0839",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-734f7251-ac7a-4899-ab93-6293438c44cf.png",
+        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0007; sha256=6066a28d307421c365d1803c23b5659d8f469c237b8167c7c62defd9c5aee041",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z"
+      }
     },
     {
       "id": "ew-0008",
       "path": "assets/vocabulary/ew-0008.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "0fb0903e460e4ed227a52b52b0d4b8617203bd7342173cc79eceb8c731ac2ab0",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-c2fa3d9a-bde1-40ee-8ef3-da23dbac2430.png",
+        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0008; sha256=2d6706e2848412069e246f83b8af4dba4bc92d1205fc80455d39eeb95565a707",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z"
+      }
     },
     {
       "id": "ew-0009",
       "path": "assets/vocabulary/ew-0009.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "3338b6c93e1e0a1ce6596f348a17aff4579cbf6e5c4b28f00477b94ead1565bd",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-cb764a4e-c155-4fc5-91f5-49f963c6fb74.png",
+        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0009; sha256=457bd409dffcade7af228e7bda013fba97446e636ae9f2cc20d2d0c1bdbeca3d",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z"
+      }
     },
     {
       "id": "ew-0010",
       "path": "assets/vocabulary/ew-0010.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "d700e279b5f83880c0d5ef65134f19fca4bd9f8c56b0b8e4d288dc7a8cf26ac4",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-6989e263-12c0-4d8f-aa9d-91d6dd2ff158.png",
+        "promptRevision": "docs/content/B01_PEOPLE.md#ew-0010; sha256=6702e4fd61249f8c6722c10c80b0e35d18ea7de38b02a5ac1783af6a7aa61538",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T11:36:37Z"
+      }
     },
     {
       "id": "ew-0011",
       "path": "assets/vocabulary/ew-0011.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "241c2d81070f1127355000576e4697e3b1677eb2f81d8f1a15b03e8576ef6bbb",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-2699b718-b97d-48d1-a04c-370f224b1e51.png",
+        "promptRevision": "docs/content/B02_HOME.md#ew-0011; sha256=1477cd1050b82199fc362cef9c52a6149a355f0b6bb4ba1590d881998e7d89a6",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z"
+      }
     },
     {
       "id": "ew-0012",
       "path": "assets/vocabulary/ew-0012.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "49dba6308a4d248ffa86f913d7934a23c730011e78fdb917bdddb15e2bd643cd",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-3798e3a6-de79-4db3-ad69-dce481db46cc.png",
+        "promptRevision": "docs/content/B02_HOME.md#ew-0012; sha256=9434317d8acbe7db87c61c79cde73f47a3025838ad3e46cbf21d1f03b47311b6",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z"
+      }
     },
     {
       "id": "ew-0013",
       "path": "assets/vocabulary/ew-0013.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "e1eeb956ef12e5df62e26152588fbce284b2a2032977ae950ea5f4aee5011ced",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-05031378-bdc9-4618-a272-25df8309ab1f.png",
+        "promptRevision": "docs/content/B02_HOME.md#ew-0013; sha256=3f2b6a7582faf0f44b0a601ea75f326d044facec37cb4accc4633e52b22557ff",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z"
+      }
     },
     {
       "id": "ew-0014",
       "path": "assets/vocabulary/ew-0014.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "52ad2b86eb3656f5116a22e7eb1a654fb52e61e8350a5e68655779fe10cbb639",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-321c88ac-4256-4075-849a-f8764d32184e.png",
+        "promptRevision": "docs/content/B02_HOME.md#ew-0014; sha256=479e34d81e1148b70abd32906c7b4e04ecd96fa2728b73a2e4a93d89902ba5c8",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z"
+      }
     },
     {
       "id": "ew-0015",
       "path": "assets/vocabulary/ew-0015.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "215eee28c33f85efae110a6a8f4470d809c2310a1308429c1ad383eb35b8c84d",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-f1cd3959-f01d-4d09-8f54-45fca3b2f0b8.png",
+        "promptRevision": "docs/content/B02_HOME.md#ew-0015; sha256=d6f217d855440d61588a5361be07d09cc1d630e532187feaf938d414f0f908cc",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z"
+      }
     },
     {
       "id": "ew-0016",
       "path": "assets/vocabulary/ew-0016.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "a056ab5515e6758a29e7cfb4a2d501569d825fbbec44553382867dd5d10be8bc",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-f310c016-fbf8-411d-a0bf-2f9b873f6c2c.png",
+        "promptRevision": "docs/content/B02_HOME.md#ew-0016; sha256=c71120a9ce78fe8479ee3b8bb4d088f92fc4596a419e4f1ba534eb444605ac55",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z"
+      }
     },
     {
       "id": "ew-0017",
       "path": "assets/vocabulary/ew-0017.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "67eb7e2bbb69de188908a0aaf0345a3696f70e5a307d159a9c9ca974c2673494",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-3041bc0d-b225-42d1-a8e1-1685e6216e21.png",
+        "promptRevision": "docs/content/B02_HOME.md#ew-0017; sha256=6153eb86718169e6a22310b5d8803506e2cdc4171db8ed85976db7cd33e9af51",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z"
+      }
     },
     {
       "id": "ew-0018",
       "path": "assets/vocabulary/ew-0018.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "feccde31951ee8fb205dfc4a29cd88c5011251d8b28e1ff1d83d8aa45502f147",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-ee0a673c-bc17-43a1-8ea0-90d69d1b02da.png",
+        "promptRevision": "docs/content/B02_HOME.md#ew-0018; sha256=0c8656f1ca7d5e81321aa1c761e0f10eb85596e8b19a1712be036b6e9bcc3d3b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z"
+      }
     },
     {
       "id": "ew-0019",
       "path": "assets/vocabulary/ew-0019.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "53558ff86eea98356d41ff27b3113870b700f14a1a96ff7a5915a0c7dc2e11c7",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-da262687-f22b-4679-9375-6719bf3a314c.png",
+        "promptRevision": "docs/content/B02_HOME.md#ew-0019; sha256=3b730d952ac7d2ffd63007792520899a2306c4cfa54434142d2daf721ada9577",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z"
+      }
     },
     {
       "id": "ew-0020",
       "path": "assets/vocabulary/ew-0020.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "5bbfcc279ff1193bdaef69230c259845dbf7d00d9199ffba8436b3122c3d16db",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-0ef86f9f-fb6f-443e-9cb3-8806c979314a.png",
+        "promptRevision": "docs/content/B02_HOME.md#ew-0020; sha256=2515617d6b6a3783b3873cfe0ff4321709429fb26d6fa74ea3379ba051146e32",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T15:27:08Z"
+      }
     },
     {
       "id": "ew-0021",
       "path": "assets/vocabulary/ew-0021.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "71a0b64b1282bda7588f6d1bf57c86668223a06a30fb3d8ceab794dfa87c625a",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-123b529d-4846-4361-b3a3-a6dda08d5bc7.png",
+        "promptRevision": "docs/content/B03_FOOD.md#ew-0021; sha256=291b79e0867e0f8eec09f0f13ffc97e521875fd990636632f3a3299e043dee5e",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z"
+      }
     },
     {
       "id": "ew-0022",
       "path": "assets/vocabulary/ew-0022.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "69078f89cea9a44e3eaf2626e0578c05398893fd769ddf920f10a98844b8180b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-76af43db-eff2-419a-9ce9-0ee49cd6c87b.png",
+        "promptRevision": "docs/content/B03_FOOD.md#ew-0022; sha256=aef6a1536272e0c8a7a99bb07d81c0c20b751d6908ab635e17bca77c6806074b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z"
+      }
     },
     {
       "id": "ew-0023",
       "path": "assets/vocabulary/ew-0023.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "a93f0e302fd53fd5d978626a521372b63a5823f8b8423dd563f2900ef4aae504",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-5d5a7012-50df-44b2-969b-05a39ff503fd.png",
+        "promptRevision": "docs/content/B03_FOOD.md#ew-0023; sha256=ab77a7623efba8bb7276292ae944b14161a3d90fd01ebcf21877629fbcd80a2e",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z"
+      }
     },
     {
       "id": "ew-0024",
       "path": "assets/vocabulary/ew-0024.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "d310fd380dfd2b504576e215fe3386f1e0570f46042633ea94d26217c551da4a",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-796e5776-120c-40bc-8197-a1bfd376b181.png",
+        "promptRevision": "docs/content/B03_FOOD.md#ew-0024; sha256=2e29d8b243226d56887d9f1a414a3b29a001dbb81e7644e199c8315418f59807",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z"
+      }
     },
     {
       "id": "ew-0025",
       "path": "assets/vocabulary/ew-0025.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "008cf889c41ed7f7d1ccf6cefdb4568b2d0ad97d75a2de4fd602702ea1d2c33f",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-0eb6de91-3881-4eb6-9e9d-c33bd7e7ce04.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0025; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0026",
       "path": "assets/vocabulary/ew-0026.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "ced9c619fac31a3220dc1c6d1c8413b638f7ffec5182c9958d7b020aef72ed0e",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-2d1a18a2-cf0e-4b81-b088-cb729d15c345.png",
+        "promptRevision": "docs/content/B03_FOOD.md#ew-0026; sha256=098a655a45d2698ef8712bc0229c3b226def86e4267ea7908c927034c2ef494b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z"
+      }
     },
     {
       "id": "ew-0027",
       "path": "assets/vocabulary/ew-0027.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "8cb6b6d2c47abec820f771265c64b71f5bf0bdcd234678bb3f794e7f0b7b234a",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-3d7b5ea4-619f-4b55-8ab5-0ef0cd3fe815.png",
+        "promptRevision": "docs/content/B03_FOOD.md#ew-0027; sha256=0cf54e1fada1e7c3de6fd3a1335c3e0154c4adcef88d79197792f20e931d8f47",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z"
+      }
     },
     {
       "id": "ew-0028",
       "path": "assets/vocabulary/ew-0028.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "e8aaaafb4287f0c8d81122dd840112b24dab15ca5919b9ee651308ab37c07635",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-cdd7d663-d7b5-4f81-8173-705e8f5c02fb.png",
+        "promptRevision": "docs/content/B03_FOOD.md#ew-0028; sha256=0e1599f4ae871675700f422aa3a53e5381ee937f4b0e4314182604d13425bcb3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z"
+      }
     },
     {
       "id": "ew-0029",
       "path": "assets/vocabulary/ew-0029.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "e88f93aa69115bd85c78f97bd60b07dfb76b6fc96560144227632b6114bbca55",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-97202f50-a89d-49b4-965b-75caa3a925b7.png",
+        "promptRevision": "docs/content/B03_FOOD.md#ew-0029; sha256=2f516da2fa69444bcc9aad3b13f33ff985c80301f27d50f7043ece4d5528dc41",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z"
+      }
     },
     {
       "id": "ew-0030",
       "path": "assets/vocabulary/ew-0030.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "123270cbc768500ff722ef80e0f349acc761ccb1743664c2450364fd9be70d44",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-b4299f47-ccfc-4684-94ff-1d94eaf1364c.png",
+        "promptRevision": "docs/content/B03_FOOD.md#ew-0030; sha256=2cc7358f421e4d4603150fb359bae1c6d652abe9566e757da348c6892c5f59fd",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T17:48:03Z"
+      }
     },
     {
       "id": "ew-0031",
       "path": "assets/vocabulary/ew-0031.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "aff8296f5fc9c2dfab668ecfdc5700ec46fca5f95be3bd176fdfd736114c21d6",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-9827de9a-676e-450f-a0e1-7843c814c63f.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0031; sha256=4010d99097dcdc7b3b65808c638c0e9173b9e2aac77bc4a077b6065109cf7b41",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0032",
       "path": "assets/vocabulary/ew-0032.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "cd3683e1d2a46010eb2fd1d06413600d3fd0852ef3e95c466925e41d4751ebc2",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-79ae3626-cc80-4d62-bee1-a41b8f2ac17f.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0032; sha256=2f2cdda02cbfcf2c19a64ddf150fb1bbc1a29b52659fc0f81ce415a20b263325",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0033",
       "path": "assets/vocabulary/ew-0033.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "7c11a075ec2c0ecc5bef1122383aa4c74c9c4dce703849113e5a96fc7fab1088",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-501ec304-38fa-4e8d-b5f0-7fd7ce415120.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0033; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0034",
       "path": "assets/vocabulary/ew-0034.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "7a7fdfe7a7f790eb8968bedafd274dfa42c16a5ea7ee92f306ec7058179597b8",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-6e37656c-2da4-41f4-8f99-373d7894b242.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0034; sha256=150f7a5b4ba2c24ed990c09065f5cd36e5fcbcb42a161ffee456fb208fc8ed8b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0035",
       "path": "assets/vocabulary/ew-0035.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "6e5a1945dbb99c69c116ef8c4c64f8aa08405ab78a6d740d880a3ef5194243b3",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-0e57c66a-3e52-4cb1-abeb-a66d67906695.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0035; sha256=66242b5da86709e2507c9889873b98f97ebfbfee162c36da2ea32e71ac8e2a80",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0036",
       "path": "assets/vocabulary/ew-0036.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "008dc94ee10fbe04a6659cb713afde4e498b959aff1cc13cef0af1c372c868aa",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-7ebea6c8-fc2c-46a7-858f-32b5f024e17a.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0036; sha256=59a1bdb88738b5d5009ea8c7e045a01e1f58175c8f73dd6daf88054d68663302",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0037",
       "path": "assets/vocabulary/ew-0037.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "8e2630852321806bad9a68dd7a306304fa0fcb9eb6581ef41456d82b66367cca",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-d6868968-56d7-4c8f-bd43-a318dff5b5f5.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0037; sha256=1a1fb61ca52f9dc217d5fc9ea9b5c791d6f8cdd9801f7f0af98eef4ace096fac",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0038",
       "path": "assets/vocabulary/ew-0038.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "6c7bc59068535a4d86657d06bf30aaf5b578b54e53b8a0686af0e4de625a3222",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-7f58b241-150d-4f97-b5f4-40012777d9ac.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0038; sha256=b2452af2da8001c6d3eb59a39984c5bf6e546677aae3579040a9757c3f33ae96",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0039",
       "path": "assets/vocabulary/ew-0039.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "6a534c85c7812250a6930709554ffe5a313de22c467d4120c326fe66caae8ed3",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-01ced8ae-a7fd-4716-a5e1-5efac071c671.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0039; sha256=af230d5d7e0b4515e3e6904e43817fe6dcbcbf32c8a89280d267abe29d52794a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0040",
       "path": "assets/vocabulary/ew-0040.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-a9bb2386-f417-4c02-b1c7-2ecaea133938.png",
+        "promptRevision": "docs/content/B04_EVERYDAY.md#ew-0040; sha256=90a91a29e1acebd0d44d55116a75943dab39261fade59180a35d0a247d05821a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T08:10:10Z"
+      }
     },
     {
       "id": "ew-0041",
       "path": "assets/vocabulary/ew-0041.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "a1b5675927f982e11ccceb036b2265c8130f70fc90ce1729ec2f62b65d902e7b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-199b7b86-1132-4b85-af67-2318e24d4981.png",
+        "promptRevision": "docs/content/B05_BODY.md#ew-0041; sha256=06c08a67da59d5bcce8522a04ce3f4b424c641f84069688112f33e4075d80c1c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z"
+      }
     },
     {
       "id": "ew-0042",
       "path": "assets/vocabulary/ew-0042.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "43d531ea57cf797a80e545a2dc5b85ccb65c86be78ce18c88b24fddedd96b149",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-6a027a4d-97d4-47a9-b5bf-3d581a32ab2c.png",
+        "promptRevision": "docs/content/B05_BODY.md#ew-0042; sha256=5ad2a38e1439867244818079ff5c8352150a1c8d96be4ab3029950a52f115775",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z"
+      }
     },
     {
       "id": "ew-0043",
       "path": "assets/vocabulary/ew-0043.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "40a5087a4a73d9f566f39524f226fbf1d8eeb29dafefc2a5920e2bad47726be3",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-6e02e60a-39a0-4317-a7d9-54fef527452c.png",
+        "promptRevision": "docs/content/B05_BODY.md#ew-0043; sha256=c685733ac7e283e8448a1e3bdacab9661fbaa4fbdeec120056447fba9ffa2e6f",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z"
+      }
     },
     {
       "id": "ew-0044",
       "path": "assets/vocabulary/ew-0044.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "183bb825585f515fadf336ef517e2b2abf216290f1e76d295d0addb0d343250f",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-9650f10f-f26c-488a-9b03-4693ffe3b058.png",
+        "promptRevision": "docs/content/B05_BODY.md#ew-0044; sha256=55714bcb6c883f5d90cfc0545104945f3f9fc69d2602e07e1186733e86e31ce6",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z"
+      }
     },
     {
       "id": "ew-0045",
       "path": "assets/vocabulary/ew-0045.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "3e5aa9fabd566ec14c0ef026b6107d045d65f921d57ab8825821b5e849ec5435",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-daf418df-c6cc-4424-9f8f-c3e7670663bf.png",
+        "promptRevision": "docs/content/B05_BODY.md#ew-0045; sha256=1b9fa0fa12f3ae2613fc56fee87fef8565cb7e506fe45591d291b0ea5d0a9e5d",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z"
+      }
     },
     {
       "id": "ew-0046",
       "path": "assets/vocabulary/ew-0046.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "af8c42420b1aa17b585fb714b26428cff2e4da0b70c162a7acd422ad6d326382",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-7abf141c-a383-43f6-8781-27dbb52b1a68.png",
+        "promptRevision": "docs/content/B05_BODY.md#ew-0046; sha256=5820a460503ff506876bec56b3c3b2de852edba91a5881e2a34956b6c69f4d49",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z"
+      }
     },
     {
       "id": "ew-0047",
       "path": "assets/vocabulary/ew-0047.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "b14ae8b71442f6eddb86f224ee40d429064bd132b0fda497f86a1eb423e5c314",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-a34991ef-bebc-4fc9-b05e-864541d776e7.png",
+        "promptRevision": "docs/content/B05_BODY.md#ew-0047; sha256=e262f7a5faba4f360af012b69f1267d14e11de942cb4c753591f8d2ce6b4a025",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z"
+      }
     },
     {
       "id": "ew-0048",
       "path": "assets/vocabulary/ew-0048.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "5886f2654a0a815de6e2ad487b1d7358695e20dbc5186c6e402b6dc90cbf149c",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-14347622-eabf-43a4-9b2b-b86bedbdb23b.png",
+        "promptRevision": "docs/content/B05_BODY.md#ew-0048; sha256=53a7db0c6cb8fd1b520ec873e28dcad73b47b8e0b8a375b957703d8e229c37c3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z"
+      }
     },
     {
       "id": "ew-0049",
       "path": "assets/vocabulary/ew-0049.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "22a5a948b0dc0d01187b1730d82361c936ac92315925c84310bf5371912d9268",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-4152fc71-36e4-413f-842d-29afeca9f5a9.png",
+        "promptRevision": "docs/content/B05_BODY.md#ew-0049; sha256=cc476298b3aaae1d84e276d6967dbd8614ecdf1da889ef49ec06198178e0ebb5",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z"
+      }
     },
     {
       "id": "ew-0050",
       "path": "assets/vocabulary/ew-0050.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "d118be5983202d86e1e67ea922bfd6610da7bc4c2e290bf287f1c1d607e50639",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-2dd3ae7b-c72d-4c54-8139-257130e2951f.png",
+        "promptRevision": "docs/content/B05_BODY.md#ew-0050; sha256=f92d5adff92b186e48b1e10299165946b587c6559cd7aebc6814b5cd1752680a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-16T11:42:10Z"
+      }
     },
     {
       "id": "ew-0051",
       "path": "assets/vocabulary/ew-0051.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "d1dfd64144277bce5418ef6f4a0b22d5d635ee4aa06a78b5c1c40b59bc2f0e4a",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "15c6ac98-b781-4322-8b1f-b1711a14b766",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0051; sha256=90864db4fcf822ecc2eb945c6921bf16910a77d6b3a7037942bc74f967dcafca",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0052",
       "path": "assets/vocabulary/ew-0052.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "3a636569776e6dec388300acde5a41423a4a8cf796b7e3630f6304cd22d8fe3f",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "52108bd9-87b2-448b-a26c-b53a4729a47b",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0052; sha256=183a539b3d81fd6e5af8d740c6cf2f5d40162c25c2b70a4fa30bf65431cfc25c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0053",
       "path": "assets/vocabulary/ew-0053.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "9c4b09e7cc953f59f6b82b4e2a21181341c51ecae1c0dd17febb6dd6b2a47a98",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "9426d95d-6e40-441a-b444-78e2387271da",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0053; sha256=1bbfb21d6e11282e22605e3c38ab4ab98216179aab965f9e0655346a079dff4f",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0054",
       "path": "assets/vocabulary/ew-0054.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "083418c0a67c075af6a46f0835ac94f019ee8599aaff4d89831f8fc63c51183b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "9588628c-fba5-4ef1-9e05-ce039b70d72f",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0054; sha256=29959345a8ab2785be20a500aac7bbc5475ae67c0143db0968103d331732d8e2",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0055",
       "path": "assets/vocabulary/ew-0055.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "7a18104ac30dace64afdc9be3bcbc7054e259e9d0425b147fdd8b02415cc5a54",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "499600a8-0a01-4208-9976-678566919889",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0055; sha256=e6d9489935cd3c1244de49a73b95e716e9d4178823384b10c8e57483d1e3bd6f",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0056",
       "path": "assets/vocabulary/ew-0056.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "60be8da68cb9358ca1b238d7a33120821c843671f6c41fac673cc41689b98532",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "39255c03-ff0e-4ce8-b5dd-26f1fc7ab6ad",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0056; sha256=74a9b911b6a52a26cb01031ac72a9d9c971d7c2a0172c838953bfd75f2f88082",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0057",
       "path": "assets/vocabulary/ew-0057.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "803ff08fc32488fe996cd2ebd8665cd611e2d7dabbe582f90a875de9ff3e96af",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "c4f8b64b-2c8d-48b7-b782-78b9c0d5f91c",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0057; sha256=23ee4401356018c74b25e9c8aa6b098d8ea33d70833f57305df836c9fff77459",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0058",
       "path": "assets/vocabulary/ew-0058.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "87272da7151049ff9e5580de7dbacc184738107025ca38f065a2adcbec879cb2",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "e8b53f61-e748-4fb3-9a35-2d2e3a41ad4a",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0058; sha256=f62b1e64322f09efb4aa422f6c1d48de9fca08ea9000881ed310dd34057f115c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0059",
       "path": "assets/vocabulary/ew-0059.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "b2654e8ac43c7599e68217e940367f370585379798ff89628fe7a872676dc373",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "01a2804f-30c5-7ba0-8173-6ad97680ff18",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0059; sha256=ca07a2747d08edc855de10f7b61293c424f412f148f65de6c2c20071979d9488",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0060",
       "path": "assets/vocabulary/ew-0060.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "119b9dc02cfbdac7a5a4da6db37c337ffee0d8948085c2938e94474581c3d8ba",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "09f3b739-deb4-4891-8dfa-b6bb675fc3ad",
+        "promptRevision": "docs/content/B06_PLACES_TRANSPORT.md#ew-0060; sha256=d2945c208496165489fab6122ca5c6c62fbca2474b7a35d22daefea9506d024c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-17T16:31:23.084Z"
+      }
     },
     {
       "id": "ew-0061",
       "path": "assets/vocabulary/ew-0061.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "5d73e4fef1b4cd4212937fbf7a427d7e39c148e9a02b5bd0530004c2f336f9fb",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-f80f3185-0ce2-40b6-9815-ddd030d81dae",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0061; sha256=d315e14c9515a55e7bff2f19dc6737e4f739f4c4ce911d06619eb81bd10dfc70",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0062",
       "path": "assets/vocabulary/ew-0062.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "4c52c1b96047195dfb61c2722d9af4cf6d69e1aab9518c2609a32a504974d177",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-e1e6aa25-20a6-49b2-9ee4-6644e1826533",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0062; sha256=5cf719227dfa6e26f564fe3fe4e9710b060a6633559a1b6c8402ad5de50d3192",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0063",
       "path": "assets/vocabulary/ew-0063.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "fd7cfb06654935a5e90773ebbe0cccceb88aa0fa67c351b055d203b359507219",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-d2162a44-1c72-46f3-bd8b-7796d7f10ccf",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0063; sha256=2a23b6ae434c9bd808cd0db985c8ab1903192125813959a82a83c47f8f3df75a",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0064",
       "path": "assets/vocabulary/ew-0064.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "c7690f65bff52c8e52707e9009a26b1fa4bcb9caf5649c0086e08deb43c2e81e",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-2dde8a0a-ee56-4af8-99ea-17f7fb2189c8",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0064; sha256=89430b5cceb20164c9a09ff448816d2438682a22876a54d5872eb302344ef66d",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0065",
       "path": "assets/vocabulary/ew-0065.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "eccb82698adbe75079521dfabaae7969c7a3bc3c00abaeec7fe9b32ed445338b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-646807cf-efe4-4f03-8817-e2b180423ccb",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0065; sha256=e5bf61266e8053aa4b0a77853b1a68ff060a2aa3b1ebc9bb052dac08c9c1c784",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0066",
       "path": "assets/vocabulary/ew-0066.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "9eb817e3c8bfb5a04b34a24de382b4e988346bcc1506a54d4c61d5ac10258806",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-797e6d15-45f9-472c-9c3b-742854457cff",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0066; sha256=bf9009fcfa175073cade409c827899949d9ce4592830ec9393a58007ae531298",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0067",
       "path": "assets/vocabulary/ew-0067.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "33dab4cb0ebe413abc92556bbd21166039a2c9dcc20c2c6b29571b495d5e43ae",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-251c0edb-9a2c-4e84-a393-7c47b854da73.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0067; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0068",
       "path": "assets/vocabulary/ew-0068.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "22e33059419ec53892e8ee93bed8fd272313dd3e62aaf4233ff38e9cb67ba0c4",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-b535b5a5-da02-421f-9da4-c7cb814b718a",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0068; sha256=cb54ed8e913cd338058675659c8a6b95642bd7740a5f96b8bb5d8e995beac526",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0069",
       "path": "assets/vocabulary/ew-0069.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "e12cf5eed8ed93b976c096449f46327a4f7625266b2be9abd85155398637ff17",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-41fb50dd-56cb-4d53-8acf-ca92ab6a4b58",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0069; sha256=9c08fe29f02044361b1d3b2623dd1b91aed249769b727d5bd455f61dfcac3f63",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0070",
       "path": "assets/vocabulary/ew-0070.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "9810071b313df6a592f21d426910f5cc8d789ff442fd64a93082f832c1ba1d78",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-cc93febe-e501-4736-9805-d26c4ab32622",
+        "promptRevision": "docs/content/B07_NATURE_ANIMALS.md#ew-0070; sha256=d6fa83d67aab5552fc576411ce894e66ca060641d85718b187cc10f988e7c38e",
+        "reviewer": "ChatGPT (по делегированию владельца проекта)",
+        "reviewedAt": "2026-12-17T19:00:40Z"
+      }
     },
     {
       "id": "ew-0071",
       "path": "assets/vocabulary/ew-0071.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "202d42c8af615f3719899a9078f3eebd78d560423368428d6cc250381019f202",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-0a55c492-6dd9-4cb8-a8c7-1a9c8afe53a5.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0071; sha256=5b00645678115c34744b752d3af7cb5a008b6bd0b653f58ac1d785aaa95c56fa",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0072",
       "path": "assets/vocabulary/ew-0072.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "ecac989e6bbdcd676eb7835d3c36b897376dabf7541fc702288a02c2b8287c18",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-dbde30be-d733-4694-b4a4-ae009f1ab9cd.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0072; sha256=0262bbe0bcee09a0bec1cb1c8fad6180595aa2913009224d8c9593228e81a9f6",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0073",
       "path": "assets/vocabulary/ew-0073.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "cc98252e8972742f71188af97675a6069e0d7ad64092256367ca07845e4f1324",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-270e5d88-e488-41c4-bc82-763e7f757c3a.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0073; sha256=2d7039aef4ec7fb3af8c1821b98cae784dc4371577678d19ebf09d57e9703499",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0074",
       "path": "assets/vocabulary/ew-0074.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "248c124a9362d651ceba06ac9dbb86ef7a5d4415b213bc59aafa57f62644af3b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-63ba390e-5c9d-4f6d-abbc-384542f620b9.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0074; sha256=d62046c9930676c9acdbdacad92214d4660d7df3c3548966dc02bdc0f0e3f171",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0075",
       "path": "assets/vocabulary/ew-0075.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "41ae7184fef6701883903e25ab7c6ecac2a0ffc19cc0f69b04b02c69b5396129",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-26da5086-5d8e-4c59-a5e0-d0cb741e0c06.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0075; sha256=819b16d1922c1c46a6254adf5d4a9e43bd858ec86c47c26638e479329ee13efa",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0076",
       "path": "assets/vocabulary/ew-0076.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "12e16851790fb6094e09cbf0964775661d0526d1ceb785ea7e9afd0b43df66d2",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-5c09df46-482e-410b-9dd9-a44a7a3b02f9.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0076; sha256=e457f3f5913c026b412fe7c97d197c2b8ca71ab399b7310ca3376efefaea94e7",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0077",
       "path": "assets/vocabulary/ew-0077.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "5fc5896b96f6c253320498e961b755c9a830df4b48dcc0b19802716c31e6aa7a",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-d0887894-2d73-4ce2-8a7a-6affac3750ee.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0077; sha256=94ddbb535614133fd5fe9c4be30c9216df476637f65b7f30c246158d9cd61c55",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0078",
       "path": "assets/vocabulary/ew-0078.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "9fba7d12a7767d3d3e5af4501aef663707b96ff0218fa722f4ee50b34b9a5e1d",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-ad3de504-d718-471f-b127-26ab69df15d5.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0078; sha256=00e611b60c2c01c688a6f4b5ade49dc8e0b5cc7ea1ff65d0f42d6bf922016333",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0079",
       "path": "assets/vocabulary/ew-0079.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "f081d9e1d678a0ca980c427f7670a547b1888a96f12f381eb10e87afbfce91ae",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-d344f307-9b8c-4757-bb25-9472e9fafea5.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0079; sha256=f456076ab252401783584afaa89235f58da0aea8a82cd2db65143410567c3a1b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0080",
       "path": "assets/vocabulary/ew-0080.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "1d5071c5939c50d295b6735e08c2743a3ff2c4dc2f1937f92735d9026ec27996",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-c3850e99-cb55-48b7-9a87-d835efc2c072.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0080; sha256=8527a403045416cc25befdb65bbe7cbde237af2c7595f5a1496ca7e24b30e7e0",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0081",
       "path": "assets/vocabulary/ew-0081.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "0ad0a1f44ed18887610308160b55fe1698323913930adca3a9a42a501e768b86",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-6ff1c763-b9ff-4810-b1c2-3602a7cfe994.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0081; sha256=df101a58e1f1ed2f6cd03138bf5dfe2b74e4e5adb76ce067c36f70c5fe0ff33a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0082",
       "path": "assets/vocabulary/ew-0082.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "d2111fb1661cb56c634376bb2b00c6cdade9e349f6280f223f397d1bb1d7c324",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-046be347-57a2-49ba-a715-2d63d9496ce5.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0082; sha256=42561d570f20fe4d7183210b96a4b5c603ee3631bf12e2b27e483f0de2734c44",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0083",
       "path": "assets/vocabulary/ew-0083.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "f1c66c425389933e6aa84398ac7a432bdbb42abcbae167e9b41d660372b475c2",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-00563a84-4f06-4116-a9bb-6c329dae51b1.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0083; sha256=995dbc1d0a463d5f07fa5a462bc0d11d19ed0b969d0e1582ffee2a5852c15d76",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0084",
       "path": "assets/vocabulary/ew-0084.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "6ab52d7aa274c9e2fd7bc24a0302d7b56bbf312465bccdd14383b82506558f30",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-ecdbca11-1f2d-4b11-b5e0-4bec32026bea.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0084; sha256=d8b5f00053f1b822ec38e70febdba5e4d8a7387eb7f4b233d0218451c2a1ad07",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0085",
       "path": "assets/vocabulary/ew-0085.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "e6df1b3c8ff90f835c7024b43831a5cfe6a08372f9f3cb8eff100ce2b92aa59f",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-f9f0caa8-b1d3-4f90-9e70-fe0bd3050d39.png",
+        "promptRevision": "docs/content/B08_ACTIONS.md#ew-0085; sha256=9c5990a4f55cc0a69e68aaae514c5c200946a71826991705712f2762f17641d0",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T04:50:18Z"
+      }
     },
     {
       "id": "ew-0086",
       "path": "assets/vocabulary/ew-0086.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "4884baaa32b4279f3e32cf16023eae57599cfd586977c55533816c75611542b0",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-ab1ab22f-fd2c-44a1-8356-ca128af70c26.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0086; sha256=6c22499125f616318c72e5700782a3d481d98bd3413444b83d1a45d377d8a056",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0087",
       "path": "assets/vocabulary/ew-0087.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "f35ad2ec2fd9193529c55229fad5b1e430d0264b59c9393c968d2fffa5226bdf",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-58ae22f6-a63e-4189-bab9-b434fbea59ef.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0087; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0088",
       "path": "assets/vocabulary/ew-0088.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "7f8a800a90bc5687defdea86d3ea1db14843023880b9aca73aa174e774842a95",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-3dc4be80-bbd2-405b-9b7e-8884f4ed86c9.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0088; sha256=9822158e296215a8150c82a3b1081b7cabf38f49f5c45c4f2d308b7398e6fdb3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0089",
       "path": "assets/vocabulary/ew-0089.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "d21fa18998215c77d878f28760b0f2deab62de9ae73c68ec23cc4a620526944c",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-c85d1f32-9061-41cd-8b2e-ec55558ba9ec.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0089; sha256=c45ea89c0b330dac4240b2a5875c6b0ae6d3d62c20161fee2df50cf97a998755",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0090",
       "path": "assets/vocabulary/ew-0090.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "6392a0ab9b0e640ebbaa8a0b78a3aae50acfc7e7944bfa2b09617bb226455464",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-85c5a644-6d1e-44f9-9272-da96dbcccc05.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0090; sha256=a21c161c4ce96f34a4c62272bfc0464b3d10f03381fccbfec0946fee2f1f5931",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0091",
       "path": "assets/vocabulary/ew-0091.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "b7318f76ae0a2099efc50875c64c8e7a4c77bac2f284a608ac3cbeb0779cd1ef",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-2cf9afa8-0d34-4e48-aaf5-7d2701b663f4.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0091; sha256=74f3dfaa0e22bdcd195eb99048a9f90d15f65d8913b08509189602fef9c81e1b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0092",
       "path": "assets/vocabulary/ew-0092.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "e99b6169cfe8f4ec06ff93de9372e9189967b5884985fc0ff36ca52aa256b1dc",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-a7c8b556-c75d-421d-8fe8-e2ede85ed491.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0092; sha256=40d420a27fe557c0998a82c5f8169898d8331a38188c3f2bf6ced537ccb09770",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0093",
       "path": "assets/vocabulary/ew-0093.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "211c459885760edc3fbfa10c30e6c51cab911ce79a5dfafa57f4110dcc39315f",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-96a3e597-32e4-4a9f-aaba-8e6f709ffcc7.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0093; sha256=6ab54d77c0e7e2cfc27956bc997694334216b246cdc06f2844c852f7fb0cceb4",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0094",
       "path": "assets/vocabulary/ew-0094.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "2e8bc325b13f6bc946ca4bf14405ef11a419f0c7a5ddea87b23dcb39890965df",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-1849446d-76ab-4ec6-8279-97feca04eee5.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0094; sha256=7c1b6dcb449c33c9dd23dc96c8cbe914184d90c28807926f85a29aecd8806c8d",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0095",
       "path": "assets/vocabulary/ew-0095.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "23c6ac2a64ecafbcd621f53412150eab77c93c60de0551988e2d5f82ebd6d733",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-5a4971d0-83a0-4833-852a-c686fcba9e03.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0095; sha256=8b0d77c6c4267c74810ac119bb511bffbe1f8113b4ea33331fa777760e8dd52a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0096",
       "path": "assets/vocabulary/ew-0096.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "26ddf3898be248a28451145d5379b843a5bfcab86b9912f52662cd21bfb6323b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-e3ae0d1e-3fe4-4d73-b449-3d1549cb5b62.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0096; sha256=d2a11c15aead875092fac33171489e560ab2d3f90843e7364101e635773da551",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0097",
       "path": "assets/vocabulary/ew-0097.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "3c4c22418e2e67a33bb84384702caa9df622d532a4b637942d1c0ee3cb434ed2",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-b0c930ad-13f7-4c7b-9ec4-27e718953e67.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0097; sha256=8de6aacd3cf1f1439546439654f5c1ca7d6ac1e1428c146e4c59c31626a30a59",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0098",
       "path": "assets/vocabulary/ew-0098.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "797bae8d6ec6f04e1f9949307c7b0ef174d894bcfb400b73c2bed699e1964de5",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-e9603cbf-ef4a-4890-8e40-b211895ec1e5.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0098; sha256=b23e5d73805e7c152a188c1e75d198be1be7f4b522d9d574ccbb86c8541667bf",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0099",
       "path": "assets/vocabulary/ew-0099.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "b198075e2cc3a280bd4af5d4789ed09d8f4603ba93bfe166b2f3249e5db2ea0d",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-0cbdc763-245c-41fc-8f1d-29aa06f265e5.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0099; sha256=69e693983bbfcc818596040a6491489a10df6c3abfb883b9f99ce6ef38d52a4b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0100",
       "path": "assets/vocabulary/ew-0100.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "1be3f06865811ba0b0e35b8ea38414ba2fac72c6857bef8511d27742d0b27408",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-91c884a6-5d23-41f3-9a4c-783e4f8fe88f.png",
+        "promptRevision": "docs/content/B09_ACTIONS.md#ew-0100; sha256=6a390aa1b97f44401e4a2d53fc787dc789561368e64a93f162a16e83e07ce998",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T10:11:44Z"
+      }
     },
     {
       "id": "ew-0101",
       "path": "assets/vocabulary/ew-0101.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "ce3270d6f6a86dcf0f738b3e7d85eb80eee0f5a847070a40aa617752495fd674",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-dc9e71c6-44d6-49b6-9187-79bb09215a65.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0101; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0102",
       "path": "assets/vocabulary/ew-0102.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "974316ebd1f983dc45110fe1e59e44f762fd02893b244df15072c07d18667e27",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-dcdd6523-9218-45c4-a640-8da40692fe31.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0102; sha256=504fe608fc70c48b32605ac08f6247a39b28e40e1e24aa98323b7fd300bd2ef3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0103",
       "path": "assets/vocabulary/ew-0103.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "7861403feb566cea3078cda8d68d2443819e153e623a592752c24d3f6145c77f",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-f1827965-9576-4164-bda8-be170a7d3ac2.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0103; sha256=a2174b3b319b532e28726fa9f5f826d5ebcfc21bd4999252cb6039ab1f0962ea",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0104",
       "path": "assets/vocabulary/ew-0104.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "ff9f4950e8d4f3ab684de62f929c239b5f600ec4dc5cd9caeabeaa45d597bd5b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-a90c2b8b-9981-479d-884a-8a1c0185e6f8.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0104; sha256=e56959d9d28dd6a1b239ed4e15beb3ecaab7b84ec4c6254880636af5e42c1116",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0105",
       "path": "assets/vocabulary/ew-0105.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "de6e89d29be00d8bf18ed3fa9c213ebb1092ec5de91839a0ce6e71dfe3df6f18",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-6a63cc2f-50d2-4023-be42-0ff00334f448.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0105; sha256=5167b8ef7296b04d07b1410239f65a43ffd35de52a03993d8554dc061ef153ab",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0106",
       "path": "assets/vocabulary/ew-0106.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "01a630027844e05fb09abede26f640c8262dd3859713eb15b6a240110ae19377",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-b398a8c4-5769-4d22-ae0f-0747de8a3b03.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0106; sha256=3943ee208acf529ff648cdd3b0f784913e78afa4533df02a4db1cf866cab9641",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0107",
       "path": "assets/vocabulary/ew-0107.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "9f12d830ef38008e350b0c240b35005df19c0ce9b0cd26bf59a6d3e3fc65921b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-0cf15ade-4d10-468a-bee5-a2bc21a7c3f4.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0107; sha256=6a732e023784e104936c431d716a302a68d746046c3fd388e856ffd70b1bb905",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0108",
       "path": "assets/vocabulary/ew-0108.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "bc5b86618ff27d0977b36c4a286a4a9a33d3419692a3ce77669d9cadc27b9d88",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-c554c466-56ce-43cd-b2b0-24ab163d8cb8.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0108; sha256=00bc55d99c3c7c114889bd1bdbad6dfa68bfe2f2eb6432c25fdd664b1f331657",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0109",
       "path": "assets/vocabulary/ew-0109.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "a4754e3d8b532af33c18c51a932f99e1054ee3fc76df8a6da32e81eed34fc403",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-5b45134e-f518-41ac-a78c-75d72faf84cd.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0109; sha256=0b857b54112a897cc5fcf785ef5fd28448fb5ea71b71fc5920f94b5d3e068f83",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0110",
       "path": "assets/vocabulary/ew-0110.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "6febebc53f8df6d31206d5170ab2dc063c39fb867954658c361fb431c313a4b9",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-bd22c596-8a91-4052-9b18-8838fd1fe1b2.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0110; sha256=474a23802230d8be248481a3ebfe36a6a62653527f262b46ec42bb52f11179f3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0111",
       "path": "assets/vocabulary/ew-0111.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "e773027b739e5c944173300414b038393dc1cd2942a5f4c7918dfe6095b67e77",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-ed0b28d0-34b7-40d9-96c0-601f396422a1.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0111; sha256=4b1f5e532c60cf2f526ea2f7d1f5e70d25fc90c7bf4bf9dfdb5bd88df55592e8",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0112",
       "path": "assets/vocabulary/ew-0112.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "2b206fe7571610705b10c83e69a5160d41cf410950c4905e280080fee0a85016",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-c264f495-6998-4530-82fb-83b624b4abe1.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0112; sha256=c66d90db60910bfbf567badd7b04b3e24b5d94f33b857f380fc30cf940ee1dcd",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0113",
       "path": "assets/vocabulary/ew-0113.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "b0339d1d09af0174052680edf0b0463b758b76da47dc01b904eb7c0959d87827",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-7704349b-9433-4adc-a417-4f8471957c67.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0113; sha256=d9e831b27eef44dac246d4c2d4d301990b65f9a5f6558aefc01c364fc50170a9",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0114",
       "path": "assets/vocabulary/ew-0114.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "930736df8fff7c6f137a12ed02ab20e782602b99ac4d656ecb56167ec4f44ef3",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-8a235708-510b-40bd-bd8e-f35a67c99701.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0114; sha256=61efd4e64a793ad5d7cc2633cd981eb074dac1529948a403153ce91633afa6ac",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0115",
       "path": "assets/vocabulary/ew-0115.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "4796f5794a1d5aeaef086f2ecdc3092decf190b9d50e1bcbd2e9d279acf32ae5",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-591d74ca-3d2f-45a3-b967-d0566efba292.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0115; sha256=f90ae6dac69147271ac3bd78cadbc40e8383d887c7dd0b4da7e72a2f8a31ae38",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0116",
       "path": "assets/vocabulary/ew-0116.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "5e913a24e87612d7a93c4497e57cac70c960ea95b1f88e23ad03ec4963159236",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-b7595977-792a-489e-adc6-cd9c241f65cf.png",
+        "promptRevision": "docs/content/B10_QUALITIES.md#ew-0116; sha256=02fce31357f1378697f86255821d9a74f238f58db5d783dec6d8d0eeb36d2279",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T12:36:57Z"
+      }
     },
     {
       "id": "ew-0117",
       "path": "assets/vocabulary/ew-0117.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-c4ca121c-bab6-4ee8-83f0-31d53f2c8746.png",
+        "promptRevision": "docs/content/B11_QUALITIES.md#ew-0117; sha256=4d60737b4bfaceadfddb55d82511382859f0f311df5769e8d2bfb127450fe373",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T17:52:08Z"
+      }
     },
     {
       "id": "ew-0118",
       "path": "assets/vocabulary/ew-0118.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-64532d9a-20c7-48ba-a734-74112738bc7d.png",
+        "promptRevision": "docs/content/B11_QUALITIES.md#ew-0118; sha256=18b82607cc7f9946f28da43e0e5b7c2594595b2a75173be82edd537bc9cd740c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T17:52:08Z"
+      }
     },
     {
       "id": "ew-0119",
       "path": "assets/vocabulary/ew-0119.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "aded5b19598cb5a8e8c65f20b8b319104b7f2cec02ea2e218934d60031cc2e0d",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-0ed8d3d9-2d04-4a84-af88-e461ef15882f.png",
+        "promptRevision": "docs/content/B11_QUALITIES.md#ew-0119; sha256=138642eac1c3b33078fcd335c354d99edf6dc7fd7b59efb91a6bf6d48acd5ff9",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T17:52:08Z"
+      }
     },
     {
       "id": "ew-0120",
       "path": "assets/vocabulary/ew-0120.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "bc05d09ee568f97a966c1bd9151eb6a3a54c7621008f278f7a1a0f0b9a40bf24",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-742b4350-9312-4684-8e6c-2c73b0c228b7.png",
+        "promptRevision": "docs/content/B11_QUALITIES.md#ew-0120; sha256=2fa5e21743875ca06b12dfc954618adf9a736c1e64950030c1f9535a5b24e87c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T17:52:08Z"
+      }
     },
     {
       "id": "ew-0121",
       "path": "assets/vocabulary/ew-0121.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "4fa1fde9b887bad2073ca198055ea9f8996539de7f814c518da0f4ab08695d38",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-1014afb1-a80f-4480-a25f-2911012c4397.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0121; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0122",
       "path": "assets/vocabulary/ew-0122.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "afff93d10c03598a0a0c708ed9280dc02d2e904e6cbac2daa513a7cb64c69ee0",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-6e1eb9b9-58e9-46f2-b1f5-8e90fb04e972.png",
+        "promptRevision": "docs/content/B12_COLORS.md#ew-0122; sha256=d79599f845eeaa7bd5e91b87450d7e05b7bc747dcc90c62d66d09cbc3f0467f6",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z"
+      }
     },
     {
       "id": "ew-0123",
       "path": "assets/vocabulary/ew-0123.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "d352b2dd6b5e592204c28729d4ca8561301c9562ad31e1cd941183a95cd18afd",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-d7b11dd8-402b-4a4f-87b0-88dbda3147b8.png",
+        "promptRevision": "docs/content/B12_COLORS.md#ew-0123; sha256=1b28193a3cc0479d3940d76fe59f4ee148b5a84413c1e16146b0dc1faeff3918",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z"
+      }
     },
     {
       "id": "ew-0124",
       "path": "assets/vocabulary/ew-0124.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "4a89ade5deddf11e3f6f926a1ded871ef7dff9a6d3e868f9c5e0a3f5a4fb53a4",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-8d0609cd-e3be-45e8-a2b7-be85893dd305.png",
+        "promptRevision": "docs/content/B12_COLORS.md#ew-0124; sha256=4b7211163e5da46ca71b20943ec14de4a4c82411b8ee4fb648e96849bbf29bf7",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z"
+      }
     },
     {
       "id": "ew-0125",
       "path": "assets/vocabulary/ew-0125.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "88ea07ef173623a509015791ba35dc1a6ba2ce0bf5592a922e8c0a49a9796107",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-c9456f49-1639-4889-aafe-11cc01b58496.png",
+        "promptRevision": "docs/content/B12_COLORS.md#ew-0125; sha256=53ce0f1a7866e11ca76d238191626ccbe9e3588c49f8601d75628d86583802f6",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z"
+      }
     },
     {
       "id": "ew-0126",
       "path": "assets/vocabulary/ew-0126.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "116deacf40993e3a1bc57ed190d6841822a18c949af381ebd4596a7c5874e4f5",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-3e5e9b62-4388-4f3d-9ee9-c5cbd7ab6bc3.png",
+        "promptRevision": "docs/content/B12_COLORS.md#ew-0126; sha256=35018018e41b24ef64dfe24c0c70812d5677d75eebb7c254b2328fc6f5a86e77",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z"
+      }
     },
     {
       "id": "ew-0127",
       "path": "assets/vocabulary/ew-0127.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "9688c7ac6a2245fed34661f8f2b73a9ec9847f20b29372c337338ed54e5e046b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-a2559714-0b11-4108-8f98-bd381ad265a8.png",
+        "promptRevision": "docs/content/B12_COLORS.md#ew-0127; sha256=33bb7e325a756a93587b5a24468e7d1473134e786576b3e719cf9284ece83d66",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z"
+      }
     },
     {
       "id": "ew-0128",
       "path": "assets/vocabulary/ew-0128.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "34d8a914122f3961f38d87ba1f1a560ade3e18cc5815c85c71e87ddaff9c9d39",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-d9d42f3f-9e23-4660-9b0e-e09ec2d77154.png",
+        "promptRevision": "docs/content/B12_COLORS.md#ew-0128; sha256=c4209f91fa9ee44ab448d4ecdaff244d827ca83af8a7db5874cabec36276dcad",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z"
+      }
     },
     {
       "id": "ew-0129",
       "path": "assets/vocabulary/ew-0129.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "a6aebc90597ef30971152e353f21298bc4a0cdf3631ffc2e2ed006ac3c44341e",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-2ea5db40-0ced-40a3-8c9a-a9f3a39cb249.png",
+        "promptRevision": "docs/content/B12_COLORS.md#ew-0129; sha256=ef222c40665be57190a716da1d1a23a80183b29b79553433627cf1a3afac1448",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z"
+      }
     },
     {
       "id": "ew-0130",
       "path": "assets/vocabulary/ew-0130.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "a526cec51008fd30c7daec4821379d3b2c395e855203ed29317db4a7e8ca7a5c",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "Built-in image_gen.imagegen",
+        "toolVersion": "Version is not exposed by the tool response",
+        "referenceId": "exec-ffebdcba-852f-44ad-8d2d-5db63a7bb656.png",
+        "promptRevision": "docs/content/B12_COLORS.md#ew-0130; sha256=68bd4bbd85b36143e27ba4691709e689172438c886f393f77f42f92aa8833680",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-18T19:41:47Z"
+      }
     },
     {
       "id": "ew-0131",
       "path": "assets/vocabulary/ew-0131.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "0446ea998fdc04c5bf6d5982e1127987d46be64c4c11fe38187afcc93617c494",
+      "provenance": {
+        "creationMethod": "programmatic",
+        "tool": "Node.js canvas composition + scripts/prepare-batch-image.mjs",
+        "toolVersion": "Node.js v24.24.0; Playwright 1.66.0; Chromium 160.0.8195.19",
+        "referenceId": "B13-ew-0131-programmatic-composition",
+        "promptRevision": "docs/content/B13_NUMBERS.md#ew-0131; sha256=d61c688ade873d061579d1a181e6e6704adfbf5889b2508bda8e2eb44ecda13a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z"
+      }
     },
     {
       "id": "ew-0132",
       "path": "assets/vocabulary/ew-0132.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "bf1c95ec20131808d8c17675ce217d9e709e669d7454c81161b940a860061368",
+      "provenance": {
+        "creationMethod": "programmatic",
+        "tool": "Node.js canvas composition + scripts/prepare-batch-image.mjs",
+        "toolVersion": "Node.js v24.24.0; Playwright 1.66.0; Chromium 160.0.8195.19",
+        "referenceId": "B13-ew-0132-programmatic-composition",
+        "promptRevision": "docs/content/B13_NUMBERS.md#ew-0132; sha256=365521a93b8b42ae6cf73ec9c1dad1d5dd9a51468dcceafe3f6e2b98d4edd4b8",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z"
+      }
     },
     {
       "id": "ew-0133",
       "path": "assets/vocabulary/ew-0133.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-00ad0713-c8d2-49fe-875c-5356e0715428.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0133; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0134",
       "path": "assets/vocabulary/ew-0134.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "8cc7f89c8920b548709fc5452cd3e6b26bed3d5435c82378b30e1e243e2fc399",
+      "provenance": {
+        "creationMethod": "programmatic",
+        "tool": "Node.js canvas composition + scripts/prepare-batch-image.mjs",
+        "toolVersion": "Node.js v24.24.0; Playwright 1.66.0; Chromium 160.0.8195.19",
+        "referenceId": "B13-ew-0134-programmatic-composition",
+        "promptRevision": "docs/content/B13_NUMBERS.md#ew-0134; sha256=8eb3dd1688de202e35b3b8640cfe7a05cc64dba0976b5dbaae719c57eca9112b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z"
+      }
     },
     {
       "id": "ew-0135",
       "path": "assets/vocabulary/ew-0135.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "ca63ef69f70eee3bf66c2abace5b890659d15884667660b81b4ac9a94e1f499c",
+      "provenance": {
+        "creationMethod": "programmatic",
+        "tool": "Node.js canvas composition + scripts/prepare-batch-image.mjs",
+        "toolVersion": "Node.js v24.24.0; Playwright 1.66.0; Chromium 160.0.8195.19",
+        "referenceId": "B13-ew-0135-programmatic-composition",
+        "promptRevision": "docs/content/B13_NUMBERS.md#ew-0135; sha256=68c26f1a36be9951b0cc1142ec81c5d74589cbfb3b6c03376a28f8647170819c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z"
+      }
     },
     {
       "id": "ew-0136",
       "path": "assets/vocabulary/ew-0136.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "087449bd929cdcf1aa88f407be1e327fb7a5f96ba0652c311b69f8702548a184",
+      "provenance": {
+        "creationMethod": "programmatic",
+        "tool": "Node.js canvas composition + scripts/prepare-batch-image.mjs",
+        "toolVersion": "Node.js v24.24.0; Playwright 1.66.0; Chromium 160.0.8195.19",
+        "referenceId": "B13-ew-0136-programmatic-composition",
+        "promptRevision": "docs/content/B13_NUMBERS.md#ew-0136; sha256=082e01cbb6c485fc18ede78a7682308a5a91e382cf16428a6925b28b2f2ef79b",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z"
+      }
     },
     {
       "id": "ew-0137",
       "path": "assets/vocabulary/ew-0137.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "6cc7d5f22be2ef659f74d1427c7a2576de788c8341201ef4d926f55468ca1dbe",
+      "provenance": {
+        "creationMethod": "programmatic",
+        "tool": "Node.js canvas composition + scripts/prepare-batch-image.mjs",
+        "toolVersion": "Node.js v24.24.0; Playwright 1.66.0; Chromium 160.0.8195.19",
+        "referenceId": "B13-ew-0137-programmatic-composition",
+        "promptRevision": "docs/content/B13_NUMBERS.md#ew-0137; sha256=6fe3c17fac45632a9f3e33c167ef8d488bdffbdee917e83a3f042e7b620dc9c4",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z"
+      }
     },
     {
       "id": "ew-0138",
       "path": "assets/vocabulary/ew-0138.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "de7f1d5c31ad7e944a5e24126ddfeca58e5faad28d5c6f6acbfc096e09d42923",
+      "provenance": {
+        "creationMethod": "programmatic",
+        "tool": "Node.js canvas composition + scripts/prepare-batch-image.mjs",
+        "toolVersion": "Node.js v24.24.0; Playwright 1.66.0; Chromium 160.0.8195.19",
+        "referenceId": "B13-ew-0138-programmatic-composition",
+        "promptRevision": "docs/content/B13_NUMBERS.md#ew-0138; sha256=3be2d39beabec37506621e15e96c4570e407180c2c83170fd77dc144c68ea5f4",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z"
+      }
     },
     {
       "id": "ew-0139",
       "path": "assets/vocabulary/ew-0139.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "5fa9d969b1d88daae06ec76b6600b131c23ed037a42d7d74f52ce9a9906a5734",
+      "provenance": {
+        "creationMethod": "programmatic",
+        "tool": "Node.js canvas composition + scripts/prepare-batch-image.mjs",
+        "toolVersion": "Node.js v24.24.0; Playwright 1.66.0; Chromium 160.0.8195.19",
+        "referenceId": "B13-ew-0139-programmatic-composition",
+        "promptRevision": "docs/content/B13_NUMBERS.md#ew-0139; sha256=e35a36612c9e2dc43ac38c5ec6777de12294028625859824c75d4f3d309fd533",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z"
+      }
     },
     {
       "id": "ew-0140",
       "path": "assets/vocabulary/ew-0140.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "6580b483f9282d87f9f1a920f3afd0f22b6e51feef07afeae1d090c86483e0c3",
+      "provenance": {
+        "creationMethod": "programmatic",
+        "tool": "Node.js canvas composition + scripts/prepare-batch-image.mjs",
+        "toolVersion": "Node.js v24.24.0; Playwright 1.66.0; Chromium 160.0.8195.19",
+        "referenceId": "B13-ew-0140-programmatic-composition",
+        "promptRevision": "docs/content/B13_NUMBERS.md#ew-0140; sha256=60aa46330288c239d551f0e6f57c204fd3c23d35104f3a4499859400b555cc3d",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z"
+      }
     },
     {
       "id": "ew-0141",
       "path": "assets/vocabulary/ew-0141.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "43ec92ac21c6215d4290ca74641a9920aa9c8c9ea417914e7873c7d4ea03990b",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-c260fa9e-7852-4e77-8795-1be36da251fd.png",
+        "promptRevision": "docs/content/B14_POSITION.md#ew-0141; sha256=bf825ee6d44d0aa6af7ccc47f3542cbdb80de83a0cb9cb8186f4416152ac55ce",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z"
+      }
     },
     {
       "id": "ew-0142",
       "path": "assets/vocabulary/ew-0142.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "512b85ecd3d6b7d9710fbe5d336abde4f6cabe0d49a13081edb5e110cdf41742",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-42e5dd60-b7ba-4144-b146-8e9e80e61402.png",
+        "promptRevision": "docs/content/B14_POSITION.md#ew-0142; sha256=70e32bc95012cefd9491086af7c7392486d5e245c561929e9f03f63a25fc4723",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z"
+      }
     },
     {
       "id": "ew-0143",
       "path": "assets/vocabulary/ew-0143.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "7b0a53069999929f5af9c59f5c4847fcf4d51e13d5d829ba0f3cacaf99361d50",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-6d4246cc-77d2-4d49-92ee-2b04521961bc.png",
+        "promptRevision": "docs/content/REFERENCE_PROMPTS.md#ew-0143; Промпт подготовлен по указанному visual brief и адаптирован для ImageGen; исходная формулировка запроса не встроена в PNG-метаданные.",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-15T08:44:36Z"
+      }
     },
     {
       "id": "ew-0144",
       "path": "assets/vocabulary/ew-0144.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "d6fe5a6ba9d83fd0dfde21da0cf9c67992bb5279c5f081cfe9c02248a444d3d3",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-dfafe0b8-f1ec-48d7-9989-c12d30351c5e.png",
+        "promptRevision": "docs/content/B14_POSITION.md#ew-0144; sha256=2c6df3da8083fe2a5c9552ca68c1b27865fc0646e9fed6cc0fbb8349083eed68",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z"
+      }
     },
     {
       "id": "ew-0145",
       "path": "assets/vocabulary/ew-0145.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "cbaf31460b0f132335cc14925e9e3f7ebd21ad63c60a5c290a2adf6fb1bdddbb",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-3516d4b6-c837-4526-b146-6556a7957f59.png",
+        "promptRevision": "docs/content/B14_POSITION.md#ew-0145; sha256=e58abbd1c3ca8ad43efc9deac57558871a97b1e7164f71f91d16124e33577a44",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z"
+      }
     },
     {
       "id": "ew-0146",
       "path": "assets/vocabulary/ew-0146.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "ec594bb5154f1ac4ebe0ce4c63598a68901bd0f7ed20fe210e068a7ea2c06950",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-1fb19ade-6a61-4e67-a5fd-530c2b7df65f.png",
+        "promptRevision": "docs/content/B14_POSITION.md#ew-0146; sha256=2cb04cab3ed1fe3271c2ad73a67749c4e14a6f9ba16f3ee5402e2f14fad7621a",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z"
+      }
     },
     {
       "id": "ew-0147",
       "path": "assets/vocabulary/ew-0147.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "769f28858e5d6518c548fed86701a6f118d3aa5dad4304d6d39070e8f9b506b9",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-185185b3-1920-46e7-b87c-5968bd47783b.png",
+        "promptRevision": "docs/content/B14_POSITION.md#ew-0147; sha256=2c42f3e1cc7c002b4a20cbb9b563698d52a296dc5c765e443db48c6614eb3d13",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z"
+      }
     },
     {
       "id": "ew-0148",
       "path": "assets/vocabulary/ew-0148.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "4a842756543ae88ed70c203b787dc2af86d63f97236d57cd1c3127420e6413fe",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-43f7606b-402a-411a-8c3f-221192eb2d35.png",
+        "promptRevision": "docs/content/B14_POSITION.md#ew-0148; sha256=79618827681bd0b699437e74dddb4502aa6fdc42abc54b9113d11451e24be8a0",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z"
+      }
     },
     {
       "id": "ew-0149",
       "path": "assets/vocabulary/ew-0149.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "3a2c2315c7471cf29c3d070174b022653f00138e6cdee9ba34e12c0e0449a9ca",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-f9ac94a5-6b04-41a0-9060-332e7515adb8.png",
+        "promptRevision": "docs/content/B14_POSITION.md#ew-0149; sha256=99d01e1d95e42f7774a64043b3d413c56b3f7058f7bf6b02971ba2f532c8b48e",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z"
+      }
     },
     {
       "id": "ew-0150",
       "path": "assets/vocabulary/ew-0150.webp",
-      "status": "planned",
+      "status": "approved",
       "width": 512,
       "height": 512,
       "format": "webp",
-      "sha256": null,
-      "provenance": null
+      "sha256": "975e9c4ffaa8535613f1cdd8bf1f5d30afe71c70e4dc3d8cbd38da3c358fdbdc",
+      "provenance": {
+        "creationMethod": "model",
+        "tool": "OpenAI ImageGen, встроенный инструмент ChatGPT",
+        "toolVersion": "Версия сервиса не предоставляется инструментом",
+        "referenceId": "exec-3078b657-5e39-4919-8fad-42d634b79c90.png",
+        "promptRevision": "docs/content/B14_POSITION.md#ew-0150; sha256=b2eebb04c8889e2bb0a092adf64950e38beabf6ecee35095d225dddc6010bfe3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-20T17:50:36Z"
+      }
     }
   ]
 }

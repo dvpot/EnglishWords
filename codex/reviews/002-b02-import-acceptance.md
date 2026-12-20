@@ -1,0 +1,8 @@
+# Приёмка импорта B02 — Task 002B
+
+Дата: 15.12.2026. Проверенный head: 2ceda6edef6b91e46a9fb0745ca58ec6e80366c5. PR #2 draft, main 4d507c6bce5b8cd93a6b0cce0f3d032ea6381602.
+Проверены commit 48d58c8a38ae2b9e72d3a9e5ce92dc7070305101, отчёт, решения владельца, manifest, Git tree и этапы [CI 49582520413](https://github.com/dvpot/EnglishWords/actions/runs/49582520413). Последние 8 доступных CI success. Codex сообщает 84/84 теста, dry-run 10/10, повторный импорт 10 alreadyImported, Browser QA и ожидаемый отказ validate:release (366 сообщений для 122 planned). Независимый локальный запуск не выполнялся.
+
+10/10 новых public WebP совпадают по Git blob с утверждёнными кандидатами, которые ранее независимо просмотрены и хешированы; SHA-256 в production, ownerReview и candidate manifest совпадают. 18 прежних public WebP и LICENSE неизменны. Изменены ровно десять production rows, остальные 140 совпадают с предыдущей ревизией fcb6b98e6e7b7efc340367a092ed34ff90ceaaca. Словарь, evidence, pilot/B01 manifest, машинный план и importer неизменны. Provenance заполнен. Изменение tests/batch-import.test.mjs принято: количество проверяется относительно baseline синтетической фикстуры, сохраняются проверки +2/+3, идемпотентности и сохранности предыдущего файла.
+
+Решение: импорт B02 принят, 28 approved / 122 planned. Обнаруженный устаревший служебный статус B02 approved-by-owner-pending-import исправлен на imported-to-production с записью фактического состояния; содержимое графических файлов, production manifest и approvals не изменяются. Повторное решение владельца не требуется. Активировать B03 по существующему плану. Не merge/release/deploy.

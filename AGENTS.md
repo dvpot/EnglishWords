@@ -1,3 +1,23 @@
-# EnglishWords agent instructions
+# EnglishWords — правила для AI-агентов
 
-Read README.md, docs/ARCHITECTURE.md, docs/DATA_MIGRATION.md, docs/WORKFLOW.md, docs/ROADMAP.md and the active Codex task. Keep the existing review branch in scope. No production deployment, credentials, force-push or destructive migration in Task 001. Preserve baseline evidence in Git history; do not deploy old images. Integrate the new 150-entry draft catalog per docs/content/CONTENT_STRATEGY.md and CONTENT_PIPELINE.md. Read IMAGE_STYLE_GUIDE.md. No bulk asset generation or claims of editorial review in Task 001. Do not import private reference code into this public repo. Confirm versions from official registry; commit a reproducible lockfile and CI. Tests must live outside tgcloud/ deployable modules. Never claim tests ran unless they did. Use English in code/docs/tasks. Task 001 remediations R001–R004 are implemented; await ChatGPT re-review before starting Task 002. See the report and review file. R005 and verified production content remain Task 002 gates.
+## Язык и документация
+
+- Общаться с владельцем и писать авторскую документацию проекта по-русски.
+- Сохранять технический язык кода, API, имён, команд, логов и машинных форматов; английские учебные примеры и оригинальный сторонний SDK reference не переводить.
+- Переводить существующие документы без изменения исходного смысла, результатов, ссылок, SHA, критериев и ограничений.
+
+## Работа с репозиторием
+
+- Перед изменениями прочитать README.md, docs/WORKFLOW.md, docs/ROADMAP.md, docs/ARCHITECTURE.md, docs/DATA_MIGRATION.md, docs/TELEGRAM_SERVERLESS.md и текущее задание. Для работы с контентом также прочитать правила и атрибуцию из docs/content/ и data/content/.
+- Источник истины — dvpot/EnglishWords, main. Работать в ветке через PR, сверять актуальные GitHub HEAD и CI, не перезаписывать чужие изменения и не делать force-push.
+- В репозитории не хранить секреты, личные данные, генерируемую сборку или приватный код других проектов. Тесты и вспомогательные файлы размещать вне tgcloud/.
+- Записывать только реально выполненные проверки и решения. Команды Telegram Serverless, которые могут затронуть настоящую БД или вызвать Bot API, не запускать без отдельного разрешения.
+
+## Текущий статус
+
+- Task 001 принят и объединён в main.
+- Статический контент Task 002: 150/150 IPA с источниками и 150/150 approved иллюстраций. Итоговый B14 post-import Review — ACCEPT 9/9 на HEAD 075b1e6, PR #2 comment [7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814).
+- Остатки Task 002C описаны в Roadmap и отчёте закрытия: импортированные SVG ещё не подключены к runtime; B11 Animated WebP fast/slow остаются вне production до поддержки схемы и runtime.
+- Task 003 подробно специфицирован, но не активирован. Не начинать реализацию до отдельного решения владельца.
+
+Подробные текущие статусы: [ROADMAP](docs/ROADMAP.md), [WORKFLOW](docs/WORKFLOW.md), [отчёт закрытия Task 002](codex/reports/002-final-closure.md), [спецификация Task 003](codex/tasks/003-telegram-progress.md).

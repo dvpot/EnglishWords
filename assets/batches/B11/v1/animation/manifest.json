@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "task": "Task 002B-B11",
+  "revision": "v1",
+  "generatedAt": "2026-12-18T13:38:20.196756Z",
+  "lifecycle": "Development-only animation candidates; not imported or integrated with application runtime.",
+  "baseline": {
+    "approvedStaticCount": 123,
+    "plannedCount": 27,
+    "pilotRosterCount": 9,
+    "staticManifestSha256": "886276b5ebff32236fc3dc5f68aa08b494a918e48d274e7a2270c4c9d53a3eba",
+    "staticCandidateManifestSha256": "94de94e1e0c2dbd5073d540a54dd42daad0ca9b5edddaee87da0f2024671f1f6",
+    "approvedStaticResourcesUnchanged": true
+  },
+  "quality": {
+    "webpQuality": 0.82,
+    "sizesPx": [
+      512,
+      768,
+      1024
+    ],
+    "sourceMasterPx": 1024,
+    "generatedByUpscaling": false,
+    "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4",
+    "maxSingleRasterBytes": 500000
+  },
+  "playback": {
+    "posterFirst": true,
+    "autoplayDelayMs": 400,
+    "frameDurationsMs": [
+      400,
+      500,
+      600,
+      1400
+    ],
+    "transitionDurationMs": 1500,
+    "terminalHoldMs": 1400,
+    "loopCount": 1,
+    "reducedMotionPolicy": "poster-only; no automatic resume",
+    "hiddenOrInactivePolicy": "stop; no automatic resume",
+    "stopPolicy": "return to the static poster",
+    "replayPolicy": "user action only",
+    "quizPolicy": "poster until answer reveal",
+    "maxConcurrentScenes": 1
+  },
+  "staticGate": {
+    "status": "approved-static-poster-imported",
+    "imported": true
+  },
+  "motionGate": {
+    "status": "accepted",
+    "delegatedScope": "docs/content/ANIMATION_OWNER_DECISION.md",
+    "imported": false,
+    "productionRuntimeIntegrated": false,
+    "reviewer": "Independent ChatGPT Review",
+    "reviewedHead": "ac2c13eb991cdae6b504b9b0aa30a12cd527a012",
+    "reviewDocument": "codex/reviews/002b-b11-animation-review.md",
+    "importBlocker": "Animated WebP is not supported by the current production animation schema and runtime. Keep candidates outside app/public until a separate engineering task adds validated format support."
+  },
+  "entries": [
+    {
+      "id": "ew-0117",
+      "lemma": "fast",
+      "meaningRu": "быстрый",
+      "status": "candidate-animation",
+      "reason": "Плавное однонаправленное перемещение всего поезда вправо на 48 px за 1500 ms; затем финальный кадр удерживается 1400 ms. Статический poster SHA фиксирован в этом manifest; import и runtime wiring отсутствуют.",
+      "poster": {
+        "authority": "generated-candidate",
+        "path": "assets/batches/B11/v1/review-webp/ew-0117.webp",
+        "sha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95",
+        "bytes": 7804,
+        "width": 512,
+        "height": 512,
+        "sourceArtworkPath": "assets/batches/B11/v1/master/ew-0117.png",
+        "sourceArtworkSha256": "e634ded78ce3926aebb3f078dce6463de83d0341c9a3bd9d40c9cbfc637d3f70",
+        "revision": "B11-v1-candidate"
+      },
+      "sceneId": "fast-train-translation-v1",
+      "sceneRevision": "1.0.0",
+      "sceneConfigSha256": "6e129b082cc9e1b9cd88880e86a23bb5fa0b53bd6aa73b002fa966707930ab05",
+      "sceneConfigPath": "assets/batches/B11/v1/animation/scene-config.json",
+      "sourceArtworkPath": "assets/batches/B11/v1/master/ew-0117.png",
+      "sourceArtworkSha256": "e634ded78ce3926aebb3f078dce6463de83d0341c9a3bd9d40c9cbfc637d3f70",
+      "attempts": [],
+      "prototypes": {
+        "sceneId": "fast-train-translation-v1",
+        "revision": "1.0.0",
+        "raster": [
+          {
+            "path": "assets/batches/B11/v1/animation/webp/ew-0117-512-q82-one-shot.webp",
+            "sha256": "2c375b10724142fbf866a237b1b56c953ff43427b48042813a304af9394c668f",
+            "bytes": 34164,
+            "width": 512,
+            "height": 512,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              400,
+              500,
+              600,
+              1400
+            ],
+            "durationMs": 2900,
+            "transitionDurationMs": 1500,
+            "terminalHoldMs": 1400,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          },
+          {
+            "path": "assets/batches/B11/v1/animation/webp/ew-0117-768-q82-one-shot.webp",
+            "sha256": "90e1107ab3be490b927c1539087efad6b9a99032707dbd6a5124f7a61e8cdefa",
+            "bytes": 53810,
+            "width": 768,
+            "height": 768,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              400,
+              500,
+              600,
+              1400
+            ],
+            "durationMs": 2900,
+            "transitionDurationMs": 1500,
+            "terminalHoldMs": 1400,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          },
+          {
+            "path": "assets/batches/B11/v1/animation/webp/ew-0117-1024-q82-one-shot.webp",
+            "sha256": "4c993f272375d0218c2f31ea9e2de8021b8affbdac7f7fd8892bd65b4183395b",
+            "bytes": 72104,
+            "width": 1024,
+            "height": 1024,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              400,
+              500,
+              600,
+              1400
+            ],
+            "durationMs": 2900,
+            "transitionDurationMs": 1500,
+            "terminalHoldMs": 1400,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          }
+        ],
+        "sprite": null,
+        "composition": null,
+        "sourceFrames": [
+          {
+            "path": "assets/batches/B11/v1/animation/frames/ew-0117/512/frame-01.png",
+            "sha256": "c231c6a271fc071363fbf19bc28003e6e2265999732b917c91b7e0155d9683a0",
+            "bytes": 60357,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/batches/B11/v1/animation/frames/ew-0117/512/frame-02.png",
+            "sha256": "3075e7841f2d23451697e8cc87c3e5723e730f4e0b6834f1f5c30c0808908d0c",
+            "bytes": 60373,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/batches/B11/v1/animation/frames/ew-0117/512/frame-03.png",
+            "sha256": "14562e5939847c3b7a89424e74145cd2d6dddaf8c2f439fe998bc17709a35d8f",
+            "bytes": 60392,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/batches/B11/v1/animation/frames/ew-0117/512/frame-04.png",
+            "sha256": "d5d6c553c90d39de0a889205c6e819527bd5260ea4bdd2ea9f9d542876bc8221",
+            "bytes": 60409,
+            "width": 512,
+            "height": 512
+          }
+        ]
+      }
+    },
+    {
+      "id": "ew-0118",
+      "lemma": "slow",
+      "meaningRu": "медленный",
+      "status": "candidate-animation",
+      "reason": "Плавное однонаправленное перемещение всей черепахи вправо на 24 px за 1500 ms; затем финальный кадр удерживается 1400 ms. Статический poster SHA фиксирован в этом manifest; import и runtime wiring отсутствуют.",
+      "poster": {
+        "authority": "generated-candidate",
+        "path": "assets/batches/B11/v1/review-webp/ew-0118.webp",
+        "sha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a",
+        "bytes": 10496,
+        "width": 512,
+        "height": 512,
+        "sourceArtworkPath": "assets/batches/B11/v1/master/ew-0118.png",
+        "sourceArtworkSha256": "1740522aa0cf3b77f4bbe2dc7f50c5abc41b720e280a44fab4dd1ebbbc8ee0c8",
+        "revision": "B11-v1-candidate"
+      },
+      "sceneId": "slow-turtle-translation-v1",
+      "sceneRevision": "1.0.0",
+      "sceneConfigSha256": "6e129b082cc9e1b9cd88880e86a23bb5fa0b53bd6aa73b002fa966707930ab05",
+      "sceneConfigPath": "assets/batches/B11/v1/animation/scene-config.json",
+      "sourceArtworkPath": "assets/batches/B11/v1/master/ew-0118.png",
+      "sourceArtworkSha256": "1740522aa0cf3b77f4bbe2dc7f50c5abc41b720e280a44fab4dd1ebbbc8ee0c8",
+      "attempts": [],
+      "prototypes": {
+        "sceneId": "slow-turtle-translation-v1",
+        "revision": "1.0.0",
+        "raster": [
+          {
+            "path": "assets/batches/B11/v1/animation/webp/ew-0118-512-q82-one-shot.webp",
+            "sha256": "6a6651b99f1931be51f038586f92525e2acf2d41b40af433ebab9505f7c7ea48",
+            "bytes": 44400,
+            "width": 512,
+            "height": 512,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              400,
+              500,
+              600,
+              1400
+            ],
+            "durationMs": 2900,
+            "transitionDurationMs": 1500,
+            "terminalHoldMs": 1400,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          },
+          {
+            "path": "assets/batches/B11/v1/animation/webp/ew-0118-768-q82-one-shot.webp",
+            "sha256": "d93304dc7b597d936d5ecadef54d2d0965a583ad128413de01c7dfa3e684c830",
+            "bytes": 70260,
+            "width": 768,
+            "height": 768,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              400,
+              500,
+              600,
+              1400
+            ],
+            "durationMs": 2900,
+            "transitionDurationMs": 1500,
+            "terminalHoldMs": 1400,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          },
+          {
+            "path": "assets/batches/B11/v1/animation/webp/ew-0118-1024-q82-one-shot.webp",
+            "sha256": "5dff99444d050f23c76dce6c5121136fbe73bf0eb4aba39fc0c02fc23b13bcec",
+            "bytes": 94668,
+            "width": 1024,
+            "height": 1024,
+            "kind": "animated-webp",
+            "format": "image/webp",
+            "frameCount": 4,
+            "frameDurationsMs": [
+              400,
+              500,
+              600,
+              1400
+            ],
+            "durationMs": 2900,
+            "transitionDurationMs": 1500,
+            "terminalHoldMs": 1400,
+            "loopCount": 1,
+            "quality": 0.82,
+            "encoder": "Pillow 12.1.1 / libwebp 1.5.0, method 4"
+          }
+        ],
+        "sprite": null,
+        "composition": null,
+        "sourceFrames": [
+          {
+            "path": "assets/batches/B11/v1/animation/frames/ew-0118/512/frame-01.png",
+            "sha256": "26e0a5fab084ad0e66ec288d426bf0582ae59d60922f5e271eba514edc00d566",
+            "bytes": 84295,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/batches/B11/v1/animation/frames/ew-0118/512/frame-02.png",
+            "sha256": "547efc9d2ffc7cb1c517844c7a0668b5296d0610a94db28b49228a84c9fbb2e0",
+            "bytes": 84305,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/batches/B11/v1/animation/frames/ew-0118/512/frame-03.png",
+            "sha256": "40d2a06a13559774ef3f2e778d9a3ee8f7f879bc851f9f801e291275fe5d60b9",
+            "bytes": 84305,
+            "width": 512,
+            "height": 512
+          },
+          {
+            "path": "assets/batches/B11/v1/animation/frames/ew-0118/512/frame-04.png",
+            "sha256": "ff52bca64e2b25073cdeb2aea9791c18ec7ea4f91353a7e4f1e31c60a57512ad",
+            "bytes": 84311,
+            "width": 512,
+            "height": 512
+          }
+        ]
+      }
+    }
+  ]
+}

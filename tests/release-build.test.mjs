@@ -84,7 +84,7 @@ test('release command removes stale dist after exact-payload verification fails'
 
   const result = runReleaseBuild(root);
   assert.notEqual(result.status, 0, `payload check should fail:\n${result.stdout}\n${result.stderr}`);
-  assert.match(`${result.stdout}\n${result.stderr}`, /static output must contain only the app and approved manifest assets/);
+  assert.match(`${result.stdout}\n${result.stderr}`, /static output must contain only the app, CMUdict license notice, and approved manifest assets/);
   assertNoReleaseOutputs(root);
 });
 

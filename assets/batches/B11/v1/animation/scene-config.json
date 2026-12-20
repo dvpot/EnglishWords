@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "task": "Task 002B-B11",
+  "lifecycle": "Локальные review candidates; не являются runtime-allowlist и не импортированы.",
+  "timing": {
+    "frameDurationsMs": [
+      400,
+      500,
+      600,
+      1400
+    ],
+    "transitionDurationMs": 1500,
+    "terminalHoldMs": 1400,
+    "loopCount": 1
+  },
+  "quality": {
+    "webpQuality": 0.82,
+    "sizesPx": [
+      512,
+      768,
+      1024
+    ],
+    "singleMasterPx": 1024,
+    "upscaling": false
+  },
+  "scenes": [
+    {
+      "candidateId": "ew-0117",
+      "lemma": "fast",
+      "sceneId": "fast-train-translation-v1",
+      "meaningRu": "Быстрый пассажирский поезд движется вправо; короткие линии движения остаются сдержанными.",
+      "offsetsAt1024Px": [
+        0,
+        16,
+        32,
+        48
+      ],
+      "motion": "Плавное однонаправленное перемещение всего поезда вправо на 48 px за 1500 ms; затем финальный кадр удерживается 1400 ms.",
+      "posterPath": "assets/batches/B11/v1/review-webp/ew-0117.webp",
+      "posterSha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95",
+      "posterBytes": 7804,
+      "sourceArtworkPath": "assets/batches/B11/v1/master/ew-0117.png",
+      "sourceArtworkSha256": "e634ded78ce3926aebb3f078dce6463de83d0341c9a3bd9d40c9cbfc637d3f70",
+      "frameDurationsMs": [
+        400,
+        500,
+        600,
+        1400
+      ],
+      "transitionDurationMs": 1500,
+      "terminalHoldMs": 1400,
+      "loopCount": 1
+    },
+    {
+      "candidateId": "ew-0118",
+      "lemma": "slow",
+      "sceneId": "slow-turtle-translation-v1",
+      "meaningRu": "Черепаха медленно продвигается вправо; короткая статичная подсказка движения сохранена.",
+      "offsetsAt1024Px": [
+        0,
+        8,
+        16,
+        24
+      ],
+      "motion": "Плавное однонаправленное перемещение всей черепахи вправо на 24 px за 1500 ms; затем финальный кадр удерживается 1400 ms.",
+      "posterPath": "assets/batches/B11/v1/review-webp/ew-0118.webp",
+      "posterSha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a",
+      "posterBytes": 10496,
+      "sourceArtworkPath": "assets/batches/B11/v1/master/ew-0118.png",
+      "sourceArtworkSha256": "1740522aa0cf3b77f4bbe2dc7f50c5abc41b720e280a44fab4dd1ebbbc8ee0c8",
+      "frameDurationsMs": [
+        400,
+        500,
+        600,
+        1400
+      ],
+      "transitionDurationMs": 1500,
+      "terminalHoldMs": 1400,
+      "loopCount": 1
+    }
+  ]
+}

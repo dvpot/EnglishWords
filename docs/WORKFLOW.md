@@ -1,5 +1,29 @@
-# Workflow
+# Порядок работы
 
-Owner sets product scope and authorizes production releases. ChatGPT researches, designs, prepares tasks, reviews and coordinates. Codex implements, runs local checks and performs separately authorized Telegram operations. Source of truth: dvpot/EnglishWords main. Work on feature branches and open PRs. Do not overwrite existing work or force-push. No merge before acceptance and review; do not assume authorization from other projects.
+## Ответственность и язык
 
-Read AGENTS.md, roadmap, architecture, active task, and deployment rules. Use English in repository technical docs/tasks/reports, Russian in owner chat. One scoped task at a time. Report commit SHA, exact commands/results, test coverage, known issues, deployment state, and next action in codex/reports/. Do not claim local/live verification from a GitHub edit. Never expose tokens or private reference code. Task 001 remediation R001–R004 is complete on redesign/serverless-foundation; PR #1 is open and unmerged, awaiting ChatGPT re-review. Task 002 is not activated until acceptance.
+Владелец определяет продуктовые требования и отдельно разрешает публикацию в Telegram. Codex реализует принятое задание, выполняет локальные проверки и обновляет PR. ChatGPT проводит независимый Review. Источник истины — GitHub <code>dvpot/EnglishWords</code>, ветка <code>main</code>; изменения ведутся в рабочей ветке через PR.
+
+Общение с владельцем, авторская документация, задания, отчёты и новые сообщения коммитов — на русском языке. Код, идентификаторы, API, команды, логи, сторонние оригинальные справочники, лицензии, английские учебные примеры и промпты сохраняются на исходном языке.
+
+## Цикл задания
+
+1. Прочитать AGENTS.md, README, Roadmap, архитектуру, миграцию данных, Telegram Serverless и текущее задание. Для контента дополнительно прочитать стратегию, style guide, pipeline, prompts и IPA attribution.
+2. Сверить актуальные GitHub branch/PR HEAD, комментарии Review и CI. Не считать устаревшие локальные контрольные точки текущим состоянием.
+3. Выполнять одно ограниченное задание в отдельной ветке. Перед коммитом сверить <code>git diff</code>, проверить фактические SHA, обновить задание и краткий отчёт.
+4. Выполнить только предусмотренные заданием проверки и записать версии среды, команды и реальные результаты.
+5. После зелёных CI представить PR для независимой итоговой приёмки. Merge допускается только после Review и отдельного разрешения владельца.
+
+## Проверки и границы платформы
+
+<code>npm run check</code> — полный локальный набор проверок проекта. <code>npm run build:release</code> формирует и проверяет локальный Telegram payload, но сам по себе не публикует его. Команду <code>tgcloud push</code>, применение <code>tgcloud migrate</code>, <code>tgcloud run</code> и действия, меняющие webhook, считать внешними операциями: <code>tgcloud run</code> может обращаться к настоящей БД и Bot API. Не выполнять их без отдельного разрешения и проверенной identity приложения.
+
+Для продакшен-публикации требуется отдельно сверить Bot/App ID, runtime modules, <code>dist/</code> payload, состояние БД, миграции, webhook и план отката. Наличие зелёного CI или готовой сборки не разрешает Release, Deploy или Telegram publication. Не хранить секреты и пользовательские данные в Git. Тесты размещать вне <code>tgcloud/</code>.
+
+## Текущее состояние
+
+Task 001 принят и объединён в main. Статическое производство Task 002 завершено: 150/150 единиц с проверенной IPA и источниками, 150/150 утверждённых иллюстраций, manifest 150 approved / 0 planned. Итоговый B14 post-import Review — ACCEPT 9/9 на HEAD 075b1e635ea6616801106b319cd6d914631989af, решение [PR #2 comment 7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814).
+
+Обновлённый PR #2 проходит финальную проверку и ожидает приёмки ChatGPT; Merge, Release, Deploy и Telegram publication не выполняются. Проверяемые критерии Task 002 и оставшиеся animation gates перечислены в [отчёте закрытия](../codex/reports/002-final-closure.md) и [Roadmap](ROADMAP.md).
+
+Task 003 специфицирован, но владелец пока не активировал его. Сначала завершить итоговую приёмку PR #2; переход к реализации Task 003 требует отдельной активации. Исторические результаты партий остаются в <code>codex/reports/</code>, <code>codex/reviews/</code> и PR #2, а не дублируются здесь.

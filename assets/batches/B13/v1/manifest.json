@@ -1,0 +1,2125 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B13",
+  "batchName": "numbers",
+  "revision": "1",
+  "status": "candidate-review-pending",
+  "generatedOn": "2026-12-18",
+  "styleVersion": "Visual Style v1",
+  "generator": {
+    "tool": "Node.js canvas composition + scripts/prepare-batch-image.mjs",
+    "version": "Node.js v24.24.0; Playwright 1.66.0; Chromium 160.0.8195.19",
+    "model": null,
+    "mode": "programmatic",
+    "generatedOn": "2026-12-18"
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0133",
+      "path": "app/public/assets/vocabulary/ew-0133.webp",
+      "sha256": "8ae3ee5bbc8f3eac2431a1e73405b9f1b3f654369ecb0b214da1ec12bef22b1e",
+      "role": "утверждённый статический пилот числительных; исходный мастер используется только как неизменённый apple motif"
+    }
+  ],
+  "processing": {
+    "source": "Программная композиция: один crop центрального яблока из утверждённого мастера ew-0133, повторённый точное число раз; все исходные композиции сохранены отдельно.",
+    "master": "scripts/prepare-batch-image.mjs; Chromium sRGB canvas; фоновая нормализация flood-fill до #F7F8FA; 1024×1024 RGB PNG.",
+    "webp": "512×512 static opaque WebP, q0.82; метаданные удалены; декодирование и фон проверены в Chromium.",
+    "outputDirectory": "Исходники, мастера, WebP и QA B13 находятся в assets/batches/B13/v1, вне app/public; production manifest не менялся."
+  },
+  "independentReview": {
+    "status": "accepted",
+    "reviewer": "ChatGPT",
+    "reviewedHead": "f981a28b1be976423cc1ce786d603231c21fc0ea",
+    "reviewDocument": "codex/reviews/002b-b13-static-review.md",
+    "reviewedAt": "2026-12-19T11:42:32Z",
+    "candidates": [
+      {
+        "id": "ew-0131",
+        "webpSha256": "0446ea998fdc04c5bf6d5982e1127987d46be64c4c11fe38187afcc93617c494"
+      },
+      {
+        "id": "ew-0132",
+        "webpSha256": "bf1c95ec20131808d8c17675ce217d9e709e669d7454c81161b940a860061368"
+      },
+      {
+        "id": "ew-0134",
+        "webpSha256": "8cc7f89c8920b548709fc5452cd3e6b26bed3d5435c82378b30e1e243e2fc399"
+      },
+      {
+        "id": "ew-0135",
+        "webpSha256": "ca63ef69f70eee3bf66c2abace5b890659d15884667660b81b4ac9a94e1f499c"
+      },
+      {
+        "id": "ew-0136",
+        "webpSha256": "087449bd929cdcf1aa88f407be1e327fb7a5f96ba0652c311b69f8702548a184"
+      },
+      {
+        "id": "ew-0137",
+        "webpSha256": "6cc7d5f22be2ef659f74d1427c7a2576de788c8341201ef4d926f55468ca1dbe"
+      },
+      {
+        "id": "ew-0138",
+        "webpSha256": "de7f1d5c31ad7e944a5e24126ddfeca58e5faad28d5c6f6acbfc096e09d42923"
+      },
+      {
+        "id": "ew-0139",
+        "webpSha256": "5fa9d969b1d88daae06ec76b6600b131c23ed037a42d7d74f52ce9a9906a5734"
+      },
+      {
+        "id": "ew-0140",
+        "webpSha256": "6580b483f9282d87f9f1a920f3afd0f22b6e51feef07afeae1d090c86483e0c3"
+      }
+    ]
+  },
+  "staticOwnerDecision": {
+    "status": "approved",
+    "reviewer": "Владелец проекта",
+    "approvedAt": "2026-12-19T12:08:26Z",
+    "approvedHead": "2db8123acdf4420f2ad9d7dd084a0dcdf0d0c46c",
+    "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+    "decisionComment": "https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7866774977",
+    "approvedCandidateCount": 9,
+    "candidates": [
+      {
+        "id": "ew-0131",
+        "webpSha256": "0446ea998fdc04c5bf6d5982e1127987d46be64c4c11fe38187afcc93617c494"
+      },
+      {
+        "id": "ew-0132",
+        "webpSha256": "bf1c95ec20131808d8c17675ce217d9e709e669d7454c81161b940a860061368"
+      },
+      {
+        "id": "ew-0134",
+        "webpSha256": "8cc7f89c8920b548709fc5452cd3e6b26bed3d5435c82378b30e1e243e2fc399"
+      },
+      {
+        "id": "ew-0135",
+        "webpSha256": "ca63ef69f70eee3bf66c2abace5b890659d15884667660b81b4ac9a94e1f499c"
+      },
+      {
+        "id": "ew-0136",
+        "webpSha256": "087449bd929cdcf1aa88f407be1e327fb7a5f96ba0652c311b69f8702548a184"
+      },
+      {
+        "id": "ew-0137",
+        "webpSha256": "6cc7d5f22be2ef659f74d1427c7a2576de788c8341201ef4d926f55468ca1dbe"
+      },
+      {
+        "id": "ew-0138",
+        "webpSha256": "de7f1d5c31ad7e944a5e24126ddfeca58e5faad28d5c6f6acbfc096e09d42923"
+      },
+      {
+        "id": "ew-0139",
+        "webpSha256": "5fa9d969b1d88daae06ec76b6600b131c23ed037a42d7d74f52ce9a9906a5734"
+      },
+      {
+        "id": "ew-0140",
+        "webpSha256": "6580b483f9282d87f9f1a920f3afd0f22b6e51feef07afeae1d090c86483e0c3"
+      }
+    ]
+  },
+  "summary": {
+    "candidateCount": 9,
+    "independentReview": "accepted",
+    "productionApproved": 141,
+    "productionPlanned": 9,
+    "newlyApproved": 9,
+    "previousApprovedUnchanged": 132,
+    "ownerApprovalRequired": false,
+    "ownerApprovalStatus": "approved",
+    "importStatus": "imported",
+    "animationCandidates": 0
+  },
+  "qa": {
+    "preparationResults": "assets/batches/B13/v1/qa/preparation-results.json",
+    "staticBrowserResults": "assets/batches/B13/v1/qa/browser-results.json",
+    "playwright": "1.66.0",
+    "browser": "Chromium 160.0.8195.19",
+    "viewportCssPx": 160,
+    "devicePixelRatios": [
+      2,
+      3,
+      4
+    ],
+    "objectCountVerification": "assets/batches/B13/v1/qa/object-count-results.json",
+    "sha256VerificationScript": "assets/batches/B13/v1/verify-sha256.mjs",
+    "sha256VerificationResults": "assets/batches/B13/v1/qa/sha256-lifecycle-post-import.json",
+    "ci": null,
+    "sha256HistoricalVerificationResults": "assets/batches/B13/v1/qa/sha256-verification.json"
+  },
+  "provenance": "assets/batches/B13/v1/provenance.json",
+  "candidates": [
+    {
+      "id": "ew-0131",
+      "lemma": "one",
+      "meaningRu": "один",
+      "visualBrief": "Exactly 1 identical red apples",
+      "status": "approved-by-owner",
+      "creationMethod": "programmatic",
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 945021
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "layout": {
+        "rows": [
+          1
+        ],
+        "appleCount": 1,
+        "appleWidthSourcePx": 350,
+        "appleHeightSourcePx": 427.51,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 337,
+            "y": 298.25,
+            "width": 350,
+            "height": 427.51
+          }
+        ]
+      },
+      "prompt": "Генеративный промпт не использовался. Программно разложить ровно 1 неизменённых копий утверждённого мотива ew-0133 по рядам 1.",
+      "provenance": {
+        "outputId": "B13-ew-0131-programmatic-composition",
+        "authoringMethod": "Node.js + Playwright Chromium Canvas; программная композиция без генеративной модели.",
+        "promptSource": "docs/content/B13_NUMBERS.md",
+        "referenceId": "ew-0133",
+        "referencePath": "assets/pilot/v1/master/ew-0133.png",
+        "referenceSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B13/v1/source/ew-0131.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 197186,
+          "sha256": "270ddd995a953042aad78029818e58fa072f359aa4888b6140455a5b6eee8da1"
+        },
+        "master": {
+          "path": "assets/batches/B13/v1/master/ew-0131.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 156441,
+          "sha256": "9484a17a66c821aebe9511fd57f66e2d34446600173deb16e98425bae317be6f",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B13/v1/review-webp/ew-0131.webp",
+          "width": 512,
+          "height": 512,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "bytes": 3878,
+          "sha256": "0446ea998fdc04c5bf6d5982e1127987d46be64c4c11fe38187afcc93617c494",
+          "quality": 0.82,
+          "inPublic": false
+        }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0131.webp",
+        "reviewedFileSha256": "0446ea998fdc04c5bf6d5982e1127987d46be64c4c11fe38187afcc93617c494",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
+      }
+    },
+    {
+      "id": "ew-0132",
+      "lemma": "two",
+      "meaningRu": "два",
+      "visualBrief": "Exactly 2 identical red apples",
+      "status": "approved-by-owner",
+      "creationMethod": "programmatic",
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 841466
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "layout": {
+        "rows": [
+          2
+        ],
+        "appleCount": 2,
+        "appleWidthSourcePx": 350,
+        "appleHeightSourcePx": 427.51,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 150,
+            "y": 298.25,
+            "width": 350,
+            "height": 427.51
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 524,
+            "y": 298.25,
+            "width": 350,
+            "height": 427.51
+          }
+        ]
+      },
+      "prompt": "Генеративный промпт не использовался. Программно разложить ровно 2 неизменённых копий утверждённого мотива ew-0133 по рядам 2.",
+      "provenance": {
+        "outputId": "B13-ew-0132-programmatic-composition",
+        "authoringMethod": "Node.js + Playwright Chromium Canvas; программная композиция без генеративной модели.",
+        "promptSource": "docs/content/B13_NUMBERS.md",
+        "referenceId": "ew-0133",
+        "referencePath": "assets/pilot/v1/master/ew-0133.png",
+        "referenceSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B13/v1/source/ew-0132.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 254484,
+          "sha256": "6a813b5efbddba8540d3ed389120e8129f7d95b55e798b61afebbe4562ca11fd"
+        },
+        "master": {
+          "path": "assets/batches/B13/v1/master/ew-0132.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 187388,
+          "sha256": "06920fe7c3298b959d5021c5e9d345c5387019b664192ca07e329e7e56c70d24",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B13/v1/review-webp/ew-0132.webp",
+          "width": 512,
+          "height": 512,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "bytes": 7096,
+          "sha256": "bf1c95ec20131808d8c17675ce217d9e709e669d7454c81161b940a860061368",
+          "quality": 0.82,
+          "inPublic": false
+        }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0132.webp",
+        "reviewedFileSha256": "bf1c95ec20131808d8c17675ce217d9e709e669d7454c81161b940a860061368",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
+      }
+    },
+    {
+      "id": "ew-0134",
+      "lemma": "four",
+      "meaningRu": "четыре",
+      "visualBrief": "Exactly 4 identical red apples",
+      "status": "approved-by-owner",
+      "creationMethod": "programmatic",
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 731470
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "layout": {
+        "rows": [
+          2,
+          2
+        ],
+        "appleCount": 4,
+        "appleWidthSourcePx": 306.19,
+        "appleHeightSourcePx": 374,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 193.81,
+            "y": 122,
+            "width": 306.19,
+            "height": 374
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 524,
+            "y": 122,
+            "width": 306.19,
+            "height": 374
+          },
+          {
+            "ordinal": 3,
+            "row": 2,
+            "column": 1,
+            "x": 193.81,
+            "y": 528,
+            "width": 306.19,
+            "height": 374
+          },
+          {
+            "ordinal": 4,
+            "row": 2,
+            "column": 2,
+            "x": 524,
+            "y": 528,
+            "width": 306.19,
+            "height": 374
+          }
+        ]
+      },
+      "prompt": "Генеративный промпт не использовался. Программно разложить ровно 4 неизменённых копий утверждённого мотива ew-0133 по рядам 2+2.",
+      "provenance": {
+        "outputId": "B13-ew-0134-programmatic-composition",
+        "authoringMethod": "Node.js + Playwright Chromium Canvas; программная композиция без генеративной модели.",
+        "promptSource": "docs/content/B13_NUMBERS.md",
+        "referenceId": "ew-0133",
+        "referencePath": "assets/pilot/v1/master/ew-0133.png",
+        "referenceSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B13/v1/source/ew-0134.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 568682,
+          "sha256": "32d58499c49be43da72f549b817e2c81adcb750125c6607bea32c35559e6ac56"
+        },
+        "master": {
+          "path": "assets/batches/B13/v1/master/ew-0134.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 439940,
+          "sha256": "5273e941f130477f750cff68dca439b66d4f166d4de9d5e23ee816c8d79bb83b",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B13/v1/review-webp/ew-0134.webp",
+          "width": 512,
+          "height": 512,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "bytes": 11646,
+          "sha256": "8cc7f89c8920b548709fc5452cd3e6b26bed3d5435c82378b30e1e243e2fc399",
+          "quality": 0.82,
+          "inPublic": false
+        }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0134.webp",
+        "reviewedFileSha256": "8cc7f89c8920b548709fc5452cd3e6b26bed3d5435c82378b30e1e243e2fc399",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
+      }
+    },
+    {
+      "id": "ew-0135",
+      "lemma": "five",
+      "meaningRu": "пять",
+      "visualBrief": "Exactly 5 identical red apples",
+      "status": "approved-by-owner",
+      "creationMethod": "programmatic",
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 707443
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "layout": {
+        "rows": [
+          3,
+          2
+        ],
+        "appleCount": 5,
+        "appleWidthSourcePx": 284,
+        "appleHeightSourcePx": 346.89,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 62,
+            "y": 149.11,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 370,
+            "y": 149.11,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 3,
+            "row": 1,
+            "column": 3,
+            "x": 678,
+            "y": 149.11,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 4,
+            "row": 2,
+            "column": 1,
+            "x": 216,
+            "y": 528,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 5,
+            "row": 2,
+            "column": 2,
+            "x": 524,
+            "y": 528,
+            "width": 284,
+            "height": 346.89
+          }
+        ]
+      },
+      "prompt": "Генеративный промпт не использовался. Программно разложить ровно 5 неизменённых копий утверждённого мотива ew-0133 по рядам 3+2.",
+      "provenance": {
+        "outputId": "B13-ew-0135-programmatic-composition",
+        "authoringMethod": "Node.js + Playwright Chromium Canvas; программная композиция без генеративной модели.",
+        "promptSource": "docs/content/B13_NUMBERS.md",
+        "referenceId": "ew-0133",
+        "referencePath": "assets/pilot/v1/master/ew-0133.png",
+        "referenceSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B13/v1/source/ew-0135.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 369427,
+          "sha256": "4c240aa5f13b6b7e6ceee6229e856bafb253aa4ec25b74add3a01f65bc28f2ac"
+        },
+        "master": {
+          "path": "assets/batches/B13/v1/master/ew-0135.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 263896,
+          "sha256": "f59d6f29868dea0a628ef159a4f9daa355520ae9f7acf59573b6a30d624e376b",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B13/v1/review-webp/ew-0135.webp",
+          "width": 512,
+          "height": 512,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "bytes": 13258,
+          "sha256": "ca63ef69f70eee3bf66c2abace5b890659d15884667660b81b4ac9a94e1f499c",
+          "quality": 0.82,
+          "inPublic": false
+        }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0135.webp",
+        "reviewedFileSha256": "ca63ef69f70eee3bf66c2abace5b890659d15884667660b81b4ac9a94e1f499c",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
+      }
+    },
+    {
+      "id": "ew-0136",
+      "lemma": "six",
+      "meaningRu": "шесть",
+      "visualBrief": "Exactly 6 identical red apples",
+      "status": "approved-by-owner",
+      "creationMethod": "programmatic",
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 639208
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "layout": {
+        "rows": [
+          3,
+          3
+        ],
+        "appleCount": 6,
+        "appleWidthSourcePx": 284,
+        "appleHeightSourcePx": 346.89,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 62,
+            "y": 149.11,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 370,
+            "y": 149.11,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 3,
+            "row": 1,
+            "column": 3,
+            "x": 678,
+            "y": 149.11,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 4,
+            "row": 2,
+            "column": 1,
+            "x": 62,
+            "y": 528,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 5,
+            "row": 2,
+            "column": 2,
+            "x": 370,
+            "y": 528,
+            "width": 284,
+            "height": 346.89
+          },
+          {
+            "ordinal": 6,
+            "row": 2,
+            "column": 3,
+            "x": 678,
+            "y": 528,
+            "width": 284,
+            "height": 346.89
+          }
+        ]
+      },
+      "prompt": "Генеративный промпт не использовался. Программно разложить ровно 6 неизменённых копий утверждённого мотива ew-0133 по рядам 3+3.",
+      "provenance": {
+        "outputId": "B13-ew-0136-programmatic-composition",
+        "authoringMethod": "Node.js + Playwright Chromium Canvas; программная композиция без генеративной модели.",
+        "promptSource": "docs/content/B13_NUMBERS.md",
+        "referenceId": "ew-0133",
+        "referencePath": "assets/pilot/v1/master/ew-0133.png",
+        "referenceSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B13/v1/source/ew-0136.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 394524,
+          "sha256": "48d8f22411c5490c5255db87da58c57d420ba31b47239088232b170c4c4d9971"
+        },
+        "master": {
+          "path": "assets/batches/B13/v1/master/ew-0136.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 276656,
+          "sha256": "084ff86522c37d9f0ed08cc3488810db866d13f15db60904134ee7d5c2ecc353",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B13/v1/review-webp/ew-0136.webp",
+          "width": 512,
+          "height": 512,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "bytes": 15720,
+          "sha256": "087449bd929cdcf1aa88f407be1e327fb7a5f96ba0652c311b69f8702548a184",
+          "quality": 0.82,
+          "inPublic": false
+        }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0136.webp",
+        "reviewedFileSha256": "087449bd929cdcf1aa88f407be1e327fb7a5f96ba0652c311b69f8702548a184",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
+      }
+    },
+    {
+      "id": "ew-0137",
+      "lemma": "seven",
+      "meaningRu": "семь",
+      "visualBrief": "Exactly 7 identical red apples",
+      "status": "approved-by-owner",
+      "creationMethod": "programmatic",
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 794817
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "layout": {
+        "rows": [
+          4,
+          3
+        ],
+        "appleCount": 7,
+        "appleWidthSourcePx": 207,
+        "appleHeightSourcePx": 252.84,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 62,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 293,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 3,
+            "row": 1,
+            "column": 3,
+            "x": 524,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 4,
+            "row": 1,
+            "column": 4,
+            "x": 755,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 5,
+            "row": 2,
+            "column": 1,
+            "x": 177.5,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 6,
+            "row": 2,
+            "column": 2,
+            "x": 408.5,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 7,
+            "row": 2,
+            "column": 3,
+            "x": 639.5,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          }
+        ]
+      },
+      "prompt": "Генеративный промпт не использовался. Программно разложить ровно 7 неизменённых копий утверждённого мотива ew-0133 по рядам 4+3.",
+      "provenance": {
+        "outputId": "B13-ew-0137-programmatic-composition",
+        "authoringMethod": "Node.js + Playwright Chromium Canvas; программная композиция без генеративной модели.",
+        "promptSource": "docs/content/B13_NUMBERS.md",
+        "referenceId": "ew-0133",
+        "referencePath": "assets/pilot/v1/master/ew-0133.png",
+        "referenceSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B13/v1/source/ew-0137.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 236743,
+          "sha256": "616fe3cbd4143cd0fa993e5c8b54e70230da8f4005b2a72e5f5e41b18b810b1f"
+        },
+        "master": {
+          "path": "assets/batches/B13/v1/master/ew-0137.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 166567,
+          "sha256": "564d426f41710c47f8562863d50ff183f255ee6505805d3ec981f670a2efea0a",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B13/v1/review-webp/ew-0137.webp",
+          "width": 512,
+          "height": 512,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "bytes": 13110,
+          "sha256": "6cc7d5f22be2ef659f74d1427c7a2576de788c8341201ef4d926f55468ca1dbe",
+          "quality": 0.82,
+          "inPublic": false
+        }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0137.webp",
+        "reviewedFileSha256": "6cc7d5f22be2ef659f74d1427c7a2576de788c8341201ef4d926f55468ca1dbe",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
+      }
+    },
+    {
+      "id": "ew-0138",
+      "lemma": "eight",
+      "meaningRu": "восемь",
+      "visualBrief": "Exactly 8 identical red apples",
+      "status": "approved-by-owner",
+      "creationMethod": "programmatic",
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 758440
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "layout": {
+        "rows": [
+          4,
+          4
+        ],
+        "appleCount": 8,
+        "appleWidthSourcePx": 207,
+        "appleHeightSourcePx": 252.84,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 62,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 293,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 3,
+            "row": 1,
+            "column": 3,
+            "x": 524,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 4,
+            "row": 1,
+            "column": 4,
+            "x": 755,
+            "y": 243.16,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 5,
+            "row": 2,
+            "column": 1,
+            "x": 62,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 6,
+            "row": 2,
+            "column": 2,
+            "x": 293,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 7,
+            "row": 2,
+            "column": 3,
+            "x": 524,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          },
+          {
+            "ordinal": 8,
+            "row": 2,
+            "column": 4,
+            "x": 755,
+            "y": 528,
+            "width": 207,
+            "height": 252.84
+          }
+        ]
+      },
+      "prompt": "Генеративный промпт не использовался. Программно разложить ровно 8 неизменённых копий утверждённого мотива ew-0133 по рядам 4+4.",
+      "provenance": {
+        "outputId": "B13-ew-0138-programmatic-composition",
+        "authoringMethod": "Node.js + Playwright Chromium Canvas; программная композиция без генеративной модели.",
+        "promptSource": "docs/content/B13_NUMBERS.md",
+        "referenceId": "ew-0133",
+        "referencePath": "assets/pilot/v1/master/ew-0133.png",
+        "referenceSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B13/v1/source/ew-0138.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 245908,
+          "sha256": "262b67c1d6bc290c6a65fe2ce84d60cc78bfd0ee63214d48a2a9093a0c165909"
+        },
+        "master": {
+          "path": "assets/batches/B13/v1/master/ew-0138.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 174180,
+          "sha256": "e31104abe6afcdf704d2ac2d3705776c40560c00051d9a7189bc9fb985e97869",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B13/v1/review-webp/ew-0138.webp",
+          "width": 512,
+          "height": 512,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "bytes": 14972,
+          "sha256": "de7f1d5c31ad7e944a5e24126ddfeca58e5faad28d5c6f6acbfc096e09d42923",
+          "quality": 0.82,
+          "inPublic": false
+        }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0138.webp",
+        "reviewedFileSha256": "de7f1d5c31ad7e944a5e24126ddfeca58e5faad28d5c6f6acbfc096e09d42923",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
+      }
+    },
+    {
+      "id": "ew-0139",
+      "lemma": "nine",
+      "meaningRu": "девять",
+      "visualBrief": "Exactly 9 identical red apples",
+      "status": "approved-by-owner",
+      "creationMethod": "programmatic",
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 757442
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "layout": {
+        "rows": [
+          3,
+          3,
+          3
+        ],
+        "appleCount": 9,
+        "appleWidthSourcePx": 195.4,
+        "appleHeightSourcePx": 238.67,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 194.91,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 414.3,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 3,
+            "row": 1,
+            "column": 3,
+            "x": 633.7,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 4,
+            "row": 2,
+            "column": 1,
+            "x": 194.91,
+            "y": 392.67,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 5,
+            "row": 2,
+            "column": 2,
+            "x": 414.3,
+            "y": 392.67,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 6,
+            "row": 2,
+            "column": 3,
+            "x": 633.7,
+            "y": 392.67,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 7,
+            "row": 3,
+            "column": 1,
+            "x": 194.91,
+            "y": 663.33,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 8,
+            "row": 3,
+            "column": 2,
+            "x": 414.3,
+            "y": 663.33,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 9,
+            "row": 3,
+            "column": 3,
+            "x": 633.7,
+            "y": 663.33,
+            "width": 195.4,
+            "height": 238.67
+          }
+        ]
+      },
+      "prompt": "Генеративный промпт не использовался. Программно разложить ровно 9 неизменённых копий утверждённого мотива ew-0133 по рядам 3+3+3.",
+      "provenance": {
+        "outputId": "B13-ew-0139-programmatic-composition",
+        "authoringMethod": "Node.js + Playwright Chromium Canvas; программная композиция без генеративной модели.",
+        "promptSource": "docs/content/B13_NUMBERS.md",
+        "referenceId": "ew-0133",
+        "referencePath": "assets/pilot/v1/master/ew-0133.png",
+        "referenceSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B13/v1/source/ew-0139.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 591499,
+          "sha256": "58a42989ea830cec3c3fbaef33c07a554654c906c638f2dc77993487cf51d30b"
+        },
+        "master": {
+          "path": "assets/batches/B13/v1/master/ew-0139.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 457470,
+          "sha256": "674b5e9feeacee9c712d51c660afdba02633b1cc58aa64d30e511710a266af3d",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B13/v1/review-webp/ew-0139.webp",
+          "width": 512,
+          "height": 512,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "bytes": 15290,
+          "sha256": "5fa9d969b1d88daae06ec76b6600b131c23ed037a42d7d74f52ce9a9906a5734",
+          "quality": 0.82,
+          "inPublic": false
+        }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0139.webp",
+        "reviewedFileSha256": "5fa9d969b1d88daae06ec76b6600b131c23ed037a42d7d74f52ce9a9906a5734",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
+      }
+    },
+    {
+      "id": "ew-0140",
+      "lemma": "ten",
+      "meaningRu": "десять",
+      "visualBrief": "Exactly 10 identical red apples",
+      "status": "approved-by-owner",
+      "creationMethod": "programmatic",
+      "background": {
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              247,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 0,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true,
+        "normalization": {
+          "method": "edge-connected flood fill in sRGB canvas",
+          "targetHex": "#F7F8FA",
+          "maxChannelTolerance": 12,
+          "normalizedPixels": 725094
+        }
+      },
+      "webpBackground": {
+        "dimensions": {
+          "width": 512,
+          "height": 512
+        },
+        "targetHex": "#F7F8FA",
+        "insetPx": 2,
+        "samples": [
+          {
+            "position": "top-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "top-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-left",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          },
+          {
+            "position": "bottom-right",
+            "rgb": [
+              246,
+              248,
+              250
+            ]
+          }
+        ],
+        "maxChannelDeltaFromTarget": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "withinTargetTolerance": true,
+        "uniformWithinTolerance": true
+      },
+      "layout": {
+        "rows": [
+          4,
+          3,
+          3
+        ],
+        "appleCount": 10,
+        "appleWidthSourcePx": 195.4,
+        "appleHeightSourcePx": 238.67,
+        "positions": [
+          {
+            "ordinal": 1,
+            "row": 1,
+            "column": 1,
+            "x": 85.21,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 2,
+            "row": 1,
+            "column": 2,
+            "x": 304.6,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 3,
+            "row": 1,
+            "column": 3,
+            "x": 524,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 4,
+            "row": 1,
+            "column": 4,
+            "x": 743.4,
+            "y": 122,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 5,
+            "row": 2,
+            "column": 1,
+            "x": 194.91,
+            "y": 392.67,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 6,
+            "row": 2,
+            "column": 2,
+            "x": 414.3,
+            "y": 392.67,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 7,
+            "row": 2,
+            "column": 3,
+            "x": 633.7,
+            "y": 392.67,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 8,
+            "row": 3,
+            "column": 1,
+            "x": 194.91,
+            "y": 663.33,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 9,
+            "row": 3,
+            "column": 2,
+            "x": 414.3,
+            "y": 663.33,
+            "width": 195.4,
+            "height": 238.67
+          },
+          {
+            "ordinal": 10,
+            "row": 3,
+            "column": 3,
+            "x": 633.7,
+            "y": 663.33,
+            "width": 195.4,
+            "height": 238.67
+          }
+        ]
+      },
+      "prompt": "Генеративный промпт не использовался. Программно разложить ровно 10 неизменённых копий утверждённого мотива ew-0133 по рядам 4+3+3.",
+      "provenance": {
+        "outputId": "B13-ew-0140-programmatic-composition",
+        "authoringMethod": "Node.js + Playwright Chromium Canvas; программная композиция без генеративной модели.",
+        "promptSource": "docs/content/B13_NUMBERS.md",
+        "referenceId": "ew-0133",
+        "referencePath": "assets/pilot/v1/master/ew-0133.png",
+        "referenceSha256": "00116e328efbcdf95b2fd44d6ed909ffb608b0059b39892a19668770d8eed51f"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B13/v1/source/ew-0140.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 651245,
+          "sha256": "8a7664ac4aa2e4ece8c3bd7306310036989fd746b36cfbdff854000baf6ee633"
+        },
+        "master": {
+          "path": "assets/batches/B13/v1/master/ew-0140.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 501756,
+          "sha256": "7d527e3cef4a4de0719b4c98e11176f636a4b421daa308af6ee091eb818b0df8",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B13/v1/review-webp/ew-0140.webp",
+          "width": 512,
+          "height": 512,
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "bytes": 16836,
+          "sha256": "6580b483f9282d87f9f1a920f3afd0f22b6e51feef07afeae1d090c86483e0c3",
+          "quality": 0.82,
+          "inPublic": false
+        }
+      },
+      "ownerReview": {
+        "status": "approved",
+        "reviewedFilePath": "assets/batches/B13/v1/review-webp/ew-0140.webp",
+        "reviewedFileSha256": "6580b483f9282d87f9f1a920f3afd0f22b6e51feef07afeae1d090c86483e0c3",
+        "reviewer": "Владелец проекта",
+        "reviewedAt": "2026-12-19T12:08:26Z",
+        "decisionDocument": "docs/content/B13_OWNER_DECISION.md",
+        "notes": "Одобрен по точному SHA-256 из Review ChatGPT; PR #2 comment 7866774977."
+      }
+    }
+  ]
+}

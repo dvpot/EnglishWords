@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "task": "Task 002C-B",
+  "candidateId": "ew-0040",
+  "lemma": "clock",
+  "meaningRu": "часы",
+  "status": "approved-and-imported",
+  "scene": {
+    "id": "clock-tick-v2",
+    "revision": "2.1.0",
+    "configPath": "assets/animation-pilot/v2/scene-config.json",
+    "configSha256": "e6118095fcbfba7e596eb1c090aecfcadb532a2f6de72805a70edbde1c40e364",
+    "rendererPath": "assets/animation-pilot/v2/preview/scenes.js",
+    "rendererSha256": "5944665c911f52f927c7ca7c6abdfc1081827ee472c5d195c600bc553c6e3bc5",
+    "sourceArtworkPath": "assets/batches/B04/v1/master/ew-0040.png",
+    "sourceArtworkSha256": "7cd6acac24ab44f9f2fc438c616ba9377f277a26a6725822cdacadc397c37d8f"
+  },
+  "poster": {
+    "authority": "approved-production",
+    "path": "app/public/assets/vocabulary/ew-0040.webp",
+    "sha256": "9c578c2876ee1bdf3294f611b532cc8e38b0e36f12d6140011714fd92c8d3e6b",
+    "bytes": 10964,
+    "width": 512,
+    "height": 512,
+    "revision": "approved-static-v1"
+  },
+  "candidate": {
+    "path": "assets/animation-pilot/002c-b/v1/ew-0040-clock/clock-tick.svg",
+    "format": "image/svg+xml",
+    "sha256": "932e722d3689c5c19fa2256689e7b228ac02f0dd5bc1607a40dfc245dcb2f6e9",
+    "bytes": 792,
+    "width": 512,
+    "height": 512,
+    "composition": "transparent SVG overlay; approved poster remains a separate mandatory layer",
+    "animation": "CSS class-triggered, one forward 6-degree sweep in 1000 ms; terminal state is retained until Stop or scene deactivation"
+  },
+  "timeline": {
+    "frameDurationsMs": [
+      250,
+      250,
+      250,
+      250,
+      1000
+    ],
+    "transitionDurationMs": 1000,
+    "terminalHoldMs": 1000,
+    "loopCount": 1,
+    "repeatPolicy": "No automatic reverse or loop; Replay resets to the approved poster before starting from 0 degrees"
+  },
+  "provenancePath": "assets/animation-pilot/002c-b/v1/ew-0040-clock/provenance.json",
+  "provenanceSha256": "9f1a856527199ca28f92eba1c1d849ef2a8c70c625dcdb8130a99a7ee761a248",
+  "approval": {
+    "independentReview": "accepted",
+    "ownerApprovalForExactCandidateSha256": "accepted",
+    "productionImport": "imported-after-owner-approval"
+  }
+}

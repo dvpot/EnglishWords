@@ -1,46 +1,39 @@
 import { createHash } from 'node:crypto';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { chromium } from 'playwright';
+import { fileURLToPath } from 'node:url';
+
+const sourceRoot = fileURLToPath(new URL('../../', import.meta.url));
 
 export function plannedContentFixture() {
-  const rows = [
-    ['ew-9001', 'apple', 'noun', 'food', 'яблоко'],
-    ['ew-9002', 'ball', 'noun', 'everyday', 'мяч'],
-    ['ew-9003', 'run', 'verb', 'actions', 'бежать'],
-  ];
-  const entries = rows.map(([id, lemma, partOfSpeech, category, meaning]) => ({
-    id,
-    lemma,
-    partOfSpeech,
-    category,
-    level: 'starter',
-    meaning: { ru: meaning },
-    pronunciation: { locale: 'en-US', ipa: null },
-    example: { en: `This is ${lemma}.`, ru: `Это слово «${meaning}».` },
-    visual: { assetId: id, brief: `Synthetic test fixture for ${lemma}; not production artwork.` },
-    editorialStatus: 'draft',
-    editorialReview: null,
-  }));
-  const assets = entries.map(({ id }) => ({
-    id,
-    path: `assets/vocabulary/${id}.webp`,
-    status: 'planned',
-    width: 512,
-    height: 512,
-    format: 'webp',
-    sha256: null,
-    provenance: null,
-  }));
+  const catalog = JSON.parse(readFileSync(join(sourceRoot, 'data/content/starter-v1.json'), 'utf8'));
+  const manifest = JSON.parse(readFileSync(join(sourceRoot, 'data/content/assets-v1.json'), 'utf8'));
+  const activeEvidence = JSON.parse(readFileSync(join(sourceRoot, 'data/content/pronunciation-evidence-v2.json'), 'utf8'));
+  const entries = ['apple', 'book', 'run'].map((lemma) => {
+    const entry = catalog.entries.find((row) => row.lemma === lemma);
+    if (!entry) throw new Error(`Missing live CMUdict fixture lemma: ${lemma}`);
+    return { ...structuredClone(entry), editorialStatus: 'draft', editorialReview: null };
+  });
+  const entryIds = new Set(entries.map(({ id }) => id));
+  const pronunciationEvidence = {
+    ...activeEvidence,
+    entries: activeEvidence.entries.filter(({ id }) => entryIds.has(id)).map((entry) => structuredClone(entry)),
+  };
+  const assetById = new Map(manifest.assets.map((asset) => [asset.id, asset]));
+  const assets = entries.map(({ id }) => {
+    const asset = assetById.get(id);
+    if (!asset) throw new Error(`Missing live CMUdict fixture asset: ${id}`);
+    return { ...structuredClone(asset), status: 'planned', sha256: null, provenance: null };
+  });
+  assets.forEach(({ id }) => {
+    const entry = entries.find((item) => item.id === id);
+    if (entry.visual.assetId !== id) throw new Error(`CMUdict fixture visual mismatch at ${id}`);
+  });
   return {
-    catalog: {
-      schemaVersion: 2,
-      catalogVersion: 'test-fixture-v1',
-      languagePair: { source: 'en', target: 'ru' },
-      selection: 'synthetic test fixture; not production content',
-      entries,
-    },
-    manifest: { schemaVersion: 1, styleVersion: 'test-fixture-v1', assets },
+    catalog: { ...catalog, entries },
+    manifest: { ...manifest, assets },
+    pronunciationEvidence,
     assetBytes: new Map(),
   };
 }
@@ -94,12 +87,7 @@ export function approveFixtureEntries(fixture, countOrIndexes, imageBytes) {
     const asset = fixture.manifest.assets[index];
     const bytes = imageBytes[imageIndex];
     entry.editorialStatus = 'reviewed';
-    entry.pronunciation.ipa = 'test-fixture-only';
-    entry.editorialReview = {
-      reviewer: 'synthetic test fixture',
-      source: 'synthetic test fixture; not an editorial source',
-      reviewedAt: '2026-12-14T00:00:00Z',
-    };
+    entry.editorialReview = structuredClone(fixture.pronunciationEvidence.editorialReview);
     asset.status = 'approved';
     asset.sha256 = createHash('sha256').update(bytes).digest('hex');
     asset.provenance = {
@@ -117,6 +105,12 @@ export function approveFixtureEntries(fixture, countOrIndexes, imageBytes) {
 }
 
 export function writeFixtureAssets(rootDir, assetBytes) {
+  const dataLicensePath = join(rootDir, 'data/content/CMUDICT-LICENSE.txt');
+  mkdirSync(dirname(dataLicensePath), { recursive: true });
+  copyFileSync(new URL('../../data/content/CMUDICT-LICENSE.txt', import.meta.url), dataLicensePath);
+  const licensePath = join(rootDir, 'app/public/licenses/CMUDICT-LICENSE.txt');
+  mkdirSync(dirname(licensePath), { recursive: true });
+  copyFileSync(new URL('../../app/public/licenses/CMUDICT-LICENSE.txt', import.meta.url), licensePath);
   for (const [path, bytes] of assetBytes) {
     const fullPath = join(rootDir, 'app/public', path);
     mkdirSync(dirname(fullPath), { recursive: true });

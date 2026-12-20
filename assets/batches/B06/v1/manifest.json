@@ -1,0 +1,1431 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B06",
+  "batchName": "places-transport",
+  "revision": "1",
+  "status": "candidate-pending-independent-review",
+  "generatedOn": "2026-12-16",
+  "styleVersion": "Visual Style v1",
+  "generator": {
+    "tool": "Авторские SVG-векторные композиции и локальный рендер Chromium",
+    "version": "B06 vector authoring; Playwright 1.66.0; Chromium 160.0.8195.19",
+    "mode": "programmatic",
+    "model": null
+  },
+  "styleReferences": [
+    {
+      "id": "ew-0011",
+      "path": "assets/batches/B02/v1/master/ew-0011.png",
+      "use": "Визуально изучен и использован только как стилевой эталон; сюжет не копировался.",
+      "usedBy": [
+        "ew-0051",
+        "ew-0052",
+        "ew-0053",
+        "ew-0054",
+        "ew-0055",
+        "ew-0056",
+        "ew-0057",
+        "ew-0058",
+        "ew-0059",
+        "ew-0060"
+      ],
+      "sha256": "811a3759ccc5e8ac3e12f78b6fe3535a2d1ac57ce502d86cd6da21792c5317b6"
+    },
+    {
+      "id": "ew-0036",
+      "path": "assets/batches/B04/v1/master/ew-0036.png",
+      "use": "Визуально изучен и использован только как стилевой эталон; сюжет не копировался.",
+      "usedBy": [
+        "ew-0051",
+        "ew-0052",
+        "ew-0053",
+        "ew-0054",
+        "ew-0055",
+        "ew-0056",
+        "ew-0057",
+        "ew-0058",
+        "ew-0059",
+        "ew-0060"
+      ],
+      "sha256": "3802c055811b08d5e70b26210379b9258d407c200c1ea0e6188609245ddf9f06"
+    }
+  ],
+  "processing": {
+    "source": "Оригинальная SVG-композиция на каждый ID разработана вручную в рамках задачи по исходным brief B06; SVG сохранён в source-svg. PNG 1024×1024 растеризован локальным Chromium при DPR 1. ImageGen и внешний API/CLI не использовались.",
+    "master": "PNG 1024×1024; существующий prepareBatchImage, Chromium canvas sRGB, high-quality resize.",
+    "backgroundNormalization": "Существующий краевой flood fill заменяет только граничные пиксели в пределах ±12 по каждому sRGB-каналу на #F7F8FA.",
+    "webp": "512×512; существующий Playwright 1.66.0 / Chromium 160.0.8195.19; quality 0.82; ICC/EXIF/XMP удалены encoder и проверены.",
+    "outputDirectory": "SVG, source PNG, master PNG, review WebP, mobile QA и superseded-файлы находятся вне app/public; production manifest не менялся."
+  },
+  "independentReview": {
+    "status": "pending",
+    "reviewer": "ChatGPT",
+    "reviewedHead": null,
+    "reviewPackage": "docs/content/B06_REVIEW.md",
+    "candidates": []
+  },
+  "summary": {
+    "candidateCount": 10,
+    "productionApproved": 0,
+    "productionPlanned": 94,
+    "previousApprovedUnchanged": 56,
+    "ownerApprovalRequired": true,
+    "ownerApprovalStatus": "pending",
+    "importStatus": "not-started"
+  },
+  "supersededCandidates": [
+    {
+      "id": "ew-0051",
+      "outputId": "iteration-1-ew-0051-pre-review",
+      "status": "superseded-before-review",
+      "reason": "Заменён после mobile QA: жилоподобная скатная крыша заменена институциональным фасадом.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0051-source.png",
+          "bytes": 114193,
+          "sha256": "83e3b6ac0a755a128cc372b9316d5cbcbc50d3d885305d8f05644e6c43faccad"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0051-master.png",
+          "bytes": 214665,
+          "sha256": "44d46890c672c1ef21e4d4d1cc33126111db47d3ccb89374b724472b6b35b930"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0051-webp.webp",
+          "bytes": 8744,
+          "sha256": "be473402c86c7da93652772adece85fa99b5a5b6af8e1f2c1bf31461716d9847"
+        }
+      },
+      "notes": "Предыдущая SVG-версия не сохранена; растровые результаты и их SHA сохранены."
+    },
+    {
+      "id": "ew-0052",
+      "outputId": "iteration-1-ew-0052-pre-review",
+      "status": "superseded-before-review",
+      "reason": "Заменён после mobile QA: упрощены и раскрашены товары в витрине.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0052-source.png",
+          "bytes": 46650,
+          "sha256": "f267fcaa3e9b33437662d6ed625234bae613f07f73c36fb5859ea97da2f37bdb"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0052-master.png",
+          "bytes": 88679,
+          "sha256": "66d7520fda862f1cfc7ea95b521669c5ae11335586819d1f7bba1e52819ca9e9"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0052-webp.webp",
+          "bytes": 5634,
+          "sha256": "469e942b2e78575cbb297f2d80d81734dbb72e509e664b7175452d7cdd693de4"
+        }
+      },
+      "notes": "Предыдущая SVG-версия не сохранена; растровые результаты и их SHA сохранены."
+    },
+    {
+      "id": "ew-0053",
+      "outputId": "iteration-1-ew-0053-pre-review",
+      "status": "superseded-before-review",
+      "reason": "Заменён после mobile QA: медицинский символ исправлен на отчётливый плюс.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0053-source.png",
+          "bytes": 90226,
+          "sha256": "88b9f7b124e327422cc2be2dca52922591eb193f0f46f38600f08473d1fa69e0"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0053-master.png",
+          "bytes": 169058,
+          "sha256": "bda21282d24e4ecbf28a52d0837c1d44def07c55959e4900b68ad281947c9866"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0053-webp.webp",
+          "bytes": 4370,
+          "sha256": "8e10bb34accb076a2d9bfd16d9328ab45e08ed34aed97cf753e3a02bb84777b8"
+        }
+      },
+      "notes": "Предыдущая SVG-версия не сохранена; растровые результаты и их SHA сохранены."
+    },
+    {
+      "id": "ew-0055",
+      "outputId": "iteration-1-ew-0055-pre-review",
+      "status": "superseded-before-review",
+      "reason": "Заменён после mobile QA: композиция приведена к safe margins, дорога больше не обрезается границами.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0055-source.png",
+          "bytes": 49635,
+          "sha256": "eed10dec0e2816abf8264d214d9800963b7d41ad717c0ba308af2bc4486633ce"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0055-master.png",
+          "bytes": 86320,
+          "sha256": "2452cf7d7139ba563edb8b10f0110473946cd141e7d8d846ea37ffbbd1db1e60"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0055-webp.webp",
+          "bytes": 10052,
+          "sha256": "157538043bf03195a32da479b4c9ad8b159bdae2578a5cc777443878359fdaf2"
+        }
+      },
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0055-source.svg",
+        "bytes": 1029,
+        "sha256": "f8d59fe11c68cffc1552b321e23c2b1a197bdfdb17cd84fe818f261a72c3905b"
+      },
+      "notes": null
+    },
+    {
+      "id": "ew-0056",
+      "outputId": "iteration-1-ew-0056-pre-review",
+      "status": "superseded-before-review",
+      "reason": "Заменён после mobile QA: усилен трёхчетвертной передне-боковой ракурс автомобиля.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0056-source.png",
+          "bytes": 46692,
+          "sha256": "a5cabe4f11b18eb312c9f29f6768eba61512a36286dc47fa4c48c22c3915acff"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0056-master.png",
+          "bytes": 76780,
+          "sha256": "ae7615ceb0d994bf3fbe6856fea98b7f0156c4c681f55d5fc5e97a0f45a09d8d"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0056-webp.webp",
+          "bytes": 6744,
+          "sha256": "07c7a5bb3e2562c80db031a3daaa005bcde08c8a9dc723120944abe90d69ce45"
+        }
+      },
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0056-source.svg",
+        "bytes": 1329,
+        "sha256": "a7b4ee79b9799ed2d968b85ff3034a6c7d2c7685a1a5e1522eef2710572f0480"
+      },
+      "notes": null
+    },
+    {
+      "id": "ew-0058",
+      "outputId": "iteration-1-ew-0058-pre-review",
+      "status": "superseded-before-review",
+      "reason": "Заменён после mobile QA: поезд разделён на локомотив и отдельный вагон.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0058-source.png",
+          "bytes": 23542,
+          "sha256": "373175af2d34c0c186791256cfb051aba64ba6dd6ce5bcd683a7b5e422bdd888"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0058-master.png",
+          "bytes": 42368,
+          "sha256": "30427b68a4eb40cc01a6b96b25907b933841f7b29fa6bf0263588b0bc57f1f45"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0058-webp.webp",
+          "bytes": 5656,
+          "sha256": "ac9d53206b4415995702d2cc79300556f614030bd3db3533342affcae12b3b8e"
+        }
+      },
+      "notes": "Предыдущая SVG-версия не сохранена; растровые результаты и их SHA сохранены."
+    },
+    {
+      "id": "ew-0059",
+      "outputId": "iteration-1-ew-0059-pre-review",
+      "status": "superseded-before-review",
+      "reason": "Заменён после mobile QA: исправлена геометрия руля и убрана стрелкоподобная форма.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0059-source.png",
+          "bytes": 51662,
+          "sha256": "fd7d368320f2b03b01a4ec8835e1fcb2bf76ad7104cd78e4e0e38de1fe2ff282"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0059-master.png",
+          "bytes": 77461,
+          "sha256": "0d39eaed5382e8452fb3f35aebfa92142c2aeaf75575929e1a385c45c4ebfc5d"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/superseded/iteration-1/ew-0059-webp.webp",
+          "bytes": 9126,
+          "sha256": "63dae8d12648070d70574129f6205d55f071579a4160108b4e718e9a621a8ea5"
+        }
+      },
+      "notes": "Предыдущая SVG-версия не сохранена; растровые результаты и их SHA сохранены."
+    },
+    {
+      "id": "ew-0056",
+      "outputId": "iteration-2-ew-0056-pre-review",
+      "status": "superseded-before-review",
+      "reason": "Заменён после mobile QA: усилен трёхчетвертной передне-боковой ракурс автомобиля.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/superseded/iteration-2/ew-0056-source.png",
+          "bytes": 51882,
+          "sha256": "9baf4b0e60fb532536518ebbe90b777a9fdfeab7fe971ec747c60a8f2d9122a9"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/superseded/iteration-2/ew-0056-master.png",
+          "bytes": 85266,
+          "sha256": "2b1527dc01c526270da2bc5de71c54fd83a8d639de36400f834ca16f30a21a52"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/superseded/iteration-2/ew-0056-webp.webp",
+          "bytes": 7074,
+          "sha256": "4d0ae7b76e69a7b1e4fed2bdcd0ac503a70dcf8e4ca4bb23f56113ac20261e73"
+        }
+      },
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/superseded/iteration-2/ew-0056-source.svg",
+        "bytes": 1770,
+        "sha256": "d3031f647a0089e2ec609ab4a3de250eda2dd484dfe933cdee0f9afca7969ed7"
+      },
+      "notes": null
+    },
+    {
+      "id": "ew-0059",
+      "outputId": "iteration-2-ew-0059-pre-review",
+      "status": "superseded-before-review",
+      "reason": "Заменён после mobile QA: исправлена геометрия руля и убрана стрелкоподобная форма.",
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/superseded/iteration-2/ew-0059-source.png",
+          "bytes": 54504,
+          "sha256": "e23be475781c6f425132c160143811adaceae48f03201753e291b8f753770580"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/superseded/iteration-2/ew-0059-master.png",
+          "bytes": 81548,
+          "sha256": "ac5e3f4778baf18a3bb40565b5636cf8be7d24d68e96c363a364ef26d08c834a"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/superseded/iteration-2/ew-0059-webp.webp",
+          "bytes": 8964,
+          "sha256": "bc73f86b8eba760a2f0f4c0a3fc5a44ddc0857ccba1ded836eded06bf67c8f09"
+        }
+      },
+      "notes": "Предыдущая SVG-версия не сохранена; растровые результаты и их SHA сохранены."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "ew-0051",
+      "lemma": "school",
+      "translation": "школа",
+      "visualBrief": "Recognizable school building without signage",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "vector-ew-0051-v2",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "не применялась — генеративная модель не использовалась",
+        "authoringMethod": "Авторская SVG-композиция, локальный Chromium-рендер"
+      },
+      "prompt": "Не использовался как генеративный prompt. Сохранённый brief B06 для редакционного сравнения: One recognizable school building, low-rise symmetrical facade, prominent central entrance, simple windows and a small schoolyard path, no signs, lettering, people, flags or unrelated buildings. Make it distinguishable from a house and hospital at small size.",
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/source-svg/ew-0051.svg",
+        "bytes": 2021,
+        "sha256": "cbd48ba325d61f12f53b2fe6f6ebec2f8f978e9ea794f7a1a3b323733904aa80"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/source/ew-0051.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 118778,
+          "sha256": "7da294274ca7d36d531f7c1562602a828879588f7600807e44ab89f62bc13b14"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/master/ew-0051.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 204541,
+          "sha256": "f3555853efd9b5567c25b0d8a616ca85e61baa6b45327501a8cbddee6c2ce0a3",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/review-webp/ew-0051.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 6286,
+          "sha256": "0ca3c667073f998a14017b06ad19be50f675c069e11fd2f0665b4e7b2b4ac8f6",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "При 160/200/240 CSS px читаются широкий институциональный фасад, центральный вход с широкими ступенями, симметричные окна; визуально отличается от жилого дома и больницы.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0052",
+      "lemma": "shop",
+      "translation": "магазин",
+      "visualBrief": "Small shop with display window and unlettered awning",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "vector-ew-0052-v2",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "не применялась — генеративная модель не использовалась",
+        "authoringMethod": "Авторская SVG-композиция, локальный Chromium-рендер"
+      },
+      "prompt": "Не использовался как генеративный prompt. Сохранённый brief B06 для редакционного сравнения: One small storefront with a striped plain awning, large display window with a few generic simplified goods and a clear entrance. No signs, price tags, text, logos or people. Avoid a large mall scene.",
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/source-svg/ew-0052.svg",
+        "bytes": 1406,
+        "sha256": "9528535dde3c48ae9deddec7cf601bc000181f7969ee39a241fabaed3ece0ddf"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/source/ew-0052.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 46706,
+          "sha256": "bd847d3ac0cdb11a345ee6b763c6393912116484cb98ef9725291645c31be05c"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/master/ew-0052.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 88724,
+          "sha256": "22f693fe45f52cc016fb11c77c1e499ae362b08ecc240cd1c6ae77a8622d30de",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/review-webp/ew-0052.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 5708,
+          "sha256": "5748f59d65ed1995d645a021da8ba46c2854b20956820e51c6b3a88107f19a55",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            252
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "При всех размерах различимы полосатый навес, крупная витрина с простыми товарами и отдельный вход; текстовых элементов нет.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0053",
+      "lemma": "hospital",
+      "translation": "больница",
+      "visualBrief": "Hospital building with neutral medical cross symbol",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "vector-ew-0053-v2",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "не применялась — генеративная модель не использовалась",
+        "authoringMethod": "Авторская SVG-композиция, локальный Chromium-рендер"
+      },
+      "prompt": "Не использовался как генеративный prompt. Сохранённый brief B06 для редакционного сравнения: One recognizable hospital building with simple entrance canopy, windows, and a neutral teal medical plus symbol, not a red cross emblem. No text, branding, ambulance, injury or people. Distinguish from school and shop.",
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/source-svg/ew-0053.svg",
+        "bytes": 1510,
+        "sha256": "065ef3c0416ea4532b756729970b1c1a3622ba909666fd1e903ade4f7cc34b06"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/source/ew-0053.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 90022,
+          "sha256": "3a22055c32aca6b2055194030209bb060c3a05e2bb99c1c8078803064efca700"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/master/ew-0053.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 168100,
+          "sha256": "ce541ebf2d2bdf638043c23aaf1e56804f4f9eef4a40ba79dcc1a51556ebaca0",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/review-webp/ew-0053.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 4564,
+          "sha256": "0f266e062a1a96c7290944a209246e600f465338c618aaf4c903fdfc06ce67b6",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            252
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "При всех размерах различимы больничный фасад, вход и бирюзовый медицинский плюс; символ не похож на эмблему Красного Креста.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0054",
+      "lemma": "park",
+      "translation": "парк",
+      "visualBrief": "Park with path, grass, tree and bench",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "vector-ew-0054-v1",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "не применялась — генеративная модель не использовалась",
+        "authoringMethod": "Авторская SVG-композиция, локальный Chromium-рендер"
+      },
+      "prompt": "Не использовался как генеративный prompt. Сохранённый brief B06 для редакционного сравнения: One compact park vignette: curved pedestrian path, one or two trees, grass and one bench. No playground clutter, people, cars, text or buildings. Make park identity clear at 160–240 CSS px.",
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/source-svg/ew-0054.svg",
+        "bytes": 1345,
+        "sha256": "e4114aa0955fbacc59cd9f71c040ab4aea4d18e417a65283a063be5b3cc9f7cd"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/source/ew-0054.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 45345,
+          "sha256": "48916bd7d2134bd58709bf22f6d55cf0cf79a81591ee013667a7c84cba69f3eb"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/master/ew-0054.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 67783,
+          "sha256": "c20e87928df42a05924c6d17313b6191e187808f5460f3cbd032bca5d34b1845",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/review-webp/ew-0054.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 6110,
+          "sha256": "c77d4e773235d2b72ed652d71fcedca17b821196b2424e0ace02127614420489",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "При всех размерах читаются изогнутая дорожка, две кроны деревьев, трава и скамейка; сцена не перегружена.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0055",
+      "lemma": "street",
+      "translation": "улица",
+      "visualBrief": "Simple city street with pavement and buildings",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "vector-ew-0055-v2",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "не применялась — генеративная модель не использовалась",
+        "authoringMethod": "Авторская SVG-композиция, локальный Chromium-рендер"
+      },
+      "prompt": "Не использовался как генеративный prompt. Сохранённый brief B06 для редакционного сравнения: One simple city street, with a visible paved roadway and sidewalks between a few buildings, clear perspective leading into the scene. No text, signs, vehicles or people. Street rather than city skyline is the visual focus.",
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/source-svg/ew-0055.svg",
+        "bytes": 1020,
+        "sha256": "dc8bf86c9c6da4550be019ffc0c38274defec3d6bc6f0056585803c63d9ba98d"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/source/ew-0055.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 49453,
+          "sha256": "f67d5eb982ef94a93c26cb5ebfcebb179e9d6c81dba8ba50f2a4aacdc167c69d"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/master/ew-0055.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 71342,
+          "sha256": "e308056e4c4721b4fea2ce1c578a8376697261d1f0ea80552764dd3a0948348d",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/review-webp/ew-0055.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7550,
+          "sha256": "b29b5c365800545255518c060ea9a8af8d4957e7e25e1ba07dce1b73de19b267",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "При всех размерах главный план занимает перспективная проезжая часть с разметкой и тротуарами; фасады лишь задают контекст. Не похожа на skyline города.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0056",
+      "lemma": "car",
+      "translation": "машина",
+      "visualBrief": "One ordinary car",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "vector-ew-0056-v3",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "не применялась — генеративная модель не использовалась",
+        "authoringMethod": "Авторская SVG-композиция, локальный Chromium-рендер"
+      },
+      "prompt": "Не использовался как генеративный prompt. Сохранённый brief B06 для редакционного сравнения: One ordinary red passenger car, recognizable three-quarter side view, four wheels in correct perspective, no driver, branding, license plate text or scenery.",
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/source-svg/ew-0056.svg",
+        "bytes": 1792,
+        "sha256": "7ddbb37c9b558f2d1d0eb8280310d902e21837a9a580bc2e2f30e234a7bdc81a"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/source/ew-0056.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 49527,
+          "sha256": "0cbe256e5ea89d51f0deaaff5753d371b044a62dc22a48b8d80c3c51976411e8"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/master/ew-0056.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 82170,
+          "sha256": "a7338d356cdc88086c672ad4d71cb8218f903a80b99d847c7c24696d6bc1d039",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/review-webp/ew-0056.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7004,
+          "sha256": "b122f9f5ddde27ec0e89befca4328163ac9bd0c3119cf41a5beec8338625ddcf",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            252
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "Красный автомобиль с видимой передней плоскостью и боковым силуэтом читается при всех размерах; два ближних колеса отчётливы, дальняя пара частично скрыта перспективой.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0057",
+      "lemma": "bus",
+      "translation": "автобус",
+      "visualBrief": "One city bus with no route text",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "vector-ew-0057-v1",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "не применялась — генеративная модель не использовалась",
+        "authoringMethod": "Авторская SVG-композиция, локальный Chromium-рендер"
+      },
+      "prompt": "Не использовался как генеративный prompt. Сохранённый brief B06 для редакционного сравнения: One city bus in clear three-quarter side view, visible passenger windows and doors, blank route display, no branding, text, driver or other vehicles. Silhouette distinct from car and train.",
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/source-svg/ew-0057.svg",
+        "bytes": 1371,
+        "sha256": "971f47c55fa44508c64c8b298c6930b6ebe1879e1c5229ee3eeb50c552ace87d"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/source/ew-0057.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 39831,
+          "sha256": "e217e6f3c135df5770489c4d189397436ee3040c7f79062246fa2d484ab3bf9b"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/master/ew-0057.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 74132,
+          "sha256": "e42cf05c61a6b098177d69cf31d51dfd1d785576e92b05a8cfb4e990427b7e0f",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/review-webp/ew-0057.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 7490,
+          "sha256": "2c2d616a4367cf07a980674d38311d1192a9b01be340db16f84620896279ffa9",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "При всех размерах читаются длинный городской автобус, крупные окна, отдельная дверь и пустая маршрутная панель; отличается от легкового автомобиля и поезда.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0058",
+      "lemma": "train",
+      "translation": "поезд",
+      "visualBrief": "One passenger train",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "vector-ew-0058-v2",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "не применялась — генеративная модель не использовалась",
+        "authoringMethod": "Авторская SVG-композиция, локальный Chromium-рендер"
+      },
+      "prompt": "Не использовался как генеративный prompt. Сохранённый brief B06 для редакционного сравнения: One recognizable passenger train with locomotive or leading passenger car and one attached carriage, short visible rail segment, three-quarter side view. No text, branding, station clutter or people. Keep the whole meaningful silhouette readable at small size.",
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/source-svg/ew-0058.svg",
+        "bytes": 1596,
+        "sha256": "0e8ca0372d1f265d4d77d4147a4a55dc9e07007ed18bea3f37031761d4e89033"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/source/ew-0058.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 25286,
+          "sha256": "886a903c672d367cc5360a5565ad33d8a63737c460c2e411c4857f5faefb7fc1"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/master/ew-0058.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 45392,
+          "sha256": "c3bce0ebce5b8bcaf04897df717e8a4f6e1a298df14c49066dccc31e8f185703",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/review-webp/ew-0058.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 6428,
+          "sha256": "0ff9b32861ef4891167cde39aea07d3eca5f5af3a4f02f1e0ae8a2b21ea5bea3",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            252
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "При всех размерах различимы локомотив, отдельный присоединённый пассажирский вагон и рельсовые шпалы; не смешивается с автобусом.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0059",
+      "lemma": "bike",
+      "translation": "велосипед",
+      "visualBrief": "One bicycle",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "vector-ew-0059-v3",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "не применялась — генеративная модель не использовалась",
+        "authoringMethod": "Авторская SVG-композиция, локальный Chromium-рендер"
+      },
+      "prompt": "Не использовался как генеративный prompt. Сохранённый brief B06 для редакционного сравнения: One ordinary bicycle in side view with two wheels, visible frame, handlebars, saddle and pedals; simple correct geometry, no rider, branding or scenery. Strong clear outlines, especially spokes and frame.",
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/source-svg/ew-0059.svg",
+        "bytes": 1355,
+        "sha256": "74b4268fae691256cdbdb8af327d9574959320405a67017556c8cf10be3b6613"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/source/ew-0059.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 52825,
+          "sha256": "6c6a8b007ab92d51c5ddecca4027726f0bb92d075b36d022ef43a68a4c0543b8"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/master/ew-0059.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 79838,
+          "sha256": "231d89da56002c7dd3c733e73dd6d937d0328f235a7031451bee45173f9a4cc5",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/review-webp/ew-0059.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 8710,
+          "sha256": "27a8a0f78389eda0f27a9c598b42c5f8605581ae064be0cdd4d716bce0df50a5",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 1,
+        "cornerChannelRanges": [
+          0,
+          0,
+          0
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "При всех размерах читаются два колеса, треугольная рама, седло, руль и педальный узел; лучи колёс не сливаются.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "ew-0060",
+      "lemma": "city",
+      "translation": "город",
+      "visualBrief": "Simple skyline with several buildings",
+      "status": "candidate-pending-owner-review",
+      "provenance": {
+        "outputId": "vector-ew-0060-v1",
+        "referenceIds": [
+          "ew-0011",
+          "ew-0036"
+        ],
+        "promptSource": "docs/content/B06_PLACES_TRANSPORT.md",
+        "modelVersion": "не применялась — генеративная модель не использовалась",
+        "authoringMethod": "Авторская SVG-композиция, локальный Chromium-рендер"
+      },
+      "prompt": "Не использовался как генеративный prompt. Сохранённый brief B06 для редакционного сравнения: One compact skyline of several varied city buildings, simple overlapping silhouettes, no street-level scene, signs, lettering, people or vehicles. Distinguish from the street card by making the grouped buildings the focus.",
+      "vectorSource": {
+        "path": "assets/batches/B06/v1/source-svg/ew-0060.svg",
+        "bytes": 1753,
+        "sha256": "a45076af906796c1e3baacd096a97dfd019cff1ced0f061bf6f19e2c49b09bb2"
+      },
+      "assets": {
+        "source": {
+          "path": "assets/batches/B06/v1/source/ew-0060.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 17224,
+          "sha256": "75e4c380bfe64f8811a566cfdf89bc6a34fd9b646726ab96da31e76a40d42cec"
+        },
+        "master": {
+          "path": "assets/batches/B06/v1/master/ew-0060.png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 32414,
+          "sha256": "9d0c249501b6d15d4e7bf882765f2ac606fcc6df49aaae60c8377debc30cc31d",
+          "encoder": "Playwright 1.66.0; Chromium 160.0.8195.19"
+        },
+        "reviewWebp": {
+          "path": "assets/batches/B06/v1/review-webp/ew-0060.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 4860,
+          "sha256": "2e329f41e5a75c625452a6b26d3e5b1487c8f2299c6ea5ce5602fdb57a261914",
+          "budget": "below-target; within 100 KiB hard limit"
+        }
+      },
+      "checks": {
+        "sourcePngDecoded": true,
+        "masterPngDecoded": true,
+        "webpDecoded": true,
+        "opaque": true,
+        "metadataStripped": true,
+        "webpChunks": [
+          "VP8X",
+          "VP8 "
+        ],
+        "backgroundRgbCorners": [
+          [
+            246,
+            248,
+            252
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ],
+          [
+            246,
+            248,
+            250
+          ]
+        ],
+        "backgroundMaxDelta": 2,
+        "cornerChannelRanges": [
+          0,
+          0,
+          2
+        ],
+        "allHashesUnique": true
+      },
+      "mobileReadability": [
+        {
+          "cssPx": 160,
+          "readable": true
+        },
+        {
+          "cssPx": 200,
+          "readable": true
+        },
+        {
+          "cssPx": 240,
+          "readable": true
+        }
+      ],
+      "visualQa": "Группа разноэтажных зданий образует компактный skyline при всех размерах; улицы, машин и людей нет, поэтому отличается от street.",
+      "ownerReview": {
+        "status": "pending",
+        "reviewedFilePath": null,
+        "reviewedFileSha256": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "decisionDocument": null,
+        "notes": null
+      }
+    }
+  ]
+}

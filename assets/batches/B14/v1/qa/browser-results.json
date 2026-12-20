@@ -1,0 +1,780 @@
+{
+  "batch": "B14",
+  "candidateCount": 9,
+  "styleReference": "ew-0143 under",
+  "playwright": "1.66.0",
+  "chromium": "160.0.8195.19",
+  "cssSizes": [
+    160,
+    200,
+    240
+  ],
+  "devicePixelRatios": [
+    2,
+    3,
+    4
+  ],
+  "viewportSamples": [
+    {
+      "cssSize": 160,
+      "devicePixelRatio": 2,
+      "devicePixelWidth": 320,
+      "imageCount": 10,
+      "candidateCount": 9,
+      "allImagesDecoded": true,
+      "candidateIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "renderedSizes": [
+        {
+          "id": "ew-0141",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0142",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0144",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0145",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0146",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0147",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0148",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0149",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0150",
+          "width": 160,
+          "height": 160
+        }
+      ],
+      "noHorizontalOverflow": true,
+      "expectedSize": 160,
+      "expectedIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "pageErrors": []
+    },
+    {
+      "cssSize": 160,
+      "devicePixelRatio": 3,
+      "devicePixelWidth": 480,
+      "imageCount": 10,
+      "candidateCount": 9,
+      "allImagesDecoded": true,
+      "candidateIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "renderedSizes": [
+        {
+          "id": "ew-0141",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0142",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0144",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0145",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0146",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0147",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0148",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0149",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0150",
+          "width": 160,
+          "height": 160
+        }
+      ],
+      "noHorizontalOverflow": true,
+      "expectedSize": 160,
+      "expectedIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "pageErrors": []
+    },
+    {
+      "cssSize": 160,
+      "devicePixelRatio": 4,
+      "devicePixelWidth": 640,
+      "imageCount": 10,
+      "candidateCount": 9,
+      "allImagesDecoded": true,
+      "candidateIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "renderedSizes": [
+        {
+          "id": "ew-0141",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0142",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0144",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0145",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0146",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0147",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0148",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0149",
+          "width": 160,
+          "height": 160
+        },
+        {
+          "id": "ew-0150",
+          "width": 160,
+          "height": 160
+        }
+      ],
+      "noHorizontalOverflow": true,
+      "expectedSize": 160,
+      "expectedIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "pageErrors": []
+    },
+    {
+      "cssSize": 200,
+      "devicePixelRatio": 2,
+      "devicePixelWidth": 400,
+      "imageCount": 10,
+      "candidateCount": 9,
+      "allImagesDecoded": true,
+      "candidateIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "renderedSizes": [
+        {
+          "id": "ew-0141",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0142",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0144",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0145",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0146",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0147",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0148",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0149",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0150",
+          "width": 200,
+          "height": 200
+        }
+      ],
+      "noHorizontalOverflow": true,
+      "expectedSize": 200,
+      "expectedIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "pageErrors": []
+    },
+    {
+      "cssSize": 200,
+      "devicePixelRatio": 3,
+      "devicePixelWidth": 600,
+      "imageCount": 10,
+      "candidateCount": 9,
+      "allImagesDecoded": true,
+      "candidateIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "renderedSizes": [
+        {
+          "id": "ew-0141",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0142",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0144",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0145",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0146",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0147",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0148",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0149",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0150",
+          "width": 200,
+          "height": 200
+        }
+      ],
+      "noHorizontalOverflow": true,
+      "expectedSize": 200,
+      "expectedIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "pageErrors": []
+    },
+    {
+      "cssSize": 200,
+      "devicePixelRatio": 4,
+      "devicePixelWidth": 800,
+      "imageCount": 10,
+      "candidateCount": 9,
+      "allImagesDecoded": true,
+      "candidateIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "renderedSizes": [
+        {
+          "id": "ew-0141",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0142",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0144",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0145",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0146",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0147",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0148",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0149",
+          "width": 200,
+          "height": 200
+        },
+        {
+          "id": "ew-0150",
+          "width": 200,
+          "height": 200
+        }
+      ],
+      "noHorizontalOverflow": true,
+      "expectedSize": 200,
+      "expectedIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "pageErrors": []
+    },
+    {
+      "cssSize": 240,
+      "devicePixelRatio": 2,
+      "devicePixelWidth": 480,
+      "imageCount": 10,
+      "candidateCount": 9,
+      "allImagesDecoded": true,
+      "candidateIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "renderedSizes": [
+        {
+          "id": "ew-0141",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0142",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0144",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0145",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0146",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0147",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0148",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0149",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0150",
+          "width": 240,
+          "height": 240
+        }
+      ],
+      "noHorizontalOverflow": true,
+      "expectedSize": 240,
+      "expectedIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "pageErrors": []
+    },
+    {
+      "cssSize": 240,
+      "devicePixelRatio": 3,
+      "devicePixelWidth": 720,
+      "imageCount": 10,
+      "candidateCount": 9,
+      "allImagesDecoded": true,
+      "candidateIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "renderedSizes": [
+        {
+          "id": "ew-0141",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0142",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0144",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0145",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0146",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0147",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0148",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0149",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0150",
+          "width": 240,
+          "height": 240
+        }
+      ],
+      "noHorizontalOverflow": true,
+      "expectedSize": 240,
+      "expectedIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "pageErrors": []
+    },
+    {
+      "cssSize": 240,
+      "devicePixelRatio": 4,
+      "devicePixelWidth": 960,
+      "imageCount": 10,
+      "candidateCount": 9,
+      "allImagesDecoded": true,
+      "candidateIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "renderedSizes": [
+        {
+          "id": "ew-0141",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0142",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0144",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0145",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0146",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0147",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0148",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0149",
+          "width": 240,
+          "height": 240
+        },
+        {
+          "id": "ew-0150",
+          "width": 240,
+          "height": 240
+        }
+      ],
+      "noHorizontalOverflow": true,
+      "expectedSize": 240,
+      "expectedIds": [
+        "ew-0141",
+        "ew-0142",
+        "ew-0144",
+        "ew-0145",
+        "ew-0146",
+        "ew-0147",
+        "ew-0148",
+        "ew-0149",
+        "ew-0150"
+      ],
+      "pageErrors": []
+    }
+  ],
+  "screenshots": [
+    "assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr2.png",
+    "assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr3.png",
+    "assets/batches/B14/v1/qa/screenshots/gallery-160css-dpr4.png",
+    "assets/batches/B14/v1/qa/screenshots/gallery-200css-dpr3.png",
+    "assets/batches/B14/v1/qa/screenshots/gallery-240css-dpr3.png"
+  ],
+  "pairComparison": {
+    "near": {
+      "ball": {
+        "minX": 327,
+        "maxX": 459,
+        "minY": 197,
+        "maxY": 332
+      },
+      "box": {
+        "minX": 42,
+        "maxX": 282,
+        "minY": 165,
+        "maxY": 335
+      },
+      "horizontalGapPx": 44
+    },
+    "nextTo": {
+      "ball": {
+        "minX": 310,
+        "maxX": 462,
+        "minY": 182,
+        "maxY": 341
+      },
+      "box": {
+        "minX": 43,
+        "maxX": 322,
+        "minY": 152,
+        "maxY": 344
+      },
+      "horizontalGapPx": -13
+    },
+    "reviewRule": "near gap is at least 32 source px and at least 32 px larger than next-to gap"
+  },
+  "status": "passed"
+}

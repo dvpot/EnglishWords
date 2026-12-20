@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B07",
+  "batchName": "nature-animals",
+  "revision": "1",
+  "generatedOn": "2026-12-18",
+  "status": "independent-review-accepted-not-imported",
+  "scope": "candidate-only; no production runtime or import",
+  "formatPolicy": "Local allowlisted SVG scenes; GIF is a review preview only, not a production format.",
+  "productionBoundary": "All files are outside app/public and data/content/animations-v1.json is unchanged.",
+  "independentReview": {
+    "status": "accepted",
+    "reviewer": "ChatGPT",
+    "reviewedHead": "3dc13e9a4683e27ed5c62c420ed059f2818ffdd4",
+    "reviewDocument": "codex/reviews/002b-b07-animation-review.md",
+    "reviewedOn": "2026-12-18",
+    "candidates": [
+      {
+        "id": "ew-0065",
+        "sceneSha256": "d12d59a028f73babcb6788afb89c0c275b59ccca31a757dcc7d9ff7c2b1d0544",
+        "posterSha256": "eccb82698adbe75079521dfabaae7969c7a3bc3c00abaeec7fe9b32ed445338b",
+        "previewGifSha256": "beb8c85f0f07566a42c16d7127919e3b8e1be418481f0b1bcc8dacd3870740f2",
+        "decision": "ACCEPT"
+      },
+      {
+        "id": "ew-0066",
+        "sceneSha256": "ddb40a25259dbf3d0318a7761ec0184d3ff921c7a2996d32f25a00c832ba2c0c",
+        "posterSha256": "9eb817e3c8bfb5a04b34a24de382b4e988346bcc1506a54d4c61d5ac10258806",
+        "previewGifSha256": "f7c65558e3859babf8327d8a7240ef42408cd7ec373ad57fbc12510b9777b74e",
+        "decision": "ACCEPT"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "id": "ew-0065",
+      "lemma": "rain",
+      "status": "independent-review-accepted-not-imported",
+      "authoring": {
+        "method": "Авторская SVG-композиция Codex; CSS-анимация в локальном Chromium. Не ImageGen.",
+        "sourcePath": "assets/batches/B07/v1/animation-candidates/ew-0065-rain.svg",
+        "sourceSha256": "d12d59a028f73babcb6788afb89c0c275b59ccca31a757dcc7d9ff7c2b1d0544",
+        "externalReferences": false,
+        "scripts": false
+      },
+      "poster": {
+        "path": "assets/batches/B07/v1/review-webp/ew-0065.webp",
+        "sha256": "eccb82698adbe75079521dfabaae7969c7a3bc3c00abaeec7fe9b32ed445338b",
+        "role": "static WebP candidate and required fallback; not imported"
+      },
+      "previewGif": {
+        "path": "assets/batches/B07/v1/preview-gifs/rain.gif",
+        "sha256": "beb8c85f0f07566a42c16d7127919e3b8e1be418481f0b1bcc8dacd3870740f2",
+        "bytes": 201601,
+        "width": 320,
+        "height": 320,
+        "frameCount": 11,
+        "totalDurationMs": 3500,
+        "motionFrameCount": 15,
+        "posterFirstFrameMs": 2000,
+        "role": "moving visual review preview only"
+      },
+      "behavior": {
+        "classGate": "is-playing",
+        "oneShot": true,
+        "autoplayDelayAfterPosterDecodeMs": 400,
+        "motionDurationMs": 1500,
+        "posterPauseBetweenCyclesMs": 2000,
+        "loopThroughStaticPoster": true,
+        "reducedMotion": "prefers-reduced-motion stops movement and leaves the static composition visible",
+        "runtimeIntegration": "not implemented; candidate only"
+      },
+      "rationale": "Движение падающих капель усиливает прямой признак дождя и не меняет существительное на действие; статический poster остаётся первым и доступен в паузе.",
+      "review": {
+        "status": "accepted",
+        "reviewer": "ChatGPT",
+        "reviewedHead": "3dc13e9a4683e27ed5c62c420ed059f2818ffdd4",
+        "reviewedFilePath": "assets/batches/B07/v1/animation-candidates/ew-0065-rain.svg",
+        "reviewedFileSha256": "d12d59a028f73babcb6788afb89c0c275b59ccca31a757dcc7d9ff7c2b1d0544",
+        "posterSha256": "eccb82698adbe75079521dfabaae7969c7a3bc3c00abaeec7fe9b32ed445338b",
+        "previewGifSha256": "beb8c85f0f07566a42c16d7127919e3b8e1be418481f0b1bcc8dacd3870740f2",
+        "reviewDocument": "codex/reviews/002b-b07-animation-review.md",
+        "notes": "Пять падающих капель ясно усиливают значение rain."
+      },
+      "ownerReview": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "ew-0066",
+      "lemma": "snow",
+      "status": "independent-review-accepted-not-imported",
+      "authoring": {
+        "method": "Авторская SVG-композиция Codex; CSS-анимация в локальном Chromium. Не ImageGen.",
+        "sourcePath": "assets/batches/B07/v1/animation-candidates/ew-0066-snow.svg",
+        "sourceSha256": "ddb40a25259dbf3d0318a7761ec0184d3ff921c7a2996d32f25a00c832ba2c0c",
+        "externalReferences": false,
+        "scripts": false
+      },
+      "poster": {
+        "path": "assets/batches/B07/v1/review-webp/ew-0066.webp",
+        "sha256": "9eb817e3c8bfb5a04b34a24de382b4e988346bcc1506a54d4c61d5ac10258806",
+        "role": "static WebP candidate and required fallback; not imported"
+      },
+      "previewGif": {
+        "path": "assets/batches/B07/v1/preview-gifs/snow.gif",
+        "sha256": "f7c65558e3859babf8327d8a7240ef42408cd7ec373ad57fbc12510b9777b74e",
+        "bytes": 170972,
+        "width": 320,
+        "height": 320,
+        "frameCount": 14,
+        "totalDurationMs": 3800,
+        "motionFrameCount": 18,
+        "posterFirstFrameMs": 2000,
+        "role": "moving visual review preview only"
+      },
+      "behavior": {
+        "classGate": "is-playing",
+        "oneShot": true,
+        "autoplayDelayAfterPosterDecodeMs": 400,
+        "motionDurationMs": 1800,
+        "posterPauseBetweenCyclesMs": 2000,
+        "loopThroughStaticPoster": true,
+        "reducedMotion": "prefers-reduced-motion stops movement and leaves the static composition visible",
+        "runtimeIntegration": "not implemented; candidate only"
+      },
+      "rationale": "Плавное падение и дрейф отдельных шестилучевых снежинок добавляют cue для снегопада; снежный patch отделяет сцену от дождя.",
+      "review": {
+        "status": "accepted",
+        "reviewer": "ChatGPT",
+        "reviewedHead": "3dc13e9a4683e27ed5c62c420ed059f2818ffdd4",
+        "reviewedFilePath": "assets/batches/B07/v1/animation-candidates/ew-0066-snow.svg",
+        "reviewedFileSha256": "ddb40a25259dbf3d0318a7761ec0184d3ff921c7a2996d32f25a00c832ba2c0c",
+        "posterSha256": "9eb817e3c8bfb5a04b34a24de382b4e988346bcc1506a54d4c61d5ac10258806",
+        "previewGifSha256": "f7c65558e3859babf8327d8a7240ef42408cd7ec373ad57fbc12510b9777b74e",
+        "reviewDocument": "codex/reviews/002b-b07-animation-review.md",
+        "notes": "At 160 CSS px snowflakes are somewhat star-like; downward motion and the snowy patch preserve the snowfall meaning."
+      },
+      "ownerReview": {
+        "status": "pending"
+      }
+    }
+  ]
+}

@@ -4,7 +4,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, redesign/serverless-foundation]
+    branches: [main, redesign/serverless-foundation, task/002-content-production]
 
 permissions:
   contents: read

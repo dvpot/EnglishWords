@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dvpot/EnglishWords/blob/task/002-content-production/data/content/cmudict-ipa-candidate-v1.schema.json",
+  "title": "Independent CMUdict derived en-US IPA candidate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "candidateId", "source", "transcription", "redistributionStatus", "catalogIntegration", "entries"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "candidateId": { "const": "cmudict-en-us-ipa-v1" },
+    "redistributionStatus": { "const": "review-required" },
+    "catalogIntegration": { "const": "not-integrated" },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["organization", "repository", "commit", "dictionaryPath", "dictionaryUrl", "dictionarySha256", "licenseUrl", "licensePath", "licenseSha256"],
+      "properties": {
+        "organization": { "const": "Carnegie Mellon University" },
+        "repository": { "const": "cmusphinx/cmudict" },
+        "commit": { "const": "74790861f652b15e4ac49015a90074ad62a27690" },
+        "dictionaryPath": { "const": "cmudict.dict" },
+        "dictionaryUrl": { "type": "string", "format": "uri" },
+        "dictionarySha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "licenseUrl": { "type": "string", "format": "uri" },
+        "licensePath": { "const": "CMUDICT-LICENSE.txt" },
+        "licenseSha256": { "const": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a" }
+      }
+    },
+    "transcription": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["locale", "notation", "mappingVersion", "primaryStress", "secondaryStress", "unstressedAH", "stressedAH", "unstressedER", "stressedER", "syllableBoundaries", "rhoticApproximant"],
+      "properties": {
+        "locale": { "const": "en-US" },
+        "notation": { "const": "broad phonemic IPA" },
+        "mappingVersion": { "const": "cmudict-arpabet-ipa-v1" },
+        "primaryStress": { "type": "string" },
+        "secondaryStress": { "type": "string" },
+        "unstressedAH": { "const": "AH0 → ə" },
+        "stressedAH": { "const": "AH1/AH2 → ʌ" },
+        "unstressedER": { "const": "ER0 → ɚ" },
+        "stressedER": { "const": "ER1/ER2 → ɝ" },
+        "syllableBoundaries": { "type": "string" },
+        "rhoticApproximant": { "const": "R → ɹ" }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 150,
+      "maxItems": 150,
+      "items": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "$defs": {
+    "sourceLine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "arpabet", "line", "url"],
+      "properties": {
+        "key": { "type": "string", "minLength": 1 },
+        "arpabet": { "type": "string", "minLength": 1 },
+        "line": { "type": "integer", "minimum": 1 },
+        "url": { "type": "string", "format": "uri" },
+        "phonemicIPA": { "type": "string", "pattern": "^/.+/$" }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "lemma", "partOfSpeech", "status", "phonemicIPA", "editorialApproval"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^ew-[0-9]{4}$" },
+        "lemma": { "type": "string", "minLength": 1 },
+        "partOfSpeech": { "type": "string", "minLength": 1 },
+        "status": { "enum": ["direct-cmudict-entry", "editorial-phrase-composition"] },
+        "phonemicIPA": { "type": "string", "pattern": "^/.+/$" },
+        "editorialApproval": { "const": "pending" },
+        "selectedSource": { "$ref": "#/$defs/sourceLine" },
+        "selectionRule": { "enum": ["first-listed-cmudict-entry", "editorial-context-override"] },
+        "selectionReason": { "type": "string", "minLength": 1 },
+        "alternatives": { "type": "array", "items": { "$ref": "#/$defs/sourceLine" } },
+        "sourceComponents": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["lemma", "source", "alternatives", "surfaceArpabet", "appliedContextRule", "phonemicIPA"],
+            "properties": {
+              "lemma": { "type": "string" },
+              "source": { "$ref": "#/$defs/sourceLine" },
+              "alternatives": { "type": "array", "items": { "$ref": "#/$defs/sourceLine" } },
+              "surfaceArpabet": { "type": "string" },
+              "appliedContextRule": { "type": ["string", "null"] },
+              "phonemicIPA": { "type": "string", "pattern": "^/.+/$" }
+            }
+          }
+        },
+        "editorialNote": { "type": "string", "minLength": 1 }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "direct-cmudict-entry" } } },
+          "then": {
+            "required": ["selectedSource", "selectionRule", "selectionReason", "alternatives"],
+            "properties": {
+              "selectedSource": {},
+              "selectionRule": {},
+              "selectionReason": {},
+              "alternatives": {}
+            }
+          },
+          "else": {
+            "required": ["sourceComponents", "editorialNote"],
+            "properties": {
+              "sourceComponents": {},
+              "editorialNote": {}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

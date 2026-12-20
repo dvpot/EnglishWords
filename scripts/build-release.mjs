@@ -1,5 +1,5 @@
 import { spawnSync } from 'node:child_process';
-import { lstatSync, readFileSync, renameSync, rmSync, unlinkSync } from 'node:fs';
+import { existsSync, lstatSync, readFileSync, renameSync, rmSync, unlinkSync } from 'node:fs';
 import { parse, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validateStaticPayload } from './static-payload-validation.mjs';
@@ -76,7 +76,9 @@ function buildRelease() {
 
     const manifestPath = resolve(root, 'data/content/assets-v1.json');
     const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
-    const payload = validateStaticPayload(stage, manifest);
+    const animationManifestPath = resolve(root, 'data/content/animations-v1.json');
+    const animationManifest = existsSync(animationManifestPath) ? JSON.parse(readFileSync(animationManifestPath, 'utf8')) : null;
+    const payload = validateStaticPayload(stage, manifest, animationManifest);
     renameSync(stage, deployDir);
     console.log(`Release payload published locally after validation: ${payload.files.join(', ')}; SHA-256 ${payload.digest}.`);
   } catch (error) {

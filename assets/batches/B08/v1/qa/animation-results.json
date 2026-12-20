@@ -1,0 +1,888 @@
+{
+  "generatedAt": "2026-12-17T20:54:33.013Z",
+  "browser": "Chromium 160.0.8195.19",
+  "playwright": "1.66.0",
+  "candidateScenes": 6,
+  "responsiveSamples": [
+    {
+      "id": "ew-0071",
+      "cssSize": 160,
+      "dpr": 1,
+      "physicalDisplaySizePx": 160,
+      "movementCssPx": 25.26,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0072",
+      "cssSize": 160,
+      "dpr": 1,
+      "physicalDisplaySizePx": 160,
+      "movementCssPx": 23.29,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0073",
+      "cssSize": 160,
+      "dpr": 1,
+      "physicalDisplaySizePx": 160,
+      "movementCssPx": 17.04,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0074",
+      "cssSize": 160,
+      "dpr": 1,
+      "physicalDisplaySizePx": 160,
+      "movementCssPx": 17.12,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0075",
+      "cssSize": 160,
+      "dpr": 1,
+      "physicalDisplaySizePx": 160,
+      "movementCssPx": 5.05,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0085",
+      "cssSize": 160,
+      "dpr": 1,
+      "physicalDisplaySizePx": 160,
+      "movementCssPx": 33.74,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0071",
+      "cssSize": 200,
+      "dpr": 1,
+      "physicalDisplaySizePx": 200,
+      "movementCssPx": 34.15,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0072",
+      "cssSize": 200,
+      "dpr": 1,
+      "physicalDisplaySizePx": 200,
+      "movementCssPx": 28.3,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0073",
+      "cssSize": 200,
+      "dpr": 1,
+      "physicalDisplaySizePx": 200,
+      "movementCssPx": 20.16,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0074",
+      "cssSize": 200,
+      "dpr": 1,
+      "physicalDisplaySizePx": 200,
+      "movementCssPx": 21.46,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0075",
+      "cssSize": 200,
+      "dpr": 1,
+      "physicalDisplaySizePx": 200,
+      "movementCssPx": 6.13,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0085",
+      "cssSize": 200,
+      "dpr": 1,
+      "physicalDisplaySizePx": 200,
+      "movementCssPx": 33.73,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0071",
+      "cssSize": 240,
+      "dpr": 1,
+      "physicalDisplaySizePx": 240,
+      "movementCssPx": 40.92,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0072",
+      "cssSize": 240,
+      "dpr": 1,
+      "physicalDisplaySizePx": 240,
+      "movementCssPx": 35.99,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0073",
+      "cssSize": 240,
+      "dpr": 1,
+      "physicalDisplaySizePx": 240,
+      "movementCssPx": 24.89,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0074",
+      "cssSize": 240,
+      "dpr": 1,
+      "physicalDisplaySizePx": 240,
+      "movementCssPx": 25.71,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0075",
+      "cssSize": 240,
+      "dpr": 1,
+      "physicalDisplaySizePx": 240,
+      "movementCssPx": 7.58,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0085",
+      "cssSize": 240,
+      "dpr": 1,
+      "physicalDisplaySizePx": 240,
+      "movementCssPx": 32.26,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0071",
+      "cssSize": 160,
+      "dpr": 2,
+      "physicalDisplaySizePx": 320,
+      "movementCssPx": 27.36,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0072",
+      "cssSize": 160,
+      "dpr": 2,
+      "physicalDisplaySizePx": 320,
+      "movementCssPx": 21.96,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0073",
+      "cssSize": 160,
+      "dpr": 2,
+      "physicalDisplaySizePx": 320,
+      "movementCssPx": 16.13,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0074",
+      "cssSize": 160,
+      "dpr": 2,
+      "physicalDisplaySizePx": 320,
+      "movementCssPx": 17.14,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0075",
+      "cssSize": 160,
+      "dpr": 2,
+      "physicalDisplaySizePx": 320,
+      "movementCssPx": 5.05,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0085",
+      "cssSize": 160,
+      "dpr": 2,
+      "physicalDisplaySizePx": 320,
+      "movementCssPx": 32.26,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0071",
+      "cssSize": 200,
+      "dpr": 2,
+      "physicalDisplaySizePx": 400,
+      "movementCssPx": 34.2,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0072",
+      "cssSize": 200,
+      "dpr": 2,
+      "physicalDisplaySizePx": 400,
+      "movementCssPx": 29.14,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0073",
+      "cssSize": 200,
+      "dpr": 2,
+      "physicalDisplaySizePx": 400,
+      "movementCssPx": 20.16,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0074",
+      "cssSize": 200,
+      "dpr": 2,
+      "physicalDisplaySizePx": 400,
+      "movementCssPx": 22.1,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0075",
+      "cssSize": 200,
+      "dpr": 2,
+      "physicalDisplaySizePx": 400,
+      "movementCssPx": 6.31,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0085",
+      "cssSize": 200,
+      "dpr": 2,
+      "physicalDisplaySizePx": 400,
+      "movementCssPx": 32.26,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0071",
+      "cssSize": 240,
+      "dpr": 2,
+      "physicalDisplaySizePx": 480,
+      "movementCssPx": 41.04,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0072",
+      "cssSize": 240,
+      "dpr": 2,
+      "physicalDisplaySizePx": 480,
+      "movementCssPx": 34.97,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0073",
+      "cssSize": 240,
+      "dpr": 2,
+      "physicalDisplaySizePx": 480,
+      "movementCssPx": 25.56,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0074",
+      "cssSize": 240,
+      "dpr": 2,
+      "physicalDisplaySizePx": 480,
+      "movementCssPx": 29.72,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0075",
+      "cssSize": 240,
+      "dpr": 2,
+      "physicalDisplaySizePx": 480,
+      "movementCssPx": 7.13,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0085",
+      "cssSize": 240,
+      "dpr": 2,
+      "physicalDisplaySizePx": 480,
+      "movementCssPx": 32.26,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0071",
+      "cssSize": 160,
+      "dpr": 3,
+      "physicalDisplaySizePx": 480,
+      "movementCssPx": 28.99,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0072",
+      "cssSize": 160,
+      "dpr": 3,
+      "physicalDisplaySizePx": 480,
+      "movementCssPx": 22.64,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0073",
+      "cssSize": 160,
+      "dpr": 3,
+      "physicalDisplaySizePx": 480,
+      "movementCssPx": 16.6,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0074",
+      "cssSize": 160,
+      "dpr": 3,
+      "physicalDisplaySizePx": 480,
+      "movementCssPx": 17.68,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0075",
+      "cssSize": 160,
+      "dpr": 3,
+      "physicalDisplaySizePx": 480,
+      "movementCssPx": 5.05,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0085",
+      "cssSize": 160,
+      "dpr": 3,
+      "physicalDisplaySizePx": 480,
+      "movementCssPx": 33.73,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0071",
+      "cssSize": 200,
+      "dpr": 3,
+      "physicalDisplaySizePx": 600,
+      "movementCssPx": 34.2,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0072",
+      "cssSize": 200,
+      "dpr": 3,
+      "physicalDisplaySizePx": 600,
+      "movementCssPx": 29.14,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0073",
+      "cssSize": 200,
+      "dpr": 3,
+      "physicalDisplaySizePx": 600,
+      "movementCssPx": 20.15,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0074",
+      "cssSize": 200,
+      "dpr": 3,
+      "physicalDisplaySizePx": 600,
+      "movementCssPx": 21.46,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0075",
+      "cssSize": 200,
+      "dpr": 3,
+      "physicalDisplaySizePx": 600,
+      "movementCssPx": 6.13,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0085",
+      "cssSize": 200,
+      "dpr": 3,
+      "physicalDisplaySizePx": 600,
+      "movementCssPx": 32.26,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0071",
+      "cssSize": 240,
+      "dpr": 3,
+      "physicalDisplaySizePx": 720,
+      "movementCssPx": 42.26,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0072",
+      "cssSize": 240,
+      "dpr": 3,
+      "physicalDisplaySizePx": 720,
+      "movementCssPx": 34.97,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0073",
+      "cssSize": 240,
+      "dpr": 3,
+      "physicalDisplaySizePx": 720,
+      "movementCssPx": 24.19,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0074",
+      "cssSize": 240,
+      "dpr": 3,
+      "physicalDisplaySizePx": 720,
+      "movementCssPx": 25.71,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0075",
+      "cssSize": 240,
+      "dpr": 3,
+      "physicalDisplaySizePx": 720,
+      "movementCssPx": 7.35,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0085",
+      "cssSize": 240,
+      "dpr": 3,
+      "physicalDisplaySizePx": 720,
+      "movementCssPx": 30.8,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0071",
+      "cssSize": 160,
+      "dpr": 4,
+      "physicalDisplaySizePx": 640,
+      "movementCssPx": 28.17,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0072",
+      "cssSize": 160,
+      "dpr": 4,
+      "physicalDisplaySizePx": 640,
+      "movementCssPx": 23.32,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0073",
+      "cssSize": 160,
+      "dpr": 4,
+      "physicalDisplaySizePx": 640,
+      "movementCssPx": 16.13,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0074",
+      "cssSize": 160,
+      "dpr": 4,
+      "physicalDisplaySizePx": 640,
+      "movementCssPx": 17.14,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0075",
+      "cssSize": 160,
+      "dpr": 4,
+      "physicalDisplaySizePx": 640,
+      "movementCssPx": 5.05,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0085",
+      "cssSize": 160,
+      "dpr": 4,
+      "physicalDisplaySizePx": 640,
+      "movementCssPx": 30.8,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0071",
+      "cssSize": 200,
+      "dpr": 4,
+      "physicalDisplaySizePx": 800,
+      "movementCssPx": 35.21,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0072",
+      "cssSize": 200,
+      "dpr": 4,
+      "physicalDisplaySizePx": 800,
+      "movementCssPx": 29.14,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0073",
+      "cssSize": 200,
+      "dpr": 4,
+      "physicalDisplaySizePx": 800,
+      "movementCssPx": 20.16,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0074",
+      "cssSize": 200,
+      "dpr": 4,
+      "physicalDisplaySizePx": 800,
+      "movementCssPx": 22.1,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0075",
+      "cssSize": 200,
+      "dpr": 4,
+      "physicalDisplaySizePx": 800,
+      "movementCssPx": 6.13,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0085",
+      "cssSize": 200,
+      "dpr": 4,
+      "physicalDisplaySizePx": 800,
+      "movementCssPx": 30.8,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0071",
+      "cssSize": 240,
+      "dpr": 4,
+      "physicalDisplaySizePx": 960,
+      "movementCssPx": 40.97,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0072",
+      "cssSize": 240,
+      "dpr": 4,
+      "physicalDisplaySizePx": 960,
+      "movementCssPx": 34.97,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0073",
+      "cssSize": 240,
+      "dpr": 4,
+      "physicalDisplaySizePx": 960,
+      "movementCssPx": 24.19,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0074",
+      "cssSize": 240,
+      "dpr": 4,
+      "physicalDisplaySizePx": 960,
+      "movementCssPx": 26.52,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0075",
+      "cssSize": 240,
+      "dpr": 4,
+      "physicalDisplaySizePx": 960,
+      "movementCssPx": 7.58,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    },
+    {
+      "id": "ew-0085",
+      "cssSize": 240,
+      "dpr": 4,
+      "physicalDisplaySizePx": 960,
+      "movementCssPx": 32.26,
+      "oneMovingLayer": true,
+      "horizontalOverflow": false
+    }
+  ],
+  "motion": [
+    {
+      "id": "ew-0071",
+      "oneShot": true,
+      "autoplayDelayAfterPosterDecodeMs": 400,
+      "motionDurationMs": 1500,
+      "posterPauseBetweenCyclesMs": 2000,
+      "frameCount": 15,
+      "frameIntervalMs": 100,
+      "framePaths": [
+        "animation-frames/ew-0071-00.png",
+        "animation-frames/ew-0071-01.png",
+        "animation-frames/ew-0071-02.png",
+        "animation-frames/ew-0071-03.png",
+        "animation-frames/ew-0071-04.png",
+        "animation-frames/ew-0071-05.png",
+        "animation-frames/ew-0071-06.png",
+        "animation-frames/ew-0071-07.png",
+        "animation-frames/ew-0071-08.png",
+        "animation-frames/ew-0071-09.png",
+        "animation-frames/ew-0071-10.png",
+        "animation-frames/ew-0071-11.png",
+        "animation-frames/ew-0071-12.png",
+        "animation-frames/ew-0071-13.png",
+        "animation-frames/ew-0071-14.png"
+      ],
+      "reducedMotion": true,
+      "responsiveSamples": 12
+    },
+    {
+      "id": "ew-0072",
+      "oneShot": true,
+      "autoplayDelayAfterPosterDecodeMs": 400,
+      "motionDurationMs": 1500,
+      "posterPauseBetweenCyclesMs": 2000,
+      "frameCount": 15,
+      "frameIntervalMs": 100,
+      "framePaths": [
+        "animation-frames/ew-0072-00.png",
+        "animation-frames/ew-0072-01.png",
+        "animation-frames/ew-0072-02.png",
+        "animation-frames/ew-0072-03.png",
+        "animation-frames/ew-0072-04.png",
+        "animation-frames/ew-0072-05.png",
+        "animation-frames/ew-0072-06.png",
+        "animation-frames/ew-0072-07.png",
+        "animation-frames/ew-0072-08.png",
+        "animation-frames/ew-0072-09.png",
+        "animation-frames/ew-0072-10.png",
+        "animation-frames/ew-0072-11.png",
+        "animation-frames/ew-0072-12.png",
+        "animation-frames/ew-0072-13.png",
+        "animation-frames/ew-0072-14.png"
+      ],
+      "reducedMotion": true,
+      "responsiveSamples": 12
+    },
+    {
+      "id": "ew-0073",
+      "oneShot": true,
+      "autoplayDelayAfterPosterDecodeMs": 400,
+      "motionDurationMs": 1500,
+      "posterPauseBetweenCyclesMs": 2000,
+      "frameCount": 15,
+      "frameIntervalMs": 100,
+      "framePaths": [
+        "animation-frames/ew-0073-00.png",
+        "animation-frames/ew-0073-01.png",
+        "animation-frames/ew-0073-02.png",
+        "animation-frames/ew-0073-03.png",
+        "animation-frames/ew-0073-04.png",
+        "animation-frames/ew-0073-05.png",
+        "animation-frames/ew-0073-06.png",
+        "animation-frames/ew-0073-07.png",
+        "animation-frames/ew-0073-08.png",
+        "animation-frames/ew-0073-09.png",
+        "animation-frames/ew-0073-10.png",
+        "animation-frames/ew-0073-11.png",
+        "animation-frames/ew-0073-12.png",
+        "animation-frames/ew-0073-13.png",
+        "animation-frames/ew-0073-14.png"
+      ],
+      "reducedMotion": true,
+      "responsiveSamples": 12
+    },
+    {
+      "id": "ew-0074",
+      "oneShot": true,
+      "autoplayDelayAfterPosterDecodeMs": 400,
+      "motionDurationMs": 1500,
+      "posterPauseBetweenCyclesMs": 2000,
+      "frameCount": 15,
+      "frameIntervalMs": 100,
+      "framePaths": [
+        "animation-frames/ew-0074-00.png",
+        "animation-frames/ew-0074-01.png",
+        "animation-frames/ew-0074-02.png",
+        "animation-frames/ew-0074-03.png",
+        "animation-frames/ew-0074-04.png",
+        "animation-frames/ew-0074-05.png",
+        "animation-frames/ew-0074-06.png",
+        "animation-frames/ew-0074-07.png",
+        "animation-frames/ew-0074-08.png",
+        "animation-frames/ew-0074-09.png",
+        "animation-frames/ew-0074-10.png",
+        "animation-frames/ew-0074-11.png",
+        "animation-frames/ew-0074-12.png",
+        "animation-frames/ew-0074-13.png",
+        "animation-frames/ew-0074-14.png"
+      ],
+      "reducedMotion": true,
+      "responsiveSamples": 12
+    },
+    {
+      "id": "ew-0075",
+      "oneShot": true,
+      "autoplayDelayAfterPosterDecodeMs": 400,
+      "motionDurationMs": 1500,
+      "posterPauseBetweenCyclesMs": 2000,
+      "frameCount": 15,
+      "frameIntervalMs": 100,
+      "framePaths": [
+        "animation-frames/ew-0075-00.png",
+        "animation-frames/ew-0075-01.png",
+        "animation-frames/ew-0075-02.png",
+        "animation-frames/ew-0075-03.png",
+        "animation-frames/ew-0075-04.png",
+        "animation-frames/ew-0075-05.png",
+        "animation-frames/ew-0075-06.png",
+        "animation-frames/ew-0075-07.png",
+        "animation-frames/ew-0075-08.png",
+        "animation-frames/ew-0075-09.png",
+        "animation-frames/ew-0075-10.png",
+        "animation-frames/ew-0075-11.png",
+        "animation-frames/ew-0075-12.png",
+        "animation-frames/ew-0075-13.png",
+        "animation-frames/ew-0075-14.png"
+      ],
+      "reducedMotion": true,
+      "responsiveSamples": 12
+    },
+    {
+      "id": "ew-0085",
+      "oneShot": true,
+      "autoplayDelayAfterPosterDecodeMs": 400,
+      "motionDurationMs": 1500,
+      "posterPauseBetweenCyclesMs": 2000,
+      "frameCount": 15,
+      "frameIntervalMs": 100,
+      "framePaths": [
+        "animation-frames/ew-0085-00.png",
+        "animation-frames/ew-0085-01.png",
+        "animation-frames/ew-0085-02.png",
+        "animation-frames/ew-0085-03.png",
+        "animation-frames/ew-0085-04.png",
+        "animation-frames/ew-0085-05.png",
+        "animation-frames/ew-0085-06.png",
+        "animation-frames/ew-0085-07.png",
+        "animation-frames/ew-0085-08.png",
+        "animation-frames/ew-0085-09.png",
+        "animation-frames/ew-0085-10.png",
+        "animation-frames/ew-0085-11.png",
+        "animation-frames/ew-0085-12.png",
+        "animation-frames/ew-0085-13.png",
+        "animation-frames/ew-0085-14.png"
+      ],
+      "reducedMotion": true,
+      "responsiveSamples": 12
+    }
+  ],
+  "reducedMotion": [
+    {
+      "id": "ew-0071",
+      "stoppedByReducedMotion": true,
+      "staticCompositionVisible": true,
+      "state": {
+        "animationName": "none",
+        "opacity": 1,
+        "strokeDashoffset": "0px"
+      }
+    },
+    {
+      "id": "ew-0072",
+      "stoppedByReducedMotion": true,
+      "staticCompositionVisible": true,
+      "state": {
+        "animationName": "none",
+        "opacity": 1,
+        "strokeDashoffset": "0px"
+      }
+    },
+    {
+      "id": "ew-0073",
+      "stoppedByReducedMotion": true,
+      "staticCompositionVisible": true,
+      "state": {
+        "animationName": "none",
+        "opacity": 1,
+        "strokeDashoffset": "0px"
+      }
+    },
+    {
+      "id": "ew-0074",
+      "stoppedByReducedMotion": true,
+      "staticCompositionVisible": true,
+      "state": {
+        "animationName": "none",
+        "opacity": 1,
+        "strokeDashoffset": "0px"
+      }
+    },
+    {
+      "id": "ew-0075",
+      "stoppedByReducedMotion": true,
+      "staticCompositionVisible": true,
+      "state": {
+        "animationName": "none",
+        "opacity": 1,
+        "strokeDashoffset": "0px"
+      }
+    },
+    {
+      "id": "ew-0085",
+      "stoppedByReducedMotion": true,
+      "staticCompositionVisible": true,
+      "state": {
+        "animationName": "none",
+        "opacity": 1,
+        "strokeDashoffset": "0px"
+      }
+    }
+  ]
+}

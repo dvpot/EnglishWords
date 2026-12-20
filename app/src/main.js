@@ -79,7 +79,7 @@ function nextWord() {
 
   currentCard = toCard(currentEntry);
   wordText.textContent = currentCard.lemma;
-  ipaText.textContent = currentCard.ipa ? `[${currentCard.ipa}]` : 'Транскрипция проверяется';
+  ipaText.textContent = currentCard.ipa ? currentCard.ipa : 'Транскрипция проверяется';
   exampleEn.textContent = currentCard.exampleEn;
   translationText.textContent = currentCard.meaning;
   exampleRu.textContent = currentCard.exampleRu;

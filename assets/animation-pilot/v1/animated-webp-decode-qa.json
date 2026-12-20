@@ -1,0 +1,820 @@
+{
+  "generatedAt": "2026-12-16T17:33:16.527Z",
+  "browser": {
+    "engine": "Chromium",
+    "version": "160.0.8195.19"
+  },
+  "method": "HTMLImageElement.decode и повторные SHA-256 скриншотов видимой области во время воспроизведения; Chromium ImageDecoder API в этой сборке недоступен.",
+  "results": [
+    {
+      "id": "ew-0040",
+      "size": 512,
+      "firstFrameDecodeMs": 15.7,
+      "uniqueActiveSamples": 12,
+      "stablePauseSamples": true,
+      "observedSamples": [
+        {
+          "targetMs": 0,
+          "actualMs": 124.2,
+          "hash": "0f0ba5e4a5cdc2819a1642fcfc7b5f9f10940a93b86b8f4e3f4297c5acfc5e09"
+        },
+        {
+          "targetMs": 125,
+          "actualMs": 204.8,
+          "hash": "0731db7e4919feeb5c78ef45de814f6cb57f0ce65596e5091f57e5539cf50b0b"
+        },
+        {
+          "targetMs": 250,
+          "actualMs": 334.7,
+          "hash": "17c5aab7bae68823a1a8ccc6f210e08aabe1d0f87c7db4a973eebcef0bc9c9c0"
+        },
+        {
+          "targetMs": 375,
+          "actualMs": 451.4,
+          "hash": "83c1e40883843d296219647e1e905cb171d3b327aed5278540b99f973e48ccf0"
+        },
+        {
+          "targetMs": 500,
+          "actualMs": 585.3,
+          "hash": "13fb262d6d234a7d5b4f0accc70261003de4c30ae17551c53fc04270ce20861d"
+        },
+        {
+          "targetMs": 625,
+          "actualMs": 707.4,
+          "hash": "3d007cfec55c43c22ed130033d162e262446bbac5026cb8c283e68787b36411d"
+        },
+        {
+          "targetMs": 750,
+          "actualMs": 819.4,
+          "hash": "b191b972d1cf98d1bdd7feed8b2ba712a1a772882cabb27405d84668f28ffef7"
+        },
+        {
+          "targetMs": 875,
+          "actualMs": 952.5,
+          "hash": "897c9007b65a6f3919d0a0ab91ff39615c752b532c29d60a5fd8794be41d9267"
+        },
+        {
+          "targetMs": 1000,
+          "actualMs": 1082,
+          "hash": "e778ebac36248c5f61967d496633120573d4752157be493a7679176dc4e39596"
+        },
+        {
+          "targetMs": 1125,
+          "actualMs": 1200.4,
+          "hash": "a7caa191938bc9b93d582cf3bc7c217de64af47b3762ab8c5652f70b8a41c01b"
+        },
+        {
+          "targetMs": 1250,
+          "actualMs": 1335.9,
+          "hash": "a0c3530abf2ff737fd25f6f9eb3707f25114caff03ec73a958c0e23887dae6ee"
+        },
+        {
+          "targetMs": 1375,
+          "actualMs": 1451.6,
+          "hash": "e9e3197be0d295228f42aa54fffb365524d51acaf41d58f59b8c30f1e7d4d8df"
+        },
+        {
+          "targetMs": 1600,
+          "actualMs": 1682.5,
+          "hash": "bfcab39abc16b74af6c05936330593f7a3eea3185ddcb5e438820972c25b73f5"
+        },
+        {
+          "targetMs": 2200,
+          "actualMs": 2274.1,
+          "hash": "bfcab39abc16b74af6c05936330593f7a3eea3185ddcb5e438820972c25b73f5"
+        },
+        {
+          "targetMs": 3000,
+          "actualMs": 3068.3,
+          "hash": "bfcab39abc16b74af6c05936330593f7a3eea3185ddcb5e438820972c25b73f5"
+        },
+        {
+          "targetMs": 3400,
+          "actualMs": 3467.8,
+          "hash": "bfcab39abc16b74af6c05936330593f7a3eea3185ddcb5e438820972c25b73f5"
+        }
+      ],
+      "sha256": "892135b9deb03f2232b934768c05bed20b0b9b8232903a75bc883f02b653fb4a"
+    },
+    {
+      "id": "ew-0040",
+      "size": 768,
+      "firstFrameDecodeMs": 17.2,
+      "uniqueActiveSamples": 12,
+      "stablePauseSamples": true,
+      "observedSamples": [
+        {
+          "targetMs": 0,
+          "actualMs": 137,
+          "hash": "34b6181632e78afce7bb9dcdcb7bcaab015acd2b5267ca3a8978afae7975b454"
+        },
+        {
+          "targetMs": 125,
+          "actualMs": 231.5,
+          "hash": "91af5e6ac190d6de0e9c8397782dc3766cd86606f7a8bafbada6514fae3fa740"
+        },
+        {
+          "targetMs": 250,
+          "actualMs": 377.9,
+          "hash": "525f0ce192ddaf4f406c8aef7a209c8ac24756d32791ba6573c3c35c828eea05"
+        },
+        {
+          "targetMs": 375,
+          "actualMs": 492.3,
+          "hash": "bbc90ae047907c78bc94dcc86d471ce71056bf2cc2d55ed7add2af38cc0309e9"
+        },
+        {
+          "targetMs": 500,
+          "actualMs": 619.8,
+          "hash": "bd8a53c56fd38cfd8f903f992ec768aba6a6f89343b1fab01135b5b9e9ef28a5"
+        },
+        {
+          "targetMs": 625,
+          "actualMs": 743.5,
+          "hash": "ab586f45822d187ddc4200adbdf73c19a529c82f50c8d0acc6b8d87443a0bd5d"
+        },
+        {
+          "targetMs": 750,
+          "actualMs": 855,
+          "hash": "63a1998adae91a012ded02fe46f2fcc392c55afbab57d66a51b1bb8271909cdd"
+        },
+        {
+          "targetMs": 875,
+          "actualMs": 986,
+          "hash": "e0855cfca91433fa6650e5cf0520e35f9b3ccf8ab44cd60397b7fd671d0e5d3a"
+        },
+        {
+          "targetMs": 1000,
+          "actualMs": 1129.3,
+          "hash": "2ebe15dd589ce23d64af40e553007ae8a6af5ceb17fb046634bf2478ad6ee3e3"
+        },
+        {
+          "targetMs": 1125,
+          "actualMs": 1251.2,
+          "hash": "27f932d84e927e6e4739580984195fe68779cf69eb20b627e466fbec3efad1a3"
+        },
+        {
+          "targetMs": 1250,
+          "actualMs": 1361.8,
+          "hash": "3725c803f3dfabca1d2593b248d239ec90125e7d001f1fde53b1951deb5a6d14"
+        },
+        {
+          "targetMs": 1375,
+          "actualMs": 1493.4,
+          "hash": "de0cec3c822b4622cddad09087ffac7568b4bfa80524a1d0293513e6dead76ea"
+        },
+        {
+          "targetMs": 1600,
+          "actualMs": 1705.7,
+          "hash": "d937db7e245446d7cb58f95c04697372a43055ba5fed25a60dfadafbc8b6ec71"
+        },
+        {
+          "targetMs": 2200,
+          "actualMs": 2314.6,
+          "hash": "d937db7e245446d7cb58f95c04697372a43055ba5fed25a60dfadafbc8b6ec71"
+        },
+        {
+          "targetMs": 3000,
+          "actualMs": 3092.8,
+          "hash": "d937db7e245446d7cb58f95c04697372a43055ba5fed25a60dfadafbc8b6ec71"
+        },
+        {
+          "targetMs": 3400,
+          "actualMs": 3488.1,
+          "hash": "d937db7e245446d7cb58f95c04697372a43055ba5fed25a60dfadafbc8b6ec71"
+        }
+      ],
+      "sha256": "5c94061d5e8a47b25c58f37f887fe938f0c43cedfc1dc248fafc9f1e0be347f6"
+    },
+    {
+      "id": "ew-0040",
+      "size": 1024,
+      "firstFrameDecodeMs": 17.6,
+      "uniqueActiveSamples": 10,
+      "stablePauseSamples": true,
+      "observedSamples": [
+        {
+          "targetMs": 0,
+          "actualMs": 161.2,
+          "hash": "f590ccdfbdf0cae83f6afb62b5ab6932ac9a94dbf66fa9c7f8c8df574d0f8c3e"
+        },
+        {
+          "targetMs": 125,
+          "actualMs": 307,
+          "hash": "8d9fe214969628e40ac52f384daa6422eff05219ff28a7a8f8e49fc99fb58eca"
+        },
+        {
+          "targetMs": 250,
+          "actualMs": 459.7,
+          "hash": "0c152d376eeba653589a025a274ae1a6fa0b1d3e572c8cfb8f4f8e9a423324fc"
+        },
+        {
+          "targetMs": 375,
+          "actualMs": 629.5,
+          "hash": "ba89b98d5e576632f1e9dba7ccd514361812536b6ddd140b48463e39448fbafb"
+        },
+        {
+          "targetMs": 500,
+          "actualMs": 813,
+          "hash": "cc915f9e326d9166d2103b070c54f460cbd2e1ba68db949901643ab8b2b74893"
+        },
+        {
+          "targetMs": 625,
+          "actualMs": 970.6,
+          "hash": "26968c49f9589867b9683456420a0ce5167be52931ec3f01319dae139a30ebd0"
+        },
+        {
+          "targetMs": 750,
+          "actualMs": 1120.6,
+          "hash": "ebc1419f6b5e19819a7acbde8d247764c1b1d228f56bb0b1e7b966da33cdfffa"
+        },
+        {
+          "targetMs": 875,
+          "actualMs": 1306.4,
+          "hash": "d838ccf16ef9d82d97cb26cb2d2b3bfa3062c155e1e67163cb01c46e80324e62"
+        },
+        {
+          "targetMs": 1000,
+          "actualMs": 1482.3,
+          "hash": "770a96af9f531755873d55248cde0b74a1f58eade86ec99f2906540ae71445f3"
+        },
+        {
+          "targetMs": 1125,
+          "actualMs": 1644.7,
+          "hash": "ed7e0f5642a7eb02196e0b44b7ae3796566ebb43c3ebdcf62c00628725854930"
+        },
+        {
+          "targetMs": 1250,
+          "actualMs": 1806.2,
+          "hash": "ed7e0f5642a7eb02196e0b44b7ae3796566ebb43c3ebdcf62c00628725854930"
+        },
+        {
+          "targetMs": 1375,
+          "actualMs": 1963.9,
+          "hash": "ed7e0f5642a7eb02196e0b44b7ae3796566ebb43c3ebdcf62c00628725854930"
+        },
+        {
+          "targetMs": 1600,
+          "actualMs": 2120.3,
+          "hash": "ed7e0f5642a7eb02196e0b44b7ae3796566ebb43c3ebdcf62c00628725854930"
+        },
+        {
+          "targetMs": 2200,
+          "actualMs": 2327,
+          "hash": "ed7e0f5642a7eb02196e0b44b7ae3796566ebb43c3ebdcf62c00628725854930"
+        },
+        {
+          "targetMs": 3000,
+          "actualMs": 3133.7,
+          "hash": "ed7e0f5642a7eb02196e0b44b7ae3796566ebb43c3ebdcf62c00628725854930"
+        },
+        {
+          "targetMs": 3400,
+          "actualMs": 3531.9,
+          "hash": "ed7e0f5642a7eb02196e0b44b7ae3796566ebb43c3ebdcf62c00628725854930"
+        }
+      ],
+      "sha256": "ae4c611dc80ece94f2b936db9a02d88cd0071995d308826b133cb4651449c9fc"
+    },
+    {
+      "id": "ew-0042",
+      "size": 512,
+      "firstFrameDecodeMs": 5.6,
+      "uniqueActiveSamples": 8,
+      "stablePauseSamples": true,
+      "observedSamples": [
+        {
+          "targetMs": 0,
+          "actualMs": 81.6,
+          "hash": "9bb2079fb612fb9a1c6c8cd9e1394cc1105c9690b2fe5238e96c9a1d88e0ee0b"
+        },
+        {
+          "targetMs": 125,
+          "actualMs": 214.4,
+          "hash": "ae32c08e9546c7de91bcbb7102df52cc5fb0e56683f3b730f9b65d19f96cdff8"
+        },
+        {
+          "targetMs": 250,
+          "actualMs": 345.1,
+          "hash": "978afb767f3b91e03ac4d6514c77a450e11e351088b643be2e30a332eb04a17c"
+        },
+        {
+          "targetMs": 375,
+          "actualMs": 453.3,
+          "hash": "93df839aeec219070f40ea65a49faa26d31be98bbf937fc9fdd8bf831627a58c"
+        },
+        {
+          "targetMs": 500,
+          "actualMs": 551.8,
+          "hash": "041cff1aad67efae03146f2acc2e81134c061f10aef448278e2e391f29ab5f39"
+        },
+        {
+          "targetMs": 625,
+          "actualMs": 707.5,
+          "hash": "473d4acd25b3a3fe57e0a9c58348d73c8d5625c78f3275289650880fbeb94666"
+        },
+        {
+          "targetMs": 750,
+          "actualMs": 809.7,
+          "hash": "3fc24cd5e98c5f3a20d3bffa809f8495cb3d424fecf5b02791a17120e2469093"
+        },
+        {
+          "targetMs": 875,
+          "actualMs": 956,
+          "hash": "5d42d40bd3c9853a738dda960e6934e94dff181d14b31bd544bf5520372df5fc"
+        },
+        {
+          "targetMs": 1000,
+          "actualMs": 1054.2,
+          "hash": "978afb767f3b91e03ac4d6514c77a450e11e351088b643be2e30a332eb04a17c"
+        },
+        {
+          "targetMs": 1125,
+          "actualMs": 1212.3,
+          "hash": "93df839aeec219070f40ea65a49faa26d31be98bbf937fc9fdd8bf831627a58c"
+        },
+        {
+          "targetMs": 1250,
+          "actualMs": 1342.9,
+          "hash": "041cff1aad67efae03146f2acc2e81134c061f10aef448278e2e391f29ab5f39"
+        },
+        {
+          "targetMs": 1375,
+          "actualMs": 1452.7,
+          "hash": "473d4acd25b3a3fe57e0a9c58348d73c8d5625c78f3275289650880fbeb94666"
+        },
+        {
+          "targetMs": 1600,
+          "actualMs": 1655.1,
+          "hash": "3efe609024634e569b8ccfdb2c64ff0f7edd8ae2670fcd5608721f06be261079"
+        },
+        {
+          "targetMs": 2200,
+          "actualMs": 2245.1,
+          "hash": "3efe609024634e569b8ccfdb2c64ff0f7edd8ae2670fcd5608721f06be261079"
+        },
+        {
+          "targetMs": 3000,
+          "actualMs": 3049.1,
+          "hash": "3efe609024634e569b8ccfdb2c64ff0f7edd8ae2670fcd5608721f06be261079"
+        },
+        {
+          "targetMs": 3400,
+          "actualMs": 3456.1,
+          "hash": "3efe609024634e569b8ccfdb2c64ff0f7edd8ae2670fcd5608721f06be261079"
+        }
+      ],
+      "sha256": "96609e2c468d71bd519905dc6b5c99dee024290a46f992c7f991c9792e64ef8f"
+    },
+    {
+      "id": "ew-0042",
+      "size": 768,
+      "firstFrameDecodeMs": 22.2,
+      "uniqueActiveSamples": 5,
+      "stablePauseSamples": true,
+      "observedSamples": [
+        {
+          "targetMs": 0,
+          "actualMs": 166,
+          "hash": "1a0bd9c7fcf2dbb79c6c37e873371e6ca4f16e16f493c980a5c9519da179a750"
+        },
+        {
+          "targetMs": 125,
+          "actualMs": 288.6,
+          "hash": "662f0b0de6a0689f639753de64666256dcd78688b33831c7d068324de3846985"
+        },
+        {
+          "targetMs": 250,
+          "actualMs": 403,
+          "hash": "cc6f0b0370dcd2a1f43c6c0f92f74d10f855e4915a5e93d8f44f3aa7589d1057"
+        },
+        {
+          "targetMs": 375,
+          "actualMs": 499.9,
+          "hash": "d3e2d79db0455a95cba53437061c810dc6bee50aacd546ed1abc2e1530cc9627"
+        },
+        {
+          "targetMs": 500,
+          "actualMs": 616.7,
+          "hash": "cc6f0b0370dcd2a1f43c6c0f92f74d10f855e4915a5e93d8f44f3aa7589d1057"
+        },
+        {
+          "targetMs": 625,
+          "actualMs": 745.2,
+          "hash": "662f0b0de6a0689f639753de64666256dcd78688b33831c7d068324de3846985"
+        },
+        {
+          "targetMs": 750,
+          "actualMs": 870.2,
+          "hash": "a655b72c2749fb8583afe391fdabcdc782f7204f00146f1dd815cfcfbdfd01d8"
+        },
+        {
+          "targetMs": 875,
+          "actualMs": 991.5,
+          "hash": "662f0b0de6a0689f639753de64666256dcd78688b33831c7d068324de3846985"
+        },
+        {
+          "targetMs": 1000,
+          "actualMs": 1115.7,
+          "hash": "cc6f0b0370dcd2a1f43c6c0f92f74d10f855e4915a5e93d8f44f3aa7589d1057"
+        },
+        {
+          "targetMs": 1125,
+          "actualMs": 1229.6,
+          "hash": "d3e2d79db0455a95cba53437061c810dc6bee50aacd546ed1abc2e1530cc9627"
+        },
+        {
+          "targetMs": 1250,
+          "actualMs": 1338.5,
+          "hash": "cc6f0b0370dcd2a1f43c6c0f92f74d10f855e4915a5e93d8f44f3aa7589d1057"
+        },
+        {
+          "targetMs": 1375,
+          "actualMs": 1493.5,
+          "hash": "662f0b0de6a0689f639753de64666256dcd78688b33831c7d068324de3846985"
+        },
+        {
+          "targetMs": 1600,
+          "actualMs": 1683.6,
+          "hash": "d785350286944f6077012c824be96266bc8db050debf7080853d45be171b9226"
+        },
+        {
+          "targetMs": 2200,
+          "actualMs": 2300.6,
+          "hash": "d785350286944f6077012c824be96266bc8db050debf7080853d45be171b9226"
+        },
+        {
+          "targetMs": 3000,
+          "actualMs": 3068.7,
+          "hash": "d785350286944f6077012c824be96266bc8db050debf7080853d45be171b9226"
+        },
+        {
+          "targetMs": 3400,
+          "actualMs": 3492.8,
+          "hash": "d785350286944f6077012c824be96266bc8db050debf7080853d45be171b9226"
+        }
+      ],
+      "sha256": "09ec508e61304b6b2f6333c551a597d06eab0221211b00939e6abfa40f9c8e86"
+    },
+    {
+      "id": "ew-0042",
+      "size": 1024,
+      "firstFrameDecodeMs": 18.5,
+      "uniqueActiveSamples": 6,
+      "stablePauseSamples": true,
+      "observedSamples": [
+        {
+          "targetMs": 0,
+          "actualMs": 165.7,
+          "hash": "0f8bbb0a3f35ddd92a07245e269c38882b00a419a5624101aeae61a8883b3e17"
+        },
+        {
+          "targetMs": 125,
+          "actualMs": 322.6,
+          "hash": "05c7a28a64806246a002d91ef69b58687c3b8f3cab26588d2a39f922f4a30739"
+        },
+        {
+          "targetMs": 250,
+          "actualMs": 488.7,
+          "hash": "f84e3fc6c383a82a5d07db1f26c3f8c050b35547dc72e5d67c86dfb0a659d707"
+        },
+        {
+          "targetMs": 375,
+          "actualMs": 660.6,
+          "hash": "f84e3fc6c383a82a5d07db1f26c3f8c050b35547dc72e5d67c86dfb0a659d707"
+        },
+        {
+          "targetMs": 500,
+          "actualMs": 810.7,
+          "hash": "05c7a28a64806246a002d91ef69b58687c3b8f3cab26588d2a39f922f4a30739"
+        },
+        {
+          "targetMs": 625,
+          "actualMs": 964.4,
+          "hash": "0c73e41e22d0ca26cad9dc0733d9b8e031b2a9d43a4324446a4f6a0b451b8f5d"
+        },
+        {
+          "targetMs": 750,
+          "actualMs": 1104.8,
+          "hash": "05c7a28a64806246a002d91ef69b58687c3b8f3cab26588d2a39f922f4a30739"
+        },
+        {
+          "targetMs": 875,
+          "actualMs": 1236,
+          "hash": "8c1d8297141f34d290d5af65844f4def2cf53a7911d3bc8747cf38ea868e74a4"
+        },
+        {
+          "targetMs": 1000,
+          "actualMs": 1366.9,
+          "hash": "f84e3fc6c383a82a5d07db1f26c3f8c050b35547dc72e5d67c86dfb0a659d707"
+        },
+        {
+          "targetMs": 1125,
+          "actualMs": 1528.5,
+          "hash": "05c7a28a64806246a002d91ef69b58687c3b8f3cab26588d2a39f922f4a30739"
+        },
+        {
+          "targetMs": 1250,
+          "actualMs": 1674.4,
+          "hash": "6a05c7d81ed040ab187bd5df6667270233864bae7956dfdcf91aa1272b80a45f"
+        },
+        {
+          "targetMs": 1375,
+          "actualMs": 1809.6,
+          "hash": "6a05c7d81ed040ab187bd5df6667270233864bae7956dfdcf91aa1272b80a45f"
+        },
+        {
+          "targetMs": 1600,
+          "actualMs": 1943.1,
+          "hash": "6a05c7d81ed040ab187bd5df6667270233864bae7956dfdcf91aa1272b80a45f"
+        },
+        {
+          "targetMs": 2200,
+          "actualMs": 2316.8,
+          "hash": "6a05c7d81ed040ab187bd5df6667270233864bae7956dfdcf91aa1272b80a45f"
+        },
+        {
+          "targetMs": 3000,
+          "actualMs": 3124,
+          "hash": "6a05c7d81ed040ab187bd5df6667270233864bae7956dfdcf91aa1272b80a45f"
+        },
+        {
+          "targetMs": 3400,
+          "actualMs": 3551.4,
+          "hash": "6a05c7d81ed040ab187bd5df6667270233864bae7956dfdcf91aa1272b80a45f"
+        }
+      ],
+      "sha256": "ff584ef14e1d0a5046979f0da2c55dd5705604566c4c0370ca9215868c203f90"
+    },
+    {
+      "id": "ew-0133",
+      "size": 512,
+      "firstFrameDecodeMs": 7.1,
+      "uniqueActiveSamples": 12,
+      "stablePauseSamples": true,
+      "observedSamples": [
+        {
+          "targetMs": 0,
+          "actualMs": 93.7,
+          "hash": "831a8cacb5133e813c62b81752ff5e0420bbfdfc62ff8998026420d94b80eb3e"
+        },
+        {
+          "targetMs": 125,
+          "actualMs": 197.4,
+          "hash": "ea9c9304f0917610e17f62d76f1d65f70b91b40c65220830137efef53d03f7be"
+        },
+        {
+          "targetMs": 250,
+          "actualMs": 307.9,
+          "hash": "499030330ea181fc0194b272d168891632d3812026029a4e47fc6ddabceab4d0"
+        },
+        {
+          "targetMs": 375,
+          "actualMs": 458.7,
+          "hash": "f3a184adbc1440eea309a7cd0245a5f0f7eca9d0d561155e1274d72c704ff0c0"
+        },
+        {
+          "targetMs": 500,
+          "actualMs": 552.7,
+          "hash": "cc03b10237e2f7677a48d1a018ebb5df705c9a57bf04cdf041ba6226faae98b5"
+        },
+        {
+          "targetMs": 625,
+          "actualMs": 709.2,
+          "hash": "8230c5e0a6a490a0afeb193e24e0da0ccd2bf53ac96981521e7b8f908bc8f470"
+        },
+        {
+          "targetMs": 750,
+          "actualMs": 802.9,
+          "hash": "d0ce0ce39cb86f4aa92416431d6fec6e3d95186ca036f52c6bdd4b1c199470f2"
+        },
+        {
+          "targetMs": 875,
+          "actualMs": 948,
+          "hash": "59c784857ffead446daa381d2f7d17648ae7c98923c303fa42c6f7f9597c2ebb"
+        },
+        {
+          "targetMs": 1000,
+          "actualMs": 1060.6,
+          "hash": "78a12a8d37b8ecb37dfbfc78c8c1268b0535632ec32db3f7a207423853a66cc0"
+        },
+        {
+          "targetMs": 1125,
+          "actualMs": 1194.9,
+          "hash": "b09422679a6e3920346e46b124bc637d9d3f6a08a5c6cfeb76b0fede7c436e94"
+        },
+        {
+          "targetMs": 1250,
+          "actualMs": 1301.6,
+          "hash": "14c58e32bf0cb2280709ad4c19e6c1f1a289d45fd8fffe99d43ca65c47ae89a6"
+        },
+        {
+          "targetMs": 1375,
+          "actualMs": 1448.6,
+          "hash": "1ae9948c3fae088ab37360fbeef05b03638c8a53fc44582a77010987e0276c3c"
+        },
+        {
+          "targetMs": 1600,
+          "actualMs": 1647.5,
+          "hash": "00a10b02cbf620eb77ede7774070cfaa757a5800f17951762c02185d0d257890"
+        },
+        {
+          "targetMs": 2200,
+          "actualMs": 2246.9,
+          "hash": "00a10b02cbf620eb77ede7774070cfaa757a5800f17951762c02185d0d257890"
+        },
+        {
+          "targetMs": 3000,
+          "actualMs": 3045.8,
+          "hash": "00a10b02cbf620eb77ede7774070cfaa757a5800f17951762c02185d0d257890"
+        },
+        {
+          "targetMs": 3400,
+          "actualMs": 3458.2,
+          "hash": "00a10b02cbf620eb77ede7774070cfaa757a5800f17951762c02185d0d257890"
+        }
+      ],
+      "sha256": "b0405ac833f96b97bd9366993958c5d4675929cd31409c959219881b7e8f7ceb"
+    },
+    {
+      "id": "ew-0133",
+      "size": 768,
+      "firstFrameDecodeMs": 16.3,
+      "uniqueActiveSamples": 12,
+      "stablePauseSamples": true,
+      "observedSamples": [
+        {
+          "targetMs": 0,
+          "actualMs": 109.9,
+          "hash": "5cc5aadee08ef61ded23cb952584320926dca888323aff5d4771fa27a4656a7f"
+        },
+        {
+          "targetMs": 125,
+          "actualMs": 244,
+          "hash": "69af19730f9bcd01a276538f2f2b8b142427c7b05c81709b91e77c36428aa343"
+        },
+        {
+          "targetMs": 250,
+          "actualMs": 347.2,
+          "hash": "1ca6f952624ed13bf9ee4d9956c8ee8a48040ba6cfa20ea06ce5d10e1fe2fdb6"
+        },
+        {
+          "targetMs": 375,
+          "actualMs": 475.8,
+          "hash": "c878fcea91f281959c2e8a8709c95b1e29bd03b5cc41475dc6a9f8118f1f28f5"
+        },
+        {
+          "targetMs": 500,
+          "actualMs": 612.3,
+          "hash": "870846b1cd12fd485e8027df1102c8017238c2375c2dab147baae9f461759928"
+        },
+        {
+          "targetMs": 625,
+          "actualMs": 721,
+          "hash": "d75a58dbde0e2ae0c75efcba97263f97d7a8deb254720fd1749628b9647e0a3f"
+        },
+        {
+          "targetMs": 750,
+          "actualMs": 837.1,
+          "hash": "580f59e4ba3b8a1a4119aee329ebf6d83413dc62818723cf51fd7018f0549a12"
+        },
+        {
+          "targetMs": 875,
+          "actualMs": 993.4,
+          "hash": "b8061ab1a612be2f04b404efe946fdc103a03c046492dc53889991320345469a"
+        },
+        {
+          "targetMs": 1000,
+          "actualMs": 1083.6,
+          "hash": "6fd720b3790b1db0ffc16bb5db367a453fb7054e69fe5c791c46e481320f1457"
+        },
+        {
+          "targetMs": 1125,
+          "actualMs": 1229,
+          "hash": "22e17d3221432d71773d2f89864b1c538c48baebeef2a78fe3f948e502051624"
+        },
+        {
+          "targetMs": 1250,
+          "actualMs": 1333.7,
+          "hash": "4176dd4ef577985bc33f947aede31a8a688e44a91990d9e630316026a91975a6"
+        },
+        {
+          "targetMs": 1375,
+          "actualMs": 1504.1,
+          "hash": "6983938e2d68b55cede96f95bbf17a5d4a34440e716ece6bad2d91eb7c80da82"
+        },
+        {
+          "targetMs": 1600,
+          "actualMs": 1695.7,
+          "hash": "f90dd69b8168743830446941ecffa3dab4585d55ccc82e349201202bcb7fb280"
+        },
+        {
+          "targetMs": 2200,
+          "actualMs": 2271.8,
+          "hash": "f90dd69b8168743830446941ecffa3dab4585d55ccc82e349201202bcb7fb280"
+        },
+        {
+          "targetMs": 3000,
+          "actualMs": 3073.1,
+          "hash": "f90dd69b8168743830446941ecffa3dab4585d55ccc82e349201202bcb7fb280"
+        },
+        {
+          "targetMs": 3400,
+          "actualMs": 3466.5,
+          "hash": "f90dd69b8168743830446941ecffa3dab4585d55ccc82e349201202bcb7fb280"
+        }
+      ],
+      "sha256": "f037cfc23c7cbe1ba8849dec1d3089d5882ff8984ea95fd830cc5ad40726edd0"
+    },
+    {
+      "id": "ew-0133",
+      "size": 1024,
+      "firstFrameDecodeMs": 20.3,
+      "uniqueActiveSamples": 11,
+      "stablePauseSamples": true,
+      "observedSamples": [
+        {
+          "targetMs": 0,
+          "actualMs": 160.8,
+          "hash": "4159cf89bafae999b1351419c771cd91feead8bca80517d6c05b7749efe41026"
+        },
+        {
+          "targetMs": 125,
+          "actualMs": 296.6,
+          "hash": "b28d0b9332140fb91bc95b352d7d86dd3b8ee2748b8d809818f1ec3d55013cec"
+        },
+        {
+          "targetMs": 250,
+          "actualMs": 458.2,
+          "hash": "e8c4c73015c1b306f443bb80d9d7051ef490a36114c23d0a9ae2ed34baae6bef"
+        },
+        {
+          "targetMs": 375,
+          "actualMs": 575.4,
+          "hash": "5eb9e7f69d6863215eb8a734b8c4ba5ecccfeb85cd8277f0132e07397e477d9b"
+        },
+        {
+          "targetMs": 500,
+          "actualMs": 709,
+          "hash": "5900626c5465db200376c036c4d604cf82aa756c20f6cf7980100cd0d9aea40b"
+        },
+        {
+          "targetMs": 625,
+          "actualMs": 855,
+          "hash": "7aefc1731a818c75bdd3a801c79e8272cd4455b545c055a4ab40d3a3cd1dc0b9"
+        },
+        {
+          "targetMs": 750,
+          "actualMs": 1041.9,
+          "hash": "511b1cdf36b0ee9a4c802f66cbe0cb25423d18bfca087d73c47e7b05b446f578"
+        },
+        {
+          "targetMs": 875,
+          "actualMs": 1182.6,
+          "hash": "7e31c2705d5e16f59a7eb579a3a899dabc357431df27d70ef6aef30b09a21aa0"
+        },
+        {
+          "targetMs": 1000,
+          "actualMs": 1343.1,
+          "hash": "5ee398a1a47e0dd94348e60575824ebde41857ca230742f9dda28dfa88c131c0"
+        },
+        {
+          "targetMs": 1125,
+          "actualMs": 1516.6,
+          "hash": "880611eff972d5b2e733dcaae017cc7a3a5a18d0ac88b4fa29ef424106db50dd"
+        },
+        {
+          "targetMs": 1250,
+          "actualMs": 1679.2,
+          "hash": "a82d70bbc4f839180b488bc39c967841ebe3ed4639704e2a5e3945db06351768"
+        },
+        {
+          "targetMs": 1375,
+          "actualMs": 1824.1,
+          "hash": "a82d70bbc4f839180b488bc39c967841ebe3ed4639704e2a5e3945db06351768"
+        },
+        {
+          "targetMs": 1600,
+          "actualMs": 1964,
+          "hash": "a82d70bbc4f839180b488bc39c967841ebe3ed4639704e2a5e3945db06351768"
+        },
+        {
+          "targetMs": 2200,
+          "actualMs": 2336.4,
+          "hash": "a82d70bbc4f839180b488bc39c967841ebe3ed4639704e2a5e3945db06351768"
+        },
+        {
+          "targetMs": 3000,
+          "actualMs": 3136.6,
+          "hash": "a82d70bbc4f839180b488bc39c967841ebe3ed4639704e2a5e3945db06351768"
+        },
+        {
+          "targetMs": 3400,
+          "actualMs": 3530.8,
+          "hash": "a82d70bbc4f839180b488bc39c967841ebe3ed4639704e2a5e3945db06351768"
+        }
+      ],
+      "sha256": "0af9c918af5b1f3861ac357621a0ce909a3902c55df8e22118d8819c5152b66b"
+    }
+  ]
+}
