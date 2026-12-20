@@ -1,6 +1,6 @@
 # Task 002B-B14 — пространственные отношения
 
-**Статус:** B14 v1 утверждена владельцем по точным SHA, импортирована 9/9; независимый итоговый post-import Review ChatGPT ожидается. Решение владельца — [PR #2 comment 7891562691](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7891562691), на candidate HEAD `d7009410b5e29de9a1b5eb508ddf5471d0cb0f72`. Production manifest — 150 approved / 0 planned. Исторические pre-import checksums сохранены.
+**Статус:** B14 v1 утверждена владельцем по точным SHA, импортирована 9/9; независимый итоговый post-import Review ChatGPT ожидается. Решение владельца — [PR #2 comment 7891562691](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7891562691), на candidate HEAD `d7009410b5e29de9a1b5eb508ddf5471d0cb0f72`. Production manifest — 150 approved / 0 planned. Исторические pre-import checksums сохранены. Полный `npm run check` прошёл: 119/119 тестов; Push/PR CI #50662983384/#50662991111 прошли на Node 26.15.0.
 
 ## Состав
 

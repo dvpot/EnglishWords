@@ -22,7 +22,7 @@
 - [Post-import audit](../../assets/batches/B14/v1/qa/lifecycle-post-import.json), включая список SHA всех 141 сохранённых строк, 9 новых кандидатов и двух анимаций/poster-файлов.
 - [Production static manifest](../../data/content/assets-v1.json) и [production animation manifest](../../data/content/animations-v1.json).
 - [Animation v2 superseded status fix](../../scripts/animation-pilot-v2-status.mjs), generator and regression tests.
-- Итоговые локальная проверка и Push/PR CI на текущем PR HEAD записываются в production report после фактического завершения.
+- Полный локальный `npm run check` прошёл (119/119 тестов; подробности в production report). Push CI [#50662983384](https://github.com/dvpot/EnglishWords/actions/runs/50662983384) и PR CI [#50662991111](https://github.com/dvpot/EnglishWords/actions/runs/50662991111) завершились success на Node.js 26.15.0 для implementation commit `288d1518c6b26c555635840dc06b1feb8561a758`. Проверьте, что итоговый PR HEAD содержит эти изменения и сам имеет зелёные проверки.
 
 ## Просьба независимому Review
 
