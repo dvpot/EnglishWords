@@ -37,3 +37,8 @@ Task 003 активирован владельцем на ветке `task/003-t
 - [Атрибуция произношения](data/content/PRONUNCIATION_ATTRIBUTION.md)
 
 Публикация, Release, Deploy, удалённые миграции БД и запуск `tgcloud run` требуют отдельного разрешения владельца. Без согласования эти действия не выполнять.
+
+
+## Актуальная контрольная точка — Task 004
+
+Task 003 закрыт в локальном scope, PR #3 merged (`77701e3a230bf45bde86fdf2e4ff5a85dfae844f`). Task 004 активирован владельцем, ветка `task/004-learning-modes`, спецификация `codex/tasks/004-learning-modes.md`. Учебные режимы и animation runtime входят в Task 004; Animated WebP import требует SHA-bound Review. Эта контрольная точка заменяет прежние статусы. Production privacy, account-switch и remote QA остаются gates; внешние действия требуют отдельного разрешения.
