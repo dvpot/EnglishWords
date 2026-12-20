@@ -1,163 +1,90 @@
 # Task 003 — Telegram Bot, Serverless API, SQLite и хранение прогресса
 
-**Статус:** подробная спецификация подготовлена; Task 003 не активирован. Код, схемы БД и миграции в рамках подготовки не менялись. Реализация начинается только после отдельной активации владельцем.
+**Статус:** активно. Task 002 принят и объединён в `main`; SRS v1 утверждён. Реализация и устранение Review R1–R3 ведутся в `task/003-telegram-progress`, PR #3. Merge, remote migration, `tgcloud push/run`, Release, Deploy и Telegram publication запрещены без отдельного разрешения.
 
-## 1. Цель
+## Цель и границы
 
-Добавить к существующему Telegram Mini App сохранение учебного прогресса на Telegram Serverless. Бот открывает Mini App, Mini App вызывает приватные Serverless endpoints, а SQLite хранит пользовательскую историю повторения и ближайшие сроки. Приложение продолжает использовать единственный каталог <code>data/content/starter-v1.json</code>; новые копии каталога вручную не поддерживать.
+Реализовать private Bot flow, Telegram Serverless API и синхронизируемый SQLite прогресс для `data/content/starter-v1.json`. Сохранить все 150 утверждённых карточек, IPA, статические иллюстрации и manifest.
 
-## 2. Актуальная платформа и принятые ограничения
+Вне scope остаются напоминания, рассылки, платежи, аналитика, внешняя БД, motion runtime и Animated WebP. Принятые SVG `ew-0040`/`ew-0133` остаются вне runtime; B11 Animated WebP `fast/slow` остаются вне production с отдельными gates в [ROADMAP](../../docs/ROADMAP.md).
 
-Срез документации проверен 21.12.2026:
+## Утверждённый SRS v1
 
-- Telegram Serverless предоставляет Mini App hosting, endpoints, встроенную SQLite-backed БД, SDK Bot API и <code>@tgcloud/cli</code> 0.3.0. Документация Serverless также указывает <code>tasks</code>, <code>schedules</code>, <code>cache</code> и <code>kv</code>, добавленные 08.12.2026.
-- Endpoint вызывается из Mini App через <code>Telegram.WebApp.Serverless.call</code>. Платформа проверяет init data до вызова endpoint и передаёт проверенные данные в <code>ctx.initData</code>; неверная или отсутствующая авторизация отклоняется с 401. На сервере идентификатор берётся только из <code>ctx.initData.user.id</code>.
-- Runtime — изолированный V8. В <code>tgcloud/</code> доступны SDK и локальные JavaScript-модули; npm-пакеты, Node.js API, файловая система и прямые внешние сетевые запросы не использовать. Для запросов наружу есть только SDK fetch.
-- У встроенной БД есть SQLite query builder и raw SQL через SDK, индексы и unique/check constraints. Foreign keys выключены и не поддерживаются схемой, поэтому целостность нужно обеспечивать кодом. Deploy схемы и применение миграции — отдельные операции.
-- Telegram Mini Apps документируют DeviceStorage до 5 MB на пользователя/бота (Bot API 9.0+) и CloudStorage до 1024 ключей на пользователя с лимитом значения 4096 символов (Bot API 6.9+). Эти клиентские хранилища годятся для локального cache/настроек, но не заменяют SQLite как общую авторитетную историю между устройствами.
-- Mini Apps changelog указывает Bot API 10.1 от 11.06.2026 как последний опубликованный на момент проверки. Новые методы применять только через feature detection и с доступным fallback.
-
-Источники:
-
-- Telegram Serverless: https://core.telegram.org/bots/serverless/
-- Telegram Mini Apps: https://core.telegram.org/bots/webapps
-- Telegram Bot API: https://core.telegram.org/bots/api
-- Telegram Bot API changelog: https://core.telegram.org/bots/api-changelog
-
-## 3. Предлагаемый объём MVP
-
-### Входит
-
-1. Обработчик приватного <code>/start</code> с коротким русским текстом и кнопкой открытия Mini App; <code>/help</code> повторяет инструкцию открытия и сообщает, где удалить прогресс.
-2. Mini App сохраняет существующую карточную логику и добавляет самооценку после раскрытия ответа: «Запомнил» и «Повторить».
-3. Serverless endpoints получают прогресс, выбирают следующую новую/срочную карточку, сохраняют самооценку и удаляют прогресс текущего пользователя.
-4. SQLite хранит только Telegram numeric user ID, стабильный entry ID, счётчики и timestamps. Имена, username, фото, исходный initData, текст ответов, телеграм-сообщения и история каждого нажатия не сохраняются.
-5. Не-Telegram режим сохраняет отдельный браузерный прогресс локально и обозначает его как данные только этого браузера. Он не синхронизируется автоматически с SQLite.
-
-### Не входит
-
-- Напоминания и рассылки, платежи, аналитика, публичный REST API, сторонняя БД, аккаунты за пределами Telegram, таблица сообщений, таблица событий кликов.
-- Поддержка анимаций и Animated WebP. Текущие анимационные хвосты описаны в Roadmap отдельно.
-- Применение миграции, реальный <code>tgcloud run</code>, webhook change, <code>tgcloud push</code>, Release, Deploy и Telegram publication в рамках написания спецификации.
-
-## 4. Потоки работы
-
-### Запуск
-
-1. Пользователь открывает бота и отправляет <code>/start</code>.
-2. Handler отвечает через <code>sdk.api</code> и показывает кнопку Mini App, URL которой задаётся только после проверки Bot/App ID в BotFather.
-3. Mini App вызывает <code>getProgress</code>/<code>getNextEntry</code> через официальный <code>Telegram.WebApp.Serverless.call</code>.
-4. Если вызов недоступен, интерфейс явно показывает режим: Telegram progress недоступен; локальные браузерные данные имеют отдельную область действия. Не отправлять запись в очередь «на потом» в MVP.
-
-### Учебная карточка
-
-1. Endpoint <code>getNextEntry</code> выбирает по фильтру категории одну карточку со сроком <code>due_at &lt;= serverNow</code>; если просроченных нет — новую, ещё не появлявшуюся карточку.
-2. Клиент раскрывает ответ. До раскрытия нельзя отправлять самооценку.
-3. Кнопка «Запомнил» или «Повторить» отправляет entry ID, выбранную оценку и <code>expectedRevision</code>.
-4. Endpoint заново проверяет ID по серверному каталогу, вычисляет срок на сервере и одной SQLite UPSERT-командой обновляет запись, если revision ещё совпадает.
-5. При конфликте revision сервер возвращает EndpointError с параметром <code>{ code: "REVISION_CONFLICT" }</code>; клиент перечитывает состояние и не увеличивает счётчики второй раз. При отсутствии новых/срочных карточек интерфейс показывает следующее время повторения.
-
-### Удаление
-
-Раздел прогресса имеет действие «Удалить мой прогресс» с подтверждением в интерфейсе. Endpoint использует ID из проверенного <code>ctx.initData.user.id</code>, удаляет только строки этого ID и отвечает успехом только после завершения удаления. Операция повторяемая: повторный вызов после частичного сбоя должен безопасно завершать удаление.
-
-## 5. Предлагаемая модель данных SQLite
-
-Одна строка на сочетание Telegram account и учебного entry ID, максимум 150 строк на пользователя:
-
-~~~js
-export const userProgress = table('user_progress', {
-  userId: integer('user_id').notNull(),
-  entryId: text('entry_id').notNull(),
-  correctStreak: integer('correct_streak').notNull().default(0),
-  reviewCount: integer('review_count').notNull().default(0),
-  againCount: integer('again_count').notNull().default(0),
-  lastResult: text('last_result'),
-  lastReviewedAt: integer('last_reviewed_at'),
-  dueAt: integer('due_at').notNull(),
-  revision: integer('revision').notNull().default(0),
-  createdAt: integer('created_at').notNull(),
-  updatedAt: integer('updated_at').notNull(),
-}, (t) => ({
-  userEntry: unique('uq_progress_user_entry').on(t.userId, t.entryId),
-  due: index('idx_progress_user_due').on(t.userId, t.dueAt),
-}));
-~~~
-
-Для production-схемы добавить проверенные CHECK constraints для неотрицательных счётчиков, <code>correct_streak</code> в диапазоне 0–5, <code>last_result</code> только <code>remembered</code>/<code>again</code>, допустимого состояния и revision. Foreign key не объявлять. <code>userId</code> всегда из проверенного контекста; <code>entryId</code> должен принадлежать текущему каталогу.
-
-Удаление аккаунтного прогресса можно реализовать одной таблицей. Если позднее появятся пользовательские настройки в отдельной таблице, удалить все связанные строки идемпотентно, не полагаясь на cascade.
-
-### Версионирование и конкурентные записи
-
-- <code>revision</code> начинается с 1 после первой записи и увеличивается при каждом принятом рейтинге.
-- Клиент передаёт revision, полученный вместе с прогрессом. Сервер использует SQLite <code>INSERT ... ON CONFLICT ... DO UPDATE ... WHERE current.revision = expectedRevision RETURNING ...</code> либо эквивалентную одну атомарную команду из подтверждённого SDK.
-- Запись с устаревшей revision не меняет counters и возвращает EndpointError с <code>parameters.code = "REVISION_CONFLICT"</code>. Повтор старого запроса не начисляет повторный результат.
-- Не полагаться на неописанные SDK транзакции или многокомандную атомарность. Если SDK/SQLite binding не поддерживает проверенную UPSERT-команду с условием, перед реализацией пересмотреть контракт, а не заменять его уязвимым read-modify-write.
-- Время вычисляет сервер в Unix seconds; клиент не может задавать <code>due_at</code>, счётчики или Telegram ID.
-
-## 6. Предлагаемый SRS v1
-
-Это проектное предложение для отдельного утверждения перед активацией:
-
-| Самооценка | Новая серия | Интервал |
+| Оценка | Новая серия | Интервал |
 | --- | ---: | ---: |
 | Повторить | 0 | 10 минут |
 | Запомнил | 1 | 1 день |
 | Запомнил | 2 | 3 дня |
 | Запомнил | 3 | 7 дней |
 | Запомнил | 4 | 14 дней |
-| Запомнил | 5 и выше | 30 дней максимум |
+| Запомнил | 5 (cap) | 30 дней |
 
-«Повторить» сбрасывает серию; успешная оценка увеличивает её до максимума 5. Это самооценка, не объективная проверка знания. Тексты кнопок, интервалы, часовой пояс и отношение due/new владелец должен принять до активации. В MVP нет уведомления в Telegram; карточки показываются при следующем открытии приложения.
+«Повторить» обнуляет правильную серию. Время, Telegram ID, counters, due time и revision назначаются или проверяются сервером. SRS — самооценка, не объективная проверка знания. Дополнительные учебные режимы принадлежат Task 004.
 
-## 7. Serverless API contract
+## Bot и Serverless
 
-Все endpoint inputs — plain JSON objects. В них нет поля userId, Telegram ID, произвольного SQL, пути файла или расписания.
+- Только private `/start` и `/help`; Main Mini App deep link `https://t.me/<botusername>?startapp` строится через `api.getMe()`.
+- Mini App использует официальный `Telegram.WebApp.Serverless.call`. Платформа проверяет init data до endpoint; identity — только `ctx.initData.user.id`.
+- Endpoint inputs — plain objects; Telegram ID никогда не приходит от клиента.
+- SQLite authoritative для Telegram sync. Raw `db.run(sql, namedParams)` и строки `RETURNING` соответствуют текущему SDK contract. Не предполагать multi-statement transaction.
 
-| Endpoint | Input | Result |
+| Endpoint | Input | Результат |
 | --- | --- | --- |
-| <code>getProgress</code> | <code>{}</code> | aggregate summary и до 150 записей текущего пользователя: entry ID, stage, counters, dueAt и revision; для новой карточки API сообщает revision 0 |
-| <code>getNextEntry</code> | <code>{ category?: allowedCategory }</code> | <code>{ entryId, reason: "due" \| "new" }</code> или отсутствие доступной карточки с ближайшим dueAt |
-| <code>saveReview</code> | <code>{ entryId, result: "remembered" \| "again", expectedRevision }</code> | обновлённая progress row и новая revision; конфликт возвращается с <code>code: "REVISION_CONFLICT"</code> |
-| <code>deleteProgress</code> | <code>{}</code> | число удалённых строк; удаляет только текущий Telegram ID |
+| `getProgress` | `{}` | current generation, summary и строки текущего поколения |
+| `getNextEntry` | `{ category?: allowedCategory }` | due/new карточка с generation/revision либо ближайший due time |
+| `saveReview` | `{ entryId, result, expectedRevision, expectedGeneration }` | сохранённая строка; stale write — `REVISION_CONFLICT` |
+| `deleteProgress` | `{ expectedGeneration, retryCleanupOnly? }` | generation, удалённые старые строки, replay status; stale clear — `GENERATION_CONFLICT` |
 
-На границе endpoint проверять форму input, пределы строки/чисел, разрешённый category, наличие entry ID в generated server catalog projection и допустимую revision. Генератор projection должен брать данные из starter-v1.json; CI проверяет точное соответствие и не допускает ручной второй каталог.
+Generated server catalog содержит ровно 150 `{id, category}` из авторского starter catalog и проверяет наличие 150 approved assets.
 
-Сервер может возвращать только нужные поля. Не включать имя/username в DTO. Публичный payload остаётся статическим; динамический прогресс идёт только через Telegram Serverless endpoint.
+## SQLite запись и удаление
 
-## 8. Устойчивость, privacy и безопасность
+`progress_generations` хранит Telegram numeric ID, монотонный generation и timestamp. `user_progress` хранит одну строку на `(user_id, entry_id)` с SRS, due time и revision. Ограничения БД проверяют идентификаторы, counters, результат, время и revision; foreign keys не используются.
 
-- Не использовать initDataUnsafe как доказательство личности и не реализовывать в клиенте собственную авторизацию. Брать <code>ctx.initData.user.id</code>; отклонять context без user.
-- Не верить category, entry ID, action, revision, score, due time или user ID без server validation. Ограничить endpoint input и количество запросов разумным доменным лимитом.
-- Прогресс пользователя изолировать условием <code>user_id = ctx.initData.user.id</code> в каждом select/update/delete.
-- Не писать в логи initData, Telegram ID, карточные ответы, пользовательские тексты или полные объекты контекста. Ошибки клиенту возвращать только стабильные коды, подробности оставлять без личных данных.
-- SQLite — authoritative source для Telegram-пользователя. DeviceStorage/CloudStorage могут хранить только клиентский cache/настройку после feature detection, не принимать решения о владельце данных.
-- В privacy тексте до публикации объяснить хранение Telegram numeric ID и минимального прогресса, срок хранения и способ удаления. Предлагаемая политика: хранить до запроса пользователя удалить; добавить кнопку в Mini App и ясную инструкцию в <code>/help</code>.
-- При отсутствии Telegram/API соединения не подтверждать незаписанный результат. Показать local-only режим или cache как устаревший; в MVP не делать невидимую offline очередь.
+- Rating — один условный UPSERT/`RETURNING`: новая строка только при revision 0, update — только при точном положительном revision и generation.
+- `deleteProgress` требует наблюдавшийся `expectedGeneration`. Единственный условный `UPDATE ... WHERE generation = expectedGeneration RETURNING` немедленно fence-ит старые запросы.
+- Если `currentGeneration = expectedGeneration + 1`, повтор запроса считается уже применённым: generation не увеличивается снова, выполняется повторная уборка строк с меньшим generation. Это безопасно при потерянном ответе и не удаляет карточки нового generation.
+- Клиент до первого запроса сохраняет `expectedGeneration` незавершённой очистки отдельно от `currentGeneration`. При CLEANUP_PENDING, неопределённом ответе или reload повтор отправляет исходное поколение с `retryCleanupOnly: true`. Такой путь не увеличивает generation: он работает только если текущее generation больше исходного и удаляет строки ниже текущего. Новое generation, в том числе оценка с другого устройства после fence, сохраняется. Если сервер ещё не подтвердил сдвиг поколения, маркер не перепривязывается; новое удаление требует отдельного подтверждения.
+- Если поколение дальше, `GENERATION_CONFLICT` требует перечитать состояние; запрос не меняет generation и не удаляет текущие записи.
+- Затем отдельный `DELETE WHERE generation < currentGeneration` физически убирает старые строки. Если DELETE падает, endpoint возвращает `CLEANUP_PENDING`. Fence уже действует; старые строки не видны в `getProgress`, повтор с тем же expected generation завершает cleanup. Поздняя cleanup никогда не удаляет новые строки.
+- Одновременные удаления с одним expected generation сходятся к одному generation. Один запрос делает bump, остальные безопасно replay его; следующая осознанная очистка отправляет актуальный generation.
 
-## 9. Тесты и критерии приёмки
+## Browser-only режим
 
-Тесты размещать вне <code>tgcloud/</code> и запускать через <code>npm run check</code>. Не запускать <code>tgcloud run</code> в обычном тестовом цикле: CLI исполняет код с настоящей платформенной БД и Bot API.
+Когда `Telegram.WebApp.Serverless.call` отсутствует, прогресс хранится в `localStorage` по ключу `englishwords:progress:starter-v1`. Он сохраняется после reload в том же origin/browser profile, не содержит Telegram ID, не передаётся серверу и не синхронизируется. Профиль/устройство может быть общим для нескольких людей; записи там не разделены по учётным записям. «Удалить прогресс» удаляет только локальный ключ.
 
-1. Контрактная validation покрывает пустые/неверные inputs, неизвестный entry ID, недопустимую category и отсутствие <code>ctx.initData.user</code>.
-2. Unit tests SRS проверяют каждую границу интервала, сброс серии, clamp 5 и server-side timestamps.
-3. Изоляция подтверждена: попытка прочитать или изменить данные другого пользователя невозможна даже при подмене client input.
-4. Гонки и повторный запрос не удваивают counters: stale revision получает конфликт, успешная запись увеличивает revision ровно на 1.
-5. Smoke tests покрывают первую запись, due card, новую карточку, пустой due queue, удаление и повторное удаление.
-6. Browser QA проверяет Telegram endpoint mock, незалогиненный браузерный fallback, loading/error/conflict state, disable controls до reveal, подтверждение удаления и отсутствие horizontal overflow.
-7. Runtime-module validator подтверждает поддерживаемые каталоги, только разрешённые sdk/relative imports и отсутствие тестов в <code>tgcloud/</code>.
-8. <code>npm run check</code> и GitHub Actions Push/PR CI проходят на точном PR HEAD; локальная payload validation подтверждает заявленный состав.
-9. Схема проходит безопасный static validation. Любой remote migration требует отдельной проверки точного Bot/App ID и явного разрешения владельца. Реальный Bot API, webhook, БД и Mini App не трогаются в рамках локальной приёмки.
+Browser-only SRS рассчитан на работу в одной вкладке. Операции чтение → изменение → запись всей записи прогресса не имеют атомарного compare-and-swap между вкладками: две вкладки одного origin могут прочитать один снимок и затем перезаписать изменения друг друга. Приложение не использует `storage` event, lock или транзакционное хранилище для слияния таких записей; для параллельной работы откройте Telegram режим с серверным SQLite. `localStorage` общий для окон одного origin и переживает browser reload/session, но атомарность отдельных методов Storage не делает составной SRS read-modify-write транзакцией ([WHATWG HTML Standard](https://html.spec.whatwg.org/multipage/webstorage.html#the-localstorage-attribute), [MDN: Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API)).
 
-Task 003 принимается независимым Review по exact HEAD, тестам, API/auth/privacy, storage model и migration plan. Merge, migration, push, release, deploy и публикация — отдельные решения.
+Если Telegram Serverless API доступен, но запрос падает, приложение остаётся в Telegram mode и не записывает локальную копию. Это предотвращает расхождение двух хранилищ. Повреждённое localStorage не перезаписывается молча; пользователь может удалить локальную запись.
 
-## 10. Решения, нужные для активации
+## Privacy requirements
 
-1. Принять или скорректировать две кнопки самооценки и таблицу SRS intervals.
-2. Подтвердить режим браузерного fallback и текст privacy/deletion.
-3. Подтвердить проверенный Bot/App ID и staging strategy для более позднего device QA.
-4. Отдельно решить, понадобятся ли пользовательские напоминания; они не входят в MVP.
-5. Активировать Task 003 после итоговой приёмки и разрешённого завершения PR #2.
+Подробное уведомление — [docs/PRIVACY.md](../../docs/PRIVACY.md). До публикации пользователь должен видеть:
 
-До этих решений задание остаётся спецификацией без реализации.
+- какие progress fields сохраняются и что Telegram progress привязан к числовому Telegram ID;
+- что очистка карточек/оценок бессрочно оставляет техническую строку ID/generation, hard-delete endpoint отсутствует и команда не означает удаление всех персональных данных;
+- что строки старых поколений после сбоя cleanup остаются скрытыми до безопасного retry/следующей уборки; автоматического TTL/cleanup job нет;
+- что browser-only localStorage не synced, хранится в текущем профиле и доступен тем, у кого есть доступ к нему.
+
+Privacy wording включён в интерфейс и `/help`. До разрешённых Release/Deploy владелец должен отдельно принять публичную privacy policy и срок/процедуру hard deletion; внешняя публикация не входит в Task 003.
+
+## Регрессионные проверки
+
+Тесты находятся вне `tgcloud/`:
+
+1. Все интервалы SRS v1, streak reset и cap.
+2. Concurrent first save и same-revision update; user isolation; invalid API inputs.
+3. Delete expectedGeneration, потерянный ответ, delayed duplicate после новых записей, concurrent delete/save, cleanup failure и retry без удаления новых строк.
+4. Browser localStorage: reload, отдельные browser contexts, очистка, SRS, corrupt data и quota failure.
+5. Chromium Telegram mock flow: ratings, revision conflict, CLEANUP_PENDING, lost-response/reload retry with original expectedGeneration, second-device review before cleanup-only retry, identity boundary; отдельно browser-only save/reload/delete и отсутствие fallback при Telegram API error.
+6. Generated 150-entry catalog, runtime module rules, полный `npm run check`, release payload validation и Push/PR CI exact HEAD.
+
+Mock QA доказывает только локальные кодовые пути, не работу с удалённым Bot/App ID, реальным Telegram SDK, БД или WebView. `tgcloud run` не запускать, поскольку он исполняет локальный код с реальными Bot API/БД.
+
+## Review R1–R3
+
+- **R1 / R1-client:** серверное условное удаление и persisted исходное поколение клиента; cleanup-only retry не меняет generation, переживает reload/lost response/CLEANUP_PENDING и оставляет новые строки активного поколения.
+- **R2:** browser-only persistent progress, isolated by browser storage context, с reload/save/delete tests.
+- **R3:** долговечность technical ID/generation и остаточных строк, клиентский marker expectedGeneration, retry и отсутствие hard delete раскрыты пользователю и записаны в privacy notice; не заявлять полное стирание.
+
+Сохранить отдельные animation gates. PR представить для повторного независимого Review; merge, remote migration, deploy, release и Telegram publication требуют отдельных разрешений.

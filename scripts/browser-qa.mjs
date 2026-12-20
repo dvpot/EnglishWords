@@ -132,6 +132,7 @@ try {
   await page.locator('#speakRU_small').click();
   assert.deepEqual(await page.evaluate(() => window.__speechCalls.map((call) => call.lang)), ['en-US', 'ru-RU']);
 
+  await page.locator('#rememberedBtn').click();
   await page.locator('#nextBtn').click();
   assert.equal(await page.locator('#wordText').textContent(), 'book');
   assert.equal(await page.locator('#imageArea .image-placeholder').textContent(), 'Иллюстрация готовится');
@@ -142,6 +143,7 @@ try {
   assert.equal(await page.locator('#wordField').getAttribute('aria-expanded'), 'true', 'Space should reveal the card');
   assert.equal(await page.locator('#transText').textContent(), bookEntry.pronunciation.ipa, 'accepted cards should display their reviewed IPA');
 
+  await page.locator('#rememberedBtn').click();
   await page.locator('#nextBtn').click();
   assert.equal(await page.locator('#wordText').textContent(), 'run');
   await page.locator('#imageArea .image-placeholder').waitFor();
@@ -167,6 +169,8 @@ try {
   await staleRequestSeen;
   assert.equal(await stalePage.locator('#username').textContent(), 'Привет!', 'browser-only context should use the fallback greeting');
   await stalePage.locator('#imageArea img').evaluate((image) => { window.__staleImage = image; });
+  await stalePage.locator('#wordField').click();
+  await stalePage.locator('#rememberedBtn').click();
   await stalePage.locator('#nextBtn').click();
   assert.equal(await stalePage.locator('#wordText').textContent(), 'book');
   await stalePage.evaluate(() => window.__staleImage.dispatchEvent(new Event('error')));

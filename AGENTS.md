@@ -1,23 +1,24 @@
 # EnglishWords — правила для AI-агентов
 
-## Язык и документация
+## Язык
 
-- Общаться с владельцем и писать авторскую документацию проекта по-русски.
-- Сохранять технический язык кода, API, имён, команд, логов и машинных форматов; английские учебные примеры и оригинальный сторонний SDK reference не переводить.
-- Переводить существующие документы без изменения исходного смысла, результатов, ссылок, SHA, критериев и ограничений.
+- С владельцем общаться по-русски. Авторские README, docs, задания, отчёты, Review, ADR и новые commit messages писать по-русски.
+- Код, идентификаторы, API, команды, логи и машинные форматы сохранять на исходном техническом языке. Английские учебные примеры и оригинальные внешние SDK references не переводить.
+- При переводе старых материалов сохранять исходный смысл, результаты, ссылки, SHA, критерии и ограничения.
 
-## Работа с репозиторием
+## Работа в репозитории
 
-- Перед изменениями прочитать README.md, docs/WORKFLOW.md, docs/ROADMAP.md, docs/ARCHITECTURE.md, docs/DATA_MIGRATION.md, docs/TELEGRAM_SERVERLESS.md и текущее задание. Для работы с контентом также прочитать правила и атрибуцию из docs/content/ и data/content/.
-- Источник истины — dvpot/EnglishWords, main. Работать в ветке через PR, сверять актуальные GitHub HEAD и CI, не перезаписывать чужие изменения и не делать force-push.
-- В репозитории не хранить секреты, личные данные, генерируемую сборку или приватный код других проектов. Тесты и вспомогательные файлы размещать вне tgcloud/.
-- Записывать только реально выполненные проверки и решения. Команды Telegram Serverless, которые могут затронуть настоящую БД или вызвать Bot API, не запускать без отдельного разрешения.
+- Перед изменениями читать README, `docs/WORKFLOW.md`, `docs/ROADMAP.md`, `docs/ARCHITECTURE.md`, `docs/DATA_MIGRATION.md`, `docs/TELEGRAM_SERVERLESS.md` и активное задание.
+- Источник истины — `dvpot/EnglishWords`, `main`. Реализацию вести в отдельной рабочей ветке и PR. Сверять актуальные branch, HEAD, Review и CI; не терять чужие изменения и не делать force-push.
+- Тесты, скрипты и fixtures размещать вне `tgcloud/`. Runtime в `tgcloud/` использует только `sdk` и локальные `.js` modules. Не добавлять личные данные, секреты, generated release output или приватный код других проектов.
+- Записывать лишь реально выполненные проверки. Команды Telegram Serverless, которые могут вызвать Bot API или коснуться реальной БД, не запускать без отдельного разрешения.
 
-## Текущий статус
+## Текущая контрольная точка
 
-- Task 001 принят и объединён в main.
-- Статический контент Task 002: 150/150 IPA с источниками и 150/150 approved иллюстраций. Итоговый B14 post-import Review — ACCEPT 9/9 на HEAD 075b1e6, PR #2 comment [7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814).
-- Остатки Task 002C описаны в Roadmap и отчёте закрытия: импортированные SVG ещё не подключены к runtime; B11 Animated WebP fast/slow остаются вне production до поддержки схемы и runtime.
-- Task 003 подробно специфицирован, но не активирован. Не начинать реализацию до отдельного решения владельца.
+- Task 001 и Task 002 завершены; PR #2 объединён в `main` коммитом `68f8987bc55afb69ad9b475723bb6d839cd4f3ed`. Статика содержит 150/150 утверждённых карточек, IPA и WebP. B14 post-import Review — ACCEPT 9/9, [comment 7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814).
+- Task 003 активен в `task/003-telegram-progress`, SRS v1 утверждён. Реализацию и обязательные замечания по revision/generation вести по [заданию](codex/tasks/003-telegram-progress.md).
+- PR #3 получил Review CHANGES REQUIRED, R1–R3 ([comment 7893604264](https://github.com/dvpot/EnglishWords/pull/3#issuecomment-7893604264)); исправления и regressions ведутся на исходной ветке для повторного Review. Учесть deletion replay/cleanup, браузерное локальное хранение и раскрытие retention.
+- Локальная разработка Task 003 разрешена. Без отдельного разрешения запрещены `tgcloud push`, удалённая `tgcloud migrate`, `tgcloud run`, webhook changes, Release, Deploy и Telegram publication.
+- Task 003 не включает motion. SVG `ew-0040`/`ew-0133` runtime и B11 Animated WebP `fast/slow` остаются отдельными animation gates.
 
-Подробные текущие статусы: [ROADMAP](docs/ROADMAP.md), [WORKFLOW](docs/WORKFLOW.md), [отчёт закрытия Task 002](codex/reports/002-final-closure.md), [спецификация Task 003](codex/tasks/003-telegram-progress.md).
+Подробные статусы: [ROADMAP](docs/ROADMAP.md), [WORKFLOW](docs/WORKFLOW.md) и [архитектура](docs/ARCHITECTURE.md).

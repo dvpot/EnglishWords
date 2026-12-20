@@ -22,6 +22,8 @@
         </div>
 
         <p id="contentStatus" class="content-status" role="status" hidden></p>
+        <p id="progressStatus" class="progress-status" role="status" aria-live="polite"></p>
+        <p id="privacyNotice" class="privacy-notice" role="note"></p>
 
         <div id="imageArea" class="image-area" aria-live="polite">
           <div class="image-placeholder">Иллюстрация готовится</div>
@@ -50,6 +52,12 @@
           </div>
 
         </div>
+
+        <div id="ratingActions" class="rating-actions" hidden>
+          <button id="rememberedBtn" class="rating-btn" type="button">Запомнил</button>
+          <button id="againBtn" class="rating-btn rating-btn--secondary" type="button">Повторить</button>
+        </div>
+        <button id="deleteProgressBtn" class="delete-progress" type="button" hidden>Удалить прогресс</button>
       </div>
 
       <button id="nextBtn" class="btn">Следующее слово</button>
