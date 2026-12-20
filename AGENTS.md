@@ -21,3 +21,8 @@
 - Task 003 подробно специфицирован, но не активирован. Не начинать реализацию до отдельного решения владельца.
 
 Подробные текущие статусы: [ROADMAP](docs/ROADMAP.md), [WORKFLOW](docs/WORKFLOW.md), [отчёт закрытия Task 002](codex/reports/002-final-closure.md), [спецификация Task 003](codex/tasks/003-telegram-progress.md).
+
+
+## Актуальная контрольная точка — Task 003
+
+Task 002 завершён, PR #2 merged: `68f8987bc55afb69ad9b475723bb6d839cd4f3ed`. Task 003 активирован владельцем, SRS v1 утверждён. Рабочая ветка `task/003-telegram-progress`. Следовать `codex/tasks/003-telegram-progress.md` с поправками активации; прежние статусы считать историческими. Remote migration, release, deploy и публикация требуют отдельного разрешения.
