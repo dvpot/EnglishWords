@@ -61,6 +61,42 @@ body{
   font-size:14px;
   line-height:1.4;
 }
+.progress-status{
+  margin:0;
+  min-height:1.4em;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.4;
+}
+.rating-actions{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+.rating-actions[hidden]{ display:none; }
+.rating-btn{
+  min-height:46px;
+  padding:10px 12px;
+  border:0;
+  border-radius:10px;
+  background:#168a52;
+  color:#fff;
+  font:inherit;
+  font-weight:700;
+  cursor:pointer;
+}
+.rating-btn--secondary{ background:#a04734; }
+.rating-btn:disabled{ opacity:.55; cursor:default; }
+.delete-progress{
+  align-self:center;
+  padding:6px 10px;
+  border:0;
+  background:transparent;
+  color:var(--muted);
+  text-decoration:underline;
+  cursor:pointer;
+}
+.delete-progress:disabled{ opacity:.55; cursor:default; }
 
 /* === Блок изображения — фиксированная высота === */
 .image-area{
@@ -221,6 +257,7 @@ button[hidden]{ display:none; }
   cursor:pointer;
 }
 .btn:hover{ background:var(--accent-dark); }
+.btn:disabled{ opacity:.55; cursor:default; }
 
 .pronunciation-attribution{
   color:var(--muted);
