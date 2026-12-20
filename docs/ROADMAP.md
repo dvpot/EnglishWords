@@ -14,16 +14,16 @@ Task 002 объединён в `main` коммитом `68f8987bc55afb69ad9b4757
 
 ## Task 003
 
-Активная спецификация: [Telegram Bot, Serverless API, SQLite и хранение прогресса](../codex/tasks/003-telegram-progress.md). PR #3 исправляет R1–R3: delete с expectedGeneration/replay recovery, браузерное localStorage для browser-only режима и видимый privacy notice с точными границами удаления. После локального полного check и Push/PR CI PR возвращается на независимый Review ChatGPT. Личный Telegram Bot/App ID не проверялся; он требуется до удалённого QA, но не блокирует локальную разработку.
+Активная спецификация: [Telegram Bot, Serverless API, SQLite и хранение прогресса](../codex/tasks/003-telegram-progress.md). PR #3 исправляет R1, R1-client, R2 и R3: delete с expectedGeneration и recovery-only cleanup, браузерное localStorage для browser-only режима и видимый privacy notice с точными границами удаления. После локального полного check и Push/PR CI PR возвращается на независимый Review ChatGPT. Личный Telegram Bot/App ID не проверялся; он требуется до удалённого QA, но не блокирует локальную разработку.
 
 Критические свойства хранения:
 
 - Идентичность берётся только из проверенного Serverless `ctx.initData.user.id`.
 - Revision `0` разрешает только первую запись в текущем generation. Повторные rating применяются через условный single-statement SQLite UPSERT с generation/revision compare-and-swap.
-- Сброс требует current `expectedGeneration`. Точный повтор при generation `expected + 1` не делает второй bump и повторяет уборку; больший разрыв даёт conflict. Условный atomic bump fence-ит старые запросы, cleanup удаляет только `generation < current`, поэтому новые записи переживают delayed replay.
-- Cleanup после сбоя возвращает `CLEANUP_PENDING`; повтор исходного запроса убирает старые строки. Скрытые старые строки хранятся до retry или последующего очистительного поколения.
+- Новая очистка требует наблюдавшийся `expectedGeneration`; UI сохраняет исходное значение pending операции отдельно от меняющегося `currentGeneration`. После потери ответа, reload или CLEANUP_PENDING cleanup-only retry использует исходный token, не делает bump и удаляет только `generation < current`. Новые строки активного поколения переживают retry даже если их записали с другого устройства.
+- Cleanup после сбоя возвращает `CLEANUP_PENDING`; устойчивый клиентский marker восстанавливает cleanup-only retry после reload. Если сервер ещё не подтвердил bump, marker сохраняется и не перепривязывается к текущему поколению.
 - `progress_generations` бессрочно хранит технический Telegram numeric ID/generation; endpoint hard-delete отсутствует. UI и `/help` раскрывают, что очистка карточек/оценок не удаляет все связанные персональные данные. См. [privacy notice](PRIVACY.md).
-- Browser-only режим сохраняет прогресс в origin/profile-scoped localStorage без Telegram ID и синхронизации. Переключения на него после ошибки доступного Serverless endpoint нет.
+- Browser-only режим сохраняет прогресс в origin/profile-scoped localStorage без Telegram ID и синхронизации. Он рассчитан на одну активную вкладку: составной read-modify-write не имеет cross-tab CAS, поэтому параллельные вкладки могут перезаписать изменения друг друга. Переключения на browser-only после ошибки доступного Serverless endpoint нет.
 
 ## Отдельные незавершённые animation gates
 

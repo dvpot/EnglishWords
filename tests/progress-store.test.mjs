@@ -205,7 +205,7 @@ test('cleanup failure is recoverable by replaying the same expected generation w
     assert.equal(fenced.generation, 1);
     assert.deepEqual(fenced.entries, []);
     await store.saveReview({ userId: 42, entryId: 'ew-0002', result: 'again', expectedRevision: 0, expectedGeneration: 1, now: now + 2 });
-    assert.deepEqual(await store.clearProgress({ userId: 42, expectedGeneration: 0, now: now + 3 }), {
+    assert.deepEqual(await store.clearProgress({ userId: 42, expectedGeneration: 0, retryCleanupOnly: true, now: now + 3 }), {
       generation: 1,
       deleted: 1,
       alreadyApplied: true,
@@ -216,6 +216,45 @@ test('cleanup failure is recoverable by replaying the same expected generation w
     assert.deepEqual(snapshot.entries.map((row) => row.entryId), ['ew-0002']);
   } finally {
     sqliteAdapter.close();
+  }
+});
+
+test('cleanup-only retry never starts a new delete when its expected generation is still current', async () => {
+  const db = setupDatabase();
+  try {
+    const store = progressStore.createProgressStore(db);
+    const now = 1_800_000_000;
+    await store.saveReview({ userId: 42, entryId: 'ew-0001', result: 'remembered', expectedRevision: 0, expectedGeneration: 0, now });
+    await assert.rejects(
+      store.clearProgress({ userId: 42, expectedGeneration: 0, retryCleanupOnly: true, now: now + 1 }),
+      { code: 'GENERATION_CONFLICT' },
+    );
+    const snapshot = await store.getSnapshot(42, now + 1);
+    assert.equal(snapshot.generation, 0);
+    assert.equal(snapshot.entries.length, 1);
+  } finally {
+    db.close();
+  }
+});
+
+test('cleanup-only retry accepts a later generation but removes only rows below it', async () => {
+  const db = setupDatabase();
+  try {
+    const store = progressStore.createProgressStore(db);
+    const now = 1_800_000_000;
+    await store.saveReview({ userId: 42, entryId: 'ew-0001', result: 'remembered', expectedRevision: 0, expectedGeneration: 0, now });
+    await store.clearProgress({ userId: 42, expectedGeneration: 0, now: now + 1 });
+    await store.saveReview({ userId: 42, entryId: 'ew-0002', result: 'again', expectedRevision: 0, expectedGeneration: 1, now: now + 2 });
+    await store.clearProgress({ userId: 42, expectedGeneration: 1, now: now + 3 });
+    await store.saveReview({ userId: 42, entryId: 'ew-0003', result: 'remembered', expectedRevision: 0, expectedGeneration: 2, now: now + 4 });
+
+    const retry = await store.clearProgress({ userId: 42, expectedGeneration: 0, retryCleanupOnly: true, now: now + 5 });
+    assert.deepEqual(retry, { generation: 2, deleted: 0, alreadyApplied: true });
+    const snapshot = await store.getSnapshot(42, now + 5);
+    assert.equal(snapshot.generation, 2);
+    assert.deepEqual(snapshot.entries.map((row) => row.entryId), ['ew-0003']);
+  } finally {
+    db.close();
   }
 });
 

@@ -78,7 +78,10 @@ export function validateNextInput(input, allowedCategories) {
 export function validateDeleteInput(input) {
   if (!input || typeof input !== 'object' || Array.isArray(input)) throw new ProgressError('INVALID_INPUT');
   const keys = Object.keys(input);
-  if (keys.length !== 1 || keys[0] !== 'expectedGeneration') throw new ProgressError('INVALID_INPUT');
+  if (keys.some((key) => key !== 'expectedGeneration' && key !== 'retryCleanupOnly') || !keys.includes('expectedGeneration')) {
+    throw new ProgressError('INVALID_INPUT');
+  }
   if (!Number.isSafeInteger(input.expectedGeneration) || input.expectedGeneration < 0) throw new ProgressError('INVALID_INPUT');
-  return input.expectedGeneration;
+  if (input.retryCleanupOnly !== undefined && typeof input.retryCleanupOnly !== 'boolean') throw new ProgressError('INVALID_INPUT');
+  return { expectedGeneration: input.expectedGeneration, retryCleanupOnly: input.retryCleanupOnly === true };
 }

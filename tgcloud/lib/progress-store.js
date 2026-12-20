@@ -201,31 +201,40 @@ export function createProgressStore(db) {
     return resultRow;
   }
 
-  async function clearProgress({ userId, expectedGeneration, now = Math.floor(Date.now() / 1000) }) {
+  async function clearProgress({ userId, expectedGeneration, retryCleanupOnly = false, now = Math.floor(Date.now() / 1000) }) {
     assertUserId(userId);
     assertTimestamp(now);
     if (!Number.isSafeInteger(expectedGeneration) || expectedGeneration < 0) throw new ProgressError('INVALID_INPUT');
+    if (typeof retryCleanupOnly !== 'boolean') throw new ProgressError('INVALID_INPUT');
     await ensureGeneration(userId, now);
-    const changed = (await db.run(ADVANCE_GENERATION, {
-      ':user_id': userId,
-      ':expected_generation': expectedGeneration,
-      ':now': now,
-    })).rows?.[0];
     let generation;
-    let alreadyApplied = false;
-    if (changed && Number.isSafeInteger(changed.generation)) {
-      generation = changed.generation;
-    } else {
+    let alreadyApplied = retryCleanupOnly;
+    if (retryCleanupOnly) {
       const current = await db.get(READ_GENERATION, { ':user_id': userId });
       if (!current || !Number.isSafeInteger(current.generation)) throw new ProgressError('STORAGE_ERROR');
-      if (current.generation === expectedGeneration && current.generation >= MAX_SAFE_INTEGER) {
-        throw new ProgressError('GENERATION_LIMIT');
-      }
-      if (expectedGeneration < MAX_SAFE_INTEGER && current.generation === expectedGeneration + 1) {
-        generation = current.generation;
-        alreadyApplied = true;
+      if (current.generation <= expectedGeneration) throw new ProgressError('GENERATION_CONFLICT');
+      generation = current.generation;
+    } else {
+      const changed = (await db.run(ADVANCE_GENERATION, {
+        ':user_id': userId,
+        ':expected_generation': expectedGeneration,
+        ':now': now,
+      })).rows?.[0];
+      alreadyApplied = false;
+      if (changed && Number.isSafeInteger(changed.generation)) {
+        generation = changed.generation;
       } else {
-        throw new ProgressError('GENERATION_CONFLICT');
+        const current = await db.get(READ_GENERATION, { ':user_id': userId });
+        if (!current || !Number.isSafeInteger(current.generation)) throw new ProgressError('STORAGE_ERROR');
+        if (current.generation === expectedGeneration && current.generation >= MAX_SAFE_INTEGER) {
+          throw new ProgressError('GENERATION_LIMIT');
+        }
+        if (expectedGeneration < MAX_SAFE_INTEGER && current.generation === expectedGeneration + 1) {
+          generation = current.generation;
+          alreadyApplied = true;
+        } else {
+          throw new ProgressError('GENERATION_CONFLICT');
+        }
       }
     }
 

@@ -1,6 +1,7 @@
 import { catalog, manifest } from './content.js';
 import { approvedAssetPath, isCurrentImageRequest, pickEntry, toCard } from './engine.js';
 import { createLocalProgressStore } from './local-progress.js';
+import { clearPendingDelete, readPendingDeleteExpectedGeneration, writePendingDelete } from './pending-delete.js';
 import { hasProgressEndpoints, callEndpoint } from './progress-client.js';
 import { initializeTelegram } from './platform.js';
 import { speak, stopSpeech } from './speech.js';
@@ -37,12 +38,23 @@ let loadRequestId = 0;
 const progressMode = hasProgressEndpoints(tg) ? 'telegram' : 'browser';
 let currentGeneration = null;
 let localProgressStore;
+let pendingDeleteExpectedGeneration = null;
+let pendingDeleteStorageError = false;
+let pendingDeleteConflict = false;
+
+if (progressMode === 'telegram') {
+  try {
+    pendingDeleteExpectedGeneration = readPendingDeleteExpectedGeneration(window.localStorage);
+  } catch {
+    pendingDeleteStorageError = true;
+  }
+}
 
 const username = initializeTelegram(tg);
 if (username) $('username').textContent = `Привет, ${username}!`;
 
 privacyNotice.textContent = progressMode === 'telegram'
-  ? 'Приватность: синхронизированный прогресс хранится в SQLite и связан с вашим числовым Telegram ID. Очистка удаляет карточки и оценки, но без срока ограничения сохраняет технические ID и generation для защиты от запоздавших запросов. При сбое старые строки могут оставаться скрытыми до безопасного повтора очистки. Эта команда не удаляет все связанные персональные данные.'
+  ? 'Приватность: синхронизированный прогресс хранится в SQLite и связан с вашим числовым Telegram ID. Очистка удаляет карточки и оценки, но без срока ограничения сохраняет технические ID и generation для защиты от запоздавших запросов. До завершения очистки браузер хранит только expectedGeneration незавершённого запроса, чтобы безопасно восстановить очистку после перезагрузки. При сбое старые строки могут оставаться скрытыми до безопасного повтора очистки. Эта команда не удаляет все связанные персональные данные.'
   : 'Локальный режим: прогресс хранится только в localStorage этого браузерного профиля, не отправляется в Telegram и не синхронизируется между устройствами. Другой человек с доступом к этому профилю может увидеть записи. «Удалить прогресс» удаляет локальную запись.';
 
 if (import.meta.env.MODE === 'draft') {
@@ -67,7 +79,12 @@ function updateControls() {
   rememberedButton.disabled = busy || currentRated || !revealed;
   againButton.disabled = busy || currentRated || !revealed;
   deleteProgressButton.hidden = false;
-  deleteProgressButton.disabled = busy || (progressMode === 'telegram' && !Number.isSafeInteger(currentGeneration));
+  if (progressMode === 'telegram' && pendingDeleteExpectedGeneration !== null) {
+    deleteProgressButton.textContent = pendingDeleteConflict ? 'Удалить актуальный прогресс' : 'Завершить очистку';
+  } else {
+    deleteProgressButton.textContent = 'Удалить прогресс';
+  }
+  deleteProgressButton.disabled = busy || (progressMode === 'telegram' && (pendingDeleteStorageError || !Number.isSafeInteger(currentGeneration)));
   nextButton.disabled = busy || !currentEntry || !canAdvance;
   wordField.setAttribute('aria-disabled', String(!currentEntry));
 }
@@ -240,9 +257,20 @@ async function saveRating(result) {
 
 async function deleteProgress() {
   if (busy) return;
+  if (progressMode === 'telegram' && pendingDeleteStorageError) {
+    setProgressStatus('Не удалось прочитать маркер незавершённой очистки. Запрос не отправлен; очистите повреждённую запись браузера только после проверки состояния прогресса.');
+    return;
+  }
+  const retryCleanupOnly = progressMode === 'telegram'
+    && pendingDeleteExpectedGeneration !== null
+    && !pendingDeleteConflict;
   const confirmation = progressMode === 'browser'
     ? 'Удалить локальный учебный прогресс из этого браузерного профиля? Записи не связаны с Telegram и не синхронизируются.'
-    : 'Очистить карточки и оценки для этого Telegram ID? Технические ID и generation сохранятся без срока ограничения. Повтор после сбоя безопасен; новые записи запоздавший запрос не удалит.';
+    : retryCleanupOnly
+      ? 'Завершить ранее начатую очистку? Будут удалены только строки старше текущего поколения. Активное и более новое поколение останется нетронутым.'
+      : pendingDeleteExpectedGeneration !== null
+        ? 'Предыдущий запрос не подтвердил смену поколения. Начать отдельную очистку актуального прогресса? Это удалит текущие карточки и оценки.'
+        : 'Очистить карточки и оценки для этого Telegram ID? Технические ID и generation сохранятся без срока ограничения. При потере ответа повтор использует исходное поколение и не удалит новые записи.';
   if (!window.confirm(confirmation)) return;
   busy = true;
   updateControls();
@@ -252,11 +280,35 @@ async function deleteProgress() {
       getLocalProgressStore().clearProgress();
       statusAfterLoad = 'Локальная запись прогресса удалена из этого браузерного профиля.';
     } else {
-      const result = await callEndpoint(tg, 'deleteProgress', { expectedGeneration: currentGeneration });
+      const expectedGeneration = retryCleanupOnly ? pendingDeleteExpectedGeneration : currentGeneration;
+      if (!retryCleanupOnly) {
+        try {
+          writePendingDelete(window.localStorage, expectedGeneration);
+          pendingDeleteExpectedGeneration = expectedGeneration;
+          pendingDeleteConflict = false;
+        } catch {
+          pendingDeleteStorageError = pendingDeleteExpectedGeneration === null;
+          setProgressStatus('Маркер безопасного повтора не удалось сохранить. Запрос удаления не отправлен.');
+          return;
+        }
+      }
+      const result = await callEndpoint(tg, 'deleteProgress', {
+        expectedGeneration,
+        retryCleanupOnly,
+      });
       currentGeneration = result.generation;
-      statusAfterLoad = result.alreadyApplied
-        ? 'Предыдущая очистка уже применена. Новые записи сохранены; удалены только старые строки.'
-        : 'Карточки и оценки очищены. Технические ID и generation сохранены.';
+      try {
+        clearPendingDelete(window.localStorage);
+        pendingDeleteExpectedGeneration = null;
+        pendingDeleteConflict = false;
+      } catch {
+        // A remaining marker can only trigger cleanup-only retries, which preserve the active generation.
+      }
+      statusAfterLoad = pendingDeleteExpectedGeneration !== null
+        ? 'Очистка завершена, но маркер повтора не удалось убрать. Следующий повтор затронет только старые строки.'
+        : result.alreadyApplied
+          ? 'Предыдущая очистка завершена. Новые записи сохранены; удалены только старые строки.'
+          : 'Карточки и оценки очищены. Технические ID и generation сохранены.';
     }
     busy = false;
     await loadNextWord(statusAfterLoad);
@@ -265,15 +317,23 @@ async function deleteProgress() {
       try {
         const snapshot = await callEndpoint(tg, 'getProgress', {});
         currentGeneration = snapshot.generation;
+        if (pendingDeleteExpectedGeneration !== null && currentGeneration <= pendingDeleteExpectedGeneration) {
+          pendingDeleteConflict = true;
+          busy = false;
+          await loadNextWord('Сервер пока не подтверждает сдвиг поколения. Исходный маркер сохранён; повтор не удалял прогресс. Можно отдельно подтвердить новую очистку.');
+          return;
+        }
         busy = false;
-        await loadNextWord('Поколение изменилось в другом запросе. Загружено актуальное состояние; повторите удаление при необходимости.');
+        await loadNextWord('Поколение изменилось в другом запросе. Исходный маркер сохранён; можно безопасно завершить старую очистку или отдельно подтвердить новую.');
         return;
       } catch {
         // Keep the conflict visible if a fresh authenticated snapshot is unavailable.
       }
     }
-    if (progressMode === 'telegram' && error?.code !== 'CLEANUP_PENDING' && error?.code !== 'GENERATION_CONFLICT') {
-      setProgressStatus('Ответ на удаление не подтверждён. Повторите запрос с тем же generation: он безопасен и не удалит более новые записи.');
+    if (progressMode === 'telegram' && error?.code !== 'GENERATION_CONFLICT') {
+      setProgressStatus(error?.code === 'CLEANUP_PENDING'
+        ? 'Поколение уже сменено, но очистка старых строк не завершена. Исходное поколение сохранено; безопасно завершите очистку.'
+        : 'Ответ на удаление не подтверждён. Исходное поколение сохранено; безопасный повтор не удалит более новые записи.');
     } else {
       setProgressStatus(errorStatus(error));
     }
@@ -322,9 +382,14 @@ async function startApp() {
     setProgressStatus(progressMode === 'browser'
       ? `Локальный прогресс: изучено ${snapshot.summary.reviewed} из ${snapshot.summary.total}; повторить сейчас: ${snapshot.summary.due}.`
       : `Прогресс Telegram: изучено ${snapshot.summary.reviewed} из ${snapshot.summary.total}; повторить сейчас: ${snapshot.summary.due}.`);
+    if (pendingDeleteStorageError) {
+      setProgressStatus('Не удалось прочитать или проверить маркер незавершённой очистки. Запрос удаления заблокирован до восстановления состояния в этом браузере.');
+    }
     await loadNextWord();
   } catch (error) {
-    setProgressStatus(errorStatus(error));
+    setProgressStatus(pendingDeleteStorageError
+      ? 'Не удалось прочитать или проверить маркер незавершённой очистки. Запрос удаления заблокирован до восстановления состояния в этом браузере.'
+      : errorStatus(error));
     renderLocalCard(null);
   }
 }

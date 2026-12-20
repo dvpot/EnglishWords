@@ -30,9 +30,9 @@ Revision первой записи равна 1; клиент отправляе
 
 Устаревший запрос получает стабильный `REVISION_CONFLICT`, без изменения counters. `saveReview` полностью вычисляет SRS v1 внутри этой атомарной команды; серверное время задаёт `due_at`.
 
-`deleteProgress` принимает обязательный `expectedGeneration`. Одно условное `UPDATE progress_generations ... WHERE generation = :expectedGeneration RETURNING` линеаризует очистку и блокирует все запросы прежнего поколения. Повтор этого же запроса, если текущее поколение ровно на единицу больше ожидаемого, является replay: повторно не увеличивает generation и удаляет только строки с меньшим поколением. Поэтому ответ, потерянный после commit, можно безопасно повторить; новые записи текущего поколения останутся. Если generation ушёл дальше, возвращается `GENERATION_CONFLICT`, затем UI перечитывает актуальное поколение.
+`deleteProgress` принимает обязательный `expectedGeneration`. Одно условное `UPDATE progress_generations ... WHERE generation = :expectedGeneration RETURNING` линеаризует очистку и блокирует все запросы прежнего поколения. UI до запроса сохраняет исходное поколение pending операции отдельно от `currentGeneration`. После CLEANUP_PENDING, потери ответа или reload он передаёт исходный токен с `retryCleanupOnly: true`. Эта ветка не увеличивает generation, требует `current > expected` и повторяет только удаление строк ниже текущего generation. Она сохраняет активные строки даже если с момента исходного запроса было несколько поколений. Если сдвиг поколения ещё не виден, исходный маркер не заменяется текущим generation; новое удаление требует отдельного подтверждения.
 
-Физическая очистка — отдельный `DELETE` с условием `generation < current`. При ошибке он не отменяет fence: endpoint сообщает `CLEANUP_PENDING`, старые строки остаются недоступными в snapshot, а replay с исходным `expectedGeneration` повторяет только уборку. Новая оценка после fence не удаляется. Для дополнительной очистки после позднего сбоя будущий запрос с актуальным generation удаляет все более ранние строки.
+Физическая очистка — отдельный `DELETE` с условием `generation < current`. При ошибке он не отменяет fence: endpoint сообщает `CLEANUP_PENDING`, старые строки остаются недоступными в snapshot. Cleanup-only retry с исходным `expectedGeneration` повторяет только уборку; новая оценка после fence не удаляется. Для дополнительной очистки после позднего сбоя будущий запрос с актуальным generation удаляет все более ранние строки.
 
 В `progress_generations` бессрочно остаётся Telegram numeric ID и generation; отдельного hard-delete endpoint сейчас нет. Privacy note в приложении и `/help` прямо говорят, что удаление карточек/оценок не удаляет все связанные персональные данные. Срок хранения скрытых старых SQLite-строк после ошибки cleanup не ограничен до повторного cleanup. Полные требования см. в [privacy notice](PRIVACY.md).
 
@@ -41,6 +41,8 @@ Revision первой записи равна 1; клиент отправляе
 Тесты находятся вне `tgcloud/`. `node:sqlite` прогоняет те же raw SQLite statements, что вызывает `sdk/db`, включая concurrent insert/update/delete, safe delete replay, lost response, failed-cleanup retry, delete/recreate ABA и гонку уборки. Browser QA отдельно мокирует Telegram endpoints и проверяет recovery без удалённой платформы, а browser-only flow — local save, reload, изоляцию профилей и локальное удаление.
 
 `npm run build:release` только создаёт и проверяет локальный payload. `tgcloud push`, remote `tgcloud migrate`, `tgcloud run`, webhook changes, Release, Deploy и Telegram publication не выполняются без отдельного разрешения владельца.
+
+Browser-only SRS использует `localStorage` и рассчитан на одну активную вкладку. Отдельные методы Storage синхронны, но составной read-modify-write не является межвкладочной транзакцией или compare-and-swap; параллельные вкладки одного origin могут перезаписать изменения друг друга. UI не координирует такие записи через `storage` event или locks. Для конкурентной работы предусмотрен Telegram/SQLite mode ([WHATWG HTML Standard](https://html.spec.whatwg.org/multipage/webstorage.html#the-localstorage-attribute)).
 
 ## Версии
 

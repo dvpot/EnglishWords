@@ -6,7 +6,7 @@
 
 Task 002 завершён и объединён в `main` коммитом `68f8987bc55afb69ad9b475723bb6d839cd4f3ed`. Все 150/150 карточек и иллюстраций приняты; итоговый B14 Review — ACCEPT 9/9 ([PR #2 comment 7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814)).
 
-Task 003 активирован владельцем на ветке `task/003-telegram-progress`; SRS v1 утверждён. Реализованы `/start` и `/help`, Mini App endpoints, SQLite прогресс и локальный browser-only прогресс; PR #3 проходит исправления Review R1–R3. Реальные Telegram ID, приложение и база не подключались.
+Task 003 активирован владельцем на ветке `task/003-telegram-progress`; SRS v1 утверждён. Реализованы `/start` и `/help`, Mini App endpoints, SQLite прогресс и локальный browser-only прогресс. Клиент сохраняет исходное generation незавершённой очистки для safe retry после CLEANUP_PENDING, потери ответа и reload; подробности и ограничения вкладок описаны в [Task 003](codex/tasks/003-telegram-progress.md) и [privacy notice](docs/PRIVACY.md). PR #3 готовится к итоговому независимому Review. Реальные Telegram ID, приложение и база не подключались.
 
 Остатки анимаций остаются отдельной работой: SVG `ew-0040`/`ew-0133` ещё не проигрываются в Mini App; B11 Animated WebP `fast/slow` не импортированы и требуют отдельной схемы, валидатора и runtime. Task 003 их не меняет.
 

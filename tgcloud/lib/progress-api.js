@@ -71,9 +71,9 @@ export function createProgressApi({ store, entries, now = () => Math.floor(Date.
   }
 
   async function deleteProgress(input, ctx) {
-    const expectedGeneration = validateDeleteInput(input);
+    const { expectedGeneration, retryCleanupOnly } = validateDeleteInput(input);
     const userId = requireTelegramUserId(ctx);
-    return store.clearProgress({ userId, expectedGeneration, now: now() });
+    return store.clearProgress({ userId, expectedGeneration, retryCleanupOnly, now: now() });
   }
 
   return Object.freeze({ getProgress, getNextEntry, saveReview, deleteProgress });

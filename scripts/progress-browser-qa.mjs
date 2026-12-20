@@ -39,18 +39,30 @@ try {
   const errors = [];
   await page.route('https://telegram.org/js/telegram-web-app.js', (route) => route.fulfill({ status: 200, body: '' }));
   await page.addInitScript(() => {
-    const rows = new Map();
-    const calls = [];
-    let generation = 0;
+    const statePrefix = 'ew-progress-qa:';
+    let restored = {};
+    try {
+      if (window.name.startsWith(statePrefix)) restored = JSON.parse(window.name.slice(statePrefix.length));
+    } catch {
+      restored = {};
+    }
+    const rows = new Map(Array.isArray(restored.rows) ? restored.rows : []);
+    const calls = Array.isArray(restored.calls) ? restored.calls : [];
+    let generation = Number.isSafeInteger(restored.generation) ? restored.generation : 0;
     let forceConflict = false;
     let forceFailure = false;
     let failDeleteAfterAdvance = false;
+    let loseDeleteResponseAfterAdvance = false;
     const failInitialProgressRead = new URL(location.href).searchParams.has('fail-serverless');
+    function persist() {
+      window.name = `${statePrefix}${JSON.stringify({ generation, rows: [...rows.entries()], calls })}`;
+    }
     window.__progressMock = {
       calls,
       setConflict() { forceConflict = true; },
       setFailure() { forceFailure = true; },
       setDeleteFailureAfterAdvance() { failDeleteAfterAdvance = true; },
+      setDeleteResponseLostAfterAdvance() { loseDeleteResponseAfterAdvance = true; },
       seedProgress(entryId, result) {
         rows.set(entryId, {
           entryId,
@@ -62,6 +74,7 @@ try {
           againCount: result === 'again' ? 1 : 0,
           lastResult: result,
         });
+        persist();
       },
       get rows() { return [...rows.values()]; },
       get generation() { return generation; },
@@ -73,12 +86,13 @@ try {
         Serverless: {
           call(name, input, callback) {
             calls.push({ name, input });
+            persist();
             if (name === 'getProgress') {
               if (failInitialProgressRead) {
                 callback({ type: 'ENDPOINT_ERROR', parameters: { code: 'STORAGE_ERROR' } });
                 return;
               }
-              const entries = [...rows.values()];
+              const entries = [...rows.values()].filter((row) => row.generation === generation);
               callback(null, { generation, entries, summary: { reviewed: entries.length, due: 0, new: 150 - entries.length, total: 150 } });
               return;
             }
@@ -116,13 +130,18 @@ try {
               return;
             }
             if (name === 'deleteProgress') {
-              if (input.expectedGeneration === generation) generation += 1;
-              else if (input.expectedGeneration === generation - 1) {
-                // Safe replay: cleanup rows older than the current generation only.
-              } else {
+              if (input.retryCleanupOnly) {
+                if (input.expectedGeneration >= generation) {
+                  callback({ type: 'ENDPOINT_ERROR', parameters: { code: 'GENERATION_CONFLICT' } });
+                  return;
+                }
+              } else if (input.expectedGeneration === generation) {
+                generation += 1;
+              } else if (input.expectedGeneration !== generation - 1) {
                 callback({ type: 'ENDPOINT_ERROR', parameters: { code: 'GENERATION_CONFLICT' } });
                 return;
               }
+              persist();
               if (failDeleteAfterAdvance) {
                 failDeleteAfterAdvance = false;
                 callback({ type: 'ENDPOINT_ERROR', parameters: { code: 'CLEANUP_PENDING' } });
@@ -130,6 +149,12 @@ try {
               }
               const oldRows = [...rows.entries()].filter(([, row]) => row.generation < generation);
               for (const [entryId] of oldRows) rows.delete(entryId);
+              persist();
+              if (loseDeleteResponseAfterAdvance) {
+                loseDeleteResponseAfterAdvance = false;
+                callback({ type: 'INTERNAL' });
+                return;
+              }
               callback(null, { generation, deleted: oldRows.length, alreadyApplied: input.expectedGeneration < generation });
               return;
             }
@@ -165,15 +190,43 @@ try {
   });
   await page.locator('#deleteProgressBtn').click();
   await page.waitForFunction(() => window.__progressMock.generation === 1);
-  assert.match(await page.locator('#progressStatus').textContent(), /повторите удаление/i);
+  assert.match(await page.locator('#progressStatus').textContent(), /исходное поколение сохранено/i);
+  assert.equal(await page.locator('#deleteProgressBtn').textContent(), 'Завершить очистку');
+  await page.reload({ waitUntil: 'networkidle' });
+  await page.locator('#deleteProgressBtn').waitFor({ state: 'visible' });
+  await page.waitForFunction(() => window.__progressMock.generation === 1);
+  assert.equal(await page.locator('#deleteProgressBtn').textContent(), 'Завершить очистку', 'reload must restore cleanup-only state');
+  // Simulate a review saved by a second device after the generation bump and before cleanup retry.
   await page.evaluate(() => window.__progressMock.seedProgress('ew-0002', 'again'));
-  page.once('dialog', async (dialog) => { await dialog.accept(); });
+  page.once('dialog', async (dialog) => {
+    assert.match(dialog.message(), /завершить ранее начатую очистку/i);
+    await dialog.accept();
+  });
   await page.locator('#deleteProgressBtn').click();
   await page.waitForFunction(() => window.__progressMock.rows.some((row) => row.entryId === 'ew-0002' && row.generation === 1));
-  assert.match(await page.locator('#progressStatus').textContent(), /уже применена.*новые записи сохранены/i);
+  assert.match(await page.locator('#progressStatus').textContent(), /предыдущая очистка завершена.*новые записи сохранены/i);
   const deleteCalls = await page.evaluate(() => window.__progressMock.calls.filter((call) => call.name === 'deleteProgress'));
-  assert.deepEqual(deleteCalls.map((call) => call.input.expectedGeneration), [0, 0]);
+  assert.deepEqual(deleteCalls.map((call) => [call.input.expectedGeneration, call.input.retryCleanupOnly]), [[0, false], [0, true]]);
   await page.waitForFunction((lemma) => document.querySelector('#wordText')?.textContent === lemma, sourceCatalog.entries[0].lemma);
+
+  await page.evaluate(() => window.__progressMock.setDeleteResponseLostAfterAdvance());
+  page.once('dialog', async (dialog) => { await dialog.accept(); });
+  await page.locator('#deleteProgressBtn').click();
+  await page.waitForFunction(() => window.__progressMock.generation === 2);
+  assert.match(await page.locator('#progressStatus').textContent(), /исходное поколение сохранено/i);
+  assert.equal(await page.locator('#deleteProgressBtn').textContent(), 'Завершить очистку');
+  await page.reload({ waitUntil: 'networkidle' });
+  await page.waitForFunction(() => window.__progressMock.generation === 2);
+  // A second device creates a row in generation 2 after the successful delete whose response was lost.
+  await page.evaluate(() => window.__progressMock.seedProgress('ew-0003', 'remembered'));
+  page.once('dialog', async (dialog) => { await dialog.accept(); });
+  await page.locator('#deleteProgressBtn').click();
+  await page.waitForFunction(() => window.__progressMock.rows.some((row) => row.entryId === 'ew-0003' && row.generation === 2));
+  const allDeleteCalls = await page.evaluate(() => window.__progressMock.calls.filter((call) => call.name === 'deleteProgress'));
+  assert.deepEqual(allDeleteCalls.map((call) => [call.input.expectedGeneration, call.input.retryCleanupOnly]), [
+    [0, false], [0, true], [1, false], [1, true],
+  ]);
+
   await page.evaluate(() => window.__progressMock.setFailure());
   await page.locator('#wordField').click();
   await page.locator('#rememberedBtn').click();
@@ -243,7 +296,7 @@ try {
   assert.deepEqual(errors, []);
   await browserOnly.close();
 
-  console.log('Progress browser QA passed: Telegram CAS/reset replay, privacy disclosure, local save/reload/isolation/delete, and no local fallback on Telegram errors.');
+  console.log('Progress browser QA passed: Telegram CAS, CLEANUP_PENDING and lost-response retries after reload, second-device progress preservation, browser local save/reload/isolation/delete, privacy disclosure, and no local fallback on Telegram errors.');
 } finally {
   if (browser) await browser.close();
   if (server.exitCode === null) {
