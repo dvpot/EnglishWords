@@ -30,7 +30,8 @@ test('/help explains where to remove progress and accepts addressed commands', a
   const handler = botHandler.createMessageHandler(api);
   await handler({ chat: { id: 42, type: 'private' }, text: '/help@EnglishWordsBot' });
 
-  assert.match(api.sent[0].text, /Удалить прогресс/);
+  assert.match(api.sent[0].text, /технические Telegram ID и generation остаются/i);
+  assert.match(api.sent[0].text, /не полное удаление всех персональных данных/i);
   assert.equal(api.sent[0].reply_markup.inline_keyboard[0][0].url, 'https://t.me/EnglishWordsBot?startapp');
 });
 

@@ -1,4 +1,4 @@
-import { chooseNextEntry, ProgressError, requireTelegramUserId, validateNextInput, validateReviewInput } from './progress-domain.js';
+import { chooseNextEntry, ProgressError, requireTelegramUserId, validateDeleteInput, validateNextInput, validateReviewInput } from './progress-domain.js';
 
 function validateEmptyInput(input) {
   if (!input || typeof input !== 'object' || Array.isArray(input) || Object.keys(input).length !== 0) {
@@ -71,9 +71,9 @@ export function createProgressApi({ store, entries, now = () => Math.floor(Date.
   }
 
   async function deleteProgress(input, ctx) {
-    validateEmptyInput(input);
+    const expectedGeneration = validateDeleteInput(input);
     const userId = requireTelegramUserId(ctx);
-    return store.clearProgress(userId, now());
+    return store.clearProgress({ userId, expectedGeneration, now: now() });
   }
 
   return Object.freeze({ getProgress, getNextEntry, saveReview, deleteProgress });

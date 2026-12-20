@@ -68,6 +68,16 @@ body{
   font-size:13px;
   line-height:1.4;
 }
+.privacy-notice{
+  margin:0;
+  padding:10px 12px;
+  border-left:3px solid #7b8794;
+  border-radius:6px;
+  background:#f5f7f9;
+  color:#46515c;
+  font-size:12px;
+  line-height:1.45;
+}
 .rating-actions{
   display:grid;
   grid-template-columns:1fr 1fr;

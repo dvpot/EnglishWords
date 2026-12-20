@@ -133,7 +133,9 @@ const UPSERT_REVIEW = `
 const ADVANCE_GENERATION = `
   UPDATE progress_generations
   SET generation = generation + 1, updated_at = :now
-  WHERE user_id = :user_id AND generation < ${MAX_SAFE_INTEGER}
+  WHERE user_id = :user_id
+    AND generation = :expected_generation
+    AND generation < ${MAX_SAFE_INTEGER}
   RETURNING generation`;
 
 const DELETE_OLD_PROGRESS = `
@@ -199,15 +201,44 @@ export function createProgressStore(db) {
     return resultRow;
   }
 
-  async function clearProgress(userId, now = Math.floor(Date.now() / 1000)) {
+  async function clearProgress({ userId, expectedGeneration, now = Math.floor(Date.now() / 1000) }) {
+    assertUserId(userId);
+    assertTimestamp(now);
+    if (!Number.isSafeInteger(expectedGeneration) || expectedGeneration < 0) throw new ProgressError('INVALID_INPUT');
     await ensureGeneration(userId, now);
-    const changed = (await db.run(ADVANCE_GENERATION, aliases(userId, now))).rows?.[0];
-    if (!changed || !Number.isSafeInteger(changed.generation)) throw new ProgressError('GENERATION_LIMIT');
-    const removed = await db.run(DELETE_OLD_PROGRESS, {
+    const changed = (await db.run(ADVANCE_GENERATION, {
       ':user_id': userId,
-      ':generation': changed.generation,
-    });
-    return { generation: changed.generation, deleted: removed.rowsAffected };
+      ':expected_generation': expectedGeneration,
+      ':now': now,
+    })).rows?.[0];
+    let generation;
+    let alreadyApplied = false;
+    if (changed && Number.isSafeInteger(changed.generation)) {
+      generation = changed.generation;
+    } else {
+      const current = await db.get(READ_GENERATION, { ':user_id': userId });
+      if (!current || !Number.isSafeInteger(current.generation)) throw new ProgressError('STORAGE_ERROR');
+      if (current.generation === expectedGeneration && current.generation >= MAX_SAFE_INTEGER) {
+        throw new ProgressError('GENERATION_LIMIT');
+      }
+      if (expectedGeneration < MAX_SAFE_INTEGER && current.generation === expectedGeneration + 1) {
+        generation = current.generation;
+        alreadyApplied = true;
+      } else {
+        throw new ProgressError('GENERATION_CONFLICT');
+      }
+    }
+
+    let removed;
+    try {
+      removed = await db.run(DELETE_OLD_PROGRESS, {
+        ':user_id': userId,
+        ':generation': generation,
+      });
+    } catch {
+      throw new ProgressError('CLEANUP_PENDING');
+    }
+    return { generation, deleted: removed.rowsAffected, alreadyApplied };
   }
 
   return Object.freeze({ getSnapshot, saveReview, clearProgress });

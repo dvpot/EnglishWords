@@ -74,3 +74,11 @@ export function validateNextInput(input, allowedCategories) {
   if (input.category !== undefined && !allowedCategories.has(input.category)) throw new ProgressError('INVALID_INPUT');
   return input.category === undefined ? {} : { category: input.category };
 }
+
+export function validateDeleteInput(input) {
+  if (!input || typeof input !== 'object' || Array.isArray(input)) throw new ProgressError('INVALID_INPUT');
+  const keys = Object.keys(input);
+  if (keys.length !== 1 || keys[0] !== 'expectedGeneration') throw new ProgressError('INVALID_INPUT');
+  if (!Number.isSafeInteger(input.expectedGeneration) || input.expectedGeneration < 0) throw new ProgressError('INVALID_INPUT');
+  return input.expectedGeneration;
+}

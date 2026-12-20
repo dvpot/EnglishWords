@@ -124,29 +124,98 @@ test('SQLite schedule follows every approved SRS v1 interval and resets the reme
   }
 });
 
-test('clear physically removes old progress, advances generation and rejects a stale request after recreation', async () => {
+test('clear requires an expected generation and a delayed replay cannot clear progress created afterward', async () => {
   const db = setupDatabase();
   try {
     const store = progressStore.createProgressStore(db);
     const now = 1_800_000_000;
     await store.saveReview({ userId: 42, entryId: 'ew-0001', result: 'remembered', expectedRevision: 0, expectedGeneration: 0, now });
-    const clearResult = await store.clearProgress(42, now + 1);
-    assert.deepEqual(clearResult, { generation: 1, deleted: 1 });
+    const clearResult = await store.clearProgress({ userId: 42, expectedGeneration: 0, now: now + 1 });
+    assert.deepEqual(clearResult, { generation: 1, deleted: 1, alreadyApplied: false });
     assert.deepEqual((await store.getSnapshot(42, now + 1)).entries, []);
 
     await store.saveReview({ userId: 42, entryId: 'ew-0001', result: 'again', expectedRevision: 0, expectedGeneration: 1, now: now + 2 });
-    await assert.rejects(
-      store.saveReview({ userId: 42, entryId: 'ew-0001', result: 'remembered', expectedRevision: 1, expectedGeneration: 0, now: now + 3 }),
-      { code: 'REVISION_CONFLICT' },
-    );
+    const delayedReplay = await store.clearProgress({ userId: 42, expectedGeneration: 0, now: now + 3 });
+    assert.deepEqual(delayedReplay, { generation: 1, deleted: 0, alreadyApplied: true });
 
     const snapshot = await store.getSnapshot(42, now + 3);
     assert.equal(snapshot.generation, 1);
     assert.equal(snapshot.entries.length, 1);
     assert.equal(snapshot.entries[0].lastResult, 'again');
     assert.equal(snapshot.entries[0].revision, 1);
+    await assert.rejects(
+      store.saveReview({ userId: 42, entryId: 'ew-0002', result: 'remembered', expectedRevision: 0, expectedGeneration: 0, now: now + 3 }),
+      { code: 'REVISION_CONFLICT' },
+    );
+
+    assert.deepEqual(await store.clearProgress({ userId: 42, expectedGeneration: 0, now: now + 4 }), {
+      generation: 1,
+      deleted: 0,
+      alreadyApplied: true,
+    });
+    const deliberateSecondClear = await store.clearProgress({ userId: 42, expectedGeneration: 1, now: now + 5 });
+    assert.deepEqual(deliberateSecondClear, { generation: 2, deleted: 1, alreadyApplied: false });
+    assert.deepEqual((await store.getSnapshot(42, now + 5)).entries, []);
+    await assert.rejects(store.clearProgress({ userId: 42, expectedGeneration: 0, now: now + 6 }), { code: 'GENERATION_CONFLICT' });
   } finally {
     db.close();
+  }
+});
+
+test('concurrent deletes with the same expected generation coalesce without advancing twice', async () => {
+  const db = setupDatabase();
+  try {
+    const store = progressStore.createProgressStore(db);
+    const now = 1_800_000_000;
+    await store.saveReview({ userId: 42, entryId: 'ew-0001', result: 'remembered', expectedRevision: 0, expectedGeneration: 0, now });
+    const input = { userId: 42, expectedGeneration: 0, now: now + 1 };
+    const results = await Promise.all([store.clearProgress(input), store.clearProgress(input)]);
+    assert.deepEqual(results.map((result) => result.generation), [1, 1]);
+    assert.equal(results.filter((result) => result.alreadyApplied).length, 1);
+    assert.deepEqual((await store.getSnapshot(42, now + 1)).entries, []);
+  } finally {
+    db.close();
+  }
+});
+
+test('cleanup failure is recoverable by replaying the same expected generation without deleting new rows', async () => {
+  const sqliteAdapter = setupDatabase();
+  let failCleanup = true;
+  const db = {
+    ...sqliteAdapter,
+    async run(query, params = {}) {
+      if (/^\s*DELETE FROM user_progress\b/i.test(query) && failCleanup) {
+        failCleanup = false;
+        throw new Error('simulated cleanup outage');
+      }
+      return sqliteAdapter.run(query, params);
+    },
+  };
+
+  try {
+    const store = progressStore.createProgressStore(db);
+    const now = 1_800_000_000;
+    await store.saveReview({ userId: 42, entryId: 'ew-0001', result: 'remembered', expectedRevision: 0, expectedGeneration: 0, now });
+    await assert.rejects(
+      store.clearProgress({ userId: 42, expectedGeneration: 0, now: now + 1 }),
+      { code: 'CLEANUP_PENDING' },
+    );
+
+    const fenced = await store.getSnapshot(42, now + 1);
+    assert.equal(fenced.generation, 1);
+    assert.deepEqual(fenced.entries, []);
+    await store.saveReview({ userId: 42, entryId: 'ew-0002', result: 'again', expectedRevision: 0, expectedGeneration: 1, now: now + 2 });
+    assert.deepEqual(await store.clearProgress({ userId: 42, expectedGeneration: 0, now: now + 3 }), {
+      generation: 1,
+      deleted: 1,
+      alreadyApplied: true,
+    });
+
+    const snapshot = await store.getSnapshot(42, now + 3);
+    assert.equal(snapshot.generation, 1);
+    assert.deepEqual(snapshot.entries.map((row) => row.entryId), ['ew-0002']);
+  } finally {
+    sqliteAdapter.close();
   }
 });
 
@@ -171,8 +240,12 @@ test('cleanup after the generation bump preserves a rating created in the new ge
     const store = progressStore.createProgressStore(db);
     const now = 1_800_000_000;
     await store.saveReview({ userId: 42, entryId: 'ew-0001', result: 'remembered', expectedRevision: 0, expectedGeneration: 0, now });
-    const clearing = store.clearProgress(42, now + 1);
+    const clearing = store.clearProgress({ userId: 42, expectedGeneration: 0, now: now + 1 });
     await cleanupReached;
+    await assert.rejects(
+      store.saveReview({ userId: 42, entryId: 'ew-0002', result: 'remembered', expectedRevision: 0, expectedGeneration: 0, now: now + 2 }),
+      { code: 'REVISION_CONFLICT' },
+    );
     await store.saveReview({ userId: 42, entryId: 'ew-0001', result: 'again', expectedRevision: 0, expectedGeneration: 1, now: now + 2 });
     continueCleanup();
     await clearing;
@@ -184,7 +257,7 @@ test('cleanup after the generation bump preserves a rating created in the new ge
     assert.equal(snapshot.entries[0].revision, 1);
     assert.equal(snapshot.entries[0].reviewCount, 1);
     assert.equal(snapshot.entries[0].againCount, 1);
-    assert.deepEqual(await store.clearProgress(42, now + 4), { generation: 2, deleted: 1 });
+    assert.deepEqual(await store.clearProgress({ userId: 42, expectedGeneration: 1, now: now + 4 }), { generation: 2, deleted: 1, alreadyApplied: false });
     assert.deepEqual((await store.getSnapshot(42, now + 4)).entries, []);
   } finally {
     continueCleanup();

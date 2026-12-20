@@ -15,7 +15,8 @@ Task 003 не меняет каталог, manifest, изображения и I
 - `/start` и `/help` обрабатываются только в приватном чате. Launch link формируется как Telegram Main Mini App deep link `https://t.me/<botusername>?startapp` из `api.getMe()`; его открытие требует, чтобы Main Mini App был настроен в BotFather. Bot/App ID и удалённая конфигурация ещё не проверялись.
 - Mini App вызывает `getProgress`, `getNextEntry`, `saveReview` и `deleteProgress` через официальный `Telegram.WebApp.Serverless.call`.
 - Serverless сам проверяет Mini App init data; endpoint дополнительно требует безопасный numeric `ctx.initData.user.id`. Клиент не отправляет Telegram ID и не авторизуется через `initDataUnsafe`.
-- До раскрытия ответа кнопки самооценки скрыты. Если endpoint недоступен, приложение показывает, что браузерный прогресс не сохраняется; отложенной offline очереди нет.
+- До раскрытия ответа кнопки самооценки скрыты. Если Telegram Serverless API отсутствует, browser-only режим сохраняет прогресс в локальном `localStorage`. При ошибке доступного Telegram endpoint приложение не переключается на локальный режим и не создаёт несинхронизированную копию.
+- Browser-only записи принадлежат origin и профилю браузера, не связаны с Telegram user и не синхронизируются; пользователи с доступом к общему профилю видят одну локальную копию. Изоляция между разными профилями — зона хранения браузера.
 
 ## SQLite-прогресс и конкурентность
 
@@ -29,11 +30,15 @@ Revision первой записи равна 1; клиент отправляе
 
 Устаревший запрос получает стабильный `REVISION_CONFLICT`, без изменения counters. `saveReview` полностью вычисляет SRS v1 внутри этой атомарной команды; серверное время задаёт `due_at`.
 
-Сброс линейризуется единственным `UPDATE progress_generations ... RETURNING`, который сразу меняет поколение и блокирует все запоздавшие запросы. Затем отдельный `DELETE` убирает только предыдущие поколения. Он может удалить физические строки старого поколения, но не затронуть новую оценку, созданную после смены поколения. Остаётся технический generation row с Telegram ID; этот факт показан в подтверждении удаления и должен быть учтён в итоговом privacy notice. Удаление повторяемо и ограничено одним пользователем.
+`deleteProgress` принимает обязательный `expectedGeneration`. Одно условное `UPDATE progress_generations ... WHERE generation = :expectedGeneration RETURNING` линеаризует очистку и блокирует все запросы прежнего поколения. Повтор этого же запроса, если текущее поколение ровно на единицу больше ожидаемого, является replay: повторно не увеличивает generation и удаляет только строки с меньшим поколением. Поэтому ответ, потерянный после commit, можно безопасно повторить; новые записи текущего поколения останутся. Если generation ушёл дальше, возвращается `GENERATION_CONFLICT`, затем UI перечитывает актуальное поколение.
+
+Физическая очистка — отдельный `DELETE` с условием `generation < current`. При ошибке он не отменяет fence: endpoint сообщает `CLEANUP_PENDING`, старые строки остаются недоступными в snapshot, а replay с исходным `expectedGeneration` повторяет только уборку. Новая оценка после fence не удаляется. Для дополнительной очистки после позднего сбоя будущий запрос с актуальным generation удаляет все более ранние строки.
+
+В `progress_generations` бессрочно остаётся Telegram numeric ID и generation; отдельного hard-delete endpoint сейчас нет. Privacy note в приложении и `/help` прямо говорят, что удаление карточек/оценок не удаляет все связанные персональные данные. Срок хранения скрытых старых SQLite-строк после ошибки cleanup не ограничен до повторного cleanup. Полные требования см. в [privacy notice](PRIVACY.md).
 
 ## Проверки и границы внешней среды
 
-Тесты находятся вне `tgcloud/`. `node:sqlite` прогоняет те же raw SQLite statements, что вызывает `sdk/db`, включая concurrent insert/update, delete/recreate ABA и гонку уборки. Browser QA мокирует Telegram endpoints и проверяет reveal, save, conflict, delete и browser-only fallback. Module validator блокирует Node.js APIs, package imports и некорректное расположение runtime modules.
+Тесты находятся вне `tgcloud/`. `node:sqlite` прогоняет те же raw SQLite statements, что вызывает `sdk/db`, включая concurrent insert/update/delete, safe delete replay, lost response, failed-cleanup retry, delete/recreate ABA и гонку уборки. Browser QA отдельно мокирует Telegram endpoints и проверяет recovery без удалённой платформы, а browser-only flow — local save, reload, изоляцию профилей и локальное удаление.
 
 `npm run build:release` только создаёт и проверяет локальный payload. `tgcloud push`, remote `tgcloud migrate`, `tgcloud run`, webhook changes, Release, Deploy и Telegram publication не выполняются без отдельного разрешения владельца.
 

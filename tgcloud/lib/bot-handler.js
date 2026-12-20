@@ -23,7 +23,7 @@ export function createMessageHandler(api) {
     const helpText = `${appLink
       ? 'Откройте EnglishWords кнопкой ниже или через меню бота. '
       : 'Откройте EnglishWords через профиль или меню бота. '
-    }После занятия удалите учебный прогресс кнопкой «Удалить прогресс» в мини-приложении.`;
+    }Кнопка очистки удаляет карточки и оценки. Для защиты от запоздавших запросов технические Telegram ID и generation остаются; это не полное удаление всех персональных данных.`;
     const reply = {
       chat_id: message.chat.id,
       text: command === 'help' ? helpText : startText,

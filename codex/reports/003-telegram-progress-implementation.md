@@ -1,34 +1,47 @@
-# Task 003 — отчёт реализации Telegram-прогресса
+# Task 003 — отчёт исправлений Review R1–R3
 
-**Статус:** реализация и локальные проверки завершены; PR открыт для независимого Review ChatGPT. Task 003 активен. Merge, миграция удалённой БД, публикация Telegram, Release и Deploy не выполнялись.
+**Статус:** исправления подготовлены в ветке `task/003-telegram-progress` для повторной независимой приёмки PR #3. Task 003 остаётся активным. Merge, remote migration, `tgcloud push/run`, Release, Deploy и Telegram publication не выполнялись.
 
-## Реализовано
+## R1 — conditional delete, replay и восстановление
 
-- Приватные команды Telegram Bot `/start` и `/help`; ссылка открывает Main Mini App по username бота. Для внешнего QA потребуется настройка Main Mini App в BotFather.
-- Mini App с показом каталога, раскрытием карточки, оценкой «Запомнил»/«Повторить», сводкой прогресса и явным подтверждением очистки. Браузерный режим сообщает, что прогресс без Telegram Serverless не сохраняется.
-- Четыре Serverless endpoint: `getProgress`, `getNextEntry`, `saveReview`, `deleteProgress`. Идентичность берётся только из проверенного `ctx.initData.user.id`; client user ID и непроверенный init data не используются.
-- SQLite схема с ограничениями для счётчиков, ID и времени; generated projection из утверждённого starter catalog содержит ровно 150 карточек.
-- SRS v1: 10 минут для «Повторить»; 1, 3, 7, 14 и 30 дней для правильной серии 1–5. Расписание и время назначает сервер.
+`deleteProgress` теперь требует `{ expectedGeneration }`. Одно условное SQLite `UPDATE ... WHERE generation = :expected_generation RETURNING generation` линеаризует очистку и закрывает старые write requests. При replay, когда текущее поколение равно ожидаемому плюс один, сервер не увеличивает его снова и повторяет только удаление строк меньших поколений. Это покрывает потерянный ответ и поздний duplicate; новые строки текущего поколения остаются. При более позднем поколении ответ — `GENERATION_CONFLICT`.
 
-## Конкурентная запись и очистка
+Физический cleanup выполняется отдельным `DELETE generation < current`. Если он завершается ошибкой после bump, `CLEANUP_PENDING` сообщает, что fence уже применён, но старые строки ещё могут оставаться скрытыми. Повтор с исходным expected generation безопасно завершает уборку. Если ответ на bump/cleanup потерян, тот же запрос может быть replay; запоздалый rating со старым generation всегда конфликтует.
 
-Сохранение оценки — одна SQLite UPSERT операция с `RETURNING` и compare-and-swap условиями. Первая запись возможна только при `expectedRevision = 0` и только для заявленного текущего поколения. Обновление требует точной положительной revision и поколения; проигравший одновременный запрос получает `REVISION_CONFLICT` без изменения записи.
+Тесты на настоящем SQLite (`node:sqlite`) проверяют повтор после новых записей, одновременные удаления, concurrent save/delete, потерянный результат через cleanup failure и retry, старый save после bump и сохранение записи нового поколения при отложенной уборке.
 
-Очистка сначала атомарно повышает generation пользователя. Это fence для запросов прежнего поколения. Затем отдельный statement удаляет только более старые строки, поэтому поздняя очистка не затронет новую запись. Оставшаяся строка `progress_generations` служит ABA-защитой после очистки и повторного создания: карточки и оценки удалены, но техническая запись с Telegram numeric ID остаётся. Этот факт включён в подтверждение удаления и отмечен в документации как требующий privacy notice до публикации.
+## R2 — Browser-only local progress
+
+Когда в странице нет `Telegram.WebApp.Serverless.call`, browser-only режим хранит SRS progress в origin-scoped `localStorage` по ключу `englishwords:progress:starter-v1`. Данные не содержат Telegram ID, не отправляются серверу и не объединяются с SQLite progress. Они переживают reload в том же профиле. Кнопка очистки удаляет локальный ключ.
+
+Локальное хранение разделяется профилями браузера, но не пользователями внутри одного профиля. Privacy notice это раскрывает. Если Telegram endpoint доступен, но падает, приложение не переключается в local mode. Невалидные данные не перезаписываются молча; quota/access errors показываются безопасно.
+
+Unit tests проверяют reload-shaped store recreation, browser-context isolation, SRS, deletion, corrupted data и quota error. Chromium QA проверяет сохранение и повторную загрузку после реального page reload, отдельный контекст, local delete и запрет локального fallback при ошибке Telegram endpoint.
+
+## R3 — retention и privacy
+
+В `docs/PRIVACY.md`, inline notice и Bot `/help` теперь прямо сказано:
+
+- SQLite сохраняет числовой Telegram ID и generation без срока ограничения; hard-delete endpoint не реализован;
+- очистка прогресса не является полным удалением всех связанных персональных данных;
+- старые строки после cleanup failure могут оставаться скрытыми до retry/следующего cleanup; автоматического TTL/job нет;
+- browser localStorage локален, не synced и доступен в рамках профиля браузера.
+
+До будущих Release/Deploy владелец должен отдельно утвердить публичную policy и требования к hard delete. Сейчас remote migration и публикация не проводились.
 
 ## Проверки
 
-- `npm run check` — **PASS**. Включены B13/B14 lifecycle и checksum, тесты, каталог, серверные модули, контент, legacy baseline, сборка/payload validation, оба browser QA набора, animation pilot v1/v2 и 002C-B.
-- `npm test` — **139/139 PASS**.
-- `npm run validate:release` — **PASS**: 150 карточек, 150 статических ресурсов, 2 ранее принятые анимации.
-- В прогресс-тестах проверены SRS интервалы, границы API и user context, две конкурирующие первые записи, одинаковая revision, запрет вставки с ненулевой revision, изоляция пользователей, очистка и поздняя очистка при повторном создании.
-- Chromium progress QA проверил Telegram flow, конфликт revision, удаление, повторную запись, API error handling, режим без Telegram и ширину мобильного viewport.
-- Все проверки выполнены локально на Node `v24.24.0`; `.nvmrc` закрепляет Node `v26.15.0`. Поэтому локальный PASS дополняется обязательным GitHub CI на версии из `.nvmrc`; перед итоговым Review нужно смотреть Checks этого PR.
+- `npm run check` — **PASS**.
+- `npm test` — **147/147 PASS**.
+- B13/B14 lifecycle и checksum checks — PASS; production manifest — 150 approved / 0 planned.
+- Server catalog validator — 150/150; `validate:tgcloud` — 13 runtime modules.
+- Existing browser QA — PASS; progress browser QA — PASS; animation pilot v1/v2 and 002C-B QA — PASS.
+- Локально использован Node `v24.24.0`; `.nvmrc` закрепляет Node `v26.15.0`. Новые commit SHA должен подтвердить GitHub Push/PR CI на pinned версии.
 
-## Границы контента и будущих задач
+## Текущая официальная документация
 
-Production manifest остался на **150 approved / 0 planned**. Существующие 150 карточек и иллюстраций не менялись. Две принятые SVG-анимации остаются вне runtime. Animated WebP `fast/slow` остаются вне production и требуют отдельного решения по schema/runtime. Обе работы сохранены как отдельные блокирующие задачи в ROADMAP; Task 003 не включает их.
+Официальные [Telegram Serverless](https://core.telegram.org/bots/serverless/) и [Telegram Mini Apps](https://core.telegram.org/bots/webapps) повторно проверены 21.12.2026. Serverless документирует verified `ctx.initData`, `EndpointError` через `err.parameters`, raw `db.run`/named bindings и `rows` для `RETURNING`. Mini Apps также документируют Bot API 9.0+ DeviceStorage; browser-only режим использует отдельный origin-scoped localStorage, а синхронизируемый прогресс остаётся в SQLite. Node mock QA не заявляется как remote Telegram QA.
 
-## Платформа и операции
+## Контент и animation gates
 
-Использованы текущие официальные интерфейсы Telegram Serverless: verified endpoint context, Serverless SDK и SQLite `db.run`/`RETURNING`; `tgcloud run` не запускался, поскольку он может обращаться к реальным Bot API и БД. Проверка схемы, runtime imports и запросов выполнена локально; удалённая миграция и публикация не проводились.
+Все 150 утверждённых карточек, IPA, изображения и manifest сохранены. Production остаётся 150 approved / 0 planned. Runtime для принятых SVG и схема/import/runtime B11 Animated WebP `fast/slow` остаются отдельными задачами в ROADMAP и не менялись этим исправлением.

@@ -17,7 +17,7 @@ function makeApi(overrides = {}) {
       return { generation: 4, entries: [] };
     },
     async saveReview(input) { calls.push(['saveReview', input]); return { ...input, revision: 1 }; },
-    async clearProgress(userId, now) { calls.push(['clearProgress', userId, now]); return { generation: 5, deleted: 2 }; },
+    async clearProgress(input) { calls.push(['clearProgress', input]); return { generation: 5, deleted: 2, alreadyApplied: false }; },
     ...overrides.store,
   };
   return { api: progressApi.createProgressApi({ store, entries, now: () => 1_800_000_000 }), calls };
@@ -57,10 +57,16 @@ test('next-card and review inputs validate catalog identifiers and carry revisio
   await assert.rejects(api.saveReview({ entryId: 'ew-9999', result: 'again', expectedRevision: 0, expectedGeneration: 4 }, { initData: { user: { id: 42 } } }), { code: 'INVALID_INPUT' });
 });
 
-test('delete-progress is account scoped and returns the new generation', async () => {
+test('delete-progress requires the observed generation and scopes the atomic clear to the verified account', async () => {
   const { api, calls } = makeApi();
-  assert.deepEqual(await api.deleteProgress({}, { initData: { user: { id: 42 } } }), { generation: 5, deleted: 2 });
-  assert.deepEqual(calls[0], ['clearProgress', 42, 1_800_000_000]);
+  assert.deepEqual(await api.deleteProgress({ expectedGeneration: 4 }, { initData: { user: { id: 42 } } }), {
+    generation: 5,
+    deleted: 2,
+    alreadyApplied: false,
+  });
+  assert.deepEqual(calls[0], ['clearProgress', { userId: 42, expectedGeneration: 4, now: 1_800_000_000 }]);
+  await assert.rejects(api.deleteProgress({}, { initData: { user: { id: 42 } } }), { code: 'INVALID_INPUT' });
+  await assert.rejects(api.deleteProgress({ expectedGeneration: 4, userId: 99 }, { initData: { user: { id: 42 } } }), { code: 'INVALID_INPUT' });
 });
 
 test('endpoint wrapper exposes stable domain errors and leaves unexpected failures internal', async () => {
@@ -73,10 +79,12 @@ test('endpoint wrapper exposes stable domain errors and leaves unexpected failur
   const handler = endpointWrapper.createEndpointHandler({
     run: async (input) => {
       if (input.expected) throw new ProgressError('REVISION_CONFLICT');
+      if (input.cleanup) throw new ProgressError('CLEANUP_PENDING');
       throw new Error('storage detail must not become a client error');
     },
   }, 'run', TestEndpointError);
 
   await assert.rejects(handler({ expected: true }, {}), (error) => error instanceof TestEndpointError && error.parameters.code === 'REVISION_CONFLICT');
+  await assert.rejects(handler({ cleanup: true }, {}), (error) => error instanceof TestEndpointError && error.parameters.code === 'CLEANUP_PENDING');
   await assert.rejects(handler({}, {}), /storage detail must not become a client error/);
 });

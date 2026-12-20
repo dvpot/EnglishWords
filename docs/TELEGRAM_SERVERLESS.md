@@ -9,13 +9,17 @@
 - `endpoints/` принимает JSON objects. Вызов `Telegram.WebApp.Serverless.call` передаёт init data, которое платформа проверяет до выполнения endpoint и передаёт в `ctx.initData`. Серверный user ID берётся только из `ctx.initData.user.id`.
 - Встроенная база — SQLite query builder и raw SQL через `db.run`, `db.get`, `db.all` и `db.values`. Документированы `ON CONFLICT`, `RETURNING`, индексы и CHECK constraints. Foreign keys не поддерживаются.
 - Изменение кода/статических файлов через `tgcloud push` и применение схемы через `tgcloud migrate` — раздельные операции. `tgcloud run` выполняет реальный код с платформенной БД и может вызвать Bot API.
-- Официальная Mini Apps документация также описывает DeviceStorage и CloudStorage. В Task 003 они не используются для authoritative progress; браузерное хранение также не включено.
+- Mini Apps Bot API 9.0+ описывает DeviceStorage с отдельным bot-scoped локальным пространством до 5 MB на пользователя; CloudStorage остаётся отдельным механизмом. Они не заменяют Serverless SQLite для синхронизируемого прогресса. Browser-only режим использует origin-scoped `localStorage`, потому что вне Telegram DeviceStorage отсутствует.
 
 ## Реализация Task 003
 
 Telegram endpoints: `getProgress`, `getNextEntry`, `saveReview`, `deleteProgress`. SDK raw SQL statement для rating делает условный UPSERT и возвращает изменённую строку. Это даёт atomic compare-and-swap без предположений о multi-statement transactions.
 
-Для удаления поколение пользователя увеличивается атомарно до очистки строк предыдущего поколения. Этот gate блокирует старые revision и ABA после повторного создания прогресса; уборка отдельно удаляет только строки с меньшим generation. `progress_generations` сохраняет технический Telegram ID/generation после очистки. UI сообщает о сохраняемой технической строке; privacy notice подлежит итоговой проверке владельца до публикации.
+`deleteProgress` принимает `{ expectedGeneration }`. Raw SDK query атомарно меняет generation только при точном совпадении expected generation и возвращает новое значение через `RETURNING`. Replay при `currentGeneration = expectedGeneration + 1` не меняет его и выполняет безопасную повторную уборку. Более старый запрос при большем разрыве возвращает `GENERATION_CONFLICT`. Второй SQL statement удаляет строки только с `generation < currentGeneration`; новая запись не затрагивается. Если cleanup statement ошибся после fence, endpoint возвращает `CLEANUP_PENDING`, а повтор того же запроса завершает уборку.
+
+Официальный контракт подтверждает: `db.run` принимает raw SQL и именованные параметризованные значения, а его результат содержит `rowsAffected` и `rows` для `RETURNING`; `EndpointError(description, parameters)` передаёт код в `err.parameters`. Код не предполагает multi-statement transactions. Тесты `node:sqlite` воспроизводят statements и adapter shape; это не remote Telegram QA.
+
+Privacy notice в UI, подтверждении и `/help` разъясняет бессрочное хранение технического numeric Telegram ID/generation, возможную задержку физического удаления строк после сбоя и отсутствие hard-delete endpoint. Browser localStorage существует отдельно, без Telegram ID, облачной синхронизации и связи с серверной SQLite. Подробные сроки и границы см. в [privacy notice](PRIVACY.md).
 
 Bot `/start` и `/help` используют Telegram Main Mini App deep link `https://t.me/<botusername>?startapp`, доступный после настройки Main Mini App в BotFather. Deep link сам по себе не подтверждает App ID или remote application. Для реального Telegram QA владелец должен подтвердить target identity и настройки.
 

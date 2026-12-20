@@ -1,5 +1,6 @@
 import { catalog, manifest } from './content.js';
 import { approvedAssetPath, isCurrentImageRequest, pickEntry, toCard } from './engine.js';
+import { createLocalProgressStore } from './local-progress.js';
 import { hasProgressEndpoints, callEndpoint } from './progress-client.js';
 import { initializeTelegram } from './platform.js';
 import { speak, stopSpeech } from './speech.js';
@@ -15,6 +16,7 @@ const translationText = $('translationText');
 const exampleRu = $('exampleRu');
 const contentStatus = $('contentStatus');
 const progressStatus = $('progressStatus');
+const privacyNotice = $('privacyNotice');
 const enButton = $('speakEN_small');
 const ruButton = $('speakRU_small');
 const nextButton = $('nextBtn');
@@ -32,10 +34,16 @@ let canAdvance = false;
 let busy = false;
 let imageRequestId = 0;
 let loadRequestId = 0;
-let telegramProgressEnabled = hasProgressEndpoints(tg);
+const progressMode = hasProgressEndpoints(tg) ? 'telegram' : 'browser';
+let currentGeneration = null;
+let localProgressStore;
 
 const username = initializeTelegram(tg);
 if (username) $('username').textContent = `Привет, ${username}!`;
+
+privacyNotice.textContent = progressMode === 'telegram'
+  ? 'Приватность: синхронизированный прогресс хранится в SQLite и связан с вашим числовым Telegram ID. Очистка удаляет карточки и оценки, но без срока ограничения сохраняет технические ID и generation для защиты от запоздавших запросов. При сбое старые строки могут оставаться скрытыми до безопасного повтора очистки. Эта команда не удаляет все связанные персональные данные.'
+  : 'Локальный режим: прогресс хранится только в localStorage этого браузерного профиля, не отправляется в Telegram и не синхронизируется между устройствами. Другой человек с доступом к этому профилю может увидеть записи. «Удалить прогресс» удаляет локальную запись.';
 
 if (import.meta.env.MODE === 'draft') {
   contentStatus.textContent = 'Черновой каталог: содержание проверяется, иллюстрации готовятся.';
@@ -46,14 +54,21 @@ function setProgressStatus(message) {
   progressStatus.textContent = message;
 }
 
+function getLocalProgressStore() {
+  if (!localProgressStore) {
+    localProgressStore = createLocalProgressStore({ storage: window.localStorage, entries: catalog.entries });
+  }
+  return localProgressStore;
+}
+
 function updateControls() {
-  ratingActions.hidden = !telegramProgressEnabled || !currentEntry || !revealed;
+  ratingActions.hidden = !currentEntry || !currentToken || !revealed;
   enButton.disabled = busy || !revealed;
   rememberedButton.disabled = busy || currentRated || !revealed;
   againButton.disabled = busy || currentRated || !revealed;
-  deleteProgressButton.hidden = !telegramProgressEnabled;
-  deleteProgressButton.disabled = busy;
-  nextButton.disabled = busy || !currentEntry || (telegramProgressEnabled && !canAdvance);
+  deleteProgressButton.hidden = false;
+  deleteProgressButton.disabled = busy || (progressMode === 'telegram' && !Number.isSafeInteger(currentGeneration));
+  nextButton.disabled = busy || !currentEntry || !canAdvance;
   wordField.setAttribute('aria-disabled', String(!currentEntry));
 }
 
@@ -106,7 +121,7 @@ function renderCard(entry, token = null) {
   currentCard = toCard(entry);
   currentToken = token;
   currentRated = false;
-  canAdvance = !telegramProgressEnabled;
+  canAdvance = !token;
   wordText.textContent = currentCard.lemma;
   ipaText.textContent = currentCard.ipa || 'Транскрипция проверяется';
   exampleEn.textContent = currentCard.exampleEn;
@@ -144,8 +159,11 @@ function errorStatus(error) {
   if (error?.code === 'REVISION_CONFLICT') {
     return 'Прогресс изменился на другом устройстве. Нажмите «Следующее слово», чтобы загрузить актуальное состояние.';
   }
+  if (error?.code === 'GENERATION_CONFLICT') return 'Состояние прогресса уже изменилось. Обновите карточку и подтвердите очистку ещё раз.';
+  if (error?.code === 'CLEANUP_PENDING') return 'Прогресс скрыт, но физическая очистка старых строк не завершена. Повторите удаление: повтор безопасен и не затронет новые записи.';
   if (error?.code === 'UNAUTHORIZED') return 'Откройте приложение из Telegram, чтобы загрузить свой прогресс.';
-  return 'Прогресс Telegram временно недоступен. Изменения не записаны.';
+  if (error?.code?.startsWith('LOCAL_')) return 'Локальное хранилище браузера недоступно или повреждено. Данные не изменены; можно удалить локальную запись и начать заново.';
+  return 'Хранилище прогресса временно недоступно. Изменения не записаны; повторите попытку.';
 }
 
 async function loadNextWord(statusAfterLoad = '') {
@@ -153,19 +171,24 @@ async function loadNextWord(statusAfterLoad = '') {
   busy = true;
   updateControls();
   try {
-    const next = await callEndpoint(tg, 'getNextEntry', {});
+    const next = progressMode === 'browser'
+      ? getLocalProgressStore().getNextEntry(Math.floor(Date.now() / 1000))
+      : await callEndpoint(tg, 'getNextEntry', {});
     if (requestId !== loadRequestId) return;
+    if (progressMode === 'telegram' && Number.isSafeInteger(next?.generation)) currentGeneration = next.generation;
     if (!next || next.entryId === null) {
       renderWaiting(next?.nextDueAt ?? null);
+      if (statusAfterLoad) setProgressStatus(statusAfterLoad);
       return;
     }
     const entry = catalog.entries.find((item) => item.id === next.entryId);
     if (!entry) throw new Error('SERVERLESS_CATALOG_MISMATCH');
-    renderCard(entry, { generation: next.generation, expectedRevision: next.expectedRevision });
+    renderCard(entry, progressMode === 'telegram'
+      ? { mode: 'telegram', generation: next.generation, expectedRevision: next.expectedRevision }
+      : { mode: 'browser', expectedRevision: next.expectedRevision });
     if (statusAfterLoad) setProgressStatus(statusAfterLoad);
   } catch (error) {
     if (requestId !== loadRequestId) return;
-    telegramProgressEnabled = false;
     setProgressStatus(errorStatus(error));
     renderLocalCard();
   } finally {
@@ -177,20 +200,32 @@ async function loadNextWord(statusAfterLoad = '') {
 }
 
 async function saveRating(result) {
-  if (!telegramProgressEnabled || !currentEntry || !currentToken || !revealed || currentRated || busy) return;
+  if (!currentEntry || !currentToken || !revealed || currentRated || busy) return;
   busy = true;
   updateControls();
   try {
-    const saved = await callEndpoint(tg, 'saveReview', {
-      entryId: currentEntry.id,
-      result,
-      expectedRevision: currentToken.expectedRevision,
-      expectedGeneration: currentToken.generation,
-    });
-    currentToken = { generation: saved.generation, expectedRevision: saved.revision };
+    let saved;
+    if (progressMode === 'browser') {
+      saved = getLocalProgressStore().saveReview({
+        entryId: currentEntry.id,
+        result,
+        expectedRevision: currentToken.expectedRevision,
+        now: Math.floor(Date.now() / 1000),
+      });
+      currentToken = { mode: 'browser', expectedRevision: saved.revision };
+    } else {
+      saved = await callEndpoint(tg, 'saveReview', {
+        entryId: currentEntry.id,
+        result,
+        expectedRevision: currentToken.expectedRevision,
+        expectedGeneration: currentToken.generation,
+      });
+      currentGeneration = saved.generation;
+      currentToken = { mode: 'telegram', generation: saved.generation, expectedRevision: saved.revision };
+    }
     currentRated = true;
     canAdvance = true;
-    setProgressStatus('Оценка сохранена.');
+    setProgressStatus(progressMode === 'browser' ? 'Оценка сохранена локально в этом браузерном профиле.' : 'Оценка синхронизирована с Telegram.');
   } catch (error) {
     if (error?.code === 'REVISION_CONFLICT') {
       canAdvance = true;
@@ -204,15 +239,44 @@ async function saveRating(result) {
 }
 
 async function deleteProgress() {
-  if (!telegramProgressEnabled || busy || !window.confirm('Удалить прогресс? Для защиты от запоздавших запросов останется техническая запись без карточек и оценок.')) return;
+  if (busy) return;
+  const confirmation = progressMode === 'browser'
+    ? 'Удалить локальный учебный прогресс из этого браузерного профиля? Записи не связаны с Telegram и не синхронизируются.'
+    : 'Очистить карточки и оценки для этого Telegram ID? Технические ID и generation сохранятся без срока ограничения. Повтор после сбоя безопасен; новые записи запоздавший запрос не удалит.';
+  if (!window.confirm(confirmation)) return;
   busy = true;
   updateControls();
   try {
-    await callEndpoint(tg, 'deleteProgress', {});
+    let statusAfterLoad;
+    if (progressMode === 'browser') {
+      getLocalProgressStore().clearProgress();
+      statusAfterLoad = 'Локальная запись прогресса удалена из этого браузерного профиля.';
+    } else {
+      const result = await callEndpoint(tg, 'deleteProgress', { expectedGeneration: currentGeneration });
+      currentGeneration = result.generation;
+      statusAfterLoad = result.alreadyApplied
+        ? 'Предыдущая очистка уже применена. Новые записи сохранены; удалены только старые строки.'
+        : 'Карточки и оценки очищены. Технические ID и generation сохранены.';
+    }
     busy = false;
-    await loadNextWord('Прогресс удалён.');
+    await loadNextWord(statusAfterLoad);
   } catch (error) {
-    setProgressStatus(errorStatus(error));
+    if (progressMode === 'telegram' && error?.code === 'GENERATION_CONFLICT') {
+      try {
+        const snapshot = await callEndpoint(tg, 'getProgress', {});
+        currentGeneration = snapshot.generation;
+        busy = false;
+        await loadNextWord('Поколение изменилось в другом запросе. Загружено актуальное состояние; повторите удаление при необходимости.');
+        return;
+      } catch {
+        // Keep the conflict visible if a fresh authenticated snapshot is unavailable.
+      }
+    }
+    if (progressMode === 'telegram' && error?.code !== 'CLEANUP_PENDING' && error?.code !== 'GENERATION_CONFLICT') {
+      setProgressStatus('Ответ на удаление не подтверждён. Повторите запрос с тем же generation: он безопасен и не удалит более новые записи.');
+    } else {
+      setProgressStatus(errorStatus(error));
+    }
   } finally {
     busy = false;
     updateControls();
@@ -238,8 +302,7 @@ ruButton.addEventListener('click', (event) => {
 });
 nextButton.addEventListener('click', () => {
   if (busy) return;
-  if (telegramProgressEnabled) void loadNextWord();
-  else renderLocalCard();
+  void loadNextWord();
 });
 rememberedButton.addEventListener('click', () => { void saveRating('remembered'); });
 againButton.addEventListener('click', () => { void saveRating('again'); });
@@ -251,17 +314,16 @@ if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
 }
 
 async function startApp() {
-  if (!telegramProgressEnabled) {
-    setProgressStatus('Прогресс не сохраняется в браузере. Откройте приложение через Telegram, чтобы сохранять оценки.');
-    renderLocalCard(null);
-    return;
-  }
   try {
-    const snapshot = await callEndpoint(tg, 'getProgress', {});
-    setProgressStatus(`Прогресс: изучено ${snapshot.summary.reviewed} из ${snapshot.summary.total}; повторить сейчас: ${snapshot.summary.due}.`);
+    const snapshot = progressMode === 'browser'
+      ? getLocalProgressStore().getSnapshot(Math.floor(Date.now() / 1000))
+      : await callEndpoint(tg, 'getProgress', {});
+    if (progressMode === 'telegram') currentGeneration = snapshot.generation;
+    setProgressStatus(progressMode === 'browser'
+      ? `Локальный прогресс: изучено ${snapshot.summary.reviewed} из ${snapshot.summary.total}; повторить сейчас: ${snapshot.summary.due}.`
+      : `Прогресс Telegram: изучено ${snapshot.summary.reviewed} из ${snapshot.summary.total}; повторить сейчас: ${snapshot.summary.due}.`);
     await loadNextWord();
   } catch (error) {
-    telegramProgressEnabled = false;
     setProgressStatus(errorStatus(error));
     renderLocalCard(null);
   }

@@ -14,15 +14,16 @@ Task 002 объединён в `main` коммитом `68f8987bc55afb69ad9b4757
 
 ## Task 003
 
-Активная спецификация: [Telegram Bot, Serverless API, SQLite и хранение прогресса](../codex/tasks/003-telegram-progress.md). Текущая реализация добавляет `/start`/`/help`, endpoints прогресса, ревизионную атомарную запись, SRS v1, сброс с generation protection и UI самооценки. Личный Telegram Bot/App ID не проверялся; он требуется до удалённого QA, но не блокирует локальную разработку.
+Активная спецификация: [Telegram Bot, Serverless API, SQLite и хранение прогресса](../codex/tasks/003-telegram-progress.md). PR #3 исправляет R1–R3: delete с expectedGeneration/replay recovery, браузерное localStorage для browser-only режима и видимый privacy notice с точными границами удаления. После локального полного check и Push/PR CI PR возвращается на независимый Review ChatGPT. Личный Telegram Bot/App ID не проверялся; он требуется до удалённого QA, но не блокирует локальную разработку.
 
 Критические свойства хранения:
 
 - Идентичность берётся только из проверенного Serverless `ctx.initData.user.id`.
 - Revision `0` разрешает только первую запись в текущем generation. Повторные rating применяются через условный single-statement SQLite UPSERT с generation/revision compare-and-swap.
-- Сброс сначала атомарно увеличивает per-user generation, затем удаляет строки предыдущих generations. Старые запросы fenced сразу после первого statement; уборка не стирает запись, принятую уже в новом generation.
-- После удаления остаётся минимальная техническая строка `progress_generations` (Telegram numeric ID и generation) для защиты от ABA. В диалоге удаления это объясняется; окончательный privacy notice всё ещё должен пройти отдельную проверку перед публикацией.
-- Browser-only режим не хранит прогресс. Не включать ранее предложенное локальное storage без отдельного утверждения владельца.
+- Сброс требует current `expectedGeneration`. Точный повтор при generation `expected + 1` не делает второй bump и повторяет уборку; больший разрыв даёт conflict. Условный atomic bump fence-ит старые запросы, cleanup удаляет только `generation < current`, поэтому новые записи переживают delayed replay.
+- Cleanup после сбоя возвращает `CLEANUP_PENDING`; повтор исходного запроса убирает старые строки. Скрытые старые строки хранятся до retry или последующего очистительного поколения.
+- `progress_generations` бессрочно хранит технический Telegram numeric ID/generation; endpoint hard-delete отсутствует. UI и `/help` раскрывают, что очистка карточек/оценок не удаляет все связанные персональные данные. См. [privacy notice](PRIVACY.md).
+- Browser-only режим сохраняет прогресс в origin/profile-scoped localStorage без Telegram ID и синхронизации. Переключения на него после ошибки доступного Serverless endpoint нет.
 
 ## Отдельные незавершённые animation gates
 

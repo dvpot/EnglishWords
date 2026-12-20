@@ -44,10 +44,26 @@ try {
     let generation = 0;
     let forceConflict = false;
     let forceFailure = false;
+    let failDeleteAfterAdvance = false;
+    const failInitialProgressRead = new URL(location.href).searchParams.has('fail-serverless');
     window.__progressMock = {
       calls,
       setConflict() { forceConflict = true; },
       setFailure() { forceFailure = true; },
+      setDeleteFailureAfterAdvance() { failDeleteAfterAdvance = true; },
+      seedProgress(entryId, result) {
+        rows.set(entryId, {
+          entryId,
+          generation,
+          revision: 1,
+          dueAt: 1_900_000_000,
+          correctStreak: result === 'again' ? 0 : 1,
+          reviewCount: 1,
+          againCount: result === 'again' ? 1 : 0,
+          lastResult: result,
+        });
+      },
+      get rows() { return [...rows.values()]; },
       get generation() { return generation; },
     };
     window.Telegram = {
@@ -58,15 +74,21 @@ try {
           call(name, input, callback) {
             calls.push({ name, input });
             if (name === 'getProgress') {
+              if (failInitialProgressRead) {
+                callback({ type: 'ENDPOINT_ERROR', parameters: { code: 'STORAGE_ERROR' } });
+                return;
+              }
               const entries = [...rows.values()];
               callback(null, { generation, entries, summary: { reviewed: entries.length, due: 0, new: 150 - entries.length, total: 150 } });
               return;
             }
             if (name === 'getNextEntry') {
-              const entryId = Array.from({ length: 150 }, (_, index) => `ew-${String(index + 1).padStart(4, '0')}`).find((id) => !rows.has(id));
+              const ids = Array.from({ length: 150 }, (_, index) => `ew-${String(index + 1).padStart(4, '0')}`);
+              const due = [...rows.values()].filter((row) => row.generation === generation && row.dueAt <= 1_800_000_000).sort((a, b) => a.dueAt - b.dueAt)[0];
+              const entryId = due?.entryId ?? ids.find((id) => !rows.has(id));
               callback(null, entryId
-                ? { entryId, reason: 'new', expectedRevision: 0, generation }
-                : { entryId: null, reason: 'waiting', generation, nextDueAt: null });
+                ? { entryId, reason: due ? 'due' : 'new', expectedRevision: due?.revision ?? 0, generation }
+                : { entryId: null, reason: 'waiting', generation, nextDueAt: Math.min(...[...rows.values()].filter((row) => row.generation === generation).map((row) => row.dueAt)) });
               return;
             }
             if (name === 'saveReview') {
@@ -81,21 +103,34 @@ try {
                 return;
               }
               const current = rows.get(input.entryId);
-              const expected = current?.revision ?? 0;
+              const expected = current?.generation === generation ? current.revision : 0;
               if (input.expectedGeneration !== generation || input.expectedRevision !== expected) {
                 callback({ type: 'ENDPOINT_ERROR', parameters: { code: 'REVISION_CONFLICT' } });
                 return;
               }
-              const row = { entryId: input.entryId, generation, revision: expected + 1, dueAt: 1_900_000_000, correctStreak: 1, reviewCount: expected + 1, againCount: input.result === 'again' ? 1 : 0, lastResult: input.result };
+              const nextStreak = input.result === 'again' ? 0 : Math.min((current?.correctStreak ?? 0) + 1, 5);
+              const seconds = input.result === 'again' ? 600 : [86_400, 259_200, 604_800, 1_209_600, 2_592_000][nextStreak - 1];
+              const row = { entryId: input.entryId, generation, revision: expected + 1, dueAt: 1_800_000_000 + seconds, correctStreak: nextStreak, reviewCount: (current?.generation === generation ? current.reviewCount : 0) + 1, againCount: (current?.generation === generation ? current.againCount : 0) + (input.result === 'again' ? 1 : 0), lastResult: input.result };
               rows.set(input.entryId, row);
               callback(null, row);
               return;
             }
             if (name === 'deleteProgress') {
-              generation += 1;
-              const deleted = rows.size;
-              rows.clear();
-              callback(null, { generation, deleted });
+              if (input.expectedGeneration === generation) generation += 1;
+              else if (input.expectedGeneration === generation - 1) {
+                // Safe replay: cleanup rows older than the current generation only.
+              } else {
+                callback({ type: 'ENDPOINT_ERROR', parameters: { code: 'GENERATION_CONFLICT' } });
+                return;
+              }
+              if (failDeleteAfterAdvance) {
+                failDeleteAfterAdvance = false;
+                callback({ type: 'ENDPOINT_ERROR', parameters: { code: 'CLEANUP_PENDING' } });
+                return;
+              }
+              const oldRows = [...rows.entries()].filter(([, row]) => row.generation < generation);
+              for (const [entryId] of oldRows) rows.delete(entryId);
+              callback(null, { generation, deleted: oldRows.length, alreadyApplied: input.expectedGeneration < generation });
               return;
             }
             callback({ type: 'ENDPOINT_ERROR', parameters: { code: 'UNKNOWN_ENDPOINT' } });
@@ -111,7 +146,7 @@ try {
   await page.locator('#wordField').click();
   await page.locator('#rememberedBtn').waitFor({ state: 'visible' });
   await page.locator('#rememberedBtn').click();
-  assert.match(await page.locator('#progressStatus').textContent(), /сохранена/i);
+  assert.match(await page.locator('#progressStatus').textContent(), /синхронизирована/i);
   assert.equal(await page.locator('#nextBtn').isEnabled(), true);
   await page.locator('#nextBtn').click();
   await page.waitForFunction((lemma) => document.querySelector('#wordText')?.textContent === lemma, sourceCatalog.entries[1].lemma);
@@ -123,12 +158,21 @@ try {
   assert.equal(await page.locator('#nextBtn').isEnabled(), true);
   assert.equal(await page.locator('#againBtn').isEnabled(), false, 'conflicted rating must not be retried with stale revision');
 
+  await page.evaluate(() => window.__progressMock.setDeleteFailureAfterAdvance());
   page.once('dialog', async (dialog) => {
-    assert.match(dialog.message(), /техническая запись без карточек и оценок/i);
+    assert.match(dialog.message(), /технические ID и generation сохранятся/i);
     await dialog.accept();
   });
   await page.locator('#deleteProgressBtn').click();
   await page.waitForFunction(() => window.__progressMock.generation === 1);
+  assert.match(await page.locator('#progressStatus').textContent(), /повторите удаление/i);
+  await page.evaluate(() => window.__progressMock.seedProgress('ew-0002', 'again'));
+  page.once('dialog', async (dialog) => { await dialog.accept(); });
+  await page.locator('#deleteProgressBtn').click();
+  await page.waitForFunction(() => window.__progressMock.rows.some((row) => row.entryId === 'ew-0002' && row.generation === 1));
+  assert.match(await page.locator('#progressStatus').textContent(), /уже применена.*новые записи сохранены/i);
+  const deleteCalls = await page.evaluate(() => window.__progressMock.calls.filter((call) => call.name === 'deleteProgress'));
+  assert.deepEqual(deleteCalls.map((call) => call.input.expectedGeneration), [0, 0]);
   await page.waitForFunction((lemma) => document.querySelector('#wordText')?.textContent === lemma, sourceCatalog.entries[0].lemma);
   await page.evaluate(() => window.__progressMock.setFailure());
   await page.locator('#wordField').click();
@@ -137,11 +181,12 @@ try {
   assert.equal(await page.locator('#nextBtn').isEnabled(), false, 'failed writes must not be presented as completed progress');
   assert.equal(await page.locator('#rememberedBtn').isEnabled(), true, 'a failed write can be retried after an explicit error');
   await page.locator('#rememberedBtn').click();
-  assert.match(await page.locator('#progressStatus').textContent(), /сохранена/i);
+  assert.match(await page.locator('#progressStatus').textContent(), /синхронизирована/i);
   const calls = await page.evaluate(() => window.__progressMock.calls);
   const save = calls.find((call) => call.name === 'saveReview');
   assert.ok(save);
   assert.equal(Object.hasOwn(save.input, 'userId'), false, 'client must never send Telegram identity');
+  assert.equal(await page.evaluate(() => localStorage.getItem('englishwords:progress:starter-v1')), null, 'Telegram progress must never fall back to browser local storage');
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true);
   assert.deepEqual(errors, []);
 
@@ -149,11 +194,56 @@ try {
   await browserOnly.route('https://telegram.org/js/telegram-web-app.js', (route) => route.fulfill({ status: 200, body: '' }));
   await browserOnly.goto(baseUrl, { waitUntil: 'networkidle' });
   await browserOnly.locator('#ratingActions').waitFor({ state: 'hidden' });
-  assert.match(await browserOnly.locator('#progressStatus').textContent(), /прогресс не сохраняется в браузере/i);
+  assert.match(await browserOnly.locator('#progressStatus').textContent(), /локальный прогресс: изучено 0/i);
+  assert.match(await browserOnly.locator('#privacyNotice').textContent(), /localStorage этого браузерного профиля/i);
+  await browserOnly.locator('#wordField').click();
+  await browserOnly.locator('#rememberedBtn').click();
+  assert.match(await browserOnly.locator('#progressStatus').textContent(), /оценка сохранена локально/i);
+  assert.equal(await browserOnly.evaluate(() => JSON.parse(localStorage.getItem('englishwords:progress:starter-v1')).entries['ew-0001'].reviewCount), 1);
+  await browserOnly.reload({ waitUntil: 'networkidle' });
+  assert.match(await browserOnly.locator('#progressStatus').textContent(), /локальный прогресс: изучено 1/i);
+  await browserOnly.waitForFunction((lemma) => document.querySelector('#wordText')?.textContent === lemma, sourceCatalog.entries[1].lemma);
+
+  const isolatedBrowser = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  await isolatedBrowser.route('https://telegram.org/js/telegram-web-app.js', (route) => route.fulfill({ status: 200, body: '' }));
+  await isolatedBrowser.goto(baseUrl, { waitUntil: 'networkidle' });
+  assert.match(await isolatedBrowser.locator('#progressStatus').textContent(), /локальный прогресс: изучено 0/i);
+  assert.equal(await isolatedBrowser.evaluate(() => localStorage.getItem('englishwords:progress:starter-v1')), null);
+  browserOnly.once('dialog', async (dialog) => {
+    assert.match(dialog.message(), /удалить локальный учебный прогресс/i);
+    await dialog.accept();
+  });
+  await browserOnly.locator('#deleteProgressBtn').click();
+  assert.equal(await browserOnly.evaluate(() => localStorage.getItem('englishwords:progress:starter-v1')), null);
+  assert.match(await browserOnly.locator('#progressStatus').textContent(), /локальная запись прогресса удалена/i);
+  await isolatedBrowser.close();
+
+  const remoteFailure = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  const remoteErrors = [];
+  remoteFailure.on('pageerror', (error) => remoteErrors.push(error.message));
+  await remoteFailure.addInitScript(() => {
+    window.Telegram = {
+      WebApp: {
+        ready() {},
+        Serverless: {
+          call(name, input, callback) {
+            callback({ type: 'ENDPOINT_ERROR', parameters: { code: 'STORAGE_ERROR' } });
+          },
+        },
+      },
+    };
+  });
+  await remoteFailure.route('https://telegram.org/js/telegram-web-app.js', (route) => route.fulfill({ status: 200, body: '' }));
+  await remoteFailure.goto(`${baseUrl}?fail-serverless=1`, { waitUntil: 'networkidle' });
+  await remoteFailure.locator('#ratingActions').waitFor({ state: 'hidden' });
+  assert.match(await remoteFailure.locator('#privacyNotice').textContent(), /числовым Telegram ID/i);
+  assert.equal(await remoteFailure.evaluate(() => localStorage.getItem('englishwords:progress:starter-v1')), null);
+  assert.deepEqual(remoteErrors, []);
+  await remoteFailure.close();
   assert.deepEqual(errors, []);
   await browserOnly.close();
 
-  console.log('Progress browser QA passed: Telegram reveal/rating, conflict state, progress deletion, user-id boundary and browser-only fallback.');
+  console.log('Progress browser QA passed: Telegram CAS/reset replay, privacy disclosure, local save/reload/isolation/delete, and no local fallback on Telegram errors.');
 } finally {
   if (browser) await browser.close();
   if (server.exitCode === null) {
