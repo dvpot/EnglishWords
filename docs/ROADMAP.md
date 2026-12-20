@@ -29,3 +29,8 @@ PR #2 остаётся open. После локального полного <cod
 ## Task 003
 
 Подготовленная, но не активная спецификация: [Task 003 — Telegram Bot, Serverless API, SQLite и хранение прогресса](../codex/tasks/003-telegram-progress.md). Она опирается на текущую платформу Telegram Serverless и не разрешает запуск миграций, <code>tgcloud push</code>, <code>tgcloud run</code>, Release, Deploy или публикацию.
+
+
+## Актуальная контрольная точка — Task 003
+
+Task 002 завершён, PR #2 merged: `68f8987bc55afb69ad9b475723bb6d839cd4f3ed`. Task 003 активирован владельцем, SRS v1 утверждён. Рабочая ветка `task/003-telegram-progress`. Следовать `codex/tasks/003-telegram-progress.md` с поправками активации; прежние статусы считать историческими. Remote migration, release, deploy и публикация требуют отдельного разрешения.
