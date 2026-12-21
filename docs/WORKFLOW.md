@@ -22,13 +22,12 @@
 
 Перед разрешённым внешним QA сверить Bot/App ID, целевую identity, runtime modules, `dist/`, pending migration и план отката. Не хранить credentials или пользовательские записи в Git. Не считать зелёный CI разрешением на Merge, Release, Deploy или Telegram publication.
 
-## Текущий статус
+## Исторический статус Task 003
 
-Task 001 и Task 002 завершены. PR #2 merged; 150/150 статических ресурсов приняты, B14 post-import Review — ACCEPT 9/9. Task 003 активен в `task/003-telegram-progress`; SRS v1 утверждён. PR #3 повторно проходит независимый Review после устранения R1–R3. Каждый новый commit требует полного локального `npm run check` и Push/PR CI на exact HEAD.
+Task 001 и Task 002 завершены. PR #2 merged; 150/150 статических ресурсов приняты, B14 post-import Review — ACCEPT 9/9. Task 003 закрыт в локальном scope и объединён в main коммитом `77701e3a230bf45bde86fdf2e4ff5a85dfae844f`; SRS v1 утверждён. Production privacy, account-switch и remote QA остаются отдельными gates.
 
-Runtime для принятых SVG `ew-0040`/`ew-0133` и схема/runtime/import Animated WebP `fast/slow` не входят в Task 003. Сохранять эти отдельные animation gates в ROADMAP.
+## Текущий статус Task 004
 
+Task 004 активен в `task/004-learning-modes`. Очередь SRS сохраняет due-first/new semantics; поверх неё 004A реализует EN→RU, RU→EN, выбор ответа, аудирование и сводку. Правильность ответа не пишет SRS; только явное «Запомнил»/«Повторить» вызывает существующий `saveReview`. Нет новых API, схем, метрик или персональных данных. Первую контрольную точку и техплан B/C сохранять в отчёте/плане Task 004.
 
-## Актуальная контрольная точка — Task 004
-
-Task 003 закрыт в локальном scope, PR #3 merged (`77701e3a230bf45bde86fdf2e4ff5a85dfae844f`). Task 004 активирован владельцем, ветка `task/004-learning-modes`, спецификация `codex/tasks/004-learning-modes.md`. Учебные режимы и animation runtime входят в Task 004; Animated WebP import требует SHA-bound Review. Эта контрольная точка заменяет прежние статусы. Production privacy, account-switch и remote QA остаются gates; внешние действия требуют отдельного разрешения.
+Подэтапы B/C ещё не реализованы: SVG `ew-0040`/`ew-0133` требуют poster-first lifecycle, SHA allowlist, 400 ms после decode, Stop/Replay, reduced-motion и lifecycle QA; B11 Animated WebP `fast/slow` требуют отдельной schema/validator/importer/runtime и SHA-bound Review. Для любого commit Task 004 запускать полный локальный `npm run check`, release validation и проверять Push/PR CI на точном HEAD.

@@ -16,6 +16,7 @@
 
 /* Базовая сброс/типографика */
 *{box-sizing:border-box}
+[hidden]{display:none !important}
 body{
   margin:0;
   font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial;
@@ -61,6 +62,42 @@ body{
   font-size:14px;
   line-height:1.4;
 }
+.mode-switch{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+  margin:12px 0;
+}
+.mode-button,
+.show-answer,
+.listening-button,
+.choice-button{
+  min-height:44px;
+  padding:10px 12px;
+  border:1px solid #cbd5df;
+  border-radius:10px;
+  background:#f7f9fb;
+  color:#203040;
+  font:inherit;
+  font-weight:650;
+  cursor:pointer;
+}
+.mode-button[aria-pressed="true"]{
+  border-color:var(--accent-dark);
+  background:#e8f5fb;
+  color:#005c85;
+}
+.mode-button:disabled,
+.show-answer:disabled,
+.listening-button:disabled,
+.choice-button:disabled{opacity:.55;cursor:default}
+.queue-status{
+  min-height:1.4em;
+  margin:8px 0;
+  color:var(--muted);
+  font-size:13px;
+  font-weight:600;
+}
 .progress-status{
   margin:0;
   min-height:1.4em;
@@ -82,6 +119,13 @@ body{
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:10px;
+}
+.rating-hint{
+  grid-column:1 / -1;
+  margin:0;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.4;
 }
 .rating-actions[hidden]{ display:none; }
 .rating-btn{
@@ -107,6 +151,38 @@ body{
   cursor:pointer;
 }
 .delete-progress:disabled{ opacity:.55; cursor:default; }
+.choice-area{margin:12px 0}
+.choice-prompt{
+  margin:0 0 10px;
+  font-size:20px;
+  font-weight:700;
+  line-height:1.35;
+  text-align:center;
+}
+.choice-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.choice-button{background:#fff;overflow-wrap:anywhere}
+.choice-button:focus-visible,
+.mode-button:focus-visible,
+.show-answer:focus-visible,
+.listening-button:focus-visible{outline:3px solid #006fa6;outline-offset:2px}
+.choice-feedback{
+  min-height:1.5em;
+  margin:10px 0 0;
+  color:var(--muted);
+  font-size:14px;
+  font-weight:600;
+  text-align:center;
+}
+.show-answer,
+.listening-button{width:100%;margin:10px 0;background:#e8f5fb;border-color:#9bcde2}
+.listening-note{margin:0 0 10px;color:var(--muted);font-size:12px;line-height:1.4;text-align:center}
+.summary-view{padding:12px 0}
+.summary-view h2{margin:0 0 8px;font-size:22px}
+.summary-view p{min-height:1.4em;margin:0 0 12px;color:var(--muted);font-size:14px}
+.summary-list{margin:0;display:grid;gap:8px}
+.summary-list div{display:flex;justify-content:space-between;gap:16px;padding:10px 12px;border-radius:10px;background:#f5f7f9}
+.summary-list dt{color:#46515c}
+.summary-list dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
 
 /* === Блок изображения — фиксированная высота === */
 .image-area{
