@@ -55,6 +55,6 @@ Runtime показывает approved статический poster первым
 - `npm run validate:release` под Node.js 26.15.1 — **PASS**: 150 entries, 150 static assets, 2 approved SVG animations.
 - `npm run validate:animated-webp-import` внутри полного check — **PASS, gate closed**: 6 candidates validated, `imported=false`, production output отсутствует.
 - `git diff --check` — **PASS**.
-- Push/PR CI на исправленном exact HEAD будет добавлен после синхронизации ветки.
+- Push/PR CI на source commit `60bcaae27392c655f502e74cecae2fd300b81aa6` — **PASS**: [Push run #358](https://github.com/dvpot/EnglishWords/actions/runs/50875564510), [PR run #359](https://github.com/dvpot/EnglishWords/actions/runs/50875577666). После этого checkpoint подготовлено только документальное уточнение; его финальный exact-head CI будет отмечен в PR #4.
 
-Предыдущий checkpoint source commit: `26b35ad007995e1d2aa4b17bd157e21c38c2d246`. GitHub CI для предыдущего exact HEAD — PASS: [Push run #354](https://github.com/dvpot/EnglishWords/actions/runs/50868243549), [PR run #355](https://github.com/dvpot/EnglishWords/actions/runs/50868252228). CI нового checkpoint будет добавлен после синхронизации ветки.
+Предыдущий checkpoint source commit: `26b35ad007995e1d2aa4b17bd157e21c38c2d246`. GitHub CI для предыдущего exact HEAD — PASS: [Push run #354](https://github.com/dvpot/EnglishWords/actions/runs/50868243549), [PR run #355](https://github.com/dvpot/EnglishWords/actions/runs/50868252228).

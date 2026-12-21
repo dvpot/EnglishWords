@@ -38,4 +38,4 @@ SVG Runtime browser QA отдельно проверяет mismatch реальн
 - `npm run check` — **PASS** под Node.js 26.15.1; 176/176 unit tests. В suite входят SVG Runtime regression, все шесть B11 candidate validations/runtime QA, эта 24-case mobile matrix и существующие app/progress/learning/animation browser checks.
 - `npm run validate:release` — **PASS**: 150 entries, 150 static assets и 2 approved SVG animations.
 - `npm run validate:animated-webp-import` — **PASS, import gate closed**: 6 candidates, `imported=false`; production Animated WebP manifest/output не созданы.
-- Push/PR CI exact HEAD будет записан после синхронизации ветки.
+- Push/PR CI source commit `60bcaae27392c655f502e74cecae2fd300b81aa6` — **PASS**: [Push run #358](https://github.com/dvpot/EnglishWords/actions/runs/50875564510), [PR run #359](https://github.com/dvpot/EnglishWords/actions/runs/50875577666). Финальный exact-head CI после документального уточнения будет указан в PR #4.
