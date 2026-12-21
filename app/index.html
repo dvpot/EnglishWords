@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <title>English Words</title>
 
   <link rel="stylesheet" href="./src/styles.css">
@@ -32,6 +32,10 @@
           <button id="modeListening" class="mode-button" type="button" aria-pressed="false">Аудирование</button>
           <button id="modeSummary" class="mode-button" type="button" aria-pressed="false">Сводка</button>
         </nav>
+        <label class="animation-preference" for="animationEnabled">
+          <input id="animationEnabled" type="checkbox" checked />
+          <span>Разрешить анимации</span>
+        </label>
 
         <div id="learningView">
           <p id="queueStatus" class="queue-status" aria-live="polite"></p>

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { spawn } from 'node:child_process';
 import { join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
@@ -134,6 +135,13 @@ try {
   assert.equal(await clock.page.locator('#animationOverlay svg').count(), 0, 'Stop must remove SVG and leave the poster');
   assert.equal(await clock.page.locator('#imageArea img').evaluate((image) => image.naturalWidth), 512);
   assert.equal(await clock.page.locator('#animationOverlay').getAttribute('data-state'), 'stopped');
+  const fetchCountAfterStop = await clock.page.evaluate(() => window.__svgRuntimeQa.svgFetches.length);
+  await clock.page.locator('#modeChoice').click();
+  await clock.page.locator('#modeRuEn').click();
+  await clock.page.locator('#showAnswerBtn').click();
+  await clock.page.waitForFunction(() => document.getElementById('animationOverlay')?.dataset.state === 'stopped', null, { timeout: 3000 });
+  assert.equal(await clock.page.evaluate(() => window.__svgRuntimeQa.svgFetches.length), fetchCountAfterStop,
+    'an explicit Stop must survive a same-card mode switch and rerender');
   await clock.page.locator('#animationReplay').click();
   await clock.page.waitForFunction(() => document.getElementById('animationOverlay')?.dataset.state === 'playing', null, { timeout: 3000 });
   assert.equal(await clock.page.evaluate(() => window.__svgRuntimeQa.svgFetches.length), 1,
@@ -175,6 +183,13 @@ try {
   assert.equal(await reduced.page.evaluate(() => window.__svgRuntimeQa.svgFetches.length), 0,
     'reduced motion must avoid fetching and mounting the SVG');
   assert.equal(await reduced.page.locator('#animationControls').isVisible(), false);
+  await reduced.page.emulateMedia({ reducedMotion: 'no-preference' });
+  await reduced.page.waitForFunction(() => document.getElementById('animationOverlay')?.dataset.state === 'stopped');
+  assert.equal(await reduced.page.locator('#animationControls').isVisible(), true,
+    'leaving reduced motion must expose manual Replay without starting automatically');
+  assert.equal(await reduced.page.evaluate(() => window.__svgRuntimeQa.svgFetches.length), 0);
+  await reduced.page.locator('#animationReplay').click();
+  await reduced.page.waitForFunction(() => document.getElementById('animationOverlay')?.dataset.state === 'playing', null, { timeout: 3000 });
   await reduced.context.close();
 
   const lifecycle = await createPage(['ew-0040']);
@@ -189,6 +204,17 @@ try {
   assert.equal(await lifecycle.page.evaluate(() => window.__svgRuntimeQa.svgFetches.length), fetchCountBeforeHide,
     'activation must not fetch or resume automatically');
   assert.equal(await lifecycle.page.locator('#animationOverlay svg').count(), 0);
+  await lifecycle.page.evaluate(() => window.__svgRuntimeQa.events.deactivated());
+  await lifecycle.page.locator('#modeChoice').click();
+  await lifecycle.page.locator('#modeEnRu').click();
+  await lifecycle.page.locator('#showAnswerBtn').click();
+  await delay(500);
+  assert.equal(await lifecycle.page.evaluate(() => window.__svgRuntimeQa.svgFetches.length), fetchCountBeforeHide,
+    'a card reveal while Telegram is deactivated must not fetch or mount motion');
+  assert.equal(await lifecycle.page.locator('#animationOverlay svg').count(), 0);
+  await lifecycle.page.evaluate(() => window.__svgRuntimeQa.events.activated());
+  assert.equal(await lifecycle.page.locator('#animationOverlay svg').count(), 0,
+    'Telegram activation must leave motion stopped');
   await lifecycle.page.locator('#animationReplay').click();
   await lifecycle.page.waitForFunction(() => document.getElementById('animationOverlay')?.dataset.state === 'playing', null, { timeout: 3000 });
   await lifecycle.page.evaluate(() => {
@@ -208,6 +234,37 @@ try {
   await lifecycle.page.locator('#animationReplay').click();
   await lifecycle.page.waitForFunction(() => document.getElementById('animationOverlay')?.dataset.state === 'playing', null, { timeout: 3000 });
   await lifecycle.context.close();
+
+  const wrongPoster = await createPage(['ew-0040']);
+  const differentPosterBytes = readFileSync(new URL('../app/public/assets/vocabulary/ew-0133.webp', import.meta.url));
+  await wrongPoster.page.route('**/assets/vocabulary/ew-0040.webp', (route) => route.fulfill({
+    status: 200,
+    contentType: 'image/webp',
+    body: differentPosterBytes,
+  }));
+  await wrongPoster.page.locator('#showAnswerBtn').click();
+  await wrongPoster.page.waitForFunction(() => document.getElementById('animationOverlay')?.dataset.state === 'error');
+  assert.equal(await wrongPoster.page.evaluate(() => window.__svgRuntimeQa.svgFetches.length), 0,
+    'a decoded but non-approved poster must block the scene request');
+  assert.equal(await wrongPoster.page.locator('#animationOverlay svg').count(), 0);
+  await wrongPoster.context.close();
+
+  const globalSetting = await createPage(['ew-0040']);
+  await revealAndWait(globalSetting.page);
+  await globalSetting.page.locator('#animationEnabled').uncheck();
+  assert.equal(await globalSetting.page.locator('#animationOverlay svg').count(), 0,
+    'the shared animation setting must stop current motion immediately');
+  assert.equal(await globalSetting.page.locator('#animationOverlay').getAttribute('data-state'), 'disabled');
+  await globalSetting.page.reload({ waitUntil: 'networkidle' });
+  await globalSetting.page.locator('#showAnswerBtn').click();
+  await globalSetting.page.waitForFunction(() => document.getElementById('animationOverlay')?.dataset.state === 'disabled');
+  assert.equal(await globalSetting.page.locator('#animationEnabled').isChecked(), false,
+    'the shared animation setting must persist across reload');
+  assert.equal(await globalSetting.page.evaluate(() => window.__svgRuntimeQa.svgFetches.length), 0);
+  await globalSetting.page.locator('#animationEnabled').check();
+  await globalSetting.page.locator('#animationReplay').click();
+  await globalSetting.page.waitForFunction(() => document.getElementById('animationOverlay')?.dataset.state === 'playing', null, { timeout: 3000 });
+  await globalSetting.context.close();
 
   const tampered = await createPage(['ew-0040']);
   await tampered.page.route('**/assets/animations/ew-0040-clock.svg', (route) => route.fulfill({
@@ -254,8 +311,8 @@ try {
   assert.equal(await summary.page.locator('#summaryView').isVisible(), true);
   await summary.context.close();
 
-  for (const item of [clock, three, reduced, lifecycle, tampered, stale, summary]) assert.deepEqual(item.pageErrors, []);
-  console.log('SVG Animation Runtime QA passed: poster-first SHA verification, exact one-shot timing, Stop/Replay, privacy, reduced motion, lifecycle and stale-request cancellation.');
+  for (const item of [clock, three, reduced, lifecycle, wrongPoster, globalSetting, tampered, stale, summary]) assert.deepEqual(item.pageErrors, []);
+  console.log('SVG Animation Runtime QA passed: actual poster SHA, exact one-shot timing, persistent Stop, global disable, manual Replay, reduced motion, lifecycle and stale-request cancellation.');
 } finally {
   if (browser) await browser.close();
   server.kill('SIGTERM');

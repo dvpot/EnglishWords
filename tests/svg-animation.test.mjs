@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { resolveApprovedSvgAnimation, verifySvgBytes } from '../app/src/svg-animation.js';
+import { resolveApprovedSvgAnimation, verifyPosterBytes, verifySvgBytes } from '../app/src/svg-animation.js';
 
 const animationManifest = JSON.parse(readFileSync(new URL('../data/content/animations-v1.json', import.meta.url), 'utf8'));
 const staticManifest = JSON.parse(readFileSync(new URL('../data/content/assets-v1.json', import.meta.url), 'utf8'));
@@ -60,6 +60,16 @@ test('SVG runtime checks exact file length and SHA-256 before returning scene te
   assert.equal(await verifySvgBytes(Buffer.concat([bytes, Buffer.from(' ')]), binding, cryptoRef), null);
   assert.equal(await verifySvgBytes(Buffer.from('<svg/>'), binding, cryptoRef), null);
   assert.equal(await verifySvgBytes(bytes, binding, null), null);
+});
+
+test('SVG runtime verifies the actual displayed poster bytes against the approved SHA', async () => {
+  const binding = resolveApprovedSvgAnimation('ew-0040', animationManifest, staticManifest);
+  const approved = readFileSync(new URL('../app/public/assets/vocabulary/ew-0040.webp', import.meta.url));
+  const otherApprovedPoster = readFileSync(new URL('../app/public/assets/vocabulary/ew-0133.webp', import.meta.url));
+
+  assert.equal(await verifyPosterBytes(approved, binding, cryptoRef), true);
+  assert.equal(await verifyPosterBytes(otherApprovedPoster, binding, cryptoRef), false);
+  assert.equal(await verifyPosterBytes(approved, binding, null), false);
 });
 
 test('SVG runtime binds all candidate bytes to the independent candidate source hashes', () => {

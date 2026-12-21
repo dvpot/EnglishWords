@@ -85,6 +85,18 @@ export async function verifySvgBytes(bytes, binding, cryptoRef = globalThis.cryp
   }
 }
 
+export async function verifyPosterBytes(bytes, binding, cryptoRef = globalThis.crypto) {
+  const buffer = asArrayBuffer(bytes);
+  if (!binding?.posterSha256 || !buffer || !cryptoRef?.subtle?.digest) return false;
+  try {
+    const digest = new Uint8Array(await cryptoRef.subtle.digest('SHA-256', buffer));
+    const actual = [...digest].map((byte) => byte.toString(16).padStart(2, '0')).join('');
+    return actual === binding.posterSha256;
+  } catch {
+    return false;
+  }
+}
+
 export function parseApprovedSvgScene(source, binding, ParserRef = globalThis.DOMParser) {
   if (typeof source !== 'string' || !binding || typeof ParserRef !== 'function'
       || new TextEncoder().encode(source).byteLength > 16 * 1024
@@ -133,9 +145,11 @@ export function createSvgAnimationRuntime({
   cryptoRef = globalThis.crypto,
   ParserRef = globalThis.DOMParser,
   matchMediaRef = globalThis.matchMedia?.bind(globalThis),
+  documentRef = globalThis.document,
   baseUrl = globalThis.document?.baseURI ?? 'http://localhost/',
   setTimer = globalThis.setTimeout,
   clearTimer = globalThis.clearTimeout,
+  enabled = true,
 } = {}) {
   let active = null;
   let generation = 0;
@@ -143,7 +157,44 @@ export function createSvgAnimationRuntime({
   let completionTimer = null;
   let activeFetch = null;
   let decodedPoster = false;
+  let posterVerified = false;
+  let posterImage = null;
+  let stoppedCandidateId = null;
+  let platformActive = true;
+  let pageActive = true;
+  let animationsEnabled = Boolean(enabled);
   const sourceCache = new Map();
+
+  function reduced() {
+    return reducedMotionEnabled(matchMediaRef);
+  }
+
+  function lifecycleAllowed() {
+    return platformActive && pageActive && !documentRef?.hidden;
+  }
+
+  function canRun() {
+    return animationsEnabled && !reduced() && lifecycleAllowed();
+  }
+
+  function lifecycleState() {
+    if (!animationsEnabled) {
+      state('disabled', 'Анимации отключены общей настройкой. Показан статический постер.', decodedPoster);
+    } else if (reduced()) {
+      state('reduced-motion', 'Анимация отключена настройкой уменьшенного движения. Показан статический постер.', decodedPoster);
+    } else {
+      state('suspended', 'Анимация остановлена при деактивации. Нажмите «Повторить» после возврата.', decodedPoster);
+    }
+  }
+
+  function prepareManualReplay() {
+    if (!active) return;
+    if (!animationsEnabled || reduced()) {
+      lifecycleState();
+      return;
+    }
+    state('stopped', 'Анимация готова к ручному запуску. Нажмите «Повторить».', true);
+  }
 
   function state(value, message = '', showControls = false) {
     if (!overlay) return;
@@ -167,8 +218,51 @@ export function createSvgAnimationRuntime({
     if (overlay) overlay.hidden = true;
   }
 
+  async function verifyDisplayedPoster(requestId) {
+    if (posterVerified) return true;
+    if (!active || !posterImage) return false;
+    try {
+      if (typeof posterImage.decode === 'function') await posterImage.decode();
+      else if (!posterImage.complete || posterImage.naturalWidth !== 512) throw new Error('poster decode failed');
+      if (requestId !== generation || !active) return false;
+      if (posterImage.naturalWidth !== 512 || posterImage.naturalHeight !== 512) {
+        throw new Error('poster dimensions failed');
+      }
+      const posterUrl = new URL(posterImage.currentSrc || posterImage.src, baseUrl);
+      const expectedPosterUrl = new URL(`./${active.posterPath}`, baseUrl);
+      if (posterUrl.origin !== expectedPosterUrl.origin || posterUrl.pathname !== expectedPosterUrl.pathname) {
+        throw new Error('poster path failed');
+      }
+      if (typeof fetchImpl !== 'function') throw new Error('poster bytes unavailable');
+      activeFetch = new AbortController();
+      const response = await fetchImpl(posterUrl, { signal: activeFetch.signal, cache: 'force-cache' });
+      if (requestId !== generation || !active) return false;
+      if (!response?.ok || !/^image\/webp(?:\s*;|$)/i.test(response.headers?.get('content-type') ?? '')) {
+        throw new Error('poster MIME failed');
+      }
+      const bytes = await response.arrayBuffer();
+      if (requestId !== generation || !active) return false;
+      if (!await verifyPosterBytes(bytes, active, cryptoRef)) throw new Error('poster SHA failed');
+      if (requestId !== generation || !active) return false;
+      posterVerified = true;
+      decodedPoster = true;
+      return true;
+    } catch (error) {
+      if (error?.name !== 'AbortError' && requestId === generation) {
+        state('error', 'Проверка постера не прошла; анимация не запущена.');
+      }
+      return false;
+    } finally {
+      if (requestId === generation) activeFetch = null;
+    }
+  }
+
   async function loadAndMount(requestId) {
     if (!active || requestId !== generation) return false;
+    if (!canRun()) {
+      lifecycleState();
+      return false;
+    }
     state('loading', 'Загружаю утверждённую SVG-сцену…', decodedPoster && !reducedMotionEnabled(matchMediaRef));
     let source = sourceCache.get(active.candidateId);
     if (!source) {
@@ -205,7 +299,11 @@ export function createSvgAnimationRuntime({
         if (requestId === generation) activeFetch = null;
       }
     }
-    if (requestId !== generation || !active || reducedMotionEnabled(matchMediaRef)) return false;
+    if (requestId !== generation || !active) return false;
+    if (!canRun()) {
+      lifecycleState();
+      return false;
+    }
     const root = parseApprovedSvgScene(source, active, ParserRef);
     if (!root || requestId !== generation) {
       state('error', 'SVG-разметка не прошла allowlist; оставлен статический постер.', decodedPoster);
@@ -221,40 +319,35 @@ export function createSvgAnimationRuntime({
     return true;
   }
 
-  async function activate(id, posterImage) {
+  async function activate(id, image) {
     generation += 1;
     const requestId = generation;
     cancelPending();
     clearOverlay();
     decodedPoster = false;
+    posterVerified = false;
+    posterImage = image ?? null;
+    if (stoppedCandidateId !== id) stoppedCandidateId = null;
     active = resolveApprovedSvgAnimation(id, animationManifest, staticManifest);
     if (!active) {
+      posterImage = null;
       state('poster');
       return false;
     }
-    if (reducedMotionEnabled(matchMediaRef)) {
-      state('reduced-motion', 'Анимация отключена настройкой уменьшенного движения. Показан статический постер.');
+    if (!animationsEnabled || reduced() || !lifecycleAllowed()) {
+      lifecycleState();
       return false;
     }
-    if (!posterImage || typeof posterImage.decode !== 'function') {
-      if (!posterImage?.complete || posterImage.naturalWidth !== 512) {
-        state('error', 'Постер не декодирован; анимация не запущена.');
-        return false;
-      }
-    } else {
-      try {
-        await posterImage.decode();
-      } catch {
-        if (requestId === generation) state('error', 'Постер не декодирован; анимация не запущена.');
-        return false;
-      }
-    }
-    if (requestId !== generation || !active || reducedMotionEnabled(matchMediaRef)) return false;
-    if (posterImage.naturalWidth !== 512 || posterImage.naturalHeight !== 512) {
-      state('error', 'Размер постера не прошёл проверку; анимация не запущена.');
+    if (!await verifyDisplayedPoster(requestId)) return false;
+    if (requestId !== generation || !active) return false;
+    if (stoppedCandidateId === id) {
+      state('stopped', 'Анимация остановлена. Нажмите «Повторить», чтобы запустить её вручную.', true);
       return false;
     }
-    decodedPoster = true;
+    if (!canRun()) {
+      lifecycleState();
+      return false;
+    }
     state('delay', 'Постер декодирован. Анимация начнётся через 400 мс.', true);
     delayTimer = setTimer(() => {
       if (requestId === generation) void loadAndMount(requestId);
@@ -265,6 +358,7 @@ export function createSvgAnimationRuntime({
   function stop() {
     if (!active) return false;
     generation += 1;
+    stoppedCandidateId = active.candidateId;
     cancelPending();
     clearOverlay();
     state('stopped', 'Анимация остановлена. Нажмите «Повторить», чтобы запустить её вручную.', decodedPoster);
@@ -272,25 +366,56 @@ export function createSvgAnimationRuntime({
   }
 
   function replay() {
-    if (!active || !decodedPoster || reducedMotionEnabled(matchMediaRef)) return false;
+    if (!active || !canRun()) return false;
     generation += 1;
     const requestId = generation;
     cancelPending();
     clearOverlay();
-    void loadAndMount(requestId);
+    stoppedCandidateId = null;
+    void (async () => {
+      if (!await verifyDisplayedPoster(requestId) || requestId !== generation || !active) return;
+      if (!canRun()) {
+        lifecycleState();
+        return;
+      }
+      void loadAndMount(requestId);
+    })();
     return true;
   }
 
   function deactivate(reason = 'inactive') {
+    if (reason === 'telegram-deactivated') platformActive = false;
+    if (reason === 'pagehide') pageActive = false;
     if (!active) return false;
     generation += 1;
     cancelPending();
     clearOverlay();
-    const reduced = reason === 'reduced-motion' || reducedMotionEnabled(matchMediaRef);
-    state(reduced ? 'reduced-motion' : 'suspended', reduced
-      ? 'Анимация отключена настройкой уменьшенного движения. Показан статический постер.'
-      : 'Анимация остановлена при деактивации. Нажмите «Повторить» после возврата.', decodedPoster && !reduced);
+    lifecycleState();
     return true;
+  }
+
+  function setPlatformActive(value) {
+    platformActive = Boolean(value);
+    if (!platformActive) deactivate('telegram-deactivated');
+    else prepareManualReplay();
+  }
+
+  function setPageActive(value) {
+    pageActive = Boolean(value);
+    if (pageActive) prepareManualReplay();
+  }
+
+  function setDocumentVisible() {
+    if (!documentRef?.hidden) prepareManualReplay();
+  }
+
+  function setEnabled(value) {
+    animationsEnabled = Boolean(value);
+    if (!animationsEnabled) {
+      deactivate('disabled');
+    } else if (active) {
+      state('stopped', 'Анимации включены. Нажмите «Повторить», чтобы запустить вручную.', true);
+    }
   }
 
   function clear() {
@@ -298,6 +423,8 @@ export function createSvgAnimationRuntime({
     cancelPending();
     active = null;
     decodedPoster = false;
+    posterVerified = false;
+    posterImage = null;
     clearOverlay();
     state('poster');
   }
@@ -305,7 +432,10 @@ export function createSvgAnimationRuntime({
   const motionQuery = typeof matchMediaRef === 'function' ? matchMediaRef('(prefers-reduced-motion: reduce)') : null;
   motionQuery?.addEventListener?.('change', (event) => {
     if (event.matches) deactivate('reduced-motion');
+    else if (active) {
+      state('stopped', 'Уменьшенное движение выключено. Нажмите «Повторить», чтобы запустить вручную.', true);
+    }
   });
 
-  return Object.freeze({ activate, clear, deactivate, replay, stop });
+  return Object.freeze({ activate, clear, deactivate, replay, setDocumentVisible, setEnabled, setPageActive, setPlatformActive, stop });
 }

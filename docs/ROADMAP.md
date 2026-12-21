@@ -7,7 +7,7 @@
 | Task 001 — Serverless foundation | Завершено и объединено | Нет |
 | Task 002 — каталог и статические иллюстрации | Завершено и объединено; 150/150 карточек и assets приняты, B14 Review ACCEPT 9/9 | Нет |
 | Task 003 — Telegram Bot, Serverless API, SQLite и прогресс | Завершено и объединено (локальный scope) | Production QA отдельно |
-| Task 004 — учебные режимы и анимации | Активно; исправления R1–R4 и 004B SVG Runtime, 004C gate tooling на `task/004-learning-modes` | Checkpoint 004B Review и mobile-first QA 004D; отдельный SHA-bound Review до Animated WebP import/runtime |
+| Task 004 — учебные режимы и анимации | Активно; локальный check/release PASS, 004B Review fixes, изолированный B11 Runtime и mobile Chromium preflight | Push/PR CI exact HEAD; независимый Review 004B; отдельный SHA-bound Review до production B11 import |
 | Task 005 — staging и реальные Telegram-клиенты | Ожидает подтверждения Bot/App ID и staging-плана | Отдельное разрешение на внешний QA; deployment не входит в текущую работу |
 
 Task 002 объединён в `main` коммитом `68f8987bc55afb69ad9b475723bb6d839cd4f3ed`. Итоговый B14 post-import Review — ACCEPT 9/9 на import HEAD `075b1e635ea6616801106b319cd6d914631989af`, [PR #2 comment 7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814). Полный scope и критерии зафиксированы в [отчёте закрытия](../codex/reports/002-final-closure.md).
@@ -37,14 +37,14 @@ Task 004 активирован владельцем в ветке `task/004-lea
 
 ### 004B — SVG Animation Runtime
 
-Реализован fail-closed runtime только для approved `ew-0040`/clock и `ew-0133`/three: локальный poster/scene SHA binding, 400 ms после poster decode, один проход, Stop/Replay, reduced motion, lifecycle без autoresume, устаревший fetch cancellation и строгий SVG markup gate. Параметры clock — 1000+1000 ms, поворот 0→6°; three — последовательное выделение 1200+1200 ms. Static assets `assets-v1` и static validator не менялись.
+Реализован fail-closed runtime только для approved `ew-0040`/clock и `ew-0133`/three. Перед задержкой 400 ms сверяются decode и байты фактически показанного poster. Перед запуском, загрузкой и Replay проверяются document visibility, Telegram active state, page lifecycle, reduced motion и общая сохраняемая настройка. Явный Stop сохраняется при повторном рендере той же карточки. Возврат не запускает движение автоматически; Replay остаётся ручным. SVG markup проходит строгий allowlist. Параметры clock — 1000+1000 ms, поворот 0→6°; three — последовательное выделение 1200+1200 ms. Static assets `assets-v1` и static validator не менялись.
 
 ### 004C — Animated WebP SHA gate
 
-Подготовлены отдельные [production schema](../data/content/animated-webp-v1.schema.json), [SHA Review schema](../codex/tasks/004c-b11-sha-review.schema.json), validator и importer. Validator подтверждает B11 manifest/frame/variant/poster bytes и provenance; importer проверяет exact current manifest, poster, artwork, frame и шесть WebP SHA, а также новый `ACCEPT` record до любых output writes. Нужный Review файл отсутствует; import gate закрыт, production manifest и шесть файлов не созданы. B11 candidates сохраняют q82, 512/768/1024 без upscale, 400/500/600/1400 ms, one-shot и 1400 ms hold.
+Подготовлены отдельные [production schema](../data/content/animated-webp-v1.schema.json), [SHA Review schema](../codex/tasks/004c-b11-sha-review.schema.json), validator, importer и изолированный Runtime. Runtime проверяет точный Review gate, poster bytes, SHA/RIFF/ANMF metadata и browser decode; выбирает native 512/768/1024 по CSS×DPR и поддерживает lifecycle/Stop/Replay. Он не импортирован в `main.js`. Пакет [независимого B11 Review](../codex/reviews/004c-b11-animated-webp-review-request.md) содержит прямые moving links и все 21 binding SHA. Review record отсутствует; import gate закрыт, production manifest и шесть файлов не созданы. B11 candidates сохраняют q82, 512/768/1024 без upscale, 400/500/600/1400 ms, one-shot и 1400 ms hold.
 
 ### 004D — mobile-first QA
 
-004D остаётся следующим этапом: проверить 320×568, 360×640, 390×844, 430×932, landscape, DPR 1–4, темы, safe areas, viewport/keyboard, reduced motion, slow/error media, быстрые смены карточки и отсутствие ответа в изображении/аудио/alt/ARIA. Chromium results не равны реальному Telegram WebView QA.
+Chromium preflight прошёл 24 сочетания четырёх portrait viewports, двух landscape, DPR 1–4 и light/dark; горизонтального overflow нет. Также проверены скрытый ответ до reveal, доступность 44 px controls, короткий viewport и медленный stale scene request. Подробности — в [отчёте 004D](../codex/reports/004d-mobile-preflight.md). Отдельно остаются физические safe-area insets, native keyboard, Telegram WebView/device и production privacy/account-switch QA.
 
 Remote migration, `tgcloud push`, `tgcloud run`, webhook changes, Release, Deploy и Telegram publication выполняются только после отдельного разрешения владельца.

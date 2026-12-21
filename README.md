@@ -10,9 +10,13 @@ Task 003 закрыт в локальном scope и объединён в `main
 
 Task 004 активен в PR #4, ветке `task/004-learning-modes`. 004A Review R1–R4 исправлен: полный ответ раскрывается после quiz selection, summary защищена от устаревших запросов, аудирование использует только локальный en-US voice и учитывает async errors/lifecycle, а фактический каталог проверяется по всем 3,359 same-POS pairs. Девять неоднозначных пар исключены; `up`/ew-0149 и `down`/ew-0150 используют fallback с раскрытием в обоих направлениях.
 
-004B добавляет poster-first SVG Runtime для clock/ew-0040 и three/ew-0133: SHA allowlist, 400 ms после decode, one-shot, Stop/Replay, reduced motion, lifecycle без autoresume и fail-closed markup validation. В [отчёте 004B](codex/reports/004b-svg-runtime-checkpoint.md) есть движущиеся [clock preview](assets/animation-pilot/002c-b/v1/preview/gifs/clock.gif) и [three preview](assets/animation-pilot/002c-b/v1/preview/gifs/three.gif).
+004B закрывает замечания Review 7922572663: lifecycle gate проверяется перед запуском, загрузкой и Replay; runtime подтверждает SHA фактически показанных poster bytes; общий выключатель анимаций сохраняется в localStorage; Stop сохраняется при рендере той же карточки; после снятия reduced motion доступен ручной Replay без autoplay. SHA и timing clock/three не менялись.
 
-Для 004C подготовлены отдельные Animated WebP production schema, SHA Review schema, validator и importer. B11 fast/slow и шесть вариантов остаются вне production; importer требует отдельный SHA-bound ACCEPT Review. 004D mobile-first QA ещё впереди. SRS v1, 150 карточек, 150 статических ресурсов и гарантии Task 003 сохранены; реальные Telegram QA и публикация не выполнялись.
+Для 004C подготовлен отдельный Animated WebP Runtime с fail-closed SHA-bound ACCEPT gate, DPR выбором, фактической проверкой постера и декодированием всех шести кандидатов. Он не подключён к production `main.js`. [Пакет независимого Review](codex/reviews/004c-b11-animated-webp-review-request.md) содержит прямые ссылки на движущиеся файлы и полные SHA; Review record ещё отсутствует, поэтому B11 fast/slow не импортированы.
+
+Mobile-first Chromium preflight прошёл 24 комбинации четырёх portrait viewports, двух landscape, DPR 1–4 и light/dark, плюс короткую высоту и медленный устаревающий запрос. Матрица и ограничения описаны в [отчёте 004D](codex/reports/004d-mobile-preflight.md). Реальный Telegram WebView/device QA остаётся отдельным gate.
+
+Текущие локальные проверки Task 004 под Node.js 26.15.1: `npm run check` — PASS, 176/176 unit tests; `npm run validate:release` — PASS, 150 карточек/ресурсов и 2 SVG. Push/PR CI на итоговом exact HEAD — следующий gate.
 
 ## Разработка
 
@@ -23,6 +27,8 @@ Task 004 активен в PR #4, ветке `task/004-learning-modes`. 004A Rev
 - `npm run build:release` формирует и проверяет локальный `dist/`; команда не публикует приложение.
 - `npm run validate:server-catalog` проверяет генерируемую проекцию 150 ID/категорий для Serverless по `starter-v1.json`.
 - `npm run validate:tgcloud` проверяет расположение модулей и разрешённые SDK/relative imports.
+- `npm run pilot:animation:004c:qa` проверяет изолированный B11 Animated WebP Runtime на шести candidate files; тестовый SHA Review не является production Review.
+- `npm run task:004:mobile-qa` выполняет mobile-first Chromium preflight приложения.
 
 `data/content/starter-v1.json` — единственный авторский каталог; `data/content/assets-v1.json` — manifest статических ресурсов. Серверная проекция генерируется из каталога и не поддерживается вручную. `data/catalog.json` — исторический fixture.
 
@@ -42,6 +48,8 @@ Task 004 активен в PR #4, ветке `task/004-learning-modes`. 004A Rev
 - [SHA Review schema 004C](codex/tasks/004c-b11-sha-review.schema.json)
 - [Animated WebP production schema](data/content/animated-webp-v1.schema.json)
 - [Контрольная точка 004B](codex/reports/004b-svg-runtime-checkpoint.md)
+- [Пакет SHA-bound Review B11](codex/reviews/004c-b11-animated-webp-review-request.md)
+- [004D mobile-first preflight](codex/reports/004d-mobile-preflight.md)
 - [Итоговое закрытие Task 002](codex/reports/002-final-closure.md)
 - [Итоговый B14 Review](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814)
 - [Атрибуция произношения](data/content/PRONUNCIATION_ATTRIBUTION.md)

@@ -18,6 +18,7 @@ const animationControls = $('animationControls');
 const animationStatus = $('animationStatus');
 const animationStopButton = $('animationStop');
 const animationReplayButton = $('animationReplay');
+const animationEnabledToggle = $('animationEnabled');
 const wordField = $('wordField');
 const translationField = $('translationField');
 const wordText = $('wordText');
@@ -60,12 +61,22 @@ const summaryFields = {
   reviews: $('summaryReviews'),
   again: $('summaryAgain'),
 };
+function readAnimationPreference() {
+  try {
+    return window.localStorage.getItem('englishwords.animations') !== 'disabled';
+  } catch {
+    return true;
+  }
+}
+
+animationEnabledToggle.checked = readAnimationPreference();
 const svgAnimationRuntime = createSvgAnimationRuntime({
   overlay: animationOverlay,
   controls: animationControls,
   status: animationStatus,
   animationManifest,
   staticManifest: manifest,
+  enabled: animationEnabledToggle.checked,
 });
 
 let currentEntry = null;
@@ -637,6 +648,14 @@ listeningButton.addEventListener('click', () => {
 });
 animationStopButton.addEventListener('click', () => { svgAnimationRuntime.stop(); });
 animationReplayButton.addEventListener('click', () => { svgAnimationRuntime.replay(); });
+animationEnabledToggle.addEventListener('change', () => {
+  svgAnimationRuntime.setEnabled(animationEnabledToggle.checked);
+  try {
+    window.localStorage.setItem('englishwords.animations', animationEnabledToggle.checked ? 'enabled' : 'disabled');
+  } catch {
+    setProgressStatus('Настройка движения действует до закрытия страницы; браузер не разрешил её сохранить.');
+  }
+});
 
 function refreshListeningAvailability() {
   const available = hasSpeechVoice('en-US', { localOnly: true });
@@ -650,17 +669,22 @@ function refreshListeningAvailability() {
 
 window.speechSynthesis?.addEventListener?.('voiceschanged', refreshListeningAvailability);
 
-function stopSpeechOnDeactivation() {
+function stopSpeechOnDeactivation(reason = 'inactive') {
   stopCurrentSpeech();
-  svgAnimationRuntime.deactivate();
+  svgAnimationRuntime.deactivate(reason);
 }
 
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) stopSpeechOnDeactivation();
+  if (document.hidden) stopSpeechOnDeactivation('document-hidden');
+  else svgAnimationRuntime.setDocumentVisible();
 });
-window.addEventListener('pagehide', stopSpeechOnDeactivation);
-tg?.onEvent?.('deactivated', stopSpeechOnDeactivation);
-tg?.onEvent?.('activated', refreshListeningAvailability);
+window.addEventListener('pagehide', () => stopSpeechOnDeactivation('pagehide'));
+window.addEventListener('pageshow', () => svgAnimationRuntime.setPageActive(true));
+tg?.onEvent?.('deactivated', () => stopSpeechOnDeactivation('telegram-deactivated'));
+tg?.onEvent?.('activated', () => {
+  svgAnimationRuntime.setPlatformActive(true);
+  refreshListeningAvailability();
+});
 
 if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
   enButton.hidden = true;

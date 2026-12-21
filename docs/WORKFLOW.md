@@ -30,6 +30,10 @@ Task 001 и Task 002 завершены. PR #2 merged; 150/150 статичес�
 
 Task 004 активен в `task/004-learning-modes`, PR #4. 004A Review CHANGES REQUIRED R1–R4 (comment 7920826886) исправлен: полный ответ раскрывается после выбора, summary защищена от stale response и обновляется после удаления, аудирование ограничено локальным en-US voice с async error/lifecycle handling, а реальные 150 карточек проверяются на 3,359 same-POS pairs и fallback.
 
-004B добавляет SHA allowlist/runtime для `ew-0040` и `ew-0133`: poster-first, 400 ms после decode, Stop/Replay, reduced motion, visibility/deactivate, отмена stale request и fail-closed SVG parser. 004C schema/validator/importer подготовлены отдельно от static schema; Animated WebP fast/slow остаются кандидатами вне production и требуют ещё одного SHA-bound Review. Не запускать import до него.
+004B исправляет Review 7922572663: SVG runtime сверяет реальные poster bytes, проверяет persisted visibility/Telegram/page lifecycle перед activate/replay/mount, сохраняет явный Stop для той же карточки и даёт ручной Replay после возврата из reduced motion. Добавлена сохраняемая общая настройка «Разрешить анимации».
 
-Следующий checkpoint: полный локальный `npm run check`, `npm run validate:release`, Push/PR CI на exact HEAD, работающий SVG Runtime и moving previews. После Review продолжить Animated WebP runtime и mobile-first 004D. Не считать CI разрешением на Merge, migration, Release, Deploy или Telegram publication.
+Для 004C подготовлен отдельный `app/src/animated-webp.js`: строгий SHA-bound ACCEPT resolver, проверка bytes/RIFF/ANMF metadata, poster-first, q82 native-size selection по CSS×DPR, decode, Stop/Replay и lifecycle gate. Модуль не импортируется в `main.js`; нет Review record, production manifest или output WebP. Запрос Review и все 21 binding SHA находятся в [пакете B11](../codex/reviews/004c-b11-animated-webp-review-request.md), там же прямые moving links на шесть вариантов.
+
+Mobile-first Chromium preflight покрывает 24 комбинации viewport×DPR×theme, короткий viewport и медленный stale request. Результаты и границы указаны в [отчёте 004D](../codex/reports/004d-mobile-preflight.md). Chromium не заменяет физическое устройство/Telegram WebView QA.
+
+Локальные `npm run check` (176/176 unit tests) и `npm run validate:release` прошли под Node.js 26.15.1. Следующий gate — Push/PR CI exact HEAD после отправки исправлений, затем независимый Review 004B и отдельный SHA-bound Review B11. Не считать CI разрешением на Merge, migration, Release, Deploy или Telegram publication.
