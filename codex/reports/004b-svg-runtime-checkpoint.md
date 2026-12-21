@@ -39,4 +39,4 @@ Runtime показывает approved статический poster первым
 - `npm run validate:animated-webp-import` — **PASS**: шесть candidates проверены; status `candidate-validated-import-gate-closed`, imported=false.
 - Browser QA и unit tests не являются проверкой реального Telegram WebView, устройства или speech engine пользователя.
 
-PR #4 exact HEAD и CI результаты добавляются сюда после push этого checkpoint commit.
+Checkpoint source commit: `26b35ad007995e1d2aa4b17bd157e21c38c2d246`. GitHub CI для этого exact HEAD — PASS: [Push run #354](https://github.com/dvpot/EnglishWords/actions/runs/50868243549), [PR run #355](https://github.com/dvpot/EnglishWords/actions/runs/50868252228).
