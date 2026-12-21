@@ -416,6 +416,8 @@ export function validateAnimatedWebpImportState({ root = REPO_ROOT } = {}) {
       sourceManifestSha256: sha256(candidateBundle.sourceManifestBytes),
       currentStaticManifestSha256: sha256(candidateBundle.staticBytes),
       reviewedVariants: candidateBundle.files.length,
+      importedFiles: [],
+      reviewSha256: '',
       imported: false,
     };
   }
@@ -429,6 +431,8 @@ export function validateAnimatedWebpImportState({ root = REPO_ROOT } = {}) {
       sourceManifestSha256: sha256(candidateBundle.sourceManifestBytes),
       currentStaticManifestSha256: sha256(candidateBundle.staticBytes),
       reviewedVariants: candidateBundle.files.length,
+      importedFiles: [],
+      reviewSha256: sha256(reviewBytes),
       imported: false,
       importManifestPath: plan.manifestPath,
     };
@@ -447,6 +451,8 @@ export function validateAnimatedWebpImportState({ root = REPO_ROOT } = {}) {
     sourceManifestSha256: sha256(candidateBundle.sourceManifestBytes),
     currentStaticManifestSha256: sha256(candidateBundle.staticBytes),
     reviewedVariants: candidateBundle.files.length,
+    importedFiles: plan.files.map((file) => ({ path: file.destination.replace(/^app\/public\//u, ''), sha256: file.sha256 })),
+    reviewSha256: sha256(reviewBytes),
     imported: true,
   };
 }

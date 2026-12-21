@@ -3,7 +3,8 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { defineConfig } from 'vite';
-import { formatValidationErrors, validateContent } from './scripts/content-validation.mjs';
+import { formatValidationErrors } from './scripts/content-validation.mjs';
+import { validateContentWithAnimatedWebp } from './scripts/release-content-validation.mjs';
 
 const rootDir = fileURLToPath(new URL('.', import.meta.url));
 const appRoot = fileURLToPath(new URL('./app', import.meta.url));
@@ -30,6 +31,12 @@ function readOptionalContent(fileName) {
   return existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : null;
 }
 
+function readOptionalReview() {
+  return existsSync(animatedWebpReviewPath)
+    ? JSON.parse(readFileSync(animatedWebpReviewPath, 'utf8'))
+    : null;
+}
+
 function contentReleaseGate(mode) {
   return {
     name: 'englishwords-content-release-gate',
@@ -42,15 +49,18 @@ function contentReleaseGate(mode) {
         throw new Error('Use npm run build:release so stale dist output is invalidated and verified.');
       }
       try {
-        const result = await validateContent({
+        const result = await validateContentWithAnimatedWebp({
           catalog: readContent('starter-v1.json'),
           manifest: readContent('assets-v1.json'),
           animationManifest: readOptionalContent('animations-v1.json'),
+          animatedWebpManifest: readOptionalContent('animated-webp-v1.json'),
+          animatedWebpReview: readOptionalReview(),
+          animatedWebpReviewSha256: animatedWebpReviewSha256,
           pronunciationEvidence: readContent('pronunciation-evidence-v2.json'),
           rootDir,
           mode: mode === 'draft' ? 'draft' : 'release',
         });
-        this.info(`Validated ${result.entryCount} catalog entries, ${result.assetCount} static asset rows and ${result.approvedAnimationCount} approved animations.`);
+        this.info(`Validated ${result.entryCount} catalog entries, ${result.assetCount} static asset rows, ${result.approvedAnimationCount} approved SVG animations and ${result.approvedAnimatedWebpCount} SHA-bound Animated WebP variants.`);
       } catch (error) {
         if (error.errors) this.error(formatValidationErrors(error.errors));
         throw error;

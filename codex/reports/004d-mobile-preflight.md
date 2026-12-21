@@ -35,6 +35,10 @@ Light/dark в этой матрице — эмулированное систе�
 - `npm run validate:animated-webp-import` внутри `check` — **PASS, gate closed**: шесть кандидатов валидны, `imported=false`, production manifest и шесть production output файлов отсутствуют.
 - Проверки Push/PR CI для финального exact HEAD будут зафиксированы в описании PR #4 после завершения прогонов.
 
+## Финальный checkpoint Task 004
+
+Полный `npm run check` под Node.js 26 прошёл с 184/184 unit tests, включая четыре poster ownership regressions и Animated WebP release import gate; browser QA повторно прошла 48/48 mobile combinations. `npm run validate:release` прошёл с 150 entries, 150 static assets, 2 SVG animations и закрытым B11 import gate (`0` imported WebP variants). Точный HEAD и Push/PR CI доступны из [контрольной точки Task 004](004-final-checkpoint.md) и [PR #4 checks](https://github.com/dvpot/EnglishWords/pull/4/checks).
+
 ## Ограничения
 
 - Chromium не моделирует настоящие safe-area insets и клавиатуру Telegram; resize до 320 px — только analogue короткой высоты.

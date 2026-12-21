@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { readFileSync, readdirSync, rmSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv2020 from 'ajv/dist/2020.js';
@@ -13,6 +13,13 @@ const config = JSON.parse(readFileSync(resolve(rootDir, 'tgcloud.jsonc'), 'utf8'
 const cliSchema = JSON.parse(readFileSync(cliSchemaPath, 'utf8'));
 const manifest = JSON.parse(readFileSync(resolve(rootDir, 'data/content/assets-v1.json'), 'utf8'));
 const animationManifest = JSON.parse(readFileSync(resolve(rootDir, 'data/content/animations-v1.json'), 'utf8'));
+const animatedWebpManifestPath = resolve(rootDir, 'data/content/animated-webp-v1.json');
+const animatedWebpManifest = existsSync(animatedWebpManifestPath)
+  ? JSON.parse(readFileSync(animatedWebpManifestPath, 'utf8'))
+  : null;
+const animatedWebpReviewPath = resolve(rootDir, 'codex/reviews/004c-b11-animated-webp-sha-review.json');
+const animatedWebpReviewBytes = existsSync(animatedWebpReviewPath) ? readFileSync(animatedWebpReviewPath) : null;
+const animatedWebpReview = animatedWebpReviewBytes ? JSON.parse(animatedWebpReviewBytes.toString('utf8')) : null;
 const ajv = new Ajv2020({ allErrors: true, strict: true, validateFormats: false });
 const validateConfig = ajv.compile(cliSchema);
 
@@ -55,7 +62,8 @@ function buildDraft() {
     throw new Error(`Vite draft build failed with exit code ${result.status}`);
   }
   process.stdout.write(result.stdout);
-  return validateStaticPayload(outputDir, manifest, animationManifest);
+  return validateStaticPayload(outputDir, manifest, animationManifest,
+    animatedWebpManifest, animatedWebpReview, animatedWebpReviewBytes);
 }
 
 const first = buildDraft();

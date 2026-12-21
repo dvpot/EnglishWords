@@ -10,7 +10,14 @@ function filesUnder(directory) {
   }).sort();
 }
 
-export function validateStaticPayload(outputDir, manifest, animationManifest = null) {
+export function validateStaticPayload(
+  outputDir,
+  manifest,
+  animationManifest = null,
+  animatedWebpManifest = null,
+  animatedWebpReview = null,
+  animatedWebpReviewBytes = null,
+) {
   const hash = createHash('sha256');
   const allowedAnimations = new Map([
     ['ew-0040', { path: 'assets/animations/ew-0040-clock.svg', sha256: '932e722d3689c5c19fa2256689e7b228ac02f0dd5bc1607a40dfc245dcb2f6e9' }],
@@ -25,6 +32,36 @@ export function validateStaticPayload(outputDir, manifest, animationManifest = n
         && entry.animation.sha256 === approved.sha256, `animation is not on the approved payload allowlist: ${entry.candidateId}`);
     }
   }
+  const animatedWebpFiles = new Map();
+  if (animatedWebpManifest) {
+    assert.ok(animatedWebpReview?.status === 'ACCEPT', 'imported Animated WebP requires its SHA-bound ACCEPT Review');
+    assert.ok(Buffer.isBuffer(animatedWebpReviewBytes), 'imported Animated WebP requires the exact Review bytes');
+    assert.deepEqual(JSON.parse(animatedWebpReviewBytes.toString('utf8')), animatedWebpReview,
+      'Animated WebP Review object must be parsed from the exact supplied Review bytes');
+    const reviewSha256 = createHash('sha256').update(animatedWebpReviewBytes).digest('hex');
+    assert.equal(animatedWebpManifest.review?.status, 'ACCEPT', 'Animated WebP manifest records ACCEPT');
+    assert.equal(animatedWebpManifest.review.documentSha256, reviewSha256,
+      'Animated WebP manifest binds the exact Review document bytes');
+    assert.equal(animatedWebpManifest.review.reviewedHead, animatedWebpReview.reviewedHead,
+      'Animated WebP manifest binds the Review HEAD');
+    assert.deepEqual(animatedWebpManifest.entries?.map((entry) => entry.candidateId), ['ew-0117', 'ew-0118'],
+      'Animated WebP payload must use the two reviewed IDs in the approved order');
+    for (const entry of animatedWebpManifest.entries) {
+      assert.equal(entry.status, 'approved', `Animated WebP entry must be approved: ${entry.candidateId}`);
+      assert.deepEqual(entry.variants?.map((variant) => variant.width), [512, 768, 1024],
+        `${entry.candidateId}: payload must contain the three reviewed width variants`);
+      for (const variant of entry.variants) {
+        assert.match(variant.sha256, /^[a-f0-9]{64}$/u, `${entry.candidateId} ${variant.width}px has a SHA-256`);
+        assert.equal(variant.path, `assets/animations/webp/${entry.candidateId}-${variant.width}-q82-one-shot.webp`,
+          `${entry.candidateId} ${variant.width}px path binds its own candidate ID and width`);
+        assert.match(variant.path, /^assets\/animations\/webp\/ew-01(?:17|18)-(?:512|768|1024)-q82-one-shot\.webp$/u,
+          `${entry.candidateId} ${variant.width}px path is in the approved B11 output namespace`);
+        assert.ok(!animatedWebpFiles.has(variant.path), `duplicate Animated WebP payload path: ${variant.path}`);
+        animatedWebpFiles.set(variant.path, variant.sha256);
+      }
+    }
+    assert.equal(animatedWebpFiles.size, 6, 'Animated WebP payload must contain exactly six reviewed variants');
+  }
   const files = filesUnder(outputDir);
   const relativeFiles = files.map((path) => relative(outputDir, path).split(sep).join('/'));
   assert.ok(relativeFiles.includes('index.html'), 'static output must contain index.html');
@@ -35,16 +72,21 @@ export function validateStaticPayload(outputDir, manifest, animationManifest = n
   const animationFiles = new Map(animationEntries.map((entry) => [entry.animation.path, entry.animation.sha256]));
   const expectedFiles = ['index.html', scriptFile, styleFile, 'licenses/CMUDICT-LICENSE.txt',
     ...manifest.assets.filter((asset) => asset.status === 'approved').map((asset) => asset.path),
-    ...animationFiles.keys()];
+    ...animationFiles.keys(), ...animatedWebpFiles.keys()];
   assert.deepEqual(relativeFiles, expectedFiles.sort(), 'static output must contain only the app, CMUdict license notice, and approved manifest assets');
   for (const path of relativeFiles) {
     const approvedAnimationSha = animationFiles.get(path);
+    const approvedAnimatedWebpSha = animatedWebpFiles.get(path);
     assert.ok(path === 'index.html' || /^assets\/index-[A-Za-z0-9_-]+\.(js|css)$/.test(path)
       || path === 'licenses/CMUDICT-LICENSE.txt'
       || /^assets\/vocabulary\/ew-[0-9]{4,}\.webp$/.test(path)
-      || approvedAnimationSha, `unexpected static payload file: ${path}`);
+      || approvedAnimationSha || approvedAnimatedWebpSha, `unexpected static payload file: ${path}`);
     assert.ok(!/\.(jpe?g|png|gif|map)$/i.test(path) && (!/\.svg$/i.test(path) || approvedAnimationSha), `unexpected legacy image or source map in static payload: ${path}`);
-    if (approvedAnimationSha) assert.equal(createHash('sha256').update(readFileSync(join(outputDir, path))).digest('hex'), approvedAnimationSha, `animation payload SHA differs from its approved manifest: ${path}`);
+    if (approvedAnimationSha || approvedAnimatedWebpSha) {
+      const expectedSha = approvedAnimationSha ?? approvedAnimatedWebpSha;
+      assert.equal(createHash('sha256').update(readFileSync(join(outputDir, path))).digest('hex'), expectedSha,
+        `animation payload SHA differs from its approved manifest: ${path}`);
+    }
     hash.update(path);
     hash.update(readFileSync(join(outputDir, path)));
   }

@@ -21,10 +21,10 @@
 
 ## Актуальная контрольная точка — Task 004
 
-Task 004 активен в `task/004-learning-modes`, PR #4. Review 004A R1–R4 ([comment 7920826886](https://github.com/dvpot/EnglishWords/pull/4#issuecomment-7920826886)) исправлен. 004B реализует SVG Runtime для approved clock/three с SHA allowlist, poster-first 400 ms delay, Stop/Replay, reduced motion, lifecycle/no-autoresume и fail-closed parsing. Сохраняются утверждённые SVG/poster SHA и timing.
+Task 004 активен в `task/004-learning-modes`, PR #4. Review 004A R1–R4 ([comment 7920826886](https://github.com/dvpot/EnglishWords/pull/4#issuecomment-7920826886)) исправлен. R14/R15 из [Review comment 7925036585](https://github.com/dvpot/EnglishWords/pull/4#issuecomment-7925036585) исправлены: poster Blob URL восстанавливаются по безопасному ownership при Stop/deactivation/Replay во время decode, а release validation проверяет Animated WebP import state, exact Review bytes и все production SHA.
 
-004C schema/validator/importer подготовлены отдельно от static validator. B11 Animated WebP fast/slow и все шесть вариантов остаются вне production до отдельного SHA-bound ACCEPT Review. Следующий этап после checkpoint 004B — 004C runtime и mobile-first QA 004D.
+SVG и Animated WebP Runtime, production wiring за закрытым gate, candidate SHA validation и mobile-first Chromium QA реализованы. Все 48 viewport/DPR/system preference комбинаций прошли; B11 fast/slow и шесть production variants остаются вне production до независимого SHA-bound ACCEPT Review.
 
-До checkpoint выполнить полный `npm run check`, `npm run validate:release`, проверку Push/PR CI exact HEAD и сохранить результаты в документации/PR #4. Каталог 150 ID, статические ресурсы, SRS v1 и Task 003 security guarantees не менять. Production privacy, account-switch и реальный Telegram QA остаются gates. Merge, remote migration, Release, Deploy и публикация требуют отдельного разрешения.
+Полный `npm run check` (184/184 unit tests и browser QA), `npm run validate:release` (150 entries, 150 static assets, 2 SVG, WebP gate closed) и итог Task 004 описаны в [финальной контрольной точке](codex/reports/004-final-checkpoint.md). Push/PR CI проверяется на exact HEAD после push. Каталог 150 ID, статические ресурсы, SRS v1 и Task 003 security guarantees не менять. Production privacy, account-switch и реальный Telegram QA остаются gates. Merge, remote migration, Release, Deploy и публикация требуют отдельного разрешения.
 
 Подробные статусы: [ROADMAP](docs/ROADMAP.md), [WORKFLOW](docs/WORKFLOW.md), [архитектура](docs/ARCHITECTURE.md) и [Task 004](codex/tasks/004-learning-modes.md).

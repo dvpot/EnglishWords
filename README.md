@@ -12,11 +12,13 @@ Task 004 активен в PR #4, ветке `task/004-learning-modes`. 004A Rev
 
 004B закрывает замечания Review 7922572663: lifecycle gate проверяется перед запуском, загрузкой и Replay; runtime подтверждает SHA фактически показанных poster bytes; общий выключатель анимаций сохраняется в localStorage; Stop сохраняется при рендере той же карточки; после снятия reduced motion доступен ручной Replay без autoplay. SHA и timing clock/three не менялись.
 
-Для 004C production wiring Animated WebP подключён за fail-closed SHA-bound ACCEPT gate. Без импортированного manifest и отдельного SHA Review record B11 fast/slow остаются статическими постерами; production-файлы не импортированы. Runtime привязывает проверенные poster bytes к отображаемому Blob, изолирует async поколения и URL, проверяет SHA выбранного варианта и запускает свежую image на первом кадре для autoplay и Replay. [Пакет независимого Review](codex/reviews/004c-b11-animated-webp-review-request.md) содержит прямые ссылки на движущиеся файлы и полный набор SHA.
+Для 004C production wiring Animated WebP подключён за fail-closed SHA-bound ACCEPT gate. Без импортированного manifest и отдельного SHA Review record B11 fast/slow остаются статическими постерами; production-файлы не импортированы. SVG и WebP runtime управляют pending poster Blob URL по владельцу: Stop, deactivation и Replay во время decode восстанавливают исходный `src` только пока изображение всё ещё владеет соответствующим URL. [Пакет независимого Review](codex/reviews/004c-b11-animated-webp-review-request.md) содержит прямые ссылки на движущиеся файлы и полный набор SHA.
+
+Release validation явно принимает optional Animated WebP manifest и SHA-bound Review record, проверяет точные Review bytes и шесть импортированных production SHA. При закрытом gate без артефактов release validation проходит; Review без завершённого импорта, orphan output или испорченные байты блокируют validation. Итоговый payload validator повторно проверяет все шесть WebP и binding к Review SHA. B14 checksum-bound `scripts/content-validation.mjs` сохранён без изменений; отдельный gate находится в `scripts/release-content-validation.mjs`.
 
 Mobile-first Chromium preflight прошёл все 48 комбинаций: шесть portrait/landscape viewports × DPR 1–4 × light/dark system color-scheme preference. Проверены полный reveal flow, отсутствие горизонтального overflow, answer privacy, controls, короткая высота и медленный устаревающий запрос. Dark preference не означает реализованную тёмную тему приложения. Матрица и ограничения описаны в [отчёте 004D](codex/reports/004d-mobile-preflight.md). Реальный Telegram WebView/device QA остаётся отдельным gate.
 
-Текущие локальные проверки Task 004 под Node.js 26: `npm run check` — PASS, 179/179 unit tests; `npm run validate:release` — PASS, 150 карточек/ресурсов и 2 SVG. Push/PR CI для итогового exact HEAD и независимый SHA-bound B11 Review — следующие gates.
+Текущие локальные проверки Task 004 под Node.js 26: `npm run check` — 184 unit tests плюс контент, build и browser QA; `npm run validate:release` проверяет 150 карточек, 150 статических ресурсов и import gate. Подробности и exact HEAD — в [финальной контрольной точке 004](codex/reports/004-final-checkpoint.md). B11 остаётся закрыт до независимого SHA-bound ACCEPT; физический Telegram/WebView QA остаётся отдельным gate.
 
 ## Разработка
 
@@ -25,6 +27,7 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 - `npm run check` — полный набор тестов, контентных и runtime-проверок, сборочных и браузерных QA.
 - `npm run dev` и `npm run build` работают с черновым приложением; результат `build` — `dist-draft/`.
 - `npm run build:release` формирует и проверяет локальный `dist/`; команда не публикует приложение.
+- `npm run validate:release` проверяет release-контент, SHA-bound Animated WebP Review/import state и целостность production bytes без сборки payload.
 - `npm run validate:server-catalog` проверяет генерируемую проекцию 150 ID/категорий для Serverless по `starter-v1.json`.
 - `npm run validate:tgcloud` проверяет расположение модулей и разрешённые SDK/relative imports.
 - `npm run pilot:animation:004c:qa` проверяет B11 Runtime через in-memory SHA Review fixture на шести candidate files; fixture не является production Review и не открывает import gate.
@@ -50,6 +53,7 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 - [Контрольная точка 004B](codex/reports/004b-svg-runtime-checkpoint.md)
 - [Пакет SHA-bound Review B11](codex/reviews/004c-b11-animated-webp-review-request.md)
 - [004D mobile-first preflight](codex/reports/004d-mobile-preflight.md)
+- [Финальная контрольная точка Task 004](codex/reports/004-final-checkpoint.md)
 - [Итоговое закрытие Task 002](codex/reports/002-final-closure.md)
 - [Итоговый B14 Review](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814)
 - [Атрибуция произношения](data/content/PRONUNCIATION_ATTRIBUTION.md)

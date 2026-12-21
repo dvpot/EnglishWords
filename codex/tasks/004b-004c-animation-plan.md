@@ -1,6 +1,6 @@
 # Task 004B/004C — технический план animation runtime
 
-Статус: план 004B/004C принят владельцем после Review 004A (PR #4 comment 7920826886). 004B реализован в PR #4; schema/validator/importer 004C подготовлены. Production import остаётся закрыт до отдельного SHA-bound Review.
+Статус: план 004B/004C принят владельцем после Review 004A (PR #4 comment 7920826886). Runtime, schema/validator/importer и mobile-first QA реализованы в PR #4. R14/R15 из Review 7925036585 исправлены и покрыты regressions; B11 production import остаётся закрыт до отдельного SHA-bound ACCEPT Review.
 
 ## Общие инварианты
 
@@ -62,8 +62,8 @@ SHA fast 1024 `4c993f272375d0218c2f31ea9e2de8021b8affbdac7f7fd8892bd65b4183395b`
 
 Подготовлен [пакет независимого Review](../reviews/004c-b11-animated-webp-review-request.md): шесть прямых ссылок на движущиеся WebP и полный набор binding SHA. Пока отдельный Review record отсутствует, production manifest и output files не созданы; importer закрыт.
 
-Тесты: постер и все шесть точных SHA; выбор 512/768/1024 на границах CSS×DPR; только один запрос для активной карточки; постер до decode; Stop/Replay на реальном browser decode; one-shot/final hold; reduced motion/visibility/no-resume; switch/error; проверка бюджета и неизменности 150 static assets.
+Тесты также покрывают pending poster decode при Stop, page deactivation и Replay в обоих runtime. Release wrapper передаёт manifest/Review/review SHA в проверку import state; release payload повторно сверяет exact Review bytes и все шесть output SHA. Временная test sandbox проверяет accepted state, Review-without-import, orphan outputs и corrupt bytes, не записывая B11 в production.
 
-## Gate для 004D
+## Результат 004D
 
-После implementation B/C выполнить матрицу mobile-first из активного Task 004: четыре portrait viewport, landscape, DPR 1–4, темы, safe areas, viewport/keyboard, reduced motion, slow/error media, rapid card switch, ответ privacy и доступность controls. Указать отдельно, что Playwright Chromium не заменяет физическое устройство или Telegram WebView QA.
+Матрица mobile-first 48/48 выполнена: четыре portrait viewport, два landscape, DPR 1–4, light/dark preference, reveal/privacy, poster/controls, короткий viewport и медленный stale media. Playwright Chromium не заменяет физическое устройство или Telegram WebView QA. Полные локальные проверки и exact HEAD CI записаны в [контрольной точке Task 004](../reports/004-final-checkpoint.md).

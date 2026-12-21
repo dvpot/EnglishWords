@@ -162,6 +162,7 @@ export function createSvgAnimationRuntime({
   let posterVerified = false;
   let posterImage = null;
   let posterObjectUrl = null;
+  let pendingPosterCandidate = null;
   let stoppedCandidateId = null;
   let platformActive = true;
   let pageActive = true;
@@ -222,8 +223,20 @@ export function createSvgAnimationRuntime({
   }
 
   function releasePosterUrl() {
-    if (posterObjectUrl) URLRef?.revokeObjectURL?.(posterObjectUrl);
+    if (!posterObjectUrl) return;
+    if (posterObjectUrl.image?.src === posterObjectUrl.url) {
+      posterObjectUrl.image.src = posterObjectUrl.originalSrc;
+    }
+    URLRef?.revokeObjectURL?.(posterObjectUrl.url);
     posterObjectUrl = null;
+  }
+
+  function releasePendingPoster(candidate = pendingPosterCandidate) {
+    if (!candidate || candidate.released) return;
+    if (candidate.image?.src === candidate.url) candidate.image.src = candidate.originalSrc;
+    URLRef?.revokeObjectURL?.(candidate.url);
+    candidate.released = true;
+    if (pendingPosterCandidate === candidate) pendingPosterCandidate = null;
   }
 
   async function verifyDisplayedPoster(requestId) {
@@ -232,7 +245,7 @@ export function createSvgAnimationRuntime({
     const image = posterImage;
     const binding = active;
     const originalSrc = image.currentSrc || image.src;
-    let candidateUrl = null;
+    let candidate = null;
     try {
       if (typeof image.decode === 'function') await image.decode();
       else if (!image.complete || image.naturalWidth !== 512) throw new Error('poster decode failed');
@@ -258,33 +271,34 @@ export function createSvgAnimationRuntime({
       if (requestId !== generation || !active || posterImage !== image) return false;
       if (!shaValid) throw new Error('poster SHA failed');
       if (!BlobRef || !URLRef?.createObjectURL) throw new Error('verified poster URL unavailable');
-      candidateUrl = URLRef.createObjectURL(new BlobRef([bytes], { type: 'image/webp' }));
+      const candidateUrl = URLRef.createObjectURL(new BlobRef([bytes], { type: 'image/webp' }));
       if (requestId !== generation || !active || posterImage !== image) {
         URLRef.revokeObjectURL(candidateUrl);
-        candidateUrl = null;
         return false;
       }
+      candidate = { image, url: candidateUrl, originalSrc, released: false };
+      pendingPosterCandidate = candidate;
       image.src = candidateUrl;
       if (typeof image.decode === 'function') await image.decode();
       else if (!image.complete) throw new Error('verified poster decode failed');
       if (requestId !== generation || !active || posterImage !== image) {
-        URLRef.revokeObjectURL(candidateUrl);
-        candidateUrl = null;
+        releasePendingPoster(candidate);
         return false;
       }
       if (image.naturalWidth !== 512 || image.naturalHeight !== 512
-          || image.currentSrc !== candidateUrl || image.src !== candidateUrl) {
+          || image.currentSrc !== candidate.url || image.src !== candidate.url) {
         throw new Error('verified poster display binding failed');
       }
       releasePosterUrl();
-      posterObjectUrl = candidateUrl;
-      candidateUrl = null;
+      posterObjectUrl = candidate;
+      pendingPosterCandidate = null;
+      candidate = null;
       posterVerified = true;
       decodedPoster = true;
       return true;
     } catch (error) {
-      if (candidateUrl) URLRef?.revokeObjectURL?.(candidateUrl);
-      if (requestId === generation && active && posterImage === image && image.src !== originalSrc) image.src = originalSrc;
+      if (candidate) releasePendingPoster(candidate);
+      else if (requestId === generation && active && posterImage === image && image.src !== originalSrc) image.src = originalSrc;
       if (error?.name !== 'AbortError' && requestId === generation) {
         state('error', 'Проверка постера не прошла; анимация не запущена.');
       }
@@ -357,6 +371,7 @@ export function createSvgAnimationRuntime({
   }
 
   async function activate(id, image) {
+    releasePendingPoster();
     generation += 1;
     const requestId = generation;
     cancelPending();
@@ -395,6 +410,7 @@ export function createSvgAnimationRuntime({
 
   function stop() {
     if (!active) return false;
+    releasePendingPoster();
     generation += 1;
     stoppedCandidateId = active.candidateId;
     cancelPending();
@@ -405,6 +421,7 @@ export function createSvgAnimationRuntime({
 
   function replay() {
     if (!active || !canRun()) return false;
+    releasePendingPoster();
     generation += 1;
     const requestId = generation;
     cancelPending();
@@ -425,6 +442,7 @@ export function createSvgAnimationRuntime({
     if (reason === 'telegram-deactivated') platformActive = false;
     if (reason === 'pagehide') pageActive = false;
     if (!active) return false;
+    releasePendingPoster();
     generation += 1;
     cancelPending();
     clearOverlay();
@@ -457,6 +475,7 @@ export function createSvgAnimationRuntime({
   }
 
   function clear() {
+    releasePendingPoster();
     generation += 1;
     cancelPending();
     active = null;

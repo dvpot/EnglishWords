@@ -59,3 +59,11 @@ Runtime показывает approved статический poster первым
 - Предыдущий CI exact HEAD `f397630be3323c3e9e138a86a13f2607a39b80f3` — **PASS**: Push #360 / PR #361. CI текущего HEAD будет указан в PR #4 после push.
 
 Предыдущий checkpoint source commit: `26b35ad007995e1d2aa4b17bd157e21c38c2d246`. GitHub CI для предыдущего exact HEAD — PASS: [Push run #354](https://github.com/dvpot/EnglishWords/actions/runs/50868243549), [PR run #355](https://github.com/dvpot/EnglishWords/actions/runs/50868252228).
+
+## Review R14/R15 — исправления итоговой контрольной точки
+
+- SVG и Animated WebP poster Blob URL теперь имеют явного владельца. При Stop, page deactivation, замене карточки, clear и Replay pending owner возвращает исходный poster `src`, только если image всё ещё указывает на свой candidate URL; этот URL отзывается ровно один раз. Stale decode completion не может изменить новый Replay `src` или URL.
+- В `scripts/release-content-validation.mjs` подключён Animated WebP import state. Vite передаёт optional production manifest, Review record и SHA exact Review bytes. Release validator блокирует Review-only state, orphan output, несоответствие review SHA и повреждённые WebP; после сборки payload validator повторно проверяет exact set и шесть output SHA.
+- B14 SHA закреплённого `scripts/content-validation.mjs` сохранён без изменений: `5fe307445b596339995d75387f8ea5f31df1bb9d526417077ffeeda8bf332506`.
+- `tests/poster-blob-ownership.test.mjs` покрывает Stop и page deactivation с Replay при незавершённой poster decode для обоих runtime. `tests/animated-webp-import.test.mjs` использует временную sandbox для полного ACCEPT Review/import, Review-only release, повреждённых bytes и orphan output; production B11 остаётся вне production.
+- Актуальные `npm run check`, `npm run validate:release`, точный HEAD и CI сведены в [финальный checkpoint Task 004](004-final-checkpoint.md).
