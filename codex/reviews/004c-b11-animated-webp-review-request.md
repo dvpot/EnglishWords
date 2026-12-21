@@ -13,6 +13,12 @@
 
 Ссылки закреплены на commit `ac2c13eb991cdae6b504b9b0aa30a12cd527a012`, где лежат кандидаты; SHA ниже дополнительно сверяются с текущими байтами. Дополнительные движущиеся сравнения: [fast, GIF preview](https://raw.githubusercontent.com/dvpot/EnglishWords/ac2c13eb991cdae6b504b9b0aa30a12cd527a012/assets/batches/B11/v1/animation/preview/ew-0117-fast.gif) и [slow, GIF preview](https://raw.githubusercontent.com/dvpot/EnglishWords/ac2c13eb991cdae6b504b9b0aa30a12cd527a012/assets/batches/B11/v1/animation/preview/ew-0118-slow.gif). GIF — только визуальные previews, их нельзя импортировать.
 
+## Переносимый пакет визуального Review
+
+[Скачать пакет](004c-b11-final-review-bundle.zip) — шесть оригинальных Animated WebP, 24 декодированных display-frame PNG, шесть движущихся GIF-preview, два contact sheet и source context. Встроенный полный manifest содержит 23 исходные SHA-256 привязки и SHA всех материалов пакета; он закреплён за implementation HEAD `93a79edc79a7babc0abceedcc6acb1d495f54f31`. Для проверки самого архива: [SHA-256](004c-b11-final-review-bundle.zip.sha256).
+
+Пакет подготовлен для независимой визуальной приёмки. Он не является Review record, не содержит `ACCEPT` и не открывает production import gate.
+
 ## SHA-256, необходимые для Review
 
 | Роль | Путь | Байты | SHA-256 |
