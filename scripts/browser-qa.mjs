@@ -120,8 +120,10 @@ try {
   await page.locator('#showAnswerBtn').focus();
   await page.keyboard.press('Enter');
   assert.equal(await page.locator('#wordText').textContent(), 'apple', 'revealing should display the English answer');
-  await page.locator('#imageArea img').waitFor();
-  assert.deepEqual(await page.locator('#imageArea img').evaluate((image) => ({
+  const approvedImage = page.locator('#imageArea img');
+  await approvedImage.waitFor();
+  await approvedImage.evaluate((image) => image.decode());
+  assert.deepEqual(await approvedImage.evaluate((image) => ({
     complete: image.complete,
     width: image.naturalWidth,
     height: image.naturalHeight,
