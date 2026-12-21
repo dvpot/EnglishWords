@@ -28,6 +28,8 @@ Task 001 и Task 002 завершены. PR #2 merged; 150/150 статичес�
 
 ## Текущий статус Task 004
 
-Task 004 активен в `task/004-learning-modes`. Очередь SRS сохраняет due-first/new semantics; поверх неё 004A реализует EN→RU, RU→EN, выбор ответа, аудирование и сводку. Правильность ответа не пишет SRS; только явное «Запомнил»/«Повторить» вызывает существующий `saveReview`. Нет новых API, схем, метрик или персональных данных. Первую контрольную точку и техплан B/C сохранять в отчёте/плане Task 004.
+Task 004 активен в `task/004-learning-modes`, PR #4. 004A Review CHANGES REQUIRED R1–R4 (comment 7920826886) исправлен: полный ответ раскрывается после выбора, summary защищена от stale response и обновляется после удаления, аудирование ограничено локальным en-US voice с async error/lifecycle handling, а реальные 150 карточек проверяются на 3,359 same-POS pairs и fallback.
 
-Подэтапы B/C ещё не реализованы: SVG `ew-0040`/`ew-0133` требуют poster-first lifecycle, SHA allowlist, 400 ms после decode, Stop/Replay, reduced-motion и lifecycle QA; B11 Animated WebP `fast/slow` требуют отдельной schema/validator/importer/runtime и SHA-bound Review. Для любого commit Task 004 запускать полный локальный `npm run check`, release validation и проверять Push/PR CI на точном HEAD.
+004B добавляет SHA allowlist/runtime для `ew-0040` и `ew-0133`: poster-first, 400 ms после decode, Stop/Replay, reduced motion, visibility/deactivate, отмена stale request и fail-closed SVG parser. 004C schema/validator/importer подготовлены отдельно от static schema; Animated WebP fast/slow остаются кандидатами вне production и требуют ещё одного SHA-bound Review. Не запускать import до него.
+
+Следующий checkpoint: полный локальный `npm run check`, `npm run validate:release`, Push/PR CI на exact HEAD, работающий SVG Runtime и moving previews. После Review продолжить Animated WebP runtime и mobile-first 004D. Не считать CI разрешением на Merge, migration, Release, Deploy или Telegram publication.

@@ -7,7 +7,7 @@
 | Task 001 — Serverless foundation | Завершено и объединено | Нет |
 | Task 002 — каталог и статические иллюстрации | Завершено и объединено; 150/150 карточек и assets приняты, B14 Review ACCEPT 9/9 | Нет |
 | Task 003 — Telegram Bot, Serverless API, SQLite и прогресс | Завершено и объединено (локальный scope) | Production QA отдельно |
-| Task 004 — учебные режимы и анимации | Активно; 004A реализован на `task/004-learning-modes` | Первый промежуточный Review A и план B/C; затем реализация B–D |
+| Task 004 — учебные режимы и анимации | Активно; исправления R1–R4 и 004B SVG Runtime, 004C gate tooling на `task/004-learning-modes` | Checkpoint 004B Review и mobile-first QA 004D; отдельный SHA-bound Review до Animated WebP import/runtime |
 | Task 005 — staging и реальные Telegram-клиенты | Ожидает подтверждения Bot/App ID и staging-плана | Отдельное разрешение на внешний QA; deployment не входит в текущую работу |
 
 Task 002 объединён в `main` коммитом `68f8987bc55afb69ad9b475723bb6d839cd4f3ed`. Итоговый B14 post-import Review — ACCEPT 9/9 на import HEAD `075b1e635ea6616801106b319cd6d914631989af`, [PR #2 comment 7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814). Полный scope и критерии зафиксированы в [отчёте закрытия](../codex/reports/002-final-closure.md).
@@ -29,16 +29,22 @@ Task 003 закрыт в локальном scope и PR #3 merged (`77701e3a230b
 
 Task 004 активирован владельцем в ветке `task/004-learning-modes`; scope задан [активным заданием](../codex/tasks/004-learning-modes.md).
 
-### 004A — учебные режимы
+### 004A — учебные режимы и Review corrections
 
-Реализованы EN→RU, RU→EN, выбор ответа, аудирование при доступном голосе en-US и сводка из существующих SRS-счётчиков. SRS first-due/new queue и Task 003 API/storage не менялись. Результат выбора отделён от самооценки; только явная оценка вызывает существующий `saveReview`. До ответа скрыты illustration, alt/ARIA-текст, русская озвучка и другие значения, способные раскрыть ответ. Полное состояние и Review критерии — в [отчёте 004A](../codex/reports/004a-learning-modes-checkpoint.md).
+Реализованы EN→RU, RU→EN, выбор ответа, ручное аудирование с локальным en-US voice и сводка из существующих SRS-счётчиков. SRS first-due/new queue и Task 003 API/storage не менялись. После ответа раскрываются все поля; до ответа остаются скрыты illustration/alt/ARIA, IPA, примеры и speech controls. Summary защищена request generation от stale response и обновляется после удаления. Аудирование обрабатывает async errors, пропавший voice и lifecycle.
 
-### 004B/004C — animation runtime и Animated WebP
+По R4 проверены 3,359 пары карточек одного POS в полном каталоге 150 ID, девять curated ambiguous pairs заблокированы в обоих направлениях. Единственный quiz fallback — `up`/ew-0149 и `down`/ew-0150, оба направления. Unit и browser regressions проверяют фактический каталог и switching/rated-card состояния.
 
-Технический план зафиксирован в [плане B/C](../codex/tasks/004b-004c-animation-plan.md). Для SVG сохранить exact SHA и poster bindings: `ew-0040` — 400 ms delay, 1000 ms transition, 1000 ms terminal hold, one-shot; `ew-0133` — 400 ms delay, 1200 ms transition, 1200 ms terminal hold, one-shot. Для B11 `fast/slow` сохранить q82, native 512/768/1024 px без upscale, exact 400/500/600/1400 ms frame timing, one-shot и утверждённые статические posters; импорт только после SHA-bound Review. Static assets `assets-v1` и его validator остаются независимыми.
+### 004B — SVG Animation Runtime
+
+Реализован fail-closed runtime только для approved `ew-0040`/clock и `ew-0133`/three: локальный poster/scene SHA binding, 400 ms после poster decode, один проход, Stop/Replay, reduced motion, lifecycle без autoresume, устаревший fetch cancellation и строгий SVG markup gate. Параметры clock — 1000+1000 ms, поворот 0→6°; three — последовательное выделение 1200+1200 ms. Static assets `assets-v1` и static validator не менялись.
+
+### 004C — Animated WebP SHA gate
+
+Подготовлены отдельные [production schema](../data/content/animated-webp-v1.schema.json), [SHA Review schema](../codex/tasks/004c-b11-sha-review.schema.json), validator и importer. Validator подтверждает B11 manifest/frame/variant/poster bytes и provenance; importer проверяет exact current manifest, poster, artwork, frame и шесть WebP SHA, а также новый `ACCEPT` record до любых output writes. Нужный Review файл отсутствует; import gate закрыт, production manifest и шесть файлов не созданы. B11 candidates сохраняют q82, 512/768/1024 без upscale, 400/500/600/1400 ms, one-shot и 1400 ms hold.
 
 ### 004D — mobile-first QA
 
-После runtime проверить 320×568, 360×640, 390×844, 430×932, landscape, DPR 1–4, темы, safe areas, viewport/keyboard, reduced motion, slow/error media, быстрые смены карточки и отсутствие ответа в изображении/аудио/alt/ARIA. Chromium results не равны реальному Telegram WebView QA.
+004D остаётся следующим этапом: проверить 320×568, 360×640, 390×844, 430×932, landscape, DPR 1–4, темы, safe areas, viewport/keyboard, reduced motion, slow/error media, быстрые смены карточки и отсутствие ответа в изображении/аудио/alt/ARIA. Chromium results не равны реальному Telegram WebView QA.
 
 Remote migration, `tgcloud push`, `tgcloud run`, webhook changes, Release, Deploy и Telegram publication выполняются только после отдельного разрешения владельца.

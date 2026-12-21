@@ -1,4 +1,5 @@
 import catalog from '@englishwords/catalog';
 import manifest from '@englishwords/manifest';
+import animationManifest from '@englishwords/animations';
 
-export { catalog, manifest };
+export { animationManifest, catalog, manifest };

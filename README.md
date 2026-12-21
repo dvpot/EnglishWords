@@ -8,7 +8,11 @@ Task 002 завершён и объединён в `main` коммитом `68f8
 
 Task 003 закрыт в локальном scope и объединён в `main` коммитом `77701e3a230bf45bde86fdf2e4ff5a85dfae844f`; SRS v1 и гарантии Task 003 сохранены. `/start`, `/help`, Mini App endpoints, SQLite и browser-only прогресс не менялись в Task 004A. Реальные Telegram ID, приложение и база не подключались.
 
-Task 004 активен в `task/004-learning-modes`. Подэтап 004A реализует EN→RU, RU→EN, выбор ответа, аудирование с доступным голосом en-US и сводку по существующим SRS-счётчикам. Проверка ответа отделена от самооценки; только «Запомнил»/«Повторить» вызывает сохранение SRS. Очередь сохраняет выбор срочных повторов раньше новых карточек. Первый контрольный Review и технический план 004B/004C оформлены в [отчёте 004A](codex/reports/004a-learning-modes-checkpoint.md) и [плане анимаций](codex/tasks/004b-004c-animation-plan.md). Runtime анимаций и mobile-first QA остаются следующими подэтапами; публикация и внешняя Telegram QA не выполнялись.
+Task 004 активен в PR #4, ветке `task/004-learning-modes`. 004A Review R1–R4 исправлен: полный ответ раскрывается после quiz selection, summary защищена от устаревших запросов, аудирование использует только локальный en-US voice и учитывает async errors/lifecycle, а фактический каталог проверяется по всем 3,359 same-POS pairs. Девять неоднозначных пар исключены; `up`/ew-0149 и `down`/ew-0150 используют fallback с раскрытием в обоих направлениях.
+
+004B добавляет poster-first SVG Runtime для clock/ew-0040 и three/ew-0133: SHA allowlist, 400 ms после decode, one-shot, Stop/Replay, reduced motion, lifecycle без autoresume и fail-closed markup validation. В [отчёте 004B](codex/reports/004b-svg-runtime-checkpoint.md) есть движущиеся [clock preview](assets/animation-pilot/002c-b/v1/preview/gifs/clock.gif) и [three preview](assets/animation-pilot/002c-b/v1/preview/gifs/three.gif).
+
+Для 004C подготовлены отдельные Animated WebP production schema, SHA Review schema, validator и importer. B11 fast/slow и шесть вариантов остаются вне production; importer требует отдельный SHA-bound ACCEPT Review. 004D mobile-first QA ещё впереди. SRS v1, 150 карточек, 150 статических ресурсов и гарантии Task 003 сохранены; реальные Telegram QA и публикация не выполнялись.
 
 ## Разработка
 
@@ -35,6 +39,9 @@ Task 004 активен в `task/004-learning-modes`. Подэтап 004A реа
 - [Task 004 — учебные режимы и анимации](codex/tasks/004-learning-modes.md)
 - [Контрольная точка 004A](codex/reports/004a-learning-modes-checkpoint.md)
 - [Технический план 004B/004C](codex/tasks/004b-004c-animation-plan.md)
+- [SHA Review schema 004C](codex/tasks/004c-b11-sha-review.schema.json)
+- [Animated WebP production schema](data/content/animated-webp-v1.schema.json)
+- [Контрольная точка 004B](codex/reports/004b-svg-runtime-checkpoint.md)
 - [Итоговое закрытие Task 002](codex/reports/002-final-closure.md)
 - [Итоговый B14 Review](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814)
 - [Атрибуция произношения](data/content/PRONUNCIATION_ATTRIBUTION.md)

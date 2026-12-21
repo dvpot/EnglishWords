@@ -1,6 +1,6 @@
 # Task 004B/004C — технический план animation runtime
 
-Статус: план для промежуточного Review 004A. Реализация и production import не начаты.
+Статус: план 004B/004C принят владельцем после Review 004A (PR #4 comment 7920826886). 004B реализован в PR #4; schema/validator/importer 004C подготовлены. Production import остаётся закрыт до отдельного SHA-bound Review.
 
 ## Общие инварианты
 
@@ -35,7 +35,7 @@ Motion Review B11 — ACCEPT 2/2 ([Review](../reviews/002b-b11-animation-review.
 
 | ID | Poster SHA-256 | 512 px SHA-256 | 768 px SHA-256 | 1024 px SHA-256 |
 | --- | --- | --- | --- | --- |
-| `ew-0117` / fast | `c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95` | `2c375b10724142fbf866a237b1b56c953ff43427b48042813a304af9394c668f` | `90e1107ab3be490b927c1539087efad6b9a99032707dbd6a5124f7a61e8cdefa` | `4c993f272375d0218c2f31ea9e2de8021b8affbdac7f7fd8892bd65b4183395` |
+| `ew-0117` / fast | `c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95` | `2c375b10724142fbf866a237b1b56c953ff43427b48042813a304af9394c668f` | `90e1107ab3be490b927c1539087efad6b9a99032707dbd6a5124f7a61e8cdefa` | `4c993f272375d0218c2f31ea9e2de8021b8affbdac7f7fd8892bd65b4183395b` |
 | `ew-0118` / slow | `59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a` | `6a6651b99f1931be51f038586f92525e2acf2d41b40af433ebab9505f7c7ea48` | `d93304dc7b597d936d5ecadef54d2d0965a583ad128413de01c7dfa3e684c830` | `5dff99444d050f23c76dce6c5121136fbe73bf0eb4aba39fc0c02fc23b13bcec` |
 
 Сохранять параметры B11 Review и решения владельца:
@@ -47,6 +47,14 @@ Motion Review B11 — ACCEPT 2/2 ([Review](../reviews/002b-b11-animation-review.
 - использовать уже принятый production poster по точному SHA. Кандидатные постеры повторно не копировать и не менять.
 
 Отдельные артефакты: schema и validator для Animated WebP, importer с dry-run и идемпотентностью, проверка frame count/durations/loop/dimensions/bytes/SHA/provenance, отдельный animation manifest и runtime wiring. Не расширять static schema/validator, не импортировать GIF и не добавлять draft frames в release payload.
+
+### Подготовленный gate 004C
+
+- Production schema: [`data/content/animated-webp-v1.schema.json`](../../data/content/animated-webp-v1.schema.json). SHA Review record schema: [`codex/tasks/004c-b11-sha-review.schema.json`](004c-b11-sha-review.schema.json).
+- `npm run validate:animated-webp-import` проверяет текущие candidate bytes и работает без import. `npm run assets:import:animated-webp` требует файл `codex/reviews/004c-b11-animated-webp-sha-review.json`; отсутствующий Review завершает import с отказом до записи файлов. `--dry-run` также требует этот Review.
+- Обязательные bindings Review: текущий B11 animation manifest SHA `b231473860e1abddd1f5186498c14e9614e83eeae3430cf480e37e19f4e49737`, scene config SHA, текущий static manifest SHA, оба poster SHA, оба source artwork SHA, восемь frame SHA и шесть Animated WebP SHA. Для исходного artwork и каждого растра importer повторно сверяет SHA/bytes и декодированные metadata перед планированием output.
+- Текущий static manifest SHA — `902706b826612dc17b912728687b2a990ec26b8b6726a877b0325ef1c6b443f1`. Исторический baseline внутри B11 v1 манифеста отличается; importer проверяет current static manifest напрямую и требует отдельный Review, который охватывает его актуальный SHA. Два production posters остаются утверждёнными и сверяются по точным SHA.
+- Схемы и код не создают import manifest или output binaries сами по себе. В текущем дереве Review record, `data/content/animated-webp-v1.json` и шесть production WebP файлов отсутствуют.
 
 Runtime работает тем же poster-first lifecycle, что SVG. Он выбирает и загружает только один variant текущей раскрытой карточки. `Stop` немедленно возвращает static poster; `Replay` реально перезапускает one-shot с первого кадра по действию пользователя. Для error, unsupported animation decode или stale request сохраняется poster.
 

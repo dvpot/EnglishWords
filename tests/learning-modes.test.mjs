@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildChoiceQuestion, summarizeProgress } from '../app/src/learning-modes.js';
+import { readFileSync } from 'node:fs';
+import { buildChoiceQuestion, isAmbiguousDistractorPair, summarizeProgress } from '../app/src/learning-modes.js';
+
+const catalog = JSON.parse(readFileSync(new URL('../data/content/starter-v1.json', import.meta.url), 'utf8'));
 
 const entries = [
   { id: 'ew-0078', lemma: 'see', partOfSpeech: 'verb', category: 'actions', meaning: { ru: 'видеть' } },
@@ -55,6 +58,8 @@ test('choice questions block every curated near-synonym distractor pair', () => 
     ['near', 'next to'],
     ['say', 'speak'],
     ['look', 'see'],
+    ['go', 'walk'],
+    ['room', 'bathroom'],
   ];
   const unrelated = [
     { id: 'ew-0084', lemma: 'read', partOfSpeech: 'verb', category: 'actions', meaning: { ru: 'читать' } },
@@ -70,6 +75,72 @@ test('choice questions block every curated near-synonym distractor pair', () => 
     assert.ok(question, `${first} should have three other safe distractors`);
     assert.equal(question.choices.includes(distractor.meaning.ru), false, `${first} must not use ${second} as a distractor`);
   }
+});
+
+test('all same-part-of-speech pairs in the real 150-entry catalog have an audited ambiguity policy', () => {
+  assert.equal(catalog.entries.length, 150);
+  assert.deepEqual(Object.fromEntries(Object.entries(Object.groupBy(catalog.entries, (entry) => entry.partOfSpeech))
+    .map(([partOfSpeech, entriesForPart]) => [partOfSpeech, entriesForPart.length])), {
+    noun: 70,
+    verb: 30,
+    adjective: 30,
+    numeral: 10,
+    preposition: 8,
+    adverb: 2,
+  });
+
+  const pairs = new Set();
+  let candidatePairCount = 0;
+  for (let firstIndex = 0; firstIndex < catalog.entries.length; firstIndex += 1) {
+    const first = catalog.entries[firstIndex];
+    for (const second of catalog.entries.slice(firstIndex + 1)) {
+      if (first.partOfSpeech !== second.partOfSpeech) continue;
+      candidatePairCount += 1;
+      if (isAmbiguousDistractorPair(first, second)) {
+        pairs.add([first.lemma, second.lemma].sort((a, b) => a.localeCompare(b, 'en-US')).join('|'));
+      }
+    }
+  }
+
+  assert.equal(candidatePairCount, 3359);
+  assert.deepEqual([...pairs].sort(), [
+    'bathroom|room',
+    'do|make',
+    'get|take',
+    'go|walk',
+    'hear|listen',
+    'in|on',
+    'look|see',
+    'near|next to',
+    'say|speak',
+  ]);
+
+  const fallbackCards = [];
+  for (const entry of catalog.entries) {
+    for (const direction of ['en-to-ru', 'ru-to-en']) {
+      const question = buildChoiceQuestion(entry, catalog.entries, direction, () => 0);
+      if (!question) {
+        fallbackCards.push(`${entry.id}:${direction}`);
+        continue;
+      }
+      assert.equal(question.choices.length, 4, `${entry.id} ${direction} should have four choices`);
+      assert.equal(new Set(question.choices.map((choice) => choice.normalize('NFKC').toLocaleLowerCase('en-US'))).size, 4,
+        `${entry.id} ${direction} should have unique choices`);
+      for (const candidate of catalog.entries) {
+        if (isAmbiguousDistractorPair(entry, candidate)) {
+          const distractor = direction === 'en-to-ru' ? candidate.meaning.ru : candidate.lemma;
+          assert.equal(question.choices.includes(distractor), false,
+            `${entry.lemma} must not offer audited ambiguous distractor ${candidate.lemma}`);
+        }
+      }
+    }
+  }
+  assert.deepEqual(fallbackCards, [
+    'ew-0149:en-to-ru',
+    'ew-0149:ru-to-en',
+    'ew-0150:en-to-ru',
+    'ew-0150:ru-to-en',
+  ], 'only up/down fall back to reveal in both directions because safe same-POS distractors are scarce');
 });
 
 test('progress summary reports only SRS summary fields and existing review counters', () => {

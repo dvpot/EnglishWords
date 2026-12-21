@@ -12,6 +12,7 @@ const configuredReleaseOutput = process.env.ENGLISHWORDS_RELEASE_STAGING_DIR
   ? resolve(process.env.ENGLISHWORDS_RELEASE_STAGING_DIR)
   : releaseOutputDir;
 const contentDir = resolve(rootDir, 'data/content');
+const animationManifestPath = resolve(contentDir, 'animations-v1.json');
 
 function readContent(fileName) {
   return JSON.parse(readFileSync(resolve(contentDir, fileName), 'utf8'));
@@ -59,6 +60,12 @@ export default defineConfig(({ mode }) => ({
     alias: [
       { find: '@englishwords/catalog', replacement: resolve(contentDir, 'starter-v1.json') },
       { find: '@englishwords/manifest', replacement: resolve(contentDir, 'assets-v1.json') },
+      {
+        find: '@englishwords/animations',
+        replacement: existsSync(animationManifestPath)
+          ? animationManifestPath
+          : resolve(appRoot, 'src/empty-animations.js'),
+      },
     ],
   },
   server: { fs: { allow: [rootDir] } },

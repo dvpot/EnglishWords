@@ -1,4 +1,4 @@
-import { catalog, manifest } from './content.js';
+import { animationManifest, catalog, manifest } from './content.js';
 import { approvedAssetPath, isCurrentImageRequest, pickEntry, toCard } from './engine.js';
 import { buildChoiceQuestion, isChoiceCorrect, summarizeProgress } from './learning-modes.js';
 import { createLocalProgressStore } from './local-progress.js';
@@ -6,10 +6,18 @@ import { clearPendingDelete, readPendingDeleteExpectedGeneration, writePendingDe
 import { hasProgressEndpoints, callEndpoint } from './progress-client.js';
 import { initializeTelegram } from './platform.js';
 import { hasSpeechVoice, speak, stopSpeech } from './speech.js';
+import { createSvgAnimationRuntime } from './svg-animation.js';
 
 const tg = window.Telegram?.WebApp;
 const $ = (id) => document.getElementById(id);
 const imageArea = $('imageArea');
+const mediaFrame = $('mediaFrame');
+const imagePlaceholder = $('imagePlaceholder');
+const animationOverlay = $('animationOverlay');
+const animationControls = $('animationControls');
+const animationStatus = $('animationStatus');
+const animationStopButton = $('animationStop');
+const animationReplayButton = $('animationReplay');
 const wordField = $('wordField');
 const translationField = $('translationField');
 const wordText = $('wordText');
@@ -52,6 +60,13 @@ const summaryFields = {
   reviews: $('summaryReviews'),
   again: $('summaryAgain'),
 };
+const svgAnimationRuntime = createSvgAnimationRuntime({
+  overlay: animationOverlay,
+  controls: animationControls,
+  status: animationStatus,
+  animationManifest,
+  staticManifest: manifest,
+});
 
 let currentEntry = null;
 let currentCard = null;
@@ -63,9 +78,11 @@ let busy = false;
 let currentLearningMode = 'ru-en';
 let choiceQuestion = null;
 let choiceAnswered = false;
-let listeningAvailable = hasSpeechVoice('en-US');
+let listeningAvailable = hasSpeechVoice('en-US', { localOnly: true });
 let imageRequestId = 0;
 let loadRequestId = 0;
+let summaryRequestId = 0;
+let speechAttemptId = 0;
 const progressMode = hasProgressEndpoints(tg) ? 'telegram' : 'browser';
 let currentGeneration = null;
 let localProgressStore;
@@ -95,6 +112,11 @@ if (import.meta.env.MODE === 'draft') {
 
 function setProgressStatus(message) {
   progressStatus.textContent = message;
+}
+
+function stopCurrentSpeech() {
+  speechAttemptId += 1;
+  stopSpeech();
 }
 
 function getLocalProgressStore() {
@@ -130,8 +152,6 @@ function updateControls() {
   showAnswerButton.hidden = inSummary || !currentEntry || revealed
     || (hasChoiceMode && !choiceFallback);
   showAnswerButton.disabled = busy;
-  wordField.hidden = hasChoiceMode && (!choiceFallback || !revealed);
-  translationField.hidden = hasChoiceMode && (!choiceFallback || !revealed);
   for (const button of choiceOptions.querySelectorAll('button')) button.disabled = busy || choiceAnswered;
   deleteProgressButton.hidden = false;
   if (progressMode === 'telegram' && pendingDeleteExpectedGeneration !== null) {
@@ -147,21 +167,21 @@ function updateControls() {
 
 function showPlaceholder(entry, requestId) {
   if (!isCurrentImageRequest(requestId, imageRequestId, entry.id, currentEntry?.id)) return;
-  const placeholder = document.createElement('div');
-  placeholder.className = 'image-placeholder';
-  placeholder.setAttribute('role', 'img');
-  placeholder.setAttribute('aria-label', `Иллюстрация для ${entry.lemma} готовится`);
-  placeholder.textContent = import.meta.env.MODE === 'draft'
+  svgAnimationRuntime.clear();
+  mediaFrame.querySelector('.media-poster')?.remove();
+  imagePlaceholder.hidden = false;
+  imagePlaceholder.setAttribute('aria-label', `Иллюстрация для ${entry.lemma} готовится`);
+  imagePlaceholder.textContent = import.meta.env.MODE === 'draft'
     ? 'Иллюстрация готовится'
     : 'Иллюстрация недоступна';
   imageArea.style.background = '#f3f4f6';
-  imageArea.replaceChildren(placeholder);
 }
 
 function renderVisual(entry) {
   const requestId = ++imageRequestId;
   const path = approvedAssetPath(entry, manifest);
   imageArea.hidden = false;
+  imagePlaceholder.hidden = true;
   imageArea.style.background = '';
   if (!path) {
     showPlaceholder(entry, requestId);
@@ -169,19 +189,24 @@ function renderVisual(entry) {
   }
 
   const image = document.createElement('img');
+  image.className = 'media-poster';
   image.alt = `${entry.lemma}: ${entry.meaning.ru}`;
   image.loading = 'lazy';
   image.decoding = 'async';
   image.addEventListener('error', () => {
     if (image.isConnected) showPlaceholder(entry, requestId);
   }, { once: true });
-  imageArea.replaceChildren(image);
+  mediaFrame.querySelector('.media-poster')?.remove();
+  mediaFrame.insertBefore(image, animationOverlay);
   image.src = `./${path}`;
+  void svgAnimationRuntime.activate(entry.id, image);
 }
 
 function clearVisual() {
   imageRequestId += 1;
-  imageArea.replaceChildren();
+  svgAnimationRuntime.clear();
+  mediaFrame.querySelector('.media-poster')?.remove();
+  imagePlaceholder.hidden = true;
   imageArea.hidden = true;
   imageArea.style.background = '';
 }
@@ -205,8 +230,9 @@ function renderCardDetails(showAnswer) {
   translationText.setAttribute('aria-hidden', String(!translationText.textContent));
   exampleRu.setAttribute('aria-hidden', String(!showAnswer));
   wordField.setAttribute('aria-expanded', String(showAnswer));
-  wordField.hidden = currentLearningMode === 'ru-en' && !showAnswer;
-  translationField.hidden = currentLearningMode === 'en-ru' && !showAnswer;
+  const selectionMode = currentLearningMode === 'choice' || currentLearningMode === 'listening';
+  wordField.hidden = !showAnswer && (currentLearningMode === 'ru-en' || selectionMode);
+  translationField.hidden = !showAnswer && (currentLearningMode === 'en-ru' || selectionMode);
   if (showAnswer) renderVisual(currentEntry);
   else clearVisual();
 }
@@ -224,7 +250,7 @@ function renderChoiceButtons() {
 }
 
 function renderStudyQuestion() {
-  stopSpeech();
+  stopCurrentSpeech();
   choiceQuestion = null;
   choiceAnswered = currentRated;
   choiceFeedback.textContent = '';
@@ -252,18 +278,11 @@ function renderStudyQuestion() {
       choicePrompt.textContent = 'Прослушайте английское слово, затем откройте ответ.';
       choiceOptions.replaceChildren();
     }
-    wordField.hidden = true;
-    translationField.hidden = true;
-    wordText.textContent = '';
-    ipaText.textContent = '';
-    exampleEn.textContent = '';
-    translationText.textContent = '';
-    exampleRu.textContent = '';
-    wordText.setAttribute('aria-hidden', 'true');
-    translationText.setAttribute('aria-hidden', 'true');
-    imageArea.replaceChildren();
-    imageArea.hidden = true;
-    imageRequestId += 1;
+    if (currentRated) {
+      renderCardDetails(true);
+    } else {
+      renderCardDetails(false);
+    }
     updateControls();
     return;
   }
@@ -277,10 +296,6 @@ function revealAnswer() {
   if (!currentEntry || busy) return;
   if ((currentLearningMode === 'choice' || currentLearningMode === 'listening') && choiceQuestion) return;
   revealed = true;
-  if (currentLearningMode === 'listening') {
-    wordField.hidden = false;
-    translationField.hidden = false;
-  }
   renderCardDetails(true);
   updateControls();
 }
@@ -293,35 +308,41 @@ function selectChoice(selected) {
   choiceFeedback.textContent = correct
     ? 'Верно.'
     : `Неверно. Верный ответ: ${choiceQuestion.answer}.`;
-  renderVisual(currentEntry);
+  renderCardDetails(true);
   setProgressStatus('Правильность ответа — отдельная проверка. Выберите самооценку, чтобы обновить SRS.');
   updateControls();
 }
 
 function setLearningMode(mode) {
   if (mode === 'summary') {
+    stopCurrentSpeech();
+    svgAnimationRuntime.deactivate('summary');
     currentLearningMode = 'summary';
     updateControls();
     void showProgressSummary();
     return;
   }
-  if (!modeButtons[mode] || (mode === 'listening' && !hasSpeechVoice('en-US'))) {
+  if (!modeButtons[mode] || (mode === 'listening' && !hasSpeechVoice('en-US', { localOnly: true }))) {
     updateControls();
-    setProgressStatus('Для аудирования нужен доступный голос en-US.');
+    setProgressStatus('Для аудирования нужен доступный локальный голос en-US; удалённые голоса не запускаются.');
     return;
   }
+  stopCurrentSpeech();
+  summaryRequestId += 1;
   currentLearningMode = mode;
   revealed = currentRated;
   renderStudyQuestion();
 }
 
 async function showProgressSummary() {
+  const requestId = ++summaryRequestId;
   summaryStatus.textContent = 'Загружаем сводку…';
   for (const field of Object.values(summaryFields)) field.textContent = '—';
   try {
     const snapshot = progressMode === 'browser'
       ? getLocalProgressStore().getSnapshot(Math.floor(Date.now() / 1000))
       : await callEndpoint(tg, 'getProgress', {});
+    if (requestId !== summaryRequestId || currentLearningMode !== 'summary') return;
     const summary = summarizeProgress(snapshot);
     summaryFields.reviewed.textContent = `${summary.reviewed} из ${summary.total}`;
     summaryFields.new.textContent = String(summary.new);
@@ -332,12 +353,13 @@ async function showProgressSummary() {
       ? 'Локальный прогресс этого браузерного профиля.'
       : 'Синхронизированный прогресс Telegram.';
   } catch (error) {
+    if (requestId !== summaryRequestId || currentLearningMode !== 'summary') return;
     summaryStatus.textContent = errorStatus(error);
   }
 }
 
 function renderCard(entry, token = null, reason = null) {
-  stopSpeech();
+  stopCurrentSpeech();
   currentEntry = entry;
   currentCard = toCard(entry);
   currentToken = token;
@@ -353,7 +375,7 @@ function renderCard(entry, token = null, reason = null) {
 }
 
 function renderWaiting(nextDueAt) {
-  stopSpeech();
+  stopCurrentSpeech();
   currentEntry = null;
   currentCard = null;
   currentToken = null;
@@ -486,6 +508,7 @@ async function deleteProgress() {
         ? 'Предыдущий запрос не подтвердил смену поколения. Начать отдельную очистку актуального прогресса? Это удалит текущие карточки и оценки.'
         : 'Очистить карточки и оценки для этого Telegram ID? Технические ID и generation сохранятся без срока ограничения. При потере ответа повтор использует исходное поколение и не удалит новые записи.';
   if (!window.confirm(confirmation)) return;
+  summaryRequestId += 1;
   busy = true;
   updateControls();
   try {
@@ -554,6 +577,7 @@ async function deleteProgress() {
   } finally {
     busy = false;
     updateControls();
+    if (currentLearningMode === 'summary') void showProgressSummary();
   }
 }
 
@@ -588,25 +612,55 @@ modeButtons.choice.addEventListener('click', () => setLearningMode('choice'));
 modeButtons.listening.addEventListener('click', () => setLearningMode('listening'));
 modeButtons.summary.addEventListener('click', () => setLearningMode('summary'));
 listeningButton.addEventListener('click', () => {
-  if (!currentCard || !hasSpeechVoice('en-US')) {
+  if (!currentCard || !hasSpeechVoice('en-US', { localOnly: true })) {
     listeningAvailable = false;
     updateControls();
-    setProgressStatus('Аудирование недоступно: в приложении нет голоса en-US.');
+    setProgressStatus('Аудирование недоступно: локальный голос en-US не найден. Удалённые голоса не запускаются.');
     return;
   }
-  if (!speak(currentCard.lemma, 'en-US', { requireVoice: true })) {
+  const attemptId = ++speechAttemptId;
+  const started = speak(currentCard.lemma, 'en-US', {
+    requireVoice: true,
+    localOnly: true,
+    onError: () => {
+      if (attemptId !== speechAttemptId) return;
+      listeningAvailable = false;
+      updateControls();
+      setProgressStatus('Локальный голос en-US не удалось использовать. Аудирование стало недоступно.');
+    },
+  });
+  if (!started) {
     listeningAvailable = false;
     updateControls();
-    setProgressStatus('Не удалось запустить голос en-US. Аудирование стало недоступно.');
+    setProgressStatus('Локальный голос en-US не удалось использовать. Аудирование стало недоступно.');
   }
 });
+animationStopButton.addEventListener('click', () => { svgAnimationRuntime.stop(); });
+animationReplayButton.addEventListener('click', () => { svgAnimationRuntime.replay(); });
 
 function refreshListeningAvailability() {
-  listeningAvailable = hasSpeechVoice('en-US');
+  const available = hasSpeechVoice('en-US', { localOnly: true });
+  if (listeningAvailable && !available) stopCurrentSpeech();
+  listeningAvailable = available;
+  if (!available && currentLearningMode === 'listening') {
+    setProgressStatus('Локальный голос en-US исчез или стал недоступен. Аудирование остановлено.');
+  }
   updateControls();
 }
 
 window.speechSynthesis?.addEventListener?.('voiceschanged', refreshListeningAvailability);
+
+function stopSpeechOnDeactivation() {
+  stopCurrentSpeech();
+  svgAnimationRuntime.deactivate();
+}
+
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) stopSpeechOnDeactivation();
+});
+window.addEventListener('pagehide', stopSpeechOnDeactivation);
+tg?.onEvent?.('deactivated', stopSpeechOnDeactivation);
+tg?.onEvent?.('activated', refreshListeningAvailability);
 
 if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
   enButton.hidden = true;

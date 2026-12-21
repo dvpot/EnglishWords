@@ -2,8 +2,10 @@ const CHOICE_DIRECTIONS = new Set(['en-to-ru', 'ru-to-en']);
 
 // These pairs have overlapping or easily confused meanings in the approved starter catalog.
 const AMBIGUOUS_DISTRACTOR_PAIRS = new Set([
+  'bathroom|room',
   'do|make',
   'get|take',
+  'go|walk',
   'hear|listen',
   'in|on',
   'near|next to',
@@ -24,7 +26,7 @@ function choiceText(entry, direction) {
   return direction === 'en-to-ru' ? entry?.meaning?.ru : entry?.lemma;
 }
 
-function isAmbiguousPair(first, second) {
+export function isAmbiguousDistractorPair(first, second) {
   const pair = [normalizeChoice(first?.lemma), normalizeChoice(second?.lemma)].sort().join('|');
   return AMBIGUOUS_DISTRACTOR_PAIRS.has(pair);
 }
@@ -50,7 +52,7 @@ export function buildChoiceQuestion(entry, entries, direction, random = Math.ran
   const answerKey = normalizeChoice(answer);
   const candidates = entries.filter((candidate) => {
     if (!candidate || candidate.id === entry.id || candidate.partOfSpeech !== entry.partOfSpeech) return false;
-    if (isAmbiguousPair(entry, candidate)) return false;
+    if (isAmbiguousDistractorPair(entry, candidate)) return false;
     const candidateAnswer = choiceText(candidate, direction);
     const candidateKey = normalizeChoice(candidateAnswer);
     return candidateKey && candidateKey !== answerKey;

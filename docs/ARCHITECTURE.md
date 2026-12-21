@@ -44,15 +44,19 @@ Revision первой записи равна 1; клиент отправляе
 
 Browser-only SRS использует `localStorage` и рассчитан на одну активную вкладку. Отдельные методы Storage синхронны, но составной read-modify-write не является межвкладочной транзакцией или compare-and-swap; параллельные вкладки одного origin могут перезаписать изменения друг друга. UI не координирует такие записи через `storage` event или locks. Для конкурентной работы предусмотрен Telegram/SQLite mode ([WHATWG HTML Standard](https://html.spec.whatwg.org/multipage/webstorage.html#the-localstorage-attribute)).
 
-## Учебные режимы Task 004A
+## Учебные режимы и animation runtime Task 004
 
 Очередь карточек остаётся SRS-first: due повторения выбираются раньше новых карточек как в endpoint `getNextEntry`, так и в browser-only store. Учебный экран поддерживает EN→RU, RU→EN, выбор ответа, аудирование и сводку. Нового API, таблиц, карточек или пользовательских метрик нет.
 
-Четыре варианта ответа строятся только из карточек того же `partOfSpeech`, с уникальными нормализованными текстами ответа. Явно исключены пары с перекрывающимися значениями: `do/make`, `get/take`, `hear/listen`, `in/on`, `near/next to`, `say/speak`, `look/see`. Если не набираются три однозначных distractor-карточки, используется карточка с раскрытием.
+Четыре варианта ответа строятся только из карточек того же `partOfSpeech`, с уникальными нормализованными текстами ответа. Исключены девять пар с перекрывающимися значениями: `bathroom/room`, `do/make`, `get/take`, `go/walk`, `hear/listen`, `in/on`, `near/next to`, `say/speak`, `look/see`. Проверка перебирает все 3,359 same-POS pairs в каталоге; `up` и `down` переходят к обычному раскрытию карточки в обоих направлениях.
 
 Правильность quiz-ответа хранится только в текущем UI состоянии и не меняет SRS. После ответа приложение показывает правильный вариант; отдельные действия «Запомнил» и «Повторить» вызывают существующий `saveReview` не больше одного раза для текущей карточки. До reveal не отображаются статическое изображение, его alt, IPA, примеры или синтез речи, способные подсказать ответ. Аудирование запускается только по нажатию кнопки и доступно лишь при найденном голосе `en-US`; другой английский locale не используется как скрытый fallback. Интерфейс прямо помечает аудио как синтез речи, а не запись носителя. Сводка показывает существующие `reviewed`, `due`, `new`, `total`, `reviewCount` и `againCount` без истории и аналитики.
 
-Текущая проверка — локальные Node/Playwright fixtures. Она не доказывает голос, WebView, платформенную DB или физическое устройство в Telegram. Состояние 004A и последующие animation gates описаны в [ROADMAP](ROADMAP.md), [отчёте 004A](../codex/reports/004a-learning-modes-checkpoint.md) и [плане B/C](../codex/tasks/004b-004c-animation-plan.md).
+SVG runtime поддерживает только exact SHA allowlist clock/three и poster SHA пары. После ответа приложение декодирует poster, ждёт 400 ms и загружает локальный SVG; hash mismatch, MIME/markup failure или stale request оставляют poster. SVG DOM проходит tag/attribute gate до inline mount. Stop удаляет overlay, Replay начинает единственный новый проход; reduced motion, document hide/pagehide, Mini App deactivation и сводка останавливают движение, возвращение само не запускает его. Разметка кандидата не содержит учебного ответа.
+
+Для B11 Animated WebP выделена отдельная manifest schema. Validator проверяет current static-manifest SHA, candidate manifest, poster, source artwork, все восемь source frame и шесть raster SHA, размеры, q82, timing, loop и budget. Importer требует отдельный JSON SHA-bound ACCEPT Review exact hashes и не вызывается `npm run check`; текущий Review отсутствует, поэтому production manifest и binaries ещё не создаются. Static assets schema/validator не расширяются.
+
+Проверки выполняются локальными Node/Playwright fixtures. Chromium не доказывает voice, WebView, платформенную DB или физическое устройство Telegram. Состояние, SHA и границы описаны в [ROADMAP](ROADMAP.md), [отчёте 004B](../codex/reports/004b-svg-runtime-checkpoint.md) и [плане B/C](../codex/tasks/004b-004c-animation-plan.md).
 
 ## Версии
 

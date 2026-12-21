@@ -22,13 +22,17 @@ function matchesLocale(voice, requested) {
   return locale === requested || locale.startsWith(`${requested}-`);
 }
 
-export function hasSpeechVoice(lang) {
-  if (typeof lang !== 'string' || !lang.trim()) return false;
-  const requested = lang.toLowerCase();
-  return getVoices().some((voice) => matchesLocale(voice, requested));
+function isAllowedVoice(voice, localOnly) {
+  return !localOnly || voice?.localService === true;
 }
 
-export function speak(text, lang, { requireVoice = false } = {}) {
+export function hasSpeechVoice(lang, { localOnly = false } = {}) {
+  if (typeof lang !== 'string' || !lang.trim()) return false;
+  const requested = lang.toLowerCase();
+  return getVoices().some((voice) => matchesLocale(voice, requested) && isAllowedVoice(voice, localOnly));
+}
+
+export function speak(text, lang, { requireVoice = false, localOnly = false, onError = null } = {}) {
   if (!text || typeof window === 'undefined' || !('speechSynthesis' in window)) return false;
   if (typeof lang !== 'string' || !lang.trim()) return false;
   const Utterance = window.SpeechSynthesisUtterance;
@@ -37,16 +41,17 @@ export function speak(text, lang, { requireVoice = false } = {}) {
   const requested = lang.toLowerCase();
   const language = requested.split('-')[0];
   const voices = getVoices();
-  const exactVoice = voices.find((candidate) => matchesLocale(candidate, requested));
+  const exactVoice = voices.find((candidate) => matchesLocale(candidate, requested) && isAllowedVoice(candidate, localOnly));
   if (requireVoice && !exactVoice) return false;
   const voice = exactVoice
-    ?? voices.find((candidate) => typeof candidate?.lang === 'string'
+    ?? voices.find((candidate) => isAllowedVoice(candidate, localOnly) && typeof candidate?.lang === 'string'
       && candidate.lang.toLowerCase().split('-')[0] === language);
 
   try {
     const utterance = new Utterance(text);
     utterance.lang = lang;
     if (voice) utterance.voice = voice;
+    if (typeof onError === 'function') utterance.onerror = onError;
     stopSpeech();
     window.speechSynthesis.speak(utterance);
     return true;

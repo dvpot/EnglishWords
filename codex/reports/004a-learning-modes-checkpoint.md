@@ -1,6 +1,6 @@
 # Task 004A — контрольная точка учебных режимов
 
-**Статус:** 004A реализован локально в `task/004-learning-modes`; материал подготовлен для промежуточного Review. Merge, Release, Deploy, remote migration и Telegram publication не выполнялись.
+**Статус:** 004A реализован в PR #4 на `task/004-learning-modes`. Промежуточный Review R1–R4 ([comment 7920826886](https://github.com/dvpot/EnglishWords/pull/4#issuecomment-7920826886)) исправлен; реализация и регрессии записаны в [контрольной точке 004B](004b-svg-runtime-checkpoint.md). Merge, Release, Deploy, remote migration и Telegram publication не выполнялись.
 
 ## Реализовано
 
@@ -33,3 +33,12 @@
 4. Сверить техплан 004B/004C с утверждёнными SHA, poster-first поведением, таймингами SVG и параметрами B11 Animated WebP.
 
 После Review продолжать отдельными этапами: реализация SVG runtime, независимые schema/validator/importer/runtime Animated WebP после SHA-bound Review, затем mobile-first матрица 004D.
+
+## Исправления Review 004A R1–R4
+
+- **R1 — раскрытие ответа.** `renderCardDetails` теперь единолично управляет видимостью полей. До quiz answer остаются скрыты слово, перевод, IPA, примеры, poster/alt и speech controls. После выбора раскрывается вся карточка, включая английское написание в listening; режимное переключение и rated-card state покрыты browser regression.
+- **R2 — summary races.** Каждый запрос получает generation token. Выход из summary и начало удаления инвалидируют in-flight ответ; только последний запрос summary может обновить поля. После delete завершившаяся summary перезапрашивается.
+- **R3 — speech lifecycle.** Аудирование допускает только голос en-US с `localService === true`. Есть понятное описание локального синтеза и отказа от remote voice, обработчик async utterance error, повторная проверка исчезнувших voices и остановка речи при mode switch, summary, document visibility/pagehide и Mini App deactivation. Activation не запускает речь автоматически.
+- **R4 — реальный каталог.** Регрессия перебирает все 3,359 пары карточек одного POS из 150 записей в EN→RU и RU→EN. Заблокированы девять неоднозначных пар: bathroom/room, do/make, get/take, go/walk, hear/listen, in/on, near/next to, say/speak, look/see. Fallback остаётся у `up` (ew-0149) и `down` (ew-0150) в обоих направлениях.
+
+Повторный полный check и SVG/runtime результаты описаны в [отчёте 004B](004b-svg-runtime-checkpoint.md).

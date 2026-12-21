@@ -35,8 +35,16 @@
 
         <div id="learningView">
           <p id="queueStatus" class="queue-status" aria-live="polite"></p>
-          <div id="imageArea" class="image-area" aria-live="polite" hidden>
-            <div class="image-placeholder">Иллюстрация готовится</div>
+          <div id="imageArea" class="image-area" hidden>
+            <div id="mediaFrame" class="media-frame">
+              <div id="imagePlaceholder" class="image-placeholder" role="img" aria-label="Иллюстрация загружается">Иллюстрация готовится</div>
+              <div id="animationOverlay" class="animation-overlay" aria-hidden="true" hidden></div>
+            </div>
+          </div>
+          <div id="animationControls" class="animation-controls" hidden>
+            <button id="animationStop" class="animation-control" type="button">Остановить анимацию</button>
+            <button id="animationReplay" class="animation-control" type="button">Повторить анимацию</button>
+            <p id="animationStatus" class="animation-status" role="status" aria-live="polite"></p>
           </div>
 
           <div class="center">
@@ -66,7 +74,7 @@
           <div id="choiceArea" class="choice-area" hidden>
             <p id="choicePrompt" class="choice-prompt"></p>
             <button id="listeningButton" class="listening-button" type="button" hidden>Прослушать слово</button>
-            <p id="listeningNote" class="listening-note" hidden>Это синтез речи en-US, не запись носителя.</p>
+            <p id="listeningNote" class="listening-note" hidden>Используется только локальный синтез en-US; удалённые голоса не запускаются. Это синтез, не запись носителя.</p>
             <div id="choiceOptions" class="choice-options"></div>
             <p id="choiceFeedback" class="choice-feedback" role="status" aria-live="polite"></p>
           </div>

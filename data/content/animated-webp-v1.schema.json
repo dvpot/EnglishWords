@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://englishwords.invalid/schemas/approved-animated-webp-manifest-v1.json",
+  "title": "Отдельный манифест импортированных Animated WebP B11",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "kind", "staticManifestSha256", "sourceManifestSha256", "review", "entries"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "kind": { "const": "approved-animated-webp-manifest" },
+    "staticManifestSha256": { "const": "902706b826612dc17b912728687b2a990ec26b8b6726a877b0325ef1c6b443f1" },
+    "sourceManifestSha256": { "const": "b231473860e1abddd1f5186498c14e9614e83eeae3430cf480e37e19f4e49737" },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "path", "documentSha256", "reviewedHead"],
+      "properties": {
+        "status": { "const": "ACCEPT" },
+        "path": { "const": "codex/reviews/004c-b11-animated-webp-sha-review.json" },
+        "documentSha256": { "$ref": "#/$defs/sha256" },
+        "reviewedHead": { "type": "string", "pattern": "^[a-f0-9]{40}$" }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "prefixItems": [
+        { "$ref": "#/$defs/fast" },
+        { "$ref": "#/$defs/slow" }
+      ],
+      "items": false
+    }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "poster": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "width", "height"],
+      "properties": {
+        "path": { "enum": ["assets/vocabulary/ew-0117.webp", "assets/vocabulary/ew-0118.webp"] },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "width": { "const": 512 },
+        "height": { "const": 512 }
+      }
+    },
+    "variant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "format", "sha256", "bytes", "width", "height", "frameCount", "frameDurationsMs", "durationMs", "transitionDurationMs", "terminalHoldMs", "loopCount", "quality"],
+      "properties": {
+        "path": { "enum": [
+          "assets/animations/webp/ew-0117-512-q82-one-shot.webp",
+          "assets/animations/webp/ew-0117-768-q82-one-shot.webp",
+          "assets/animations/webp/ew-0117-1024-q82-one-shot.webp",
+          "assets/animations/webp/ew-0118-512-q82-one-shot.webp",
+          "assets/animations/webp/ew-0118-768-q82-one-shot.webp",
+          "assets/animations/webp/ew-0118-1024-q82-one-shot.webp"
+        ] },
+        "format": { "const": "image/webp" },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "bytes": { "type": "integer", "minimum": 1, "maximum": 500000 },
+        "width": { "enum": [512, 768, 1024] },
+        "height": { "enum": [512, 768, 1024] },
+        "frameCount": { "const": 4 },
+        "frameDurationsMs": { "const": [400, 500, 600, 1400] },
+        "durationMs": { "const": 2900 },
+        "transitionDurationMs": { "const": 1500 },
+        "terminalHoldMs": { "const": 1400 },
+        "loopCount": { "const": 1 },
+        "quality": { "const": 0.82 }
+      }
+    },
+    "commonEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["candidateId", "lemma", "meaningRu", "status", "scene", "poster", "sourceArtwork", "quality", "playback", "variants"],
+      "properties": {
+        "candidateId": { "enum": ["ew-0117", "ew-0118"] },
+        "lemma": { "enum": ["fast", "slow"] },
+        "meaningRu": { "enum": ["быстрый", "медленный"] },
+        "status": { "const": "approved" },
+        "scene": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["id", "revision", "configSha256"],
+          "properties": {
+            "id": { "enum": ["fast-train-translation-v1", "slow-turtle-translation-v1"] },
+            "revision": { "const": "1.0.0" },
+            "configSha256": { "const": "6e129b082cc9e1b9cd88880e86a23bb5fa0b53bd6aa73b002fa966707930ab05" }
+          }
+        },
+        "poster": { "$ref": "#/$defs/poster" },
+        "sourceArtwork": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["path", "sha256"],
+          "properties": { "path": { "type": "string", "minLength": 1 }, "sha256": { "$ref": "#/$defs/sha256" } }
+        },
+        "quality": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["webpQuality", "sourceMasterPx", "generatedByUpscaling"],
+          "properties": { "webpQuality": { "const": 0.82 }, "sourceMasterPx": { "const": 1024 }, "generatedByUpscaling": { "const": false } }
+        },
+        "playback": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["posterFirst", "autoplayDelayMs", "frameDurationsMs", "transitionDurationMs", "terminalHoldMs", "loopCount", "reducedMotionPolicy", "hiddenOrInactivePolicy", "stopPolicy", "replayPolicy", "quizPolicy"],
+          "properties": {
+            "posterFirst": { "const": true },
+            "autoplayDelayMs": { "const": 400 },
+            "frameDurationsMs": { "const": [400, 500, 600, 1400] },
+            "transitionDurationMs": { "const": 1500 },
+            "terminalHoldMs": { "const": 1400 },
+            "loopCount": { "const": 1 },
+            "reducedMotionPolicy": { "const": "poster-only; no automatic resume" },
+            "hiddenOrInactivePolicy": { "const": "stop; no automatic resume" },
+            "stopPolicy": { "const": "return to the static poster" },
+            "replayPolicy": { "const": "user action only" },
+            "quizPolicy": { "const": "poster until answer reveal" }
+          }
+        },
+        "variants": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "prefixItems": [
+            { "allOf": [{ "$ref": "#/$defs/variant" }, { "properties": { "width": { "const": 512 }, "height": { "const": 512 } } }] },
+            { "allOf": [{ "$ref": "#/$defs/variant" }, { "properties": { "width": { "const": 768 }, "height": { "const": 768 } } }] },
+            { "allOf": [{ "$ref": "#/$defs/variant" }, { "properties": { "width": { "const": 1024 }, "height": { "const": 1024 } } }] }
+          ],
+          "items": false
+        }
+      }
+    },
+    "fast": {
+      "allOf": [{ "$ref": "#/$defs/commonEntry" }, {
+        "properties": {
+          "candidateId": { "const": "ew-0117" },
+          "lemma": { "const": "fast" },
+          "meaningRu": { "const": "быстрый" },
+          "scene": { "properties": { "id": { "const": "fast-train-translation-v1" } } },
+          "poster": { "properties": { "path": { "const": "assets/vocabulary/ew-0117.webp" }, "sha256": { "const": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95" } } },
+          "sourceArtwork": { "properties": { "path": { "const": "assets/batches/B11/v1/master/ew-0117.png" }, "sha256": { "const": "e634ded78ce3926aebb3f078dce6463de83d0341c9a3bd9d40c9cbfc637d3f70" } } },
+          "variants": { "prefixItems": [
+            { "properties": { "path": { "const": "assets/animations/webp/ew-0117-512-q82-one-shot.webp" }, "sha256": { "const": "2c375b10724142fbf866a237b1b56c953ff43427b48042813a304af9394c668f" } } },
+            { "properties": { "path": { "const": "assets/animations/webp/ew-0117-768-q82-one-shot.webp" }, "sha256": { "const": "90e1107ab3be490b927c1539087efad6b9a99032707dbd6a5124f7a61e8cdefa" } } },
+            { "properties": { "path": { "const": "assets/animations/webp/ew-0117-1024-q82-one-shot.webp" }, "sha256": { "const": "4c993f272375d0218c2f31ea9e2de8021b8affbdac7f7fd8892bd65b4183395b" } } }
+          ] }
+        }
+      }]
+    },
+    "slow": {
+      "allOf": [{ "$ref": "#/$defs/commonEntry" }, {
+        "properties": {
+          "candidateId": { "const": "ew-0118" },
+          "lemma": { "const": "slow" },
+          "meaningRu": { "const": "медленный" },
+          "scene": { "properties": { "id": { "const": "slow-turtle-translation-v1" } } },
+          "poster": { "properties": { "path": { "const": "assets/vocabulary/ew-0118.webp" }, "sha256": { "const": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a" } } },
+          "sourceArtwork": { "properties": { "path": { "const": "assets/batches/B11/v1/master/ew-0118.png" }, "sha256": { "const": "1740522aa0cf3b77f4bbe2dc7f50c5abc41b720e280a44fab4dd1ebbbc8ee0c8" } } },
+          "variants": { "prefixItems": [
+            { "properties": { "path": { "const": "assets/animations/webp/ew-0118-512-q82-one-shot.webp" }, "sha256": { "const": "6a6651b99f1931be51f038586f92525e2acf2d41b40af433ebab9505f7c7ea48" } } },
+            { "properties": { "path": { "const": "assets/animations/webp/ew-0118-768-q82-one-shot.webp" }, "sha256": { "const": "d93304dc7b597d936d5ecadef54d2d0965a583ad128413de01c7dfa3e684c830" } } },
+            { "properties": { "path": { "const": "assets/animations/webp/ew-0118-1024-q82-one-shot.webp" }, "sha256": { "const": "5dff99444d050f23c76dce6c5121136fbe73bf0eb4aba39fc0c02fc23b13bcec" } } }
+          ] }
+        }
+      }]
+    }
+  }
+}

@@ -43,8 +43,11 @@
     "validate:server-catalog": "node scripts/generate-server-catalog.mjs --check",
     "validate:tgcloud": "node scripts/validate-tgcloud-modules.mjs",
     "validate:animation-candidates": "node scripts/validate-animation-candidates.mjs",
+    "validate:animated-webp-import": "node scripts/validate-animated-webp-import.mjs",
+    "assets:import:animated-webp": "node scripts/animated-webp-import.mjs",
     "pilot:animation:002c-b:qa": "node scripts/animation-002c-b-browser-qa.mjs",
-    "check": "npm run assets:b13:verify-sha256 && npm run assets:b14:qa && npm run assets:b14:verify && npm run test && npm run validate:server-catalog && npm run validate:tgcloud && npm run validate:content && npm run validate:animation-pilot && npm run validate:animation-candidates && node scripts/verify-legacy-baseline.mjs && node scripts/check-build-output.mjs && node scripts/browser-qa.mjs && node scripts/progress-browser-qa.mjs && node scripts/learning-modes-browser-qa.mjs && npm run pilot:animation:qa && npm run pilot:animation:v2:qa && node scripts/animation-002c-b-browser-qa.mjs --check-only",
+    "pilot:animation:004b:qa": "node scripts/svg-animation-browser-qa.mjs",
+    "check": "npm run assets:b13:verify-sha256 && npm run assets:b14:qa && npm run assets:b14:verify && npm run test && npm run validate:server-catalog && npm run validate:tgcloud && npm run validate:content && npm run validate:animation-pilot && npm run validate:animation-candidates && npm run validate:animated-webp-import && node scripts/verify-legacy-baseline.mjs && node scripts/check-build-output.mjs && node scripts/browser-qa.mjs && node scripts/progress-browser-qa.mjs && node scripts/learning-modes-browser-qa.mjs && npm run pilot:animation:004b:qa && npm run pilot:animation:qa && npm run pilot:animation:v2:qa && node scripts/animation-002c-b-browser-qa.mjs --check-only",
     "status": "tgcloud status"
   },
   "devDependencies": {
