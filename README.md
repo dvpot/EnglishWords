@@ -12,11 +12,11 @@ Task 004 активен в PR #4, ветке `task/004-learning-modes`. 004A Rev
 
 004B закрывает замечания Review 7922572663: lifecycle gate проверяется перед запуском, загрузкой и Replay; runtime подтверждает SHA фактически показанных poster bytes; общий выключатель анимаций сохраняется в localStorage; Stop сохраняется при рендере той же карточки; после снятия reduced motion доступен ручной Replay без autoplay. SHA и timing clock/three не менялись.
 
-Для 004C подготовлен отдельный Animated WebP Runtime с fail-closed SHA-bound ACCEPT gate, DPR выбором, фактической проверкой постера и декодированием всех шести кандидатов. Он не подключён к production `main.js`. [Пакет независимого Review](codex/reviews/004c-b11-animated-webp-review-request.md) содержит прямые ссылки на движущиеся файлы и полные SHA; Review record ещё отсутствует, поэтому B11 fast/slow не импортированы.
+Для 004C production wiring Animated WebP подключён за fail-closed SHA-bound ACCEPT gate. Без импортированного manifest и отдельного SHA Review record B11 fast/slow остаются статическими постерами; production-файлы не импортированы. Runtime привязывает проверенные poster bytes к отображаемому Blob, изолирует async поколения и URL, проверяет SHA выбранного варианта и запускает свежую image на первом кадре для autoplay и Replay. [Пакет независимого Review](codex/reviews/004c-b11-animated-webp-review-request.md) содержит прямые ссылки на движущиеся файлы и полный набор SHA.
 
-Mobile-first Chromium preflight прошёл 24 комбинации четырёх portrait viewports, двух landscape, DPR 1–4 и light/dark, плюс короткую высоту и медленный устаревающий запрос. Матрица и ограничения описаны в [отчёте 004D](codex/reports/004d-mobile-preflight.md). Реальный Telegram WebView/device QA остаётся отдельным gate.
+Mobile-first Chromium preflight прошёл все 48 комбинаций: шесть portrait/landscape viewports × DPR 1–4 × light/dark system color-scheme preference. Проверены полный reveal flow, отсутствие горизонтального overflow, answer privacy, controls, короткая высота и медленный устаревающий запрос. Dark preference не означает реализованную тёмную тему приложения. Матрица и ограничения описаны в [отчёте 004D](codex/reports/004d-mobile-preflight.md). Реальный Telegram WebView/device QA остаётся отдельным gate.
 
-Текущие локальные проверки Task 004 под Node.js 26.15.1: `npm run check` — PASS, 176/176 unit tests; `npm run validate:release` — PASS, 150 карточек/ресурсов и 2 SVG. Push/PR CI на итоговом exact HEAD — следующий gate.
+Текущие локальные проверки Task 004 под Node.js 26: `npm run check` — PASS, 179/179 unit tests; `npm run validate:release` — PASS, 150 карточек/ресурсов и 2 SVG. Push/PR CI для итогового exact HEAD и независимый SHA-bound B11 Review — следующие gates.
 
 ## Разработка
 
@@ -27,7 +27,7 @@ Mobile-first Chromium preflight прошёл 24 комбинации четыр�
 - `npm run build:release` формирует и проверяет локальный `dist/`; команда не публикует приложение.
 - `npm run validate:server-catalog` проверяет генерируемую проекцию 150 ID/категорий для Serverless по `starter-v1.json`.
 - `npm run validate:tgcloud` проверяет расположение модулей и разрешённые SDK/relative imports.
-- `npm run pilot:animation:004c:qa` проверяет изолированный B11 Animated WebP Runtime на шести candidate files; тестовый SHA Review не является production Review.
+- `npm run pilot:animation:004c:qa` проверяет B11 Runtime через in-memory SHA Review fixture на шести candidate files; fixture не является production Review и не открывает import gate.
 - `npm run task:004:mobile-qa` выполняет mobile-first Chromium preflight приложения.
 
 `data/content/starter-v1.json` — единственный авторский каталог; `data/content/assets-v1.json` — manifest статических ресурсов. Серверная проекция генерируется из каталога и не поддерживается вручную. `data/catalog.json` — исторический fixture.

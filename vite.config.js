@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import { defineConfig } from 'vite';
 import { formatValidationErrors, validateContent } from './scripts/content-validation.mjs';
 
@@ -13,6 +14,12 @@ const configuredReleaseOutput = process.env.ENGLISHWORDS_RELEASE_STAGING_DIR
   : releaseOutputDir;
 const contentDir = resolve(rootDir, 'data/content');
 const animationManifestPath = resolve(contentDir, 'animations-v1.json');
+const animatedWebpManifestPath = resolve(contentDir, 'animated-webp-v1.json');
+const animatedWebpReviewPath = resolve(rootDir, 'codex/reviews/004c-b11-animated-webp-sha-review.json');
+const staticManifestSha256 = createHash('sha256').update(readFileSync(resolve(contentDir, 'assets-v1.json'))).digest('hex');
+const animatedWebpReviewSha256 = existsSync(animatedWebpReviewPath)
+  ? createHash('sha256').update(readFileSync(animatedWebpReviewPath)).digest('hex')
+  : '';
 
 function readContent(fileName) {
   return JSON.parse(readFileSync(resolve(contentDir, fileName), 'utf8'));
@@ -66,7 +73,23 @@ export default defineConfig(({ mode }) => ({
           ? animationManifestPath
           : resolve(appRoot, 'src/empty-animations.js'),
       },
+      {
+        find: '@englishwords/animated-webp',
+        replacement: existsSync(animatedWebpManifestPath)
+          ? animatedWebpManifestPath
+          : resolve(appRoot, 'src/empty-animated-webp.js'),
+      },
+      {
+        find: '@englishwords/animated-webp-review',
+        replacement: existsSync(animatedWebpReviewPath)
+          ? animatedWebpReviewPath
+          : resolve(appRoot, 'src/empty-animated-webp-review.js'),
+      },
     ],
+  },
+  define: {
+    __ENGLISHWORDS_STATIC_MANIFEST_SHA256__: JSON.stringify(staticManifestSha256),
+    __ENGLISHWORDS_B11_REVIEW_SHA256__: JSON.stringify(animatedWebpReviewSha256),
   },
   server: { fs: { allow: [rootDir] } },
   build: {

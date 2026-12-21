@@ -4,14 +4,14 @@
 
 Проверяемые кандидаты `fast` / `ew-0117` и `slow` / `ew-0118`:
 
-- [fast, 512 px — Animated WebP](https://raw.githubusercontent.com/dvpot/EnglishWords/task/004-learning-modes/assets/batches/B11/v1/animation/webp/ew-0117-512-q82-one-shot.webp)
-- [fast, 768 px — Animated WebP](https://raw.githubusercontent.com/dvpot/EnglishWords/task/004-learning-modes/assets/batches/B11/v1/animation/webp/ew-0117-768-q82-one-shot.webp)
-- [fast, 1024 px — Animated WebP](https://raw.githubusercontent.com/dvpot/EnglishWords/task/004-learning-modes/assets/batches/B11/v1/animation/webp/ew-0117-1024-q82-one-shot.webp)
-- [slow, 512 px — Animated WebP](https://raw.githubusercontent.com/dvpot/EnglishWords/task/004-learning-modes/assets/batches/B11/v1/animation/webp/ew-0118-512-q82-one-shot.webp)
-- [slow, 768 px — Animated WebP](https://raw.githubusercontent.com/dvpot/EnglishWords/task/004-learning-modes/assets/batches/B11/v1/animation/webp/ew-0118-768-q82-one-shot.webp)
-- [slow, 1024 px — Animated WebP](https://raw.githubusercontent.com/dvpot/EnglishWords/task/004-learning-modes/assets/batches/B11/v1/animation/webp/ew-0118-1024-q82-one-shot.webp)
+- [fast, 512 px — Animated WebP](https://raw.githubusercontent.com/dvpot/EnglishWords/ac2c13eb991cdae6b504b9b0aa30a12cd527a012/assets/batches/B11/v1/animation/webp/ew-0117-512-q82-one-shot.webp)
+- [fast, 768 px — Animated WebP](https://raw.githubusercontent.com/dvpot/EnglishWords/ac2c13eb991cdae6b504b9b0aa30a12cd527a012/assets/batches/B11/v1/animation/webp/ew-0117-768-q82-one-shot.webp)
+- [fast, 1024 px — Animated WebP](https://raw.githubusercontent.com/dvpot/EnglishWords/ac2c13eb991cdae6b504b9b0aa30a12cd527a012/assets/batches/B11/v1/animation/webp/ew-0117-1024-q82-one-shot.webp)
+- [slow, 512 px — Animated WebP](https://raw.githubusercontent.com/dvpot/EnglishWords/ac2c13eb991cdae6b504b9b0aa30a12cd527a012/assets/batches/B11/v1/animation/webp/ew-0118-512-q82-one-shot.webp)
+- [slow, 768 px — Animated WebP](https://raw.githubusercontent.com/dvpot/EnglishWords/ac2c13eb991cdae6b504b9b0aa30a12cd527a012/assets/batches/B11/v1/animation/webp/ew-0118-768-q82-one-shot.webp)
+- [slow, 1024 px — Animated WebP](https://raw.githubusercontent.com/dvpot/EnglishWords/ac2c13eb991cdae6b504b9b0aa30a12cd527a012/assets/batches/B11/v1/animation/webp/ew-0118-1024-q82-one-shot.webp)
 
-Дополнительные движущиеся сравнения: [fast, GIF preview](https://raw.githubusercontent.com/dvpot/EnglishWords/task/004-learning-modes/assets/batches/B11/v1/animation/preview/ew-0117-fast.gif) и [slow, GIF preview](https://raw.githubusercontent.com/dvpot/EnglishWords/task/004-learning-modes/assets/batches/B11/v1/animation/preview/ew-0118-slow.gif). GIF — только визуальные previews, их нельзя импортировать.
+Ссылки закреплены на commit `ac2c13eb991cdae6b504b9b0aa30a12cd527a012`, где лежат кандидаты; SHA ниже дополнительно сверяются с текущими байтами. Дополнительные движущиеся сравнения: [fast, GIF preview](https://raw.githubusercontent.com/dvpot/EnglishWords/ac2c13eb991cdae6b504b9b0aa30a12cd527a012/assets/batches/B11/v1/animation/preview/ew-0117-fast.gif) и [slow, GIF preview](https://raw.githubusercontent.com/dvpot/EnglishWords/ac2c13eb991cdae6b504b9b0aa30a12cd527a012/assets/batches/B11/v1/animation/preview/ew-0118-slow.gif). GIF — только визуальные previews, их нельзя импортировать.
 
 ## SHA-256, необходимые для Review
 
@@ -48,5 +48,5 @@
 - Review schema: [`004c-b11-sha-review.schema.json`](../tasks/004c-b11-sha-review.schema.json).
 - Для открытия importer нужен отдельный файл `codex/reviews/004c-b11-animated-webp-sha-review.json` с результатом `ACCEPT` и теми же SHA.
 - В текущей ветке Review record отсутствует. `data/content/animated-webp-v1.json` и production WebP output не создавались.
-- `app/src/animated-webp.js` подготовлен и тестируется отдельно; production `main.js` его не импортирует. Runtime resolver требует точный SHA-bound `ACCEPT` record.
-- В PR запрос нужно привязать к точному commit SHA после синхронизации этой ветки.
+- `app/src/animated-webp.js` подключён из production `main.js`, но resolver остаётся fail-closed до появления импортированного manifest и отдельного SHA-bound `ACCEPT` record.
+- Перед независимым Review зафиксировать PR head SHA; поле `reviewedHead` будущего record должно совпасть с проверенным head. Ссылки на движущиеся файлы остаются pinned на candidate commit выше.

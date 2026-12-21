@@ -1,41 +1,42 @@
 # Task 004D — mobile-first Chromium preflight
 
-**Статус:** automated mobile-first preflight прошёл. Это browser QA на локальном Vite/Chromium; Telegram WebView, физические safe-area insets, native keyboard и реальная платформенная lifecycle здесь не проверяются.
+**Статус:** локальная Chromium матрица 48/48 прошла на текущих изменениях Task 004. Это browser QA с mock Telegram endpoints; физические safe-area insets, native keyboard и настоящий Telegram WebView/device lifecycle здесь не моделируются.
 
 ## Матрица
 
-`npm run task:004:mobile-qa` прогнал приложение с mock Telegram endpoints на каждом сочетании viewport, DPR и системной темы:
+`npm run task:004:mobile-qa` проверил каждую комбинацию шести CSS viewport, DPR 1–4 и двух системных `prefers-color-scheme` значений. В каждом случае приложение прошло полный flow до reveal, все значения `scrollWidth` совпали с шириной viewport.
 
-| Ориентация | CSS viewport | DPR | Темы |
-| --- | --- | --- | --- |
-| Portrait | 320×568 | 1–4 | light / dark |
-| Portrait | 360×640 | 1–4 | light / dark |
-| Portrait | 390×844 | 1–4 | light / dark |
-| Portrait | 430×932 | 1–4 | light / dark |
-| Landscape | 844×390 | 1–4 | light / dark |
-| Landscape | 932×430 | 1–4 | light / dark |
+| Ориентация | CSS viewport | DPR | System color-scheme preference | Сочетаний |
+| --- | --- | --- | --- | ---: |
+| Portrait | 320×568 | 1, 2, 3, 4 | light, dark | 8 |
+| Portrait | 360×640 | 1, 2, 3, 4 | light, dark | 8 |
+| Portrait | 390×844 | 1, 2, 3, 4 | light, dark | 8 |
+| Portrait | 430×932 | 1, 2, 3, 4 | light, dark | 8 |
+| Landscape | 844×390 | 1, 2, 3, 4 | light, dark | 8 |
+| Landscape | 932×430 | 1, 2, 3, 4 | light, dark | 8 |
+| **Итого** | **6 viewports** | **4 DPR** | **2 значения** | **48** |
 
-Всего **24 viewport×DPR×theme cases**. Во всех 24 `scrollWidth` совпал с доступной шириной, horizontal overflow не найден.
+Light/dark в этой матрице — эмулированное системное предпочтение, приложение не реализует и не заявляет dark theme.
 
-Проверены следующие состояния:
+## Проверенные состояния
 
-- выбор ответа до reveal: нет poster/animation request, пусты поля ответа и нет image alt, раскрывающего слово;
-- после reveal: poster отображается, SVG начинает один проход, Stop/Replay имеют высоту 44 px и помещаются по ширине;
-- `viewport-fit=cover` и CSS padding используют safe-area env с минимумом 8/12 px;
-- уменьшенная до 320 px высота viewport: кнопка Stop остаётся доступна после прокрутки, горизонтального overflow нет;
-- задержка clock SVG 900 ms плюс быстрый переход на карточку three: stale clock response не монтируется поверх новой карточки.
-
-SVG Runtime browser QA отдельно проверяет mismatch реальных poster bytes, повреждённый scene SHA, reduced motion, глобальный toggle и Stop/Replay. Animated WebP browser QA проверяет все шесть B11 файлов, декодирование и source selection для DPR 1–4.
-
-## Ограничения
-
-- Chromium не моделирует настоящие системные safe-area insets и клавиатуру Telegram; короткая высота — только viewport resize analogue.
-- Системная тема проверялась как browser preference; полноценная тёмная тема приложения отдельно не реализована и не заявляется.
-- Нужны отдельные device/Telegram WebView проверки для keyboard, safe areas, page lifecycle, real speech и production identity/privacy gates.
+- До ответа скрыты poster, перевод, английское слово и alt; не выполняются SVG fetches.
+- После reveal показываются approved poster, one-shot SVG и Stop/Replay controls. Горизонтального overflow нет; кнопки помещаются по ширине и имеют touch height не менее 40 px.
+- В каждом из 48 случаев до и после reveal проверено, что `scrollWidth === clientWidth`.
+- На 320×320 viewport после resize Stop остаётся доступен прокруткой, overflow отсутствует.
+- Медленный запрос clock с переходом на three не может смонтировать stale media поверх новой карточки.
+- Отдельные SVG QA проверяют отображение poster из проверенного Blob SHA, lifecycle, reduced motion, глобальную настройку и Stop/Replay.
+- Animated WebP QA проверяет все шесть candidate bytes и выбранный variant SHA, байтовую привязку отображаемого poster, поколения/Blob URL, первый видимый кадр при autoplay и Replay. Эти тесты используют in-memory Review fixture; он не открывает production import gate.
 
 ## Регрессионные проверки
 
-- `npm run check` — **PASS** под Node.js 26.15.1; 176/176 unit tests. В suite входят SVG Runtime regression, все шесть B11 candidate validations/runtime QA, эта 24-case mobile matrix и существующие app/progress/learning/animation browser checks.
-- `npm run validate:release` — **PASS**: 150 entries, 150 static assets и 2 approved SVG animations.
-- `npm run validate:animated-webp-import` — **PASS, import gate closed**: 6 candidates, `imported=false`; production Animated WebP manifest/output не созданы.
-- Push/PR CI source commit `60bcaae27392c655f502e74cecae2fd300b81aa6` — **PASS**: [Push run #358](https://github.com/dvpot/EnglishWords/actions/runs/50875564510), [PR run #359](https://github.com/dvpot/EnglishWords/actions/runs/50875577666). Финальный exact-head CI после документального уточнения будет указан в PR #4.
+- `npm exec --yes --package=node@26 -- npm run check` — **PASS**; 179/179 unit tests, валидаторы и build/browser suites, включая SVG Runtime, Animated WebP Runtime и полную 48-case матрицу.
+- `npm exec --yes --package=node@26 -- npm run validate:release` — **PASS**: 150 entries, 150 статических ресурсов, 2 утверждённые SVG-анимации.
+- `npm run validate:animated-webp-import` внутри `check` — **PASS, gate closed**: шесть кандидатов валидны, `imported=false`, production manifest и шесть production output файлов отсутствуют.
+- Проверки Push/PR CI для финального exact HEAD будут зафиксированы в описании PR #4 после завершения прогонов.
+
+## Ограничения
+
+- Chromium не моделирует настоящие safe-area insets и клавиатуру Telegram; resize до 320 px — только analogue короткой высоты.
+- Системное цветовое предпочтение тестируется отдельно; это не проверка готовой тёмной темы.
+- До физического устройства/Telegram WebView остаются keyboard, safe-area, platform lifecycle, реальный speech и production privacy/account-switch QA.

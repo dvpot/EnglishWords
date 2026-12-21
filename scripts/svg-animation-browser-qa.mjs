@@ -7,6 +7,8 @@ import { chromium } from 'playwright';
 
 const baseUrl = 'http://127.0.0.1:4178/';
 const vite = join(process.cwd(), 'node_modules/vite/bin/vite.js');
+const staticManifest = JSON.parse(readFileSync(join(process.cwd(), 'data/content/assets-v1.json'), 'utf8'));
+const posterShaById = Object.fromEntries(staticManifest.assets.map((asset) => [asset.id, asset.sha256]));
 const server = spawn(process.execPath, [vite, '--mode', 'draft', '--host', '127.0.0.1', '--port', '4178', '--strictPort'], {
   cwd: process.cwd(),
   stdio: ['ignore', 'pipe', 'pipe'],
@@ -38,8 +40,9 @@ try {
     const context = await browser.newContext({ viewport: { width: 390, height: 844 }, ...contextOptions });
     const page = await context.newPage();
     const pageErrors = [];
-    await page.addInitScript((entryIds) => {
+    await page.addInitScript(({ entryIds, posterShaMap }) => {
       let nextIndex = 0;
+      let currentId = entryIds[0];
       const events = {};
       const svgFetches = [];
       const posterDecodeTimes = [];
@@ -72,6 +75,8 @@ try {
               if (name === 'getNextEntry') {
                 const entryId = entryIds[Math.min(nextIndex, entryIds.length - 1)];
                 nextIndex += 1;
+                currentId = entryId;
+                window.__svgRuntimeQa.currentId = entryId;
                 callback(null, entryId
                   ? { entryId, generation: 0, expectedRevision: 0, reason: 'new' }
                   : { entryId: null, generation: 0, nextDueAt: null });
@@ -86,8 +91,8 @@ try {
           },
         },
       };
-      window.__svgRuntimeQa = { events, svgFetches, posterDecodeTimes };
-    }, ids);
+      window.__svgRuntimeQa = { events, svgFetches, posterDecodeTimes, currentId, posterShaMap };
+    }, { entryIds: ids, posterShaMap: posterShaById });
     await page.route('https://telegram.org/js/telegram-web-app.js', (route) => route.fulfill({ status: 200, body: '' }));
     page.on('pageerror', (error) => pageErrors.push(error.message));
     await page.goto(baseUrl, { waitUntil: 'networkidle' });
@@ -99,6 +104,15 @@ try {
     await page.locator('#showAnswerBtn').click();
     await page.locator('#imageArea img.media-poster').waitFor({ state: 'visible' });
     await page.waitForFunction(() => document.getElementById('animationOverlay')?.dataset.state === 'delay');
+    const displayedPoster = await page.evaluate(async () => {
+      const image = document.querySelector('#imageArea img.media-poster');
+      const bytes = await (await fetch(image.src)).arrayBuffer();
+      const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
+      const sha256 = [...digest].map((byte) => byte.toString(16).padStart(2, '0')).join('');
+      return { src: image.src, sha256, expected: window.__svgRuntimeQa.posterShaMap[window.__svgRuntimeQa.currentId] };
+    });
+    assert.match(displayedPoster.src, /^blob:/, 'SVG Runtime must display the poster from verified bytes');
+    assert.equal(displayedPoster.sha256, displayedPoster.expected, 'displayed SVG poster Blob must match its bound SHA');
     await page.waitForFunction((expected) => document.getElementById('animationOverlay')?.dataset.state === expected, state, { timeout: 5000 });
   }
 

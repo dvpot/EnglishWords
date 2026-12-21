@@ -1,4 +1,4 @@
-import { animationManifest, catalog, manifest } from './content.js';
+import { animationManifest, animatedWebpManifest, animatedWebpReview, catalog, manifest } from './content.js';
 import { approvedAssetPath, isCurrentImageRequest, pickEntry, toCard } from './engine.js';
 import { buildChoiceQuestion, isChoiceCorrect, summarizeProgress } from './learning-modes.js';
 import { createLocalProgressStore } from './local-progress.js';
@@ -7,6 +7,7 @@ import { hasProgressEndpoints, callEndpoint } from './progress-client.js';
 import { initializeTelegram } from './platform.js';
 import { hasSpeechVoice, speak, stopSpeech } from './speech.js';
 import { createSvgAnimationRuntime } from './svg-animation.js';
+import { createAnimatedWebpRuntime } from './animated-webp.js';
 
 const tg = window.Telegram?.WebApp;
 const $ = (id) => document.getElementById(id);
@@ -78,6 +79,23 @@ const svgAnimationRuntime = createSvgAnimationRuntime({
   staticManifest: manifest,
   enabled: animationEnabledToggle.checked,
 });
+const animatedWebpRuntime = createAnimatedWebpRuntime({
+  overlay: animationOverlay,
+  controls: animationControls,
+  status: animationStatus,
+  productionManifest: animatedWebpManifest,
+  reviewRecord: animatedWebpReview,
+  reviewRecordSha256: __ENGLISHWORDS_B11_REVIEW_SHA256__,
+  staticManifest: manifest,
+  staticManifestSha256: __ENGLISHWORDS_STATIC_MANIFEST_SHA256__,
+  enabled: animationEnabledToggle.checked,
+});
+let activeAnimationRuntime = svgAnimationRuntime;
+
+function clearAnimationRuntimes() {
+  svgAnimationRuntime.clear();
+  animatedWebpRuntime.clear();
+}
 
 let currentEntry = null;
 let currentCard = null;
@@ -178,7 +196,7 @@ function updateControls() {
 
 function showPlaceholder(entry, requestId) {
   if (!isCurrentImageRequest(requestId, imageRequestId, entry.id, currentEntry?.id)) return;
-  svgAnimationRuntime.clear();
+  clearAnimationRuntimes();
   mediaFrame.querySelector('.media-poster')?.remove();
   imagePlaceholder.hidden = false;
   imagePlaceholder.setAttribute('aria-label', `Иллюстрация для ${entry.lemma} готовится`);
@@ -191,6 +209,7 @@ function showPlaceholder(entry, requestId) {
 function renderVisual(entry) {
   const requestId = ++imageRequestId;
   const path = approvedAssetPath(entry, manifest);
+  clearAnimationRuntimes();
   imageArea.hidden = false;
   imagePlaceholder.hidden = true;
   imageArea.style.background = '';
@@ -210,12 +229,15 @@ function renderVisual(entry) {
   mediaFrame.querySelector('.media-poster')?.remove();
   mediaFrame.insertBefore(image, animationOverlay);
   image.src = `./${path}`;
-  void svgAnimationRuntime.activate(entry.id, image);
+  activeAnimationRuntime = entry.id === 'ew-0117' || entry.id === 'ew-0118'
+    ? animatedWebpRuntime
+    : svgAnimationRuntime;
+  void activeAnimationRuntime.activate(entry.id, image);
 }
 
 function clearVisual() {
   imageRequestId += 1;
-  svgAnimationRuntime.clear();
+  clearAnimationRuntimes();
   mediaFrame.querySelector('.media-poster')?.remove();
   imagePlaceholder.hidden = true;
   imageArea.hidden = true;
@@ -328,6 +350,7 @@ function setLearningMode(mode) {
   if (mode === 'summary') {
     stopCurrentSpeech();
     svgAnimationRuntime.deactivate('summary');
+    animatedWebpRuntime.deactivate('summary');
     currentLearningMode = 'summary';
     updateControls();
     void showProgressSummary();
@@ -646,10 +669,11 @@ listeningButton.addEventListener('click', () => {
     setProgressStatus('Локальный голос en-US не удалось использовать. Аудирование стало недоступно.');
   }
 });
-animationStopButton.addEventListener('click', () => { svgAnimationRuntime.stop(); });
-animationReplayButton.addEventListener('click', () => { svgAnimationRuntime.replay(); });
+animationStopButton.addEventListener('click', () => { activeAnimationRuntime.stop(); });
+animationReplayButton.addEventListener('click', () => { activeAnimationRuntime.replay(); });
 animationEnabledToggle.addEventListener('change', () => {
   svgAnimationRuntime.setEnabled(animationEnabledToggle.checked);
+  animatedWebpRuntime.setEnabled(animationEnabledToggle.checked);
   try {
     window.localStorage.setItem('englishwords.animations', animationEnabledToggle.checked ? 'enabled' : 'disabled');
   } catch {
@@ -672,17 +696,25 @@ window.speechSynthesis?.addEventListener?.('voiceschanged', refreshListeningAvai
 function stopSpeechOnDeactivation(reason = 'inactive') {
   stopCurrentSpeech();
   svgAnimationRuntime.deactivate(reason);
+  animatedWebpRuntime.deactivate(reason);
 }
 
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) stopSpeechOnDeactivation('document-hidden');
-  else svgAnimationRuntime.setDocumentVisible();
+  else {
+    svgAnimationRuntime.setDocumentVisible();
+    animatedWebpRuntime.setDocumentVisible();
+  }
 });
 window.addEventListener('pagehide', () => stopSpeechOnDeactivation('pagehide'));
-window.addEventListener('pageshow', () => svgAnimationRuntime.setPageActive(true));
+window.addEventListener('pageshow', () => {
+  svgAnimationRuntime.setPageActive(true);
+  animatedWebpRuntime.setPageActive(true);
+});
 tg?.onEvent?.('deactivated', () => stopSpeechOnDeactivation('telegram-deactivated'));
 tg?.onEvent?.('activated', () => {
   svgAnimationRuntime.setPlatformActive(true);
+  animatedWebpRuntime.setPlatformActive(true);
   refreshListeningAvailability();
 });
 

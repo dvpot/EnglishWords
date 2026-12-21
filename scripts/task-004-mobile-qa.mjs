@@ -94,69 +94,72 @@ try {
 
   for (const viewport of viewports) {
     for (const dpr of [1, 2, 3, 4]) {
-      const colorScheme = dpr % 2 === 0 ? 'dark' : 'light';
-      const context = await browser.newContext({
-        viewport: { width: viewport.width, height: viewport.height },
-        deviceScaleFactor: dpr,
-        colorScheme,
-      });
-      const sample = await openStudyPage(context);
-      const initial = await sample.page.evaluate(() => ({
-        width: document.documentElement.clientWidth,
-        scrollWidth: document.documentElement.scrollWidth,
-        themeMatches: matchMedia('(prefers-color-scheme: dark)').matches,
-        viewportMeta: document.querySelector('meta[name="viewport"]')?.content ?? '',
-        safeAreaPadding: getComputedStyle(document.querySelector('.app')).padding,
-      }));
-      assert.ok(initial.scrollWidth <= initial.width, `${viewport.name} DPR ${dpr} has horizontal overflow before reveal`);
-      assert.equal(initial.themeMatches, colorScheme === 'dark');
-      assert.match(initial.viewportMeta, /viewport-fit=cover/);
-      assert.ok(initial.safeAreaPadding.includes('px'));
-
-      await sample.page.locator('#modeChoice').click();
-      const hiddenAnswer = await sample.page.evaluate(() => ({
-        imageHidden: document.getElementById('imageArea').hidden,
-        posterCount: document.querySelectorAll('.media-poster').length,
-        translation: document.getElementById('translationText').textContent,
-        englishAnswer: document.getElementById('wordText').textContent,
-        aria: [...document.querySelectorAll('[aria-label]')].map((node) => node.getAttribute('aria-label')).join('|'),
-      }));
-      assert.equal(hiddenAnswer.imageHidden, true, `${viewport.name} DPR ${dpr} image must stay hidden before answer`);
-      assert.equal(hiddenAnswer.posterCount, 0);
-      assert.equal(hiddenAnswer.translation, '');
-      assert.equal(hiddenAnswer.englishAnswer, '');
-      assert.equal(await sample.page.evaluate(() => window.__mobileQa.requests.length), 0,
-        `${viewport.name} DPR ${dpr} must not request SVG before reveal`);
-      assert.ok(!hiddenAnswer.aria.includes('clock'), 'hidden image alt must not disclose the answer');
-
-      await sample.page.locator('#modeRuEn').click();
-      await sample.page.locator('#showAnswerBtn').click();
-      await sample.page.waitForFunction(() => document.getElementById('animationOverlay')?.dataset.state === 'playing', null, { timeout: 5000 });
-      const revealed = await sample.page.evaluate(() => {
-        const controls = document.getElementById('animationControls').getBoundingClientRect();
-        const stop = document.getElementById('animationStop').getBoundingClientRect();
-        const replay = document.getElementById('animationReplay').getBoundingClientRect();
-        return {
+      for (const colorScheme of ['light', 'dark']) {
+        const context = await browser.newContext({
+          viewport: { width: viewport.width, height: viewport.height },
+          deviceScaleFactor: dpr,
+          colorScheme,
+        });
+        const sample = await openStudyPage(context);
+        const initial = await sample.page.evaluate(() => ({
           width: document.documentElement.clientWidth,
           scrollWidth: document.documentElement.scrollWidth,
-          posterWidth: document.querySelector('.media-poster')?.naturalWidth,
-          posterAlt: document.querySelector('.media-poster')?.alt,
-          controlsWidth: controls.width,
-          buttonsInsideViewport: stop.left >= 0 && replay.right <= document.documentElement.clientWidth,
-          buttonsHaveTouchHeight: stop.height >= 40 && replay.height >= 40,
-        };
-      });
-      assert.ok(revealed.scrollWidth <= revealed.width, `${viewport.name} DPR ${dpr} overflows after reveal`);
-      assert.equal(revealed.posterWidth, 512);
-      assert.match(revealed.posterAlt, /clock|часы/i);
-      assert.ok(revealed.controlsWidth > 0);
-      assert.ok(revealed.buttonsInsideViewport, `${viewport.name} DPR ${dpr} animation controls overflow horizontally`);
-      assert.ok(revealed.buttonsHaveTouchHeight, `${viewport.name} DPR ${dpr} animation controls are too short for touch`);
-      assert.deepEqual(sample.errors, []);
-      results.push({ viewport: viewport.name, dpr, colorScheme, width: initial.width, scrollWidth: revealed.scrollWidth });
-      await context.close();
+          preferenceMatches: matchMedia('(prefers-color-scheme: dark)').matches,
+          viewportMeta: document.querySelector('meta[name="viewport"]')?.content ?? '',
+          safeAreaPadding: getComputedStyle(document.querySelector('.app')).padding,
+        }));
+        assert.ok(initial.scrollWidth <= initial.width, `${viewport.name} DPR ${dpr} ${colorScheme} preference has horizontal overflow before reveal`);
+        assert.equal(initial.preferenceMatches, colorScheme === 'dark');
+        assert.match(initial.viewportMeta, /viewport-fit=cover/);
+        assert.ok(initial.safeAreaPadding.includes('px'));
+
+        await sample.page.locator('#modeChoice').click();
+        const hiddenAnswer = await sample.page.evaluate(() => ({
+          imageHidden: document.getElementById('imageArea').hidden,
+          posterCount: document.querySelectorAll('.media-poster').length,
+          translation: document.getElementById('translationText').textContent,
+          englishAnswer: document.getElementById('wordText').textContent,
+          aria: [...document.querySelectorAll('[aria-label]')].map((node) => node.getAttribute('aria-label')).join('|'),
+        }));
+        assert.equal(hiddenAnswer.imageHidden, true, `${viewport.name} DPR ${dpr} ${colorScheme} image must stay hidden before answer`);
+        assert.equal(hiddenAnswer.posterCount, 0);
+        assert.equal(hiddenAnswer.translation, '');
+        assert.equal(hiddenAnswer.englishAnswer, '');
+        assert.equal(await sample.page.evaluate(() => window.__mobileQa.requests.length), 0,
+          `${viewport.name} DPR ${dpr} ${colorScheme} must not request SVG before reveal`);
+        assert.ok(!hiddenAnswer.aria.includes('clock'), 'hidden image alt must not disclose the answer');
+
+        await sample.page.locator('#modeRuEn').click();
+        await sample.page.locator('#showAnswerBtn').click();
+        await sample.page.waitForFunction(() => document.getElementById('animationOverlay')?.dataset.state === 'playing', null, { timeout: 5000 });
+        const revealed = await sample.page.evaluate(() => {
+          const controls = document.getElementById('animationControls').getBoundingClientRect();
+          const stop = document.getElementById('animationStop').getBoundingClientRect();
+          const replay = document.getElementById('animationReplay').getBoundingClientRect();
+          return {
+            width: document.documentElement.clientWidth,
+            scrollWidth: document.documentElement.scrollWidth,
+            posterWidth: document.querySelector('.media-poster')?.naturalWidth,
+            posterAlt: document.querySelector('.media-poster')?.alt,
+            controlsWidth: controls.width,
+            buttonsInsideViewport: stop.left >= 0 && replay.right <= document.documentElement.clientWidth,
+            buttonsHaveTouchHeight: stop.height >= 40 && replay.height >= 40,
+          };
+        });
+        assert.ok(revealed.scrollWidth <= revealed.width, `${viewport.name} DPR ${dpr} ${colorScheme} overflows after reveal`);
+        assert.equal(revealed.posterWidth, 512);
+        assert.match(revealed.posterAlt, /clock|часы/i);
+        assert.ok(revealed.controlsWidth > 0);
+        assert.ok(revealed.buttonsInsideViewport, `${viewport.name} DPR ${dpr} ${colorScheme} animation controls overflow horizontally`);
+        assert.ok(revealed.buttonsHaveTouchHeight, `${viewport.name} DPR ${dpr} ${colorScheme} animation controls are too short for touch`);
+        assert.deepEqual(sample.errors, []);
+        results.push({ viewport: viewport.name, dpr, systemColorSchemePreference: colorScheme, width: initial.width, scrollWidth: revealed.scrollWidth });
+        await context.close();
+      }
     }
   }
+
+  assert.equal(results.length, 48, 'matrix must cover 6 viewports × 4 DPR values × 2 system color-scheme preferences');
 
   const shortViewport = await browser.newContext({ viewport: { width: 320, height: 568 }, deviceScaleFactor: 3 });
   const keyboardSample = await openStudyPage(shortViewport);
@@ -187,8 +190,9 @@ try {
   assert.deepEqual(slowSample.errors, []);
   await slowMedia.close();
 
-  console.log(`Task 004D Chromium mobile matrix passed: ${results.length} viewport×DPR×theme cases plus short viewport and slow stale media.`);
+  console.log(`Task 004D Chromium mobile matrix passed: ${results.length} viewport×DPR×system color-scheme preference combinations plus short viewport and slow stale media.`);
   console.log('Matrix:', JSON.stringify(results));
+  console.log('The light/dark values are emulated system color-scheme preferences; the application does not implement a dark theme.');
   console.log('Browser QA does not cover physical safe-area insets, a native keyboard, or Telegram WebView/device lifecycle.');
 } finally {
   if (browser) await browser.close();

@@ -114,31 +114,6 @@ function sameArray(actual, expected) {
   return Array.isArray(actual) && actual.length === expected.length && actual.every((value, index) => value === expected[index]);
 }
 
-function matchesManifestEntry(row, expected) {
-  if (!row || row.id !== expected.id || row.status !== 'candidate-animation'
-      || row.sceneConfigSha256 !== SCENE_CONFIG_SHA256
-      || row.poster?.sha256 !== expected.posterSha256 || row.sourceArtworkSha256 !== expected.sourceArtworkSha256
-      || row.sourceArtworkPath !== expected.sourceArtworkPath
-      || row.prototypes?.sceneId !== row.sceneId
-      || row.prototypes?.raster?.length !== expected.variants.length
-      || row.prototypes?.sourceFrames?.length !== expected.sourceFrames.length) return false;
-  for (let index = 0; index < expected.variants.length; index += 1) {
-    const variant = row.prototypes.raster[index];
-    const bound = expected.variants[index];
-    if (variant.path !== bound.path || variant.sha256 !== bound.sha256 || variant.bytes !== bound.bytes
-        || variant.width !== bound.width || variant.height !== bound.width || variant.format !== 'image/webp'
-        || variant.kind !== 'animated-webp' || variant.quality !== 0.82 || variant.frameCount !== 4
-        || variant.durationMs !== 2900 || variant.transitionDurationMs !== 1500 || variant.terminalHoldMs !== 1400
-        || variant.loopCount !== 1 || !sameArray(variant.frameDurationsMs, FRAME_DURATIONS_MS)) return false;
-  }
-  for (let index = 0; index < expected.sourceFrames.length; index += 1) {
-    const frame = row.prototypes.sourceFrames[index];
-    const bound = expected.sourceFrames[index];
-    if (frame.path !== bound.path || frame.sha256 !== bound.sha256 || frame.width !== 512 || frame.height !== 512) return false;
-  }
-  return true;
-}
-
 function matchesReviewEntry(reviewEntry, expected) {
   return reviewEntry?.candidateId === expected.id
     && reviewEntry.posterSha256 === expected.posterSha256
@@ -148,22 +123,22 @@ function matchesReviewEntry(reviewEntry, expected) {
 }
 
 export function resolveApprovedAnimatedWebp(id, {
-  candidateManifest,
+  productionManifest,
   reviewRecord,
+  reviewRecordSha256,
   staticManifest,
-  candidateManifestSha256,
   staticManifestSha256,
 } = {}) {
   const expected = CANDIDATE_BINDINGS[id];
-  if (!expected || candidateManifestSha256 !== CANDIDATE_MANIFEST_SHA256
+  if (!expected || productionManifest?.schemaVersion !== 1
+      || productionManifest.kind !== 'approved-animated-webp-manifest'
+      || productionManifest.sourceManifestSha256 !== CANDIDATE_MANIFEST_SHA256
+      || productionManifest.staticManifestSha256 !== STATIC_MANIFEST_SHA256
       || staticManifestSha256 !== STATIC_MANIFEST_SHA256
-      || candidateManifest?.task !== 'Task 002B-B11' || candidateManifest?.revision !== 'v1'
-      || candidateManifest?.motionGate?.status !== 'accepted' || candidateManifest.motionGate.imported !== false
-      || candidateManifest?.playback?.posterFirst !== true || candidateManifest.playback.autoplayDelayMs !== PLAYBACK.autoplayDelayMs
-      || !sameArray(candidateManifest.playback.frameDurationsMs, FRAME_DURATIONS_MS)
-      || candidateManifest.playback.transitionDurationMs !== PLAYBACK.transitionDurationMs
-      || candidateManifest.playback.terminalHoldMs !== PLAYBACK.terminalHoldMs
-      || candidateManifest.playback.loopCount !== PLAYBACK.loopCount
+      || !/^[a-f0-9]{64}$/.test(reviewRecordSha256 ?? '')
+      || productionManifest.review?.status !== 'ACCEPT'
+      || productionManifest.review.path !== 'codex/reviews/004c-b11-animated-webp-sha-review.json'
+      || productionManifest.review.documentSha256 !== reviewRecordSha256
       || reviewRecord?.schemaVersion !== 1 || reviewRecord.task !== 'Task 004C' || reviewRecord.status !== 'ACCEPT'
       || typeof reviewRecord.reviewer !== 'string' || !reviewRecord.reviewer.trim()
       || !/^[a-f0-9]{40}$/.test(reviewRecord.reviewedHead ?? '')
@@ -171,20 +146,41 @@ export function resolveApprovedAnimatedWebp(id, {
       || reviewRecord.candidateManifestSha256 !== CANDIDATE_MANIFEST_SHA256
       || reviewRecord.sceneConfigSha256 !== SCENE_CONFIG_SHA256
       || reviewRecord.staticManifestSha256 !== STATIC_MANIFEST_SHA256
-      || !Array.isArray(candidateManifest.entries) || candidateManifest.entries.length !== 2
+      || productionManifest.review.reviewedHead !== reviewRecord.reviewedHead
+      || !Array.isArray(productionManifest.entries) || productionManifest.entries.length !== 2
       || !Array.isArray(reviewRecord.entries) || reviewRecord.entries.length !== 2) return null;
 
-  const row = candidateManifest.entries.find((entry) => entry?.id === id);
+  const row = productionManifest.entries.find((entry) => entry?.candidateId === id);
   const reviewEntry = reviewRecord.entries.find((entry) => entry?.candidateId === id);
   const poster = staticManifest?.assets?.find((asset) => asset?.id === id);
-  if (!matchesManifestEntry(row, expected) || !matchesReviewEntry(reviewEntry, expected)
+  if (!row || row.status !== 'approved' || row.poster?.path !== expected.posterPath
+      || row.poster?.sha256 !== expected.posterSha256 || row.poster?.width !== 512 || row.poster?.height !== 512
+      || row.scene?.configSha256 !== SCENE_CONFIG_SHA256
+      || row.playback?.posterFirst !== true || row.playback.autoplayDelayMs !== PLAYBACK.autoplayDelayMs
+      || !sameArray(row.playback.frameDurationsMs, FRAME_DURATIONS_MS)
+      || row.playback.transitionDurationMs !== PLAYBACK.transitionDurationMs
+      || row.playback.terminalHoldMs !== PLAYBACK.terminalHoldMs || row.playback.loopCount !== PLAYBACK.loopCount
+      || !Array.isArray(row.variants) || row.variants.length !== expected.variants.length
+      || !matchesReviewEntry(reviewEntry, expected)
       || poster?.status !== 'approved' || poster.path !== expected.posterPath || poster.sha256 !== expected.posterSha256
       || poster.width !== 512 || poster.height !== 512 || poster.format !== 'webp') return null;
+  const variants = row.variants.map((variant, index) => {
+    const bound = expected.variants[index];
+    if (!variant || variant.path !== `assets/animations/webp/${id}-${bound.width}-q82-one-shot.webp`
+        || variant.format !== 'image/webp' || variant.sha256 !== bound.sha256 || variant.bytes !== bound.bytes
+        || variant.width !== bound.width || variant.height !== bound.width || variant.frameCount !== 4
+        || !sameArray(variant.frameDurationsMs, FRAME_DURATIONS_MS) || variant.durationMs !== 2900
+        || variant.transitionDurationMs !== PLAYBACK.transitionDurationMs
+        || variant.terminalHoldMs !== PLAYBACK.terminalHoldMs || variant.loopCount !== PLAYBACK.loopCount
+        || variant.quality !== 0.82) return null;
+    return Object.freeze({ width: variant.width, path: variant.path, sha256: variant.sha256, bytes: variant.bytes });
+  });
+  if (variants.some((variant) => !variant)) return null;
   return Object.freeze({
     id,
     posterPath: expected.posterPath,
     posterSha256: expected.posterSha256,
-    variants: expected.variants,
+    variants: Object.freeze(variants),
     frameCount: 4,
     frameDurationsMs: FRAME_DURATIONS_MS,
     transitionDurationMs: PLAYBACK.transitionDurationMs,
@@ -201,11 +197,13 @@ export function selectAnimatedWebpVariant(binding, cssWidth, cssHeight, dpr = 1)
   return binding.variants.find((variant) => variant.width >= target) ?? binding.variants.at(-1);
 }
 
-export async function verifyAnimatedWebpBytes(bytes, binding, cryptoRef = globalThis.crypto) {
+export async function verifyAnimatedWebpBytes(bytes, binding, selectedVariant, cryptoRef = globalThis.crypto) {
   const buffer = arrayBufferOf(bytes);
-  if (!buffer || !binding || !cryptoRef?.subtle?.digest) return false;
-  const variant = binding.variants.find((item) => item.bytes === buffer.byteLength);
-  if (!variant) return false;
+  if (!buffer || !binding || !selectedVariant || !cryptoRef?.subtle?.digest) return false;
+  const variant = binding.variants.find((item) => item.path === selectedVariant.path
+    && item.width === selectedVariant.width && item.bytes === selectedVariant.bytes
+    && item.sha256 === selectedVariant.sha256);
+  if (!variant || buffer.byteLength !== variant.bytes) return false;
   try {
     const digest = new Uint8Array(await cryptoRef.subtle.digest('SHA-256', buffer));
     const sha256 = [...digest].map((byte) => byte.toString(16).padStart(2, '0')).join('');
@@ -232,10 +230,10 @@ export function createAnimatedWebpRuntime({
   overlay,
   controls,
   status,
-  candidateManifest,
+  productionManifest,
   reviewRecord,
+  reviewRecordSha256,
   staticManifest,
-  candidateManifestSha256,
   staticManifestSha256,
   fetchImpl = globalThis.fetch,
   cryptoRef = globalThis.crypto,
@@ -258,8 +256,8 @@ export function createAnimatedWebpRuntime({
   let delayTimer = null;
   let completionTimer = null;
   let activeFetch = null;
-  let objectUrl = null;
-  let currentFrame = null;
+  let posterObjectUrl = null;
+  let activePlayback = null;
   let stoppedCandidateId = null;
   let platformActive = true;
   let pageActive = true;
@@ -293,44 +291,90 @@ export function createAnimatedWebpRuntime({
 
   function clearOverlay() {
     overlay?.replaceChildren();
-    if (currentFrame) currentFrame = null;
-    if (objectUrl) URLRef?.revokeObjectURL?.(objectUrl);
-    objectUrl = null;
+    if (activePlayback) {
+      revokePlaybackUrl(activePlayback);
+      activePlayback = null;
+    }
     if (overlay) overlay.hidden = true;
   }
 
+  function revokePlaybackUrl(playback) {
+    if (playback?.url && !playback.revoked) {
+      URLRef?.revokeObjectURL?.(playback.url);
+      playback.revoked = true;
+    }
+  }
+
+  function releasePosterUrl() {
+    if (posterObjectUrl) URLRef?.revokeObjectURL?.(posterObjectUrl);
+    posterObjectUrl = null;
+  }
+
   function lifecycleState() {
-    if (!animationsEnabled) state('disabled', 'Анимации отключены общей настройкой. Показан статический постер.', decodedPoster);
-    else if (reduced()) state('reduced-motion', 'Анимация отключена настройкой уменьшенного движения. Показан статический постер.', decodedPoster);
+    if (!animationsEnabled) state('disabled', 'Анимации отключены общей настройкой. Показан статический постер.');
+    else if (reduced()) state('reduced-motion', 'Анимация отключена настройкой уменьшенного движения. Показан статический постер.');
     else state('suspended', 'Анимация остановлена при деактивации. Нажмите «Повторить» после возврата.', decodedPoster);
   }
 
   async function verifyPoster(requestId) {
     if (posterVerified) return true;
     if (!active || !posterImage) return false;
+    const image = posterImage;
+    const binding = active;
+    const originalSrc = image.currentSrc || image.src;
+    let candidateUrl = null;
     try {
-      if (typeof posterImage.decode === 'function') await posterImage.decode();
-      else if (!posterImage.complete || posterImage.naturalWidth !== 512) throw new Error('poster decode failed');
-      if (requestId !== generation || !active) return false;
-      if (posterImage.naturalWidth !== 512 || posterImage.naturalHeight !== 512) throw new Error('poster size failed');
-      const actual = new URL(posterImage.currentSrc || posterImage.src, baseUrl);
-      const expected = new URL(`./${active.posterPath}`, baseUrl);
+      if (typeof image.decode === 'function') await image.decode();
+      else if (!image.complete || image.naturalWidth !== 512) throw new Error('poster decode failed');
+      if (requestId !== generation || !active || posterImage !== image) return false;
+      if (image.naturalWidth !== 512 || image.naturalHeight !== 512) throw new Error('poster size failed');
+      const actual = new URL(originalSrc, baseUrl);
+      const expected = new URL(`./${binding.posterPath}`, baseUrl);
       if (actual.origin !== expected.origin || actual.pathname !== expected.pathname || typeof fetchImpl !== 'function') {
         throw new Error('poster path failed');
       }
       activeFetch = new AbortController();
       const response = await fetchImpl(actual, { signal: activeFetch.signal, cache: 'force-cache' });
-      if (requestId !== generation || !active) return false;
+      if (requestId !== generation || !active || posterImage !== image) return false;
       if (!response?.ok || !/^image\/webp(?:\s*;|$)/i.test(response.headers?.get('content-type') ?? '')) {
         throw new Error('poster response failed');
       }
       const bytes = await response.arrayBuffer();
-      if (requestId !== generation || !active) return false;
-      if (!await verifyPosterSha(bytes, active.posterSha256, cryptoRef)) throw new Error('poster SHA failed');
+      if (requestId !== generation || !active || posterImage !== image) return false;
+      const shaValid = await verifyPosterSha(bytes, binding.posterSha256, cryptoRef);
+      if (requestId !== generation || !active || posterImage !== image) return false;
+      if (!shaValid) throw new Error('poster SHA failed');
+      if (!BlobRef || !URLRef?.createObjectURL) throw new Error('verified poster URL unavailable');
+      const verifiedUrl = URLRef.createObjectURL(new BlobRef([bytes], { type: 'image/webp' }));
+      candidateUrl = verifiedUrl;
+      if (requestId !== generation || !active || posterImage !== image) {
+        URLRef.revokeObjectURL(verifiedUrl);
+        candidateUrl = null;
+        return false;
+      }
+      image.src = verifiedUrl;
+      if (typeof image.decode === 'function') await image.decode();
+      else if (!image.complete) throw new Error('verified poster decode failed');
+      if (requestId !== generation || !active || posterImage !== image) {
+        URLRef.revokeObjectURL(verifiedUrl);
+        return false;
+      }
+      if (image.naturalWidth !== 512 || image.naturalHeight !== 512
+          || image.currentSrc !== verifiedUrl || image.src !== verifiedUrl) {
+        URLRef.revokeObjectURL(verifiedUrl);
+        candidateUrl = null;
+        image.src = originalSrc;
+        throw new Error('verified poster display binding failed');
+      }
+      releasePosterUrl();
+      posterObjectUrl = verifiedUrl;
+      candidateUrl = null;
       posterVerified = true;
       decodedPoster = true;
       return true;
     } catch (error) {
+      if (candidateUrl) URLRef?.revokeObjectURL?.(candidateUrl);
+      if (requestId === generation && active && posterImage === image && image.src !== originalSrc) image.src = originalSrc;
       if (error?.name !== 'AbortError' && requestId === generation) state('error', 'Проверка постера не прошла; оставлен статический постер.');
       return false;
     } finally {
@@ -362,7 +406,9 @@ export function createAnimatedWebpRuntime({
         if (requestId !== generation || !active || !response?.ok
             || !/^image\/webp(?:\s*;|$)/i.test(response.headers?.get('content-type') ?? '')) return null;
         bytes = await response.arrayBuffer();
-        if (requestId !== generation || !active || !await verifyAnimatedWebpBytes(bytes, binding, cryptoRef)) return null;
+        if (requestId !== generation || !active) return null;
+        const validBytes = await verifyAnimatedWebpBytes(bytes, binding, variant, cryptoRef);
+        if (requestId !== generation || !active || !validBytes) return null;
         verifiedBytes.set(variant.path, bytes);
       } catch (error) {
         if (error?.name !== 'AbortError' && requestId === generation) state('error', 'Animated WebP не прошёл проверку; оставлен постер.', decodedPoster);
@@ -396,35 +442,53 @@ export function createAnimatedWebpRuntime({
       lifecycleState();
       return false;
     }
+    let playback = null;
     try {
       if (!BlobRef || !ImageRef || !URLRef?.createObjectURL) throw new Error('animated WebP decode unavailable');
-      objectUrl = URLRef.createObjectURL(new BlobRef([bytes], { type: 'image/webp' }));
+      playback = {
+        url: URLRef.createObjectURL(new BlobRef([bytes], { type: 'image/webp' })),
+        image: null,
+        requestId,
+        revoked: false,
+      };
+      if (requestId !== generation || !active) {
+        revokePlaybackUrl(playback);
+        return false;
+      }
       const image = new ImageRef();
+      playback.image = image;
       image.alt = '';
       image.setAttribute('aria-hidden', 'true');
       image.decoding = 'async';
-      image.src = objectUrl;
+      activePlayback = playback;
+      overlay.replaceChildren(image);
+      overlay.hidden = false;
+      image.src = playback.url;
       await image.decode();
-      if (requestId !== generation || !active) return false;
+      if (requestId !== generation || !active || activePlayback !== playback) return false;
       if (!canRun()) {
-        URLRef.revokeObjectURL(objectUrl);
-        objectUrl = null;
+        revokePlaybackUrl(playback);
+        activePlayback = null;
+        overlay.replaceChildren();
         lifecycleState();
         return false;
       }
-      if (image.naturalWidth !== variant.width || image.naturalHeight !== variant.width) throw new Error('animated WebP dimensions failed');
-      currentFrame = image;
-      overlay.replaceChildren(image);
+      if (image.naturalWidth !== variant.width || image.naturalHeight !== variant.width
+          || image.currentSrc !== playback.url || image.src !== playback.url) throw new Error('animated WebP dimensions failed');
       state('playing', 'Анимация воспроизводится.', true);
       completionTimer = setTimer(() => {
         if (requestId === generation && active) state('complete', 'Анимация завершена; финальный кадр сохранён.', true);
       }, active.transitionDurationMs + active.terminalHoldMs);
       return true;
     } catch {
-      if (objectUrl) URLRef?.revokeObjectURL?.(objectUrl);
-      objectUrl = null;
-      currentFrame = null;
-      state('error', 'Animated WebP не декодировался; оставлен постер.', decodedPoster);
+      if (playback) {
+        revokePlaybackUrl(playback);
+        if (activePlayback === playback) {
+          if (overlay?.firstChild === playback.image) overlay.replaceChildren();
+          activePlayback = null;
+        }
+      }
+      if (requestId === generation) state('error', 'Animated WebP не декодировался; оставлен постер.', decodedPoster);
       return false;
     }
   }
@@ -434,23 +498,20 @@ export function createAnimatedWebpRuntime({
     const requestId = generation;
     cancelPending();
     clearOverlay();
+    releasePosterUrl();
     decodedPoster = false;
     posterVerified = false;
     if (stoppedCandidateId !== id) stoppedCandidateId = null;
     posterImage = image ?? null;
     active = resolveApprovedAnimatedWebp(id, {
-      candidateManifest,
+      productionManifest,
       reviewRecord,
+      reviewRecordSha256,
       staticManifest,
-      candidateManifestSha256,
       staticManifestSha256,
     });
     if (!active) {
       state('poster');
-      return false;
-    }
-    if (!canRun()) {
-      lifecycleState();
       return false;
     }
     if (!await verifyPoster(requestId) || requestId !== generation || !active) return false;
@@ -534,6 +595,7 @@ export function createAnimatedWebpRuntime({
     cancelPending();
     active = null;
     posterImage = null;
+    releasePosterUrl();
     decodedPoster = false;
     posterVerified = false;
     clearOverlay();

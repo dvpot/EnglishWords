@@ -147,6 +147,8 @@ export function createSvgAnimationRuntime({
   matchMediaRef = globalThis.matchMedia?.bind(globalThis),
   documentRef = globalThis.document,
   baseUrl = globalThis.document?.baseURI ?? 'http://localhost/',
+  BlobRef = globalThis.Blob,
+  URLRef = globalThis.URL,
   setTimer = globalThis.setTimeout,
   clearTimer = globalThis.clearTimeout,
   enabled = true,
@@ -159,6 +161,7 @@ export function createSvgAnimationRuntime({
   let decodedPoster = false;
   let posterVerified = false;
   let posterImage = null;
+  let posterObjectUrl = null;
   let stoppedCandidateId = null;
   let platformActive = true;
   let pageActive = true;
@@ -179,9 +182,9 @@ export function createSvgAnimationRuntime({
 
   function lifecycleState() {
     if (!animationsEnabled) {
-      state('disabled', 'Анимации отключены общей настройкой. Показан статический постер.', decodedPoster);
+      state('disabled', 'Анимации отключены общей настройкой. Показан статический постер.');
     } else if (reduced()) {
-      state('reduced-motion', 'Анимация отключена настройкой уменьшенного движения. Показан статический постер.', decodedPoster);
+      state('reduced-motion', 'Анимация отключена настройкой уменьшенного движения. Показан статический постер.');
     } else {
       state('suspended', 'Анимация остановлена при деактивации. Нажмите «Повторить» после возврата.', decodedPoster);
     }
@@ -218,36 +221,70 @@ export function createSvgAnimationRuntime({
     if (overlay) overlay.hidden = true;
   }
 
+  function releasePosterUrl() {
+    if (posterObjectUrl) URLRef?.revokeObjectURL?.(posterObjectUrl);
+    posterObjectUrl = null;
+  }
+
   async function verifyDisplayedPoster(requestId) {
     if (posterVerified) return true;
     if (!active || !posterImage) return false;
+    const image = posterImage;
+    const binding = active;
+    const originalSrc = image.currentSrc || image.src;
+    let candidateUrl = null;
     try {
-      if (typeof posterImage.decode === 'function') await posterImage.decode();
-      else if (!posterImage.complete || posterImage.naturalWidth !== 512) throw new Error('poster decode failed');
-      if (requestId !== generation || !active) return false;
-      if (posterImage.naturalWidth !== 512 || posterImage.naturalHeight !== 512) {
+      if (typeof image.decode === 'function') await image.decode();
+      else if (!image.complete || image.naturalWidth !== 512) throw new Error('poster decode failed');
+      if (requestId !== generation || !active || posterImage !== image) return false;
+      if (image.naturalWidth !== 512 || image.naturalHeight !== 512) {
         throw new Error('poster dimensions failed');
       }
-      const posterUrl = new URL(posterImage.currentSrc || posterImage.src, baseUrl);
-      const expectedPosterUrl = new URL(`./${active.posterPath}`, baseUrl);
+      const posterUrl = new URL(originalSrc, baseUrl);
+      const expectedPosterUrl = new URL(`./${binding.posterPath}`, baseUrl);
       if (posterUrl.origin !== expectedPosterUrl.origin || posterUrl.pathname !== expectedPosterUrl.pathname) {
         throw new Error('poster path failed');
       }
       if (typeof fetchImpl !== 'function') throw new Error('poster bytes unavailable');
       activeFetch = new AbortController();
       const response = await fetchImpl(posterUrl, { signal: activeFetch.signal, cache: 'force-cache' });
-      if (requestId !== generation || !active) return false;
+      if (requestId !== generation || !active || posterImage !== image) return false;
       if (!response?.ok || !/^image\/webp(?:\s*;|$)/i.test(response.headers?.get('content-type') ?? '')) {
         throw new Error('poster MIME failed');
       }
       const bytes = await response.arrayBuffer();
-      if (requestId !== generation || !active) return false;
-      if (!await verifyPosterBytes(bytes, active, cryptoRef)) throw new Error('poster SHA failed');
-      if (requestId !== generation || !active) return false;
+      if (requestId !== generation || !active || posterImage !== image) return false;
+      const shaValid = await verifyPosterBytes(bytes, binding, cryptoRef);
+      if (requestId !== generation || !active || posterImage !== image) return false;
+      if (!shaValid) throw new Error('poster SHA failed');
+      if (!BlobRef || !URLRef?.createObjectURL) throw new Error('verified poster URL unavailable');
+      candidateUrl = URLRef.createObjectURL(new BlobRef([bytes], { type: 'image/webp' }));
+      if (requestId !== generation || !active || posterImage !== image) {
+        URLRef.revokeObjectURL(candidateUrl);
+        candidateUrl = null;
+        return false;
+      }
+      image.src = candidateUrl;
+      if (typeof image.decode === 'function') await image.decode();
+      else if (!image.complete) throw new Error('verified poster decode failed');
+      if (requestId !== generation || !active || posterImage !== image) {
+        URLRef.revokeObjectURL(candidateUrl);
+        candidateUrl = null;
+        return false;
+      }
+      if (image.naturalWidth !== 512 || image.naturalHeight !== 512
+          || image.currentSrc !== candidateUrl || image.src !== candidateUrl) {
+        throw new Error('verified poster display binding failed');
+      }
+      releasePosterUrl();
+      posterObjectUrl = candidateUrl;
+      candidateUrl = null;
       posterVerified = true;
       decodedPoster = true;
       return true;
     } catch (error) {
+      if (candidateUrl) URLRef?.revokeObjectURL?.(candidateUrl);
+      if (requestId === generation && active && posterImage === image && image.src !== originalSrc) image.src = originalSrc;
       if (error?.name !== 'AbortError' && requestId === generation) {
         state('error', 'Проверка постера не прошла; анимация не запущена.');
       }
@@ -324,6 +361,7 @@ export function createSvgAnimationRuntime({
     const requestId = generation;
     cancelPending();
     clearOverlay();
+    releasePosterUrl();
     decodedPoster = false;
     posterVerified = false;
     posterImage = image ?? null;
@@ -334,12 +372,12 @@ export function createSvgAnimationRuntime({
       state('poster');
       return false;
     }
+    if (!await verifyDisplayedPoster(requestId)) return false;
+    if (requestId !== generation || !active) return false;
     if (!animationsEnabled || reduced() || !lifecycleAllowed()) {
       lifecycleState();
       return false;
     }
-    if (!await verifyDisplayedPoster(requestId)) return false;
-    if (requestId !== generation || !active) return false;
     if (stoppedCandidateId === id) {
       state('stopped', 'Анимация остановлена. Нажмите «Повторить», чтобы запустить её вручную.', true);
       return false;
@@ -425,6 +463,7 @@ export function createSvgAnimationRuntime({
     decodedPoster = false;
     posterVerified = false;
     posterImage = null;
+    releasePosterUrl();
     clearOverlay();
     state('poster');
   }
