@@ -1,6 +1,38 @@
 # Staging и Telegram Device QA
 
-**Статус:** пакет 005A для локальной подготовки. Bot/App identity, staging URL, тестовые аккаунты и устройства пока не зарегистрированы. Внешние действия не разрешены этим документом.
+**Статус:** 005A закрыт PR #5; подготовлен локальный 005B. Bot/App identity, staging URL, test accounts и target devices пока не подтверждены. Этот документ содержит план будущих действий и сам по себе их не разрешает.
+
+## Краткая инструкция владельцу
+
+Эти шаги — входные данные будущего staging gate. В рамках 005B ни BotFather, ни Telegram CLI не использовались.
+
+1. Владелец создаёт отдельного staging bot через `@BotFather` (`/newbot`) или выделяет существующий bot, который не обслуживает production. Записывает Bot ID и username вне репозитория.
+2. Для этого bot включает Serverless и создаёт/выбирает отдельный app. Приватно фиксирует Serverless App ID. CLI access token отличается от Bot API token; его не отправляет в чат, issue, аргумент команды или Git.
+3. До device QA владелец назначает два staging test accounts (если проверяется account switch), iOS/Android модели и версии клиентов, retention и ответственного за очистку. Main Mini App URL фиксирует только после отдельно разрешённого staging push.
+4. Для локального preflight владелец передаёт несекретные expected App ID, полный reviewed source HEAD и release payload SHA-256; staging CLI credentials находятся только в отдельном staging worktree. Ни один токен не вводится в команду preflight.
+
+| Параметр владельца | Для чего нужен |
+| --- | --- |
+| Serverless App ID | Сверить saved CLI identity и задать `--expected-app-id` |
+| Bot ID и username | Подтвердить отдельную staging Bot identity и deep link |
+| Source HEAD и release payload SHA-256 | Зафиксировать точный код и `dist` для будущего staging gate |
+| Main Mini App URL | Проверить host после отдельно разрешённого первого staging push |
+| Два test accounts, устройства/OS/Telegram versions | Планировать account-switch и физический Device QA |
+| Retention, cleanup owner и срок | Разрешить только тестовые записи и определить их дальнейшую судьбу |
+
+App ID не является CLI secret, но реальные ID, usernames, URLs, accounts и test records в код и отчёт не добавлять. Preflight запускается так, когда все входные данные есть:
+
+```bash
+unset TGCLOUD_TOKEN
+STAGING_APP_ID=''
+SOURCE_HEAD=''
+PAYLOAD_SHA256=''
+npm run staging:preflight -- --expected-app-id "$STAGING_APP_ID" --expected-head "$SOURCE_HEAD" --expected-payload-sha256 "$PAYLOAD_SHA256"
+```
+
+Перед запуском выполните `unset TGCLOUD_TOKEN`. При наличии переменной (в том числе пустой) preflight немедленно завершится до чтения credentials, запуска subprocess и разбора CLI arguments. Команда сверяет pinned Node/npm, чистый source tree и полный expected HEAD; имени ветки не требует. Она проверяет direct `.tgcloud/credentials` в корне текущего worktree: regular file текущего пользователя (если ОС предоставляет UID), ровно одна hard link, owner-only mode и Git ignore. Затем разбирает `{ "token": "app<id>:<secret>" }`, сверяет App ID без вывода token и валидирует полный `dist/` payload/SHA-256. Ошибки malformed credentials и аргументов sanitised. Команда не запускает `tgcloud` и не обращается к Telegram. Preflight подтверждает лишь локальное состояние и ожидаемый App ID; он сам не доказывает, что выбранная удалённая Bot/App identity — staging.
+
+После принятия и merge создайте отдельный worktree на точном принятом commit (или используйте иным образом отдельно выделенный checkout). Например: `git worktree add ../EnglishWords-staging <reviewed-commit-sha>`. Выполните в нём `npm ci` и release gates; после отдельного разрешения на `tgcloud login` сохраните только staging credentials именно в этом worktree. Затем задайте `STAGING_APP_ID`, `SOURCE_HEAD` этого принятого commit и `PAYLOAD_SHA256` последней release сборки и выполните команду выше. Рабочая ветка может быть `main` или отдельной staging branch: preflight принимает её по совпадению полного source HEAD.
 
 ## Конфигурация staging
 
@@ -8,7 +40,7 @@
 
 Staging должен быть отдельным Telegram bot, привязанным к отдельному Telegram Serverless app. У каждого bot отдельная Serverless SQLite database. Не подключать staging checkout к production bot, production токену или production тестовым записям. Для staging использовать отдельный Git worktree/checkout, в котором нет перенесённого `.tgcloud/` состояния. `.tgcloud/` остаётся локальной директорией, исключённой Git.
 
-| Параметр | Значение на этапе 005A |
+| Параметр | Статус на этапе 005B |
 | --- | --- |
 | Среда | `staging`, отдельный bot/app |
 | Bot ID / username | Владелец заполнит после выбора staging bot; не публиковать в QA артефактах |
@@ -16,18 +48,18 @@ Staging должен быть отдельным Telegram bot, привязан�
 | Main Mini App URL | Точный URL, который CLI сообщит после отдельно разрешённого первого push |
 | CLI state | Новый `.tgcloud/` только в выделенном staging worktree |
 | Static payload | `dist/`, созданный последним успешным `npm run build:release` |
-| Database | Только отдельная база staging bot; schema Task 003 не меняется в 005A |
-| Тестовые аккаунты, устройства, retention | Подтверждает владелец до 005B–005F |
+| Database | Только отдельная база staging bot; schema Task 003 не меняется в 005B |
+| Тестовые аккаунты, устройства, retention | Владелец должен подтвердить до 005C–005F |
 
 Не добавлять отдельный `tgcloud.staging.jsonc`: официальный CLI читает корневой `tgcloud.jsonc`, а переменной среды для выбора нескольких профилей конфигурации в актуальной схеме нет. Отделение достигается выбором отдельной bot identity в изолированном `.tgcloud/` state. Не хранить ни Bot API token, ни CLI access token в Git, отчётах, CI logs, screenshots или командной строке.
 
 ## Подготовка владельца Bot/Mini App
 
-Следующие действия относятся к будущему staging gate и не выполнялись в 005A.
+Следующие действия относятся к будущему staging gate и не выполнялись в 005A или 005B.
 
 1. В `@BotFather` создать отдельный тестовый bot командой `/newbot` или выбрать выделенный staging bot, который не обслуживает production. Зафиксировать Bot ID, username и владельца доступа вне репозитория.
 2. Открыть этого bot в BotFather → **Serverless** и включить Serverless. В **CLI Access** получить именно CLI access token; он отличается от Bot API token. Не отправлять токен в чат или issue.
-3. Создать новый worktree на принятом 005A commit. Убедиться, что в нём нет `.tgcloud/`, затем выполнить `npm ci` и локальные release gates. Не брать production credentials из другого checkout.
+3. Создать новый worktree на принятом commit (после merge — на принятом `main` SHA). Убедиться, что в нём нет `.tgcloud/`, затем выполнить `npm ci` и локальные release gates. Имя branch не важно; ожидаемый полный source HEAD должен совпадать с commit worktree. Не брать production credentials из другого checkout.
 4. После отдельного разрешения владельца выполнить интерактивный `npx tgcloud login` только из staging worktree и ввести CLI access token локально. CLI проверяет и сохраняет токен в `.tgcloud/credentials`. Сверить `app<id>` с ожидаемым staging App ID, не публикуя secret.
 5. Проверить локальный snapshot командами `npx tgcloud status` и `npx tgcloud diff`. Они сравнивают файлы с последним сохранённым CLI snapshot, а не с гарантированно актуальным состоянием облака. Только после отдельного разрешения на read-only preflight выполнить `npx tgcloud fetch`; он обновляет snapshot и не меняет рабочие файлы. Остановиться при неожиданном удалённом модуле, schema или schedule; не использовать `--force`.
 6. Первый staging `npx tgcloud push` выполнять только по отдельному разрешению. Перед ним повторить checks/build и сверить, что CLI token указывает на staging App ID. Полный push атомарно отправляет runtime и объявленный static каталог, а набор модулей приводит к локальному дереву: удалённые модули, отсутствующие локально, будут удалены. Push не применяет SQLite schema migration и сам не запускает сборку.
@@ -41,21 +73,21 @@ Staging должен быть отдельным Telegram bot, привязан�
 1. Проверить текущий branch/commit, code review и CI; в отдельном staging worktree убедиться, что выбран ожидаемый commit.
 2. Запустить `npm ci`, `npm run check`, `npm run validate:release` и `npm run build:release` на Node.js 26.15.1 и npm 11.21.3. Сохранить полный build SHA и список payload; не использовать `npm run build`/`dist-draft/` для staging.
 3. До remote actions сравнить target identity, runtime modules, `dist/` и schema. `tgcloud status`/`diff` показывают локальный snapshot; `fetch` — удалённый snapshot без правки файлов. Не продолжать при неясной идентичности или неожиданном состоянии.
-4. Не менять `tgcloud/schema.js` в 005A. Если позднее выяснится, что migration нужна, сначала представить exact schema diff, влияние на данные и план восстановления. `tgcloud push` не применяет migration; `tgcloud migrate` — отдельная операция с базой.
+4. Не менять `tgcloud/schema.js` в 005B. Если позднее выяснится, что migration нужна, сначала представить exact schema diff, влияние на данные и план восстановления. `tgcloud push` не применяет migration; `tgcloud migrate` — отдельная операция с базой.
 5. После отдельно разрешённого staging push подтвердить URL и deployed state, затем перейти к устройствам. `tgcloud run` исполняет код на платформе с реальной DB и может вызвать Bot API; для локальной проверки он не подходит.
 
 | Изменение | План отката |
 | --- | --- |
 | Runtime и static files staging | Сохранить последний принятый commit и точный release payload. При одобренном rollback собрать эти bytes/commit и отдельным разрешённым push вернуть staging bot к ним. Если CLI сообщает concurrency conflict, остановиться и сверить состояние; не применять `push --force`. |
 | Main Mini App URL staging | После отдельного подтверждения восстановить ранее записанный staging URL в настройке staging bot. Не менять production BotFather settings. |
-| SQLite schema/data | В 005A изменений нет. Serverless не выполняет migration при push и не документирует автоматический rollback. Не считать удаление schema declaration восстановлением данных; destructive migration и ручной восстановительный SQL требуют отдельного плана и разрешения. |
+| SQLite schema/data | В 005A/005B изменений нет. Serverless не выполняет migration при push и не документирует автоматический rollback. Не считать удаление schema declaration восстановлением данных; destructive migration и ручной восстановительный SQL требуют отдельного плана и разрешения. |
 | Staging test records | До destructive QA владелец утверждает retention и процедуру очистки; фиксировать только агрегированный outcome без Telegram ID и строк записей. |
 
 План не использует `tgcloud reset`, потому что команда уничтожает локальные изменения, и не предполагает, что вебхук можно безопасно переключить обратно. Telegram Serverless управляет webhook staging bot; любые sync/change actions остаются отдельным gate.
 
 ## Матрица физических устройств
 
-До 005B владелец задаёт точные модели устройств и минимальные поддерживаемые версии. На каждом прогоне записывать дату, commit, OS/build, Telegram client/version, app viewport/orientation и результат. В отчёт не включать Telegram ID, username, init data, CLI tokens или незамаскированные личные чаты.
+До 005C владелец задаёт точные модели устройств и минимальные поддерживаемые версии. На каждом прогоне записывать дату, commit, OS/build, Telegram client/version, app viewport/orientation и результат. В отчёт не включать Telegram ID, username, init data, CLI tokens или незамаскированные личные чаты.
 
 | Группа | Минимальная матрица | Проверки |
 | --- | --- | --- |
@@ -85,3 +117,7 @@ Staging должен быть отдельным Telegram bot, привязан�
 - [Telegram Bot Features](https://core.telegram.org/bots/features/) — создание отдельного bot и путь BotFather `/mybots` → Bot Settings → Configure Mini App.
 - [`@tgcloud/cli` on npm](https://www.npmjs.com/package/@tgcloud/cli) и локальная версия проекта 0.3.0 — поддерживаемая CLI команда и config schema.
 - [Node.js releases](https://nodejs.org/en/about/previous-releases) и [Node.js 26.15.1 release](https://nodejs.org/en/blog/release/v26.15.1) — Node.js 26 LTS; 26.15.1 опубликован как security update 17.12.2026.
+
+## Актуальная контрольная точка 005B
+
+005A принят (PR #5 comment 7947839487) и объединён в main коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. 005B остаётся локальной подготовкой staging Bot/App. Preflight привязывается к указанному reviewed source HEAD, а не имени временной ветки. Он немедленно останавливается при `TGCLOUD_TOKEN`, не читает credentials или arguments в этом случае, отвергает symlink/hardlink, проверяет владельца credentials на поддерживающих UID ОС и выдаёт sanitised errors. После merge его можно выполнять в отдельном worktree на принятом commit с отдельным staging CLI state. Два тестовых аккаунта обязательны для account-switch QA. URL после первого push не является предварительным условием подготовки. Любые Telegram-действия требуют отдельных разрешений. Эта контрольная точка заменяет прежние статусы 005A.

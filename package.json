@@ -49,6 +49,7 @@
     "pilot:animation:004b:qa": "node scripts/svg-animation-browser-qa.mjs",
     "pilot:animation:004c:qa": "node scripts/animated-webp-runtime-browser-qa.mjs",
     "task:004:mobile-qa": "node scripts/task-004-mobile-qa.mjs",
+    "staging:preflight": "node scripts/staging-preflight.mjs",
     "check": "npm run assets:b13:verify-sha256 && npm run assets:b14:qa && npm run assets:b14:verify && npm run test && npm run validate:server-catalog && npm run validate:tgcloud && npm run validate:content && npm run validate:animation-pilot && npm run validate:animation-candidates && npm run validate:animated-webp-import && node scripts/verify-legacy-baseline.mjs && node scripts/check-build-output.mjs && node scripts/browser-qa.mjs && node scripts/progress-browser-qa.mjs && node scripts/learning-modes-browser-qa.mjs && npm run pilot:animation:004b:qa && npm run pilot:animation:004c:qa && npm run task:004:mobile-qa && npm run pilot:animation:qa && npm run pilot:animation:v2:qa && node scripts/animation-002c-b-browser-qa.mjs --check-only",
     "status": "tgcloud status"
   },

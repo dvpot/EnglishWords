@@ -40,8 +40,14 @@ Mobile-first Chromium preflight прошёл 48 сочетаний viewport×DPR
 
 После импорта `npm run check` прошёл: 184/184 unit tests, validators, B11 Runtime, 48-case mobile Chromium и animation browser QA. `npm run validate:release` проверил 150 entries, 150 static assets, 2 SVG и 6 Animated WebP; `npm run build:release` создал и проверил локальный payload. `scripts/content-validation.mjs` сохранён byte-for-byte; его npm alias использует release-aware wrapper в draft mode. Task 004 завершён и объединён в main коммитом `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`; физические Telegram WebView/device, safe-area, keyboard, production privacy и account-switch проверки вынесены в активный [Task 005](../codex/tasks/005-staging-and-telegram-clients.md). CI exact HEAD указан в [контрольной точке Task 004](../codex/reports/004-final-checkpoint.md). CI не разрешает дополнительные удалённые операции, Release, Deploy или Telegram publication.
 
-## Task 005 — активен только 005A
+## Task 005 — активен локальный 005B
 
-Этап 005A ограничен локальной подготовкой: актуальная официальная документация Telegram Serverless/SDK/CLI, проверка config/dependencies, staging instructions, rollback и Device QA. Bot/App identity ещё не выбрана, отдельный staging bot не подключён, и commands с удалённым доступом не запускались. Полный порядок см. в [плане staging](STAGING_AND_DEVICE_QA.md).
+005A принят независимым Review ([PR #5 comment 7947839487](https://github.com/dvpot/EnglishWords/pull/5#issuecomment-7947839487)) и merged в `main` коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. 005B добавляет синтетические проверки, безопасный offline CLI state/App ID/runtime/source/release preflight, инструкцию и отчёт.
 
-Актуальные `.nvmrc`, `engines.node` и CI используют Node.js 26.15.1 и npm 11.21.3. CI запускается для ветки `task/005-staging-and-telegram-clients`. Текущая среда Codex сообщает Node.js 24.24.0, поэтому полные проверки, выполненные здесь, помечаются как запущенные вне поддерживаемого диапазона; это не подтверждает Node 26 CI.
+Preflight сначала требует полного отсутствия `TGCLOUD_TOKEN`; при наличии ключа, даже пустого, он возвращает fail-closed до чтения файлов и запуска subprocess. Он требует direct owner-only `.tgcloud/credentials` текущего пользователя без symlink/hardlink в чистом worktree, совпадающий expected App ID, закреплённые версии Node/npm, указанный полный reviewed HEAD и exact validated `dist` SHA. Имя branch не ограничивается. Ни `tgcloud`, ни сетевые вызовы не запускаются; ошибки credentials и аргументов sanitised, secret не попадает в вывод или дочерние процессы.
+
+После принятия и merge владельцу следует создать отдельный Git worktree на точном принятом commit, выполнить local release gates и (только после отдельного разрешения) связать в нём отдельный staging CLI state. Preflight запускается из корня этого worktree с reviewed source HEAD и staging App ID; команду можно выполнить на принятом `main` без сохранения временной feature branch.
+
+Два тестовых Telegram accounts обязательны перед будущим account-switch QA. Main Mini App URL появится только после отдельно разрешённого staging push и не является предварительным условием 005B. Владелец разрешил GitHub fetch/push и PR. BotFather configuration, `tgcloud login/fetch/push/migrate/run`, webhook changes, staging, Merge, Deploy и Telegram publication остаются запрещены.
+
+Проект закреплён на Node.js 26.15.1/npm 11.21.3; текущий локальный runtime Node.js 24.24.0 помечается как неподдерживаемый.

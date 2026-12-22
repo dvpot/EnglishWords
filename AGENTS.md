@@ -27,6 +27,8 @@ Task 004 реализован в `task/004-learning-modes`, PR #4 объедин
 
 ## Актуальная контрольная точка Task 005
 
-Task 004 закрыт в локальном scope, PR #4 merged: `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`; Review ACCEPT exact HEAD `7dac66bdc98e88026dade64ec01eeb070b697032`, comment 7942157783. Владелец разрешил активацию Task 005 только локально. Активная ветка `task/005-staging-and-telegram-clients`; следующий этап — 005A, локальная подготовка, официальная документация SDK/CLI, staging/rollback/QA plan, полный check и PR. Никаких внешних команд, удалённых изменений, Merge, Deploy или публикации без отдельного разрешения.
+Task 004 закрыт и PR #4 merged в `main` коммитом `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`. Task 005A принят ([PR #5 comment 7947839487](https://github.com/dvpot/EnglishWords/pull/5#issuecomment-7947839487)) и merged в `main` коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. Task 005B preflight сверяет CLI state и expected App ID, останавливается сразу при наличии `TGCLOUD_TOKEN`, проверяет изоляцию credentials, закреплённые Node/npm, чистый worktree, указанный полный reviewed HEAD и release payload. Проверка не привязана к временной ветке разработки; тесты синтетические.
+
+Владелец разрешил необходимые GitHub fetch/push и создание PR для этой работы. Внешние Telegram/Serverless действия остаются запрещены: BotFather configuration, `tgcloud login/fetch/push/migrate/run`, webhook changes, Merge, Deploy и публикация. Реальные credentials и Bot/App identity в 005B не добавлять. Два test accounts обязательны перед будущим account-switch QA; Main Mini App URL после разрешённого staging push не нужен для локального 005B.
 
 Подробные статусы: [ROADMAP](docs/ROADMAP.md), [WORKFLOW](docs/WORKFLOW.md), [архитектура](docs/ARCHITECTURE.md), [Task 004](codex/tasks/004-learning-modes.md) и [Task 005](codex/tasks/005-staging-and-telegram-clients.md).
