@@ -2,7 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   chmodSync,
+  copyFileSync,
   existsSync,
+  linkSync,
   lstatSync,
   mkdirSync,
   mkdtempSync,
@@ -14,6 +16,7 @@ import {
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { runStagingPreflight } from '../scripts/staging-preflight.mjs';
 
 const SYNTHETIC_PAYLOAD_SHA256 = '41b3c0801ab3d1eaf9d87604cdef1b2a04304673baf3ecf68f98713fe57529c8';
@@ -56,10 +59,15 @@ function createSyntheticWorkspace(t) {
   writeFileSync(join(root, '.nvmrc'), '26.15.1\n');
   writeFileSync(join(root, '.gitignore'), '.tgcloud/\ndist/\n');
   writeFileSync(join(root, 'data/content/assets-v1.json'), '{"assets":[]}\n');
+  mkdirSync(join(root, 'scripts'), { recursive: true });
+  copyFileSync(fileURLToPath(new URL('../scripts/staging-preflight.mjs', import.meta.url)),
+    join(root, 'scripts/staging-preflight.mjs'));
+  copyFileSync(fileURLToPath(new URL('../scripts/static-payload-validation.mjs', import.meta.url)),
+    join(root, 'scripts/static-payload-validation.mjs'));
   runGit(root, ['init', '--quiet', '--initial-branch=task/005b-staging-identity']);
   runGit(root, ['config', 'user.name', 'Synthetic Test']);
   runGit(root, ['config', 'user.email', 'synthetic@example.invalid']);
-  runGit(root, ['add', 'package.json', '.nvmrc', '.gitignore', 'data/content/assets-v1.json']);
+  runGit(root, ['add', 'package.json', '.nvmrc', '.gitignore', 'data/content/assets-v1.json', 'scripts']);
   runGit(root, ['commit', '--quiet', '-m', 'fixture']);
 
   writeSyntheticPayload(root);
@@ -72,6 +80,7 @@ function createSyntheticWorkspace(t) {
     expectedHead: runGit(root, ['rev-parse', 'HEAD']),
     expectedAppId: SYNTHETIC_APP_ID,
     expectedPayloadSha256: SYNTHETIC_PAYLOAD_SHA256,
+    ownerUid: lstatSync(join(root, '.tgcloud/credentials')).uid,
   };
 }
 
@@ -106,11 +115,59 @@ test('staging preflight blocks any TGCLOUD_TOKEN without echoing its value', (t)
   assert.doesNotMatch(JSON.stringify(result), /private_env_secret/u);
 });
 
-test('staging preflight blocks an explicitly empty TGCLOUD_TOKEN variable', (t) => {
-  const fixture = createSyntheticWorkspace(t);
-  const result = runWithDefaults(fixture, { env: { TGCLOUD_TOKEN: '' } });
+test('staging preflight stops before filesystem and subprocess checks when TGCLOUD_TOKEN exists', () => {
+  const result = runStagingPreflight({
+    rootDir: join(tmpdir(), 'englishwords-root-that-does-not-exist'),
+    env: { TGCLOUD_TOKEN: 'app12345:private_env_secret' },
+  });
 
   assert.equal(result.ok, false);
+  assert.deepEqual(result.checks.map(({ name }) => name), ['TGCLOUD_TOKEN']);
+  assert.match(result.failures.join('\n'), /TGCLOUD_TOKEN/u);
+  assert.doesNotMatch(JSON.stringify(result), /private_env_secret/u);
+});
+
+test('CLI rejects a token-like unexpected argument without exposing it on stdout or stderr', () => {
+  const secretArgument = 'app12345:argument_secret_value';
+  const childEnv = { ...process.env };
+  delete childEnv.TGCLOUD_TOKEN;
+  const result = spawnSync(process.execPath, [
+    fileURLToPath(new URL('../scripts/staging-preflight.mjs', import.meta.url)),
+    secretArgument,
+  ], { encoding: 'utf8', env: childEnv });
+
+  assert.equal(result.status, 1);
+  assert.doesNotMatch(result.stdout, /argument_secret_value/u);
+  assert.doesNotMatch(result.stderr, /argument_secret_value/u);
+  assert.match(result.stderr, /invalid staging preflight arguments/u);
+});
+
+test('CLI checks TGCLOUD_TOKEN before parsing arguments and exposes neither value', () => {
+  const secretEnv = 'app12345:environment_secret_value';
+  const secretArgument = 'app67890:argument_secret_value';
+  const result = spawnSync(process.execPath, [
+    fileURLToPath(new URL('../scripts/staging-preflight.mjs', import.meta.url)),
+    secretArgument,
+  ], {
+    encoding: 'utf8',
+    env: { ...process.env, TGCLOUD_TOKEN: secretEnv },
+  });
+
+  assert.equal(result.status, 1);
+  assert.match(`${result.stdout}${result.stderr}`, /TGCLOUD_TOKEN/u);
+  assert.doesNotMatch(result.stdout, /environment_secret_value|argument_secret_value/u);
+  assert.doesNotMatch(result.stderr, /environment_secret_value|argument_secret_value/u);
+  assert.doesNotMatch(`${result.stdout}${result.stderr}`, /invalid staging preflight arguments/u);
+});
+
+test('staging preflight blocks an explicitly empty TGCLOUD_TOKEN variable', (t) => {
+  const result = runStagingPreflight({
+    rootDir: join(tmpdir(), 'englishwords-root-that-does-not-exist'),
+    env: { TGCLOUD_TOKEN: '' },
+  });
+
+  assert.equal(result.ok, false);
+  assert.deepEqual(result.checks.map(({ name }) => name), ['TGCLOUD_TOKEN']);
   assert.match(result.failures.join('\n'), /TGCLOUD_TOKEN/u);
 });
 
@@ -140,6 +197,32 @@ test('staging preflight rejects credentials outside the current worktree state',
   assert.equal(lstatSync(join(fixture.root, '.tgcloud/credentials')).isSymbolicLink(), true);
 });
 
+test('staging preflight rejects a hardlinked credentials file', (t) => {
+  const fixture = createSyntheticWorkspace(t);
+  const outsideRoot = mkdtempSync(join(tmpdir(), 'englishwords-hardlink-'));
+  t.after(() => rmSync(outsideRoot, { recursive: true, force: true }));
+  const externalLink = join(outsideRoot, 'credentials-copy');
+  linkSync(join(fixture.root, '.tgcloud/credentials'), externalLink);
+
+  const result = runWithDefaults(fixture);
+
+  assert.equal(result.ok, false);
+  assert.match(result.failures.join('\n'), /hard link|linked credentials/u);
+  assert.equal(lstatSync(join(fixture.root, '.tgcloud/credentials')).nlink, 2);
+});
+
+test('staging preflight rejects credentials owned by another user where uid is available', (t) => {
+  if (typeof process.getuid !== 'function') {
+    t.skip('the current platform does not expose process uid');
+    return;
+  }
+  const fixture = createSyntheticWorkspace(t);
+  const result = runWithDefaults(fixture, { currentUid: fixture.ownerUid + 1 });
+
+  assert.equal(result.ok, false);
+  assert.match(result.failures.join('\n'), /owner|owned/u);
+});
+
 test('staging preflight rejects a linked .tgcloud directory', (t) => {
   const fixture = createSyntheticWorkspace(t);
   const outsideRoot = mkdtempSync(join(tmpdir(), 'englishwords-outside-cli-directory-'));
@@ -165,14 +248,38 @@ test('staging preflight rejects a modified source tree even when HEAD matches', 
   assert.match(result.failures.join('\n'), /working tree|source tree/u);
 });
 
-test('staging preflight rejects a different branch even when source HEAD matches', (t) => {
+test('staging preflight accepts a different branch when the reviewed source HEAD matches', (t) => {
   const fixture = createSyntheticWorkspace(t);
   runGit(fixture.root, ['branch', '-m', 'other-staging-branch']);
 
   const result = runWithDefaults(fixture);
 
+  assert.equal(result.ok, true, result.failures.join('\n'));
+});
+
+test('staging preflight rejects malformed credential JSON without exposing credential contents', (t) => {
+  const fixture = createSyntheticWorkspace(t);
+  writeFileSync(join(fixture.root, '.tgcloud/credentials'), '{"token":"private_malformed_secret", invalid json');
+  chmodSync(join(fixture.root, '.tgcloud/credentials'), 0o600);
+
+  const result = runWithDefaults(fixture);
+
   assert.equal(result.ok, false);
-  assert.match(result.failures.join('\n'), /current branch/u);
+  assert.match(result.failures.join('\n'), /CLI credentials file contains invalid JSON/u);
+  assert.doesNotMatch(JSON.stringify(result), /private_malformed_secret|invalid json/u);
+
+  const childEnv = { ...process.env };
+  delete childEnv.TGCLOUD_TOKEN;
+  const cli = spawnSync(process.execPath, [
+    join(fixture.root, 'scripts/staging-preflight.mjs'),
+    '--expected-app-id', fixture.expectedAppId,
+    '--expected-head', fixture.expectedHead,
+    '--expected-payload-sha256', fixture.expectedPayloadSha256,
+  ], { cwd: fixture.root, encoding: 'utf8', env: childEnv });
+  assert.equal(cli.status, 1);
+  assert.match(cli.stdout, /CLI credentials file contains invalid JSON/u);
+  assert.doesNotMatch(cli.stdout, /private_malformed_secret|invalid json/u);
+  assert.doesNotMatch(cli.stderr, /private_malformed_secret|invalid json/u);
 });
 
 test('staging preflight rejects Node, npm, source HEAD, and payload mismatches', (t) => {

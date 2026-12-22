@@ -32,7 +32,7 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 - `npm run validate:tgcloud` проверяет расположение модулей и разрешённые SDK/relative imports.
 - `npm run pilot:animation:004c:qa` проверяет B11 Runtime через in-memory SHA Review fixture на шести candidate files; fixture не является production Review и не открывает import gate.
 - `npm run task:004:mobile-qa` выполняет mobile-first Chromium preflight приложения.
-- `npm run staging:preflight -- --expected-app-id <id> --expected-head <git-sha> --expected-payload-sha256 <sha256>` офлайн сверяет staging CLI state и точный release payload. Команда не запускает Telegram Serverless CLI.
+- `npm run staging:preflight -- --expected-app-id <id> --expected-head <git-sha> --expected-payload-sha256 <sha256>` офлайн сверяет staging CLI state и точный release payload для указанного reviewed HEAD в отдельном staging worktree. Ветка разработки не фиксируется. Команда не запускает Telegram Serverless CLI.
 
 `data/content/starter-v1.json` — единственный авторский каталог; `data/content/assets-v1.json` — manifest статических ресурсов. Серверная проекция генерируется из каталога и не поддерживается вручную. `data/catalog.json` — исторический fixture.
 
@@ -67,8 +67,8 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 
 ## Актуальная контрольная точка Task 005
 
-Task 004 закрыт и PR #4 merged в main коммитом `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`. Task 005A принят ([PR #5 comment 7947839487](https://github.com/dvpot/EnglishWords/pull/5#issuecomment-7947839487)) и merged в `main` коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. Активный этап — локальный 005B в ветке `task/005b-staging-identity`: CLI state/App ID/runtime/source/payload preflight и synthetic regression tests. Инструкция и результаты приведены в [плане staging](docs/STAGING_AND_DEVICE_QA.md) и [отчёте 005B](codex/reports/005b-staging-preflight.md).
+Task 004 закрыт и PR #4 merged в main коммитом `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`. Task 005A принят ([PR #5 comment 7947839487](https://github.com/dvpot/EnglishWords/pull/5#issuecomment-7947839487)) и merged в `main` коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. Локальный 005B реализует CLI state/App ID/runtime/source/payload preflight. Проверка привязывает чистый worktree к полному reviewed HEAD и не зависит от имени ветки. Инструкция и результаты приведены в [плане staging](docs/STAGING_AND_DEVICE_QA.md) и [отчёте 005B](codex/reports/005b-staging-preflight.md).
 
-Preflight не печатает token или App ID, требует полностью отсутствующий `TGCLOUD_TOKEN` и проверяет CLI state внутри чистого worktree. Перед будущим account-switch QA владелец подтверждает два test accounts; Main Mini App URL появится после отдельно разрешённого staging push и не блокирует локальную подготовку 005B.
+Preflight немедленно завершается при наличии `TGCLOUD_TOKEN`, не читая credentials и не запуская subprocess. Он не печатает token или App ID и проверяет credentials как owner-only файл текущего пользователя без symlink/hardlink. После merge владелец создаёт отдельный worktree на принятом commit, устанавливает только staging CLI state и передаёт ожидаемые App ID, source HEAD и payload SHA. Перед будущим account-switch QA владелец подтверждает два test accounts; Main Mini App URL появится после отдельно разрешённого staging push и не блокирует локальную подготовку 005B.
 
 Владелец разрешил необходимые GitHub fetch/push и PR. BotFather configuration, `tgcloud login/fetch/push/migrate/run`, webhook changes, Merge, Deploy и публикация в 005B запрещены. Каталог 150 ID, SRS v1, B11 media, schema и Task 003 storage/security guarantees не менялись.

@@ -1,37 +1,35 @@
-# Task 005B — локальный staging identity preflight
+# Task 005B — исправления Review R1–R4
 
 ## Контрольная точка
 
-- База: PR #5 merged в `main`, commit `9785d1ec8f6175ca57ed977f8021d15152db2fc4`.
-- Рабочая ветка: `task/005b-staging-identity`.
-- Ветка синхронизирована с актуальным `origin/main` после разрешения владельца использовать необходимые GitHub операции.
-- Реальный staging Bot/App ID и CLI credentials не предоставлены. BotFather configuration, Telegram Serverless CLI и удалённые staging checks не запускались.
+- Исправляется PR #6 после Review [7949155639](https://github.com/dvpot/EnglishWords/pull/6#issuecomment-7949155639) на прежнем HEAD `1d12ee2cf218655280cfe3a3850a0f6997e3a04f`.
+- Рабочая ветка PR — `task/005b-staging-identity`; preflight больше не требует эту или какую-либо другую branch.
+- Bot/App identity и настоящие staging credentials владельца не предоставлены. BotFather, Telegram Serverless CLI, Telegram API и удалённые staging checks не запускались.
 
-## Что добавлено
+## Проверенное поведение CLI 0.3.0
 
-`scripts/staging-preflight.mjs` и `npm run staging:preflight` выполняют только локальные проверки:
+`package-lock.json` закрепляет `@tgcloud/cli` 0.3.0 и npm tarball integrity `sha512-/RitNeSQ3TEbr8gSlHTs47NQGqxQMGfzIPzF5asvHW4wbhMPn7sk5cEKREnLVG093F6UEW/Ef3YkcndnVbem4g==`. Исходник установленного пакета `node_modules/@tgcloud/cli/src/core/credentials.js` имеет SHA-256 `bc5b2726caf519a9462b63e114349a0bf278a9bc0af746eccba39cc9534cd71d`.
 
-- `TGCLOUD_TOKEN` должен отсутствовать в окружении, включая переменную с пустым значением.
-- Запуск должен идти из корня ветки `task/005b-staging-identity` с чистым source tree и заданным полным Git HEAD.
-- `.tgcloud` и `.tgcloud/credentials` должны быть обычными локальными объектами внутри worktree; symlink запрещён, credentials должны быть Git-ignored и иметь owner-only permissions.
-- CLI token проверяется в памяти по формату установленного `@tgcloud/cli` 0.3.0; App ID сверяется с ожидаемым владельцем. Ни token, ни App ID не выводятся, а token удаляется из окружения дочерних процессов.
-- Node.js сравнивается с `.nvmrc` и `engines.node`, npm — с `packageManager`.
-- `dist/` проходит существующий `validateStaticPayload`; полный payload SHA-256 сравнивается с заданным владельцем digest.
+- `TOKEN_FORMAT` допускает `app<digits>:<URL-safe secret>` по regex `/^app\d+:[A-Za-z0-9_-]+$/`.
+- `saveCredentials()` пишет `.tgcloud/credentials` как JSON `{ "token": "..." }` с завершающим newline и mode `0600`.
+- `resolveToken()` и `peekToken()` сначала выбирают truthy `TGCLOUD_TOKEN`, затем сохранённый `.tgcloud/credentials` token. Пустое env значение для самого CLI считается unset.
+- Preflight намеренно строже CLI: останавливается при наличии переменной даже с пустым значением.
 
-Функция не вызывает `tgcloud`, Bot API, Telegram endpoints или сетевые процессы. Схема БД, SRS v1, каталог 150 ID, manifest, media и гарантии Task 003 не менялись.
+## Исправления
 
-## Инструкция владельцу
+- **R1 — branch-independent source binding.** Убран `EXPECTED_BRANCH`. Preflight работает в корне текущего Git worktree и требует точный полный HEAD, переданный как reviewed source commit. В инструкцию добавлен post-merge запуск из отдельного worktree на принятом commit; локальное `.tgcloud/` состояние там должно содержать только staging identity.
+- **R2 — безопасный вывод.** Ошибки разбора CLI credentials JSON и аргументов теперь фиксированы и не содержат ввод/данные файла. Регрессии запускают CLI на синтетическом malformed credentials и token-like аргументе и проверяют stdout/stderr.
+- **R3 — изоляция credentials.** Credentials должны быть regular direct file, owner-only, с одной hard link и владельцем текущего UID там, где ОС предоставляет UID. Symlink и ранее проверяемые Git ignore условия сохраняются.
+- **R4 — немедленный fail-closed.** Наличие `TGCLOUD_TOKEN` возвращает единственную ошибку до разрешения worktree, чтения файлов, разбора аргументов или запуска subprocess. Это проверено для непустого и пустого значения; CLI также ставит env guard перед аргументами.
 
-Владелец создаёт или выделяет отдельные staging bot и Serverless app, фиксирует Bot ID/username и App ID вне репозитория и позднее задаёт тестовые аккаунты, устройства/версии клиентов и retention. Main Mini App URL появляется только после отдельно разрешённого staging push. Краткая последовательность, требуемые параметры и команда находятся в [инструкции staging](../../docs/STAGING_AND_DEVICE_QA.md).
-
-Для успешного реального preflight нужны ожидаемые App ID, source HEAD и release payload SHA-256, а также saved CLI credentials в отдельном staging worktree. До отдельного разрешения на `tgcloud login` этот последний input отсутствует.
+Основная функциональность приложения, каталог 150 ID, SRS v1, media, API и server schema не менялись.
 
 ## Проверки
 
-- `node --test tests/staging-preflight.test.mjs` — PASS, 11/11 synthetic tests: изолированный state/payload; заданный и пустой `TGCLOUD_TOKEN`; чужой App ID; credentials и `.tgcloud` symlink; dirty source и другая ветка; несовпадающие Node/npm, HEAD и payload digest; расширенные credentials permissions; лишний файл в `dist`.
-- `npm run check` — PASS на Node.js 24.24.0, npm 11.21.3; 195/195 unit tests, content/catalog/Serverless validators и все browser QA. Node.js 24 не удовлетворяет проектному `engines.node` `>=26.15.1 <27`; проверка не заменяет запуск на закреплённой версии.
-- `npm run validate:release` — PASS: 150 catalog entries, 150 static assets, 2 SVG и 6 SHA-bound Animated WebP.
-- `npm run build:release` — PASS: локальный payload из 162 файлов, SHA-256 `8017b74f82f90bad447f4eed617a3c9f9320c423849f72a425deb458996d0ca5`.
+- `node --test tests/staging-preflight.test.mjs` — PASS, 17/17 synthetic tests, включая stdout/stderr, hard link, UID, пустой/непустой `TGCLOUD_TOKEN`, malformed JSON и branch-independent exact HEAD.
+- `npm run check` — PASS, 201/201 tests, content/catalog/Serverless validators, browser/runtime QA и 48-case mobile matrix. Локально Node.js 24.24.0 и npm 11.21.3; Node.js 24 не удовлетворяет закреплённому `engines.node` `>=26.15.1 <27`. Точный CI для PR запускает pinned Node.js 26.
+- `npm run validate:release` — PASS: 150 catalog entries/assets, 2 SVG и 6 SHA-bound Animated WebP.
+- `npm run build:release` — PASS: 162 release files, SHA-256 `8017b74f82f90bad447f4eed617a3c9f9320c423849f72a425deb458996d0ca5`.
 - `git diff --check` — PASS.
 
-Локальный проверочный payload не опубликован. Команда не запускалась против настоящего `.tgcloud/credentials`: expected App ID и staging credentials владельца отсутствуют, а `tgcloud login` запрещён в 005B. Зелёный локальный suite на Node.js 24 не подтверждает target identity, Node.js 26 или Telegram WebView/device поведение; эти gates остаются на последующие этапы.
+Реальный staging preflight не выполнялся: App ID и staging credentials владельца отсутствуют, а `tgcloud login` и любые Telegram-операции не разрешены. Отчёт и локальная проверка не доказывают удалённую identity.

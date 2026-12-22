@@ -6,7 +6,6 @@ import { validateStaticPayload } from './static-payload-validation.mjs';
 
 const sourceRoot = resolve(fileURLToPath(new URL('../', import.meta.url)));
 const CREDENTIALS_RELATIVE_PATH = '.tgcloud/credentials';
-const EXPECTED_BRANCH = 'task/005b-staging-identity';
 const TOKEN_PATTERN = /^app(\d+):[A-Za-z0-9_-]+$/u;
 
 function runLocal(command, args, cwd, env = process.env) {
@@ -79,7 +78,7 @@ function assertNoLinkedState(statePath) {
   }
 }
 
-function inspectCliState(root, cwd) {
+function inspectCliState(root, cwd, currentUid) {
   if (cwd !== root) {
     throw new Error('run the staging preflight from the Git worktree root so CLI state is scoped to this worktree');
   }
@@ -94,8 +93,14 @@ function inspectCliState(root, cwd) {
   if (!credentialsStat.isFile() || credentialsStat.isSymbolicLink()) {
     throw new Error('CLI credentials must be a regular file inside the current worktree; symlinks are refused');
   }
+  if (credentialsStat.nlink !== 1) {
+    throw new Error('CLI credentials must not have hard links');
+  }
   if ((credentialsStat.mode & 0o077) !== 0) {
     throw new Error('CLI credentials permissions must be owner-only');
+  }
+  if (Number.isInteger(currentUid) && Number.isInteger(credentialsStat.uid) && credentialsStat.uid !== currentUid) {
+    throw new Error('CLI credentials must be owned by the current user');
   }
   for (const path of ['.tgcloud/', CREDENTIALS_RELATIVE_PATH]) {
     const ignored = spawnSync('git', ['check-ignore', '--quiet', '--', path], {
@@ -109,7 +114,12 @@ function inspectCliState(root, cwd) {
     }
   }
 
-  const savedCredentials = JSON.parse(readFileSync(credentialPath, 'utf8'));
+  let savedCredentials;
+  try {
+    savedCredentials = JSON.parse(readFileSync(credentialPath, 'utf8'));
+  } catch {
+    throw new Error('CLI credentials file contains invalid JSON');
+  }
   if (typeof savedCredentials?.token !== 'string') {
     throw new Error('CLI credentials do not contain a valid saved token');
   }
@@ -149,7 +159,20 @@ export function runStagingPreflight({
   env = process.env,
   nodeVersion = process.version,
   npmVersion,
+  currentUid = typeof process.getuid === 'function' ? process.getuid() : null,
 } = {}) {
+  if (Object.hasOwn(env, 'TGCLOUD_TOKEN')) {
+    const message = 'TGCLOUD_TOKEN must be absent from the process environment';
+    return {
+      ok: false,
+      checks: [{ name: 'TGCLOUD_TOKEN', ok: false, details: message }],
+      failures: [`TGCLOUD_TOKEN: ${message}`],
+      sourceHead: null,
+      payloadDigest: null,
+      payloadFileCount: null,
+    };
+  }
+
   const root = realpathSync(resolve(rootDir));
   const currentDirectory = realpathSync(resolve(cwd));
   const checks = [];
@@ -176,12 +199,7 @@ export function runStagingPreflight({
     failures.push(`preflight inputs: ${message}`);
   }
 
-  record('TGCLOUD_TOKEN', () => {
-    if (Object.hasOwn(env, 'TGCLOUD_TOKEN')) {
-      throw new Error('TGCLOUD_TOKEN must be absent from the process environment');
-    }
-    return 'absent';
-  });
+  checks.push({ name: 'TGCLOUD_TOKEN', ok: true, details: 'absent' });
 
   record('Node.js version', () => {
     const packageJson = readJson(root, 'package.json');
@@ -215,10 +233,6 @@ export function runStagingPreflight({
   const gitRoot = record('Git worktree', () => {
     const actualRoot = resolve(runLocal('git', ['rev-parse', '--show-toplevel'], currentDirectory));
     if (actualRoot !== root) throw new Error('project root does not match the current Git worktree');
-    const branch = runLocal('git', ['rev-parse', '--abbrev-ref', 'HEAD'], root);
-    if (branch !== EXPECTED_BRANCH) {
-      throw new Error(`current branch must be ${EXPECTED_BRANCH}`);
-    }
     return actualRoot;
   });
 
@@ -238,7 +252,7 @@ export function runStagingPreflight({
     });
 
     record('CLI state isolation', () => {
-      savedAppId = inspectCliState(root, currentDirectory);
+      savedAppId = inspectCliState(root, currentDirectory, currentUid);
       return 'isolated';
     });
     record('Expected App ID', () => {
@@ -276,7 +290,7 @@ function parseArguments(args) {
   for (let index = 0; index < args.length; index += 1) {
     const key = keys.get(args[index]);
     if (!key || !args[index + 1] || args[index + 1].startsWith('--')) {
-      throw new Error(`invalid staging preflight argument: ${args[index]}`);
+      throw new Error('invalid staging preflight arguments');
     }
     result[key] = args[index + 1];
     index += 1;
@@ -286,7 +300,9 @@ function parseArguments(args) {
 
 function runCli() {
   try {
-    const result = runStagingPreflight(parseArguments(process.argv.slice(2)));
+    const result = Object.hasOwn(process.env, 'TGCLOUD_TOKEN')
+      ? runStagingPreflight({ env: process.env })
+      : runStagingPreflight(parseArguments(process.argv.slice(2)));
     for (const check of result.checks) {
       process.stdout.write(`${check.ok ? 'PASS' : 'FAIL'} ${check.name}: ${check.details ?? 'verified'}\n`);
     }
@@ -296,8 +312,7 @@ function runCli() {
     if (result.ok) process.stdout.write('Staging preflight passed. No Telegram or Serverless command was run.\n');
     process.exitCode = result.ok ? 0 : 1;
   } catch (error) {
-    const message = error instanceof Error ? error.message : 'invalid arguments';
-    process.stderr.write(`Staging preflight failed: ${message}\n`);
+    process.stderr.write('Staging preflight failed: invalid staging preflight arguments\n');
     process.exitCode = 1;
   }
 }

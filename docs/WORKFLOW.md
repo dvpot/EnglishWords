@@ -42,9 +42,11 @@ Mobile-first Chromium preflight прошёл 48 сочетаний viewport×DPR
 
 ## Task 005 — активен локальный 005B
 
-005A принят независимым Review ([PR #5 comment 7947839487](https://github.com/dvpot/EnglishWords/pull/5#issuecomment-7947839487)) и merged в `main` коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. 005B работает в ветке `task/005b-staging-identity`: synthetic tests, затем безопасный offline CLI state/App ID/runtime/source/release preflight, инструкция и отчёт.
+005A принят независимым Review ([PR #5 comment 7947839487](https://github.com/dvpot/EnglishWords/pull/5#issuecomment-7947839487)) и merged в `main` коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. 005B добавляет синтетические проверки, безопасный offline CLI state/App ID/runtime/source/release preflight, инструкцию и отчёт.
 
-Preflight требует отсутствующий `TGCLOUD_TOKEN`, direct owner-only `.tgcloud/credentials` внутри чистого worktree, совпадающий expected App ID, закреплённые версии Node/npm, точную branch/HEAD и exact validated `dist` SHA. Он не запускает `tgcloud` и сетевые запросы; secrets не попадают в вывод или дочерние процессы.
+Preflight сначала требует полного отсутствия `TGCLOUD_TOKEN`; при наличии ключа, даже пустого, он возвращает fail-closed до чтения файлов и запуска subprocess. Он требует direct owner-only `.tgcloud/credentials` текущего пользователя без symlink/hardlink в чистом worktree, совпадающий expected App ID, закреплённые версии Node/npm, указанный полный reviewed HEAD и exact validated `dist` SHA. Имя branch не ограничивается. Ни `tgcloud`, ни сетевые вызовы не запускаются; ошибки credentials и аргументов sanitised, secret не попадает в вывод или дочерние процессы.
+
+После принятия и merge владельцу следует создать отдельный Git worktree на точном принятом commit, выполнить local release gates и (только после отдельного разрешения) связать в нём отдельный staging CLI state. Preflight запускается из корня этого worktree с reviewed source HEAD и staging App ID; команду можно выполнить на принятом `main` без сохранения временной feature branch.
 
 Два тестовых Telegram accounts обязательны перед будущим account-switch QA. Main Mini App URL появится только после отдельно разрешённого staging push и не является предварительным условием 005B. Владелец разрешил GitHub fetch/push и PR. BotFather configuration, `tgcloud login/fetch/push/migrate/run`, webhook changes, staging, Merge, Deploy и Telegram publication остаются запрещены.
 
