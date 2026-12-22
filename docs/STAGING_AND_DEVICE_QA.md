@@ -129,3 +129,7 @@ Staging должен быть отдельным Telegram bot, привязан�
 ## Актуальная контрольная точка — 005B подключение staging
 
 PR #7 принят и объединён в main коммитом `b8bd89eebfbd37488818f30b7ab2f2c5e611589a`. Владелец подтвердил, что у выбранного staging bot нет действующих пользователей. После приватной сверки App ID preflight прошёл; fetch/status/diff показали пустые remote modules, schema, schedules и Mini App Files, revision 0 и webhook in sync. Sanitize report и план отдельно разрешаемых push/migration — [005B staging connect](../codex/reports/005b-staging-connect.md). Проверка не читала SQLite rows и не подтверждает отсутствие исторических данных. Push, migrate, run, webhook changes, BotFather configuration, Deploy, Merge и публикация запрещены; перед account-switch нужны два test accounts.
+
+## Актуальная контрольная точка — 005C первый staging push
+
+Первый staging push выполнен один раз. После него CLI snapshot показывает revision 1, 13 modules, все 162 static files up to date, чистый diff и webhook in sync. Push оставил две create-only schema changes; SQLite migration требует отдельного разрешения и не выполнялась. URL сообщён владельцу отдельно. Подробный санитизированный отчёт: [005C](../codex/reports/005c-first-staging-push.md). SQLite rows не проверялись; historical data не исключены.

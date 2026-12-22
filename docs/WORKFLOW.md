@@ -59,3 +59,7 @@ Preflight сначала требует полного отсутствия `TGC
 ## Актуальная контрольная точка — 005B подключение staging
 
 PR #7 принят и объединён в main коммитом `b8bd89eebfbd37488818f30b7ab2f2c5e611589a`. Staging preflight прошёл на точном source HEAD после приватной сверки expected App ID. `tgcloud fetch/status/diff` прочитали revision 0: remote modules, schedules, schema declaration и Mini App Files отсутствуют; webhook in sync. Подробности и безопасный план первого push/migration сохранены в [отчёте](../codex/reports/005b-staging-connect.md). CLI credentials остаются только в изолированном staging worktree и не попадают в Git. SQLite data не просматривались. Разрешение ограничено локальным preflight и read-only fetch/status/diff; push, migrate, run, webhook changes, BotFather configuration, Deploy, Merge и публикация запрещены.
+
+## Актуальная контрольная точка — 005C первый staging push
+
+Первый staging push завершён после повторного PASS preflight и совпавшей pre-push сверки. Post-push fetch/status/diff подтверждают revision 1, 13 modules, 162 static files up to date, чистый diff и webhook in sync. Два новых schema tables ожидают отдельной migration; `tgcloud migrate` не запускался. Санитизированный отчёт и migration plan сохранены в [отчёте 005C](../codex/reports/005c-first-staging-push.md); Mini App URL передан владельцу вне Git. Push был единственным разрешённым remote mutation; Run, migrate, webhook changes, BotFather configuration, Deploy, Merge и production publication запрещены.

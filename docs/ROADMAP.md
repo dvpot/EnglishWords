@@ -66,3 +66,7 @@ Node.js 26.15.1 и npm 11.21.3 закреплены. Локальная сред
 ## Актуальная контрольная точка — 005B подключение staging
 
 PR #7 принят и объединён в main коммитом `b8bd89eebfbd37488818f30b7ab2f2c5e611589a`. Staging preflight прошёл на source HEAD `037e446b17a9988dead39440a1abc7f3d8c6f912`; read-only fetch/status/diff подтвердили пустые remote modules, schema, schedules и Mini App Files, revision 0 и webhook in sync. Локальный проект содержит 13 modules и 162 static files для будущего разрешённого push. Подробности и migration plan — в [отчёте](../codex/reports/005b-staging-connect.md). Исторические DB records не проверялись. Push, migrate, run, Deploy, webhook changes, BotFather configuration, Merge и публикация запрещены.
+
+## Актуальная контрольная точка — 005C первый staging push
+
+Первый staging push выполнен один раз без force после PASS preflight и проверки ожидаемого remote revision 0. Post-push snapshot: revision 1, 13 modules, 162 static files up to date, diff clean, webhook in sync. CLI оставил schema out of sync по двум новым таблицам (`progress_generations`, `user_progress`); migration не выполнялась. Подробный результат и следующий план — в [отчёте 005C](../codex/reports/005c-first-staging-push.md). URL Mini App передан владельцу отдельно; SQLite rows не проверялись.

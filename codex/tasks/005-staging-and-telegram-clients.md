@@ -1,6 +1,6 @@
 # Спецификация Task 005 — staging и реальные Telegram-клиенты
 
-**Статус:** локальный 005B и read-only staging identity preflight пройдены; удалённый code state пуст. Итоги и план будущего push/migration: [отчёт 005B](../reports/005b-staging-connect.md). Push, migrate, run и Telegram configuration не разрешены.
+**Статус:** Task 005B закрыт; первый staging push 005C завершён. Post-push состояние и следующий migration plan: [отчёт 005C](../reports/005c-first-staging-push.md). SQLite migration, `tgcloud run` и Telegram configuration не выполнялись.
 
 ## Цель
 
@@ -99,3 +99,7 @@
 ## Актуальная контрольная точка — 005B подключение staging
 
 PR #7 принят и объединён в main коммитом `b8bd89eebfbd37488818f30b7ab2f2c5e611589a`. Владелец подтвердил отсутствие действующих пользователей у выбранного staging bot. Ветка `task/005b-staging-connect`; source worktree остаётся на `037e446b17a9988dead39440a1abc7f3d8c6f912`. После приватной сверки App ID локальный preflight прошёл, fetch/status/diff показали revision 0, пустые remote modules/schema/schedules/Mini App Files и webhook in sync. Локально к будущему push подготовлены 13 modules и 162 static files; план migration — в [санитизированном отчёте](../reports/005b-staging-connect.md). Credentials и App ID в Git не сохраняются. SQLite rows не проверялись. Push, migrate, run, Deploy, webhook changes, BotFather configuration, Merge и публикация запрещены.
+
+## Актуальная контрольная точка — 005C первый staging push
+
+005B принят (PR #8 comment 7963705178) и объединён в main коммитом `66edfafa9f568de70e7d58215806c89c27685f01`. Для 005C повторный preflight прошёл на source HEAD `037e446b17a9988dead39440a1abc7f3d8c6f912`; один обычный push без force завершён успешно. Post-push fetch/status/diff подтверждают revision 1, 13 modules, 162 static files up to date и чистый diff. CLI сообщил о двух новых schema tables; migration не выполнялась. Санитизированный отчёт и следующий план — в [005c-first-staging-push.md](../reports/005c-first-staging-push.md). Mini App URL передан владельцу отдельно и не включён в Git. Migrate, run, BotFather configuration, webhook changes, Deploy, Merge и production publication запрещены.

@@ -53,6 +53,7 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 - [Отчёт 005B — локальный staging identity preflight](codex/reports/005b-staging-preflight.md)
 - [Отчёт 005B — staging worktree и локальные release gates](codex/reports/005b-staging-worktree.md)
 - [Отчёт 005B — staging identity и read-only preflight](codex/reports/005b-staging-connect.md)
+- [Отчёт 005C — первое staging-развёртывание](codex/reports/005c-first-staging-push.md)
 - [Контрольная точка 004A](codex/reports/004a-learning-modes-checkpoint.md)
 - [Технический план 004B/004C](codex/tasks/004b-004c-animation-plan.md)
 - [SHA Review schema 004C](codex/tasks/004c-b11-sha-review.schema.json)
@@ -82,3 +83,7 @@ Preflight немедленно завершается при наличии `TGC
 ## Актуальная контрольная точка — 005B подключение staging
 
 PR #7 принят и объединён в main коммитом `b8bd89eebfbd37488818f30b7ab2f2c5e611589a`. Локальный staging preflight прошёл после приватной сверки expected App ID. Fetch/status/diff показали пустой remote module/schema/schedule/static state на revision 0 и webhook in sync; локально к отдельному push подготовлены 13 modules и 162 static files. Сводка и план SQLite migration: [отчёт 005B](codex/reports/005b-staging-connect.md). Значение App ID и credentials не сохранены. SQLite data не читались; исторические записи не исключены. `tgcloud push/migrate/run`, webhook changes, BotFather configuration, Deploy, Merge и публикация запрещены. Перед account-switch QA нужны два test accounts.
+
+## Актуальная контрольная точка — 005C первый staging push
+
+Первый staging push завершён: после повторного preflight и сверки revision 0 выполнен один обычный push без force. Post-push fetch/status/diff подтверждают revision 1, 13 modules, 162 static files up to date, чистый diff и webhook in sync. Schema migration не выполнялась; CLI сообщил о двух новых таблицах. URL передан владельцу отдельно. Санитизированный отчёт и следующий этап — в [отчёте 005C](codex/reports/005c-first-staging-push.md). Migrate, run, BotFather configuration, webhook changes, Deploy, Merge и production publication остаются запрещены.
