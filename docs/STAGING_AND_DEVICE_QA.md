@@ -85,3 +85,7 @@ Staging должен быть отдельным Telegram bot, привязан�
 - [Telegram Bot Features](https://core.telegram.org/bots/features/) — создание отдельного bot и путь BotFather `/mybots` → Bot Settings → Configure Mini App.
 - [`@tgcloud/cli` on npm](https://www.npmjs.com/package/@tgcloud/cli) и локальная версия проекта 0.3.0 — поддерживаемая CLI команда и config schema.
 - [Node.js releases](https://nodejs.org/en/about/previous-releases) и [Node.js 26.15.1 release](https://nodejs.org/en/blog/release/v26.15.1) — Node.js 26 LTS; 26.15.1 опубликован как security update 17.12.2026.
+
+## Актуальная контрольная точка 005B
+
+005A принят (PR #5 comment 7947839487) и объединён в main коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. 005B активен только для локальной подготовки staging Bot/App; удалённые операции явно не разрешены владельцем. Ветка `task/005b-staging-identity`. Codex готовит fail-closed локальный preflight, проверку отсутствия TGCLOUD_TOKEN и изоляции CLI state, owner checklist и тесты. Два тестовых аккаунта обязательны для account-switch QA. URL после первого push не является предварительным условием подготовки. Реальные identity, login/fetch, BotFather, push/migrate/run и публикация требуют отдельных разрешений. Эта контрольная точка заменяет прежние статусы 005A.
