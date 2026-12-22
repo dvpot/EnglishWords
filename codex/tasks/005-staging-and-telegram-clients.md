@@ -1,6 +1,6 @@
 # Спецификация Task 005 — staging и реальные Telegram-клиенты
 
-**Статус:** 005A закрыт; 005B АКТИВНО — локальная подготовка staging identity. База `9785d1ec8f6175ca57ed977f8021d15152db2fc4`, Review PR #5 comment 7947839487. Владелец запретил удалённые операции.
+**Статус:** 005A принят независимым Review ([PR #5 comment 7947839487](https://github.com/dvpot/EnglishWords/pull/5#issuecomment-7947839487)) и merged в `main` коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. Локальный этап 005B АКТИВЕН в ветке `task/005b-staging-identity`. Владелец разрешил GitHub fetch/push и PR для этой ветки; BotFather configuration, Telegram Serverless CLI, Telegram staging, Merge, Deploy и публикация в 005B запрещены. Два test accounts обязательны для будущего account-switch QA; staging URL не требуется для локального 005B.
 
 ## Цель
 
@@ -22,20 +22,23 @@
 
 ## Scope
 
-### 005A. Локальная подготовка и план preflight
+### 005A. Локальная подготовка и план preflight — закрыт
 
 - Проверить актуальные официальные документы Telegram Serverless, SDK/CLI, поддерживаемые версии и семантику команд; указать ссылки, даты и подтверждённые ограничения. Не выполнять команды с удалённым доступом.
 - Проверить локальные конфигурации, release payload, migration files, тесты, секреты и отсутствие production identifiers по умолчанию. Подготовить безопасный шаблон staging без credentials, план rollback и матрицу QA с ожидаемыми результатами.
 - Подготовить пошаговую инструкцию владельцу по созданию/выбору изолированного staging Bot/App, минимальные недостающие параметры и отдельные запросы разрешений. Не запрашивать токены в чате или Git.
-- Выполнить `npm run check`, `npm run validate:release` и `npm run build:release` локально; зафиксировать точный HEAD, версии, digest и CI. Первый PR — 005A, независимый Review до любых внешних операций.
+- Подготовлены staging/rollback/Device QA, текущие Telegram Serverless/SDK/CLI docs и инструкция владельцу; `npm run check`, `npm run validate:release`, `npm run build:release` прошли. PR #5 merged в `main`.
 
 Подробные staging настройки, rollback и Device QA находятся в [инструкции](../../docs/STAGING_AND_DEVICE_QA.md).
 
-### 005B. Target identity и read-only preflight
+### 005B. Локальный staging identity preflight
 
-- Сверить Bot/App ID, bot username, Main Mini App URL, branch/commit и все target environments.
-- Проверить планируемые static payload bytes и состояние миграций без записи в удалённые системы.
-- Подтвердить, что тестовые users и прогресс изолированы от production; зафиксировать ожидаемый rollback.
+- Добавить offline `npm run staging:preflight`: подтвердить, что `TGCLOUD_TOKEN` полностью отсутствует; CLI `.tgcloud/credentials` — regular owner-only file в корне текущего worktree, не symlink и игнорируется Git; сохранённый CLI token имеет ожидаемый App ID. Secret не печатать и не передавать дочерним процессам.
+- Сверить Node.js с `.nvmrc`, npm с `packageManager`, `engines.node`, exact task branch, чистое source tree и полный ожидаемый Git HEAD.
+- Запустить existing static payload validator на `dist`, сравнить SHA-256 с владельцем/сборкой указанным ожидаемым digest и проверить полный file set.
+- Добавить регрессионные тесты на синтетических repo/CLI credentials/payload: success path и неверный App ID, заданный `TGCLOUD_TOKEN`, не изолированный state, dirty source, неподдерживаемые версии, HEAD/payload mismatch и лишний static файл.
+- Дать короткую owner-инструкцию по отдельному staging Bot/App и списку необходимых параметров. В 005B не создавать Bot/App и не получать token. Не выполнять `tgcloud login/fetch/push/migrate/run`, BotFather configuration или remote staging checks.
+- Выполнить `npm run check`, `npm run validate:release` и `npm run build:release`, зафиксировать environment limitations, base/source HEAD и payload digest в отчёте. GitHub push и PR разрешены; Merge и Telegram/Deploy действия нет.
 
 ### 005C–005D. Запуск staging и физические клиенты
 

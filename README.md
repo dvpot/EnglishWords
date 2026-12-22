@@ -32,6 +32,7 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 - `npm run validate:tgcloud` проверяет расположение модулей и разрешённые SDK/relative imports.
 - `npm run pilot:animation:004c:qa` проверяет B11 Runtime через in-memory SHA Review fixture на шести candidate files; fixture не является production Review и не открывает import gate.
 - `npm run task:004:mobile-qa` выполняет mobile-first Chromium preflight приложения.
+- `npm run staging:preflight -- --expected-app-id <id> --expected-head <git-sha> --expected-payload-sha256 <sha256>` офлайн сверяет staging CLI state и точный release payload. Команда не запускает Telegram Serverless CLI.
 
 `data/content/starter-v1.json` — единственный авторский каталог; `data/content/assets-v1.json` — manifest статических ресурсов. Серверная проекция генерируется из каталога и не поддерживается вручную. `data/catalog.json` — исторический fixture.
 
@@ -49,6 +50,7 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 - [Task 005 — staging и реальные Telegram-клиенты](codex/tasks/005-staging-and-telegram-clients.md)
 - [Подготовка staging и Telegram Device QA](docs/STAGING_AND_DEVICE_QA.md)
 - [Отчёт 005A — локальная подготовка](codex/reports/005a-staging-preflight.md)
+- [Отчёт 005B — локальный staging identity preflight](codex/reports/005b-staging-preflight.md)
 - [Контрольная точка 004A](codex/reports/004a-learning-modes-checkpoint.md)
 - [Технический план 004B/004C](codex/tasks/004b-004c-animation-plan.md)
 - [SHA Review schema 004C](codex/tasks/004c-b11-sha-review.schema.json)
@@ -65,8 +67,8 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 
 ## Актуальная контрольная точка Task 005
 
-Task 004 закрыт в локальном scope, PR #4 merged: `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`, Review ACCEPT exact HEAD `7dac66bdc98e88026dade64ec01eeb070b697032`, comment 7942157783. Владелец разрешил активацию Task 005 только локально. Активная ветка `task/005b-staging-identity`; задание `codex/tasks/005-staging-and-telegram-clients.md`. Следующий исполнитель Codex: 005A, локальная подготовка, официальная документация SDK/CLI, staging/rollback/QA plan, полный check и PR. Никаких внешних команд, удалённых изменений, Merge, Deploy или публикации без отдельного разрешения. Реальные Telegram QA и production privacy остаются gates.
+Task 004 закрыт и PR #4 merged в main коммитом `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`. Task 005A принят ([PR #5 comment 7947839487](https://github.com/dvpot/EnglishWords/pull/5#issuecomment-7947839487)) и merged в `main` коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. Активный этап — локальный 005B в ветке `task/005b-staging-identity`: CLI state/App ID/runtime/source/payload preflight и synthetic regression tests. Инструкция и результаты приведены в [плане staging](docs/STAGING_AND_DEVICE_QA.md) и [отчёте 005B](codex/reports/005b-staging-preflight.md).
 
-## Актуальная контрольная точка 005B
+Preflight не печатает token или App ID, требует полностью отсутствующий `TGCLOUD_TOKEN` и проверяет CLI state внутри чистого worktree. Перед будущим account-switch QA владелец подтверждает два test accounts; Main Mini App URL появится после отдельно разрешённого staging push и не блокирует локальную подготовку 005B.
 
-005A принят (PR #5 comment 7947839487) и объединён в main коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. 005B активен только для локальной подготовки staging Bot/App; удалённые операции явно не разрешены владельцем. Ветка `task/005b-staging-identity`. Codex готовит fail-closed локальный preflight, проверку отсутствия TGCLOUD_TOKEN и изоляции CLI state, owner checklist и тесты. Два тестовых аккаунта обязательны для account-switch QA. URL после первого push не является предварительным условием подготовки. Реальные identity, login/fetch, BotFather, push/migrate/run и публикация требуют отдельных разрешений. Эта контрольная точка заменяет прежние статусы 005A.
+Владелец разрешил необходимые GitHub fetch/push и PR. BotFather configuration, `tgcloud login/fetch/push/migrate/run`, webhook changes, Merge, Deploy и публикация в 005B запрещены. Каталог 150 ID, SRS v1, B11 media, schema и Task 003 storage/security guarantees не менялись.
