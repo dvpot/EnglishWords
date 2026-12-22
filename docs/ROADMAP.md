@@ -8,7 +8,7 @@
 | Task 002 — каталог и статические иллюстрации | Завершено и объединено; 150/150 карточек и assets приняты, B14 Review ACCEPT 9/9 | Нет |
 | Task 003 — Telegram Bot, Serverless API, SQLite и прогресс | Завершено и объединено (локальный scope) | Production QA отдельно |
 | Task 004 — учебные режимы и анимации | Локальный scope завершён; B11 ACCEPT 23/23, шесть вариантов импортированы и проверены; full check/release build пройдены | Task 005: физические Telegram WebView/device и production privacy/account-switch gates |
-| Task 005 — staging и реальные Telegram-клиенты | Проект спецификации подготовлен; задание не активировано | Подтвердить Bot/App ID, staging identity/plan и отдельно разрешить внешние действия |
+| Task 005 — staging и реальные Telegram-клиенты | Активно: 005A, локальная подготовка | Подтвердить Bot/App ID, staging identity/plan и отдельно разрешить внешние действия |
 
 Task 002 объединён в `main` коммитом `68f8987bc55afb69ad9b475723bb6d839cd4f3ed`. Итоговый B14 post-import Review — ACCEPT 9/9 на import HEAD `075b1e635ea6616801106b319cd6d914631989af`, [PR #2 comment 7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814). Полный scope и критерии зафиксированы в [отчёте закрытия](../codex/reports/002-final-closure.md).
 
@@ -27,7 +27,7 @@ Task 003 закрыт в локальном scope и PR #3 merged (`77701e3a230b
 
 ## Task 004 — локальный scope завершён
 
-Task 004 завершён в локальном scope ветки `task/004-learning-modes`, PR #4 остаётся открытым. B11 независимый Review — ACCEPT 23/23 SHA ([comment 7940543018](https://github.com/dvpot/EnglishWords/pull/4#issuecomment-7940543018)); [record](../codex/reviews/004c-b11-animated-webp-sha-review.json) закреплён за implementation `reviewedHead` `99dba5aa714364d5d52848f1faa89fe674db2535` и добавлен commit `27dee6da6e5a02cf9239ffafe1f261b09bbd6926`. Итоговый importer создал manifest и шесть production WebP, после чего SHA и payload validation прошли. Полная спецификация этапов Task 004 сохранена в [задании](../codex/tasks/004-learning-modes.md).
+Task 004 завершён в локальном scope ветки `task/004-learning-modes`, PR #4 объединён в main. B11 независимый Review — ACCEPT 23/23 SHA ([comment 7940543018](https://github.com/dvpot/EnglishWords/pull/4#issuecomment-7940543018)); [record](../codex/reviews/004c-b11-animated-webp-sha-review.json) закреплён за implementation `reviewedHead` `99dba5aa714364d5d52848f1faa89fe674db2535` и добавлен commit `27dee6da6e5a02cf9239ffafe1f261b09bbd6926`. Итоговый importer создал manifest и шесть production WebP, после чего SHA и payload validation прошли. Полная спецификация этапов Task 004 сохранена в [задании](../codex/tasks/004-learning-modes.md).
 
 ### 004A — учебные режимы и Review corrections
 
@@ -50,3 +50,7 @@ Release gate в `scripts/release-content-validation.mjs` получает manife
 Chromium preflight прошёл все 48 сочетаний шести portrait/landscape viewports × DPR 1–4 × light/dark system color-scheme preference; горизонтального overflow нет. Также проверены скрытый ответ до reveal, доступность 44 px controls, короткий viewport и медленный stale scene request. Light/dark preference не является dark theme. Подробности — в [отчёте 004D](../codex/reports/004d-mobile-preflight.md). Отдельно остаются физические safe-area insets, native keyboard, Telegram WebView/device и production privacy/account-switch QA.
 
 Результаты import, полного check, release validation и локальной production payload build зафиксированы в [финальной контрольной точке Task 004](../codex/reports/004-final-checkpoint.md). Physical Telegram/WebView, safe-area, keyboard, production privacy и account-switch QA вынесены в [проект спецификации Task 005](../codex/tasks/005-staging-and-telegram-clients.md). Remote migration, `tgcloud push`, `tgcloud run`, webhook changes, Release, Deploy и Telegram publication выполняются только после отдельного разрешения владельца.
+
+## Актуальная контрольная точка Task 005
+
+Task 004 закрыт в локальном scope, PR #4 merged: `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`, Review ACCEPT exact HEAD `7dac66bdc98e88026dade64ec01eeb070b697032`, comment 7942157783. Владелец разрешил активацию Task 005 только локально. Активная ветка `task/005-staging-and-telegram-clients`; задание `codex/tasks/005-staging-and-telegram-clients.md`. Следующий исполнитель Codex: 005A, локальная подготовка, официальная документация SDK/CLI, staging/rollback/QA plan, полный check и PR. Никаких внешних команд, удалённых изменений, Merge, Deploy или публикации без отдельного разрешения. Реальные Telegram QA и production privacy остаются gates.
