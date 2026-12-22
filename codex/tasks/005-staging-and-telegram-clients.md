@@ -1,6 +1,6 @@
 # Спецификация Task 005 — staging и реальные Telegram-клиенты
 
-**Статус:** АКТИВНО — только 005A, локальная подготовка. Владелец разрешил Merge PR #4, закрытие Task 004 и активацию Task 005 в локальном объёме. База: `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`. Review: PR #4 comment 7942157783. Внешние операции не разрешены.
+**Статус:** 005A закрыт; 005B АКТИВНО — локальная подготовка staging identity. База `9785d1ec8f6175ca57ed977f8021d15152db2fc4`, Review PR #5 comment 7947839487. Владелец запретил удалённые операции.
 
 ## Цель
 
@@ -80,3 +80,7 @@
 - Изменение production webhook, Release, Deploy и Telegram publication.
 - Изменение schema/API/SRS, курса на 150 IDs или принятого B11 media без отдельного задания.
 - Сбор пользовательской аналитики, retention telemetry или личных данных.
+
+## Контрольная точка 005B — локальная подготовка
+
+Подготовить минимальный owner checklist для отдельного staging bot/app и локальный fail-closed preflight без сети: проверить отсутствие унаследованного TGCLOUD_TOKEN (включая пустое заданное значение), изолированный checkout/CLI state, ожидаемый App ID, закреплённые Node/npm, exact source HEAD и release digest. Не читать или выводить секреты; не создавать credentials. Проверить поведение CLI precedence по локальному исходному коду/официальному контракту. Тестировать только синтетические fixtures. Не считать локальный guard подтверждением remote identity. Разделить параметры, доступные до первого push, и URL, который появится после него. Два тестовых аккаунта обязательны для account-switch acceptance; отсутствие означает BLOCKED. Подготовить короткую инструкцию владельцу и отдельный запрос разрешения на login/fetch после подтверждения identity. Никаких BotFather действий, login/fetch/push/migrate/run, webhook, Bot API, Deploy или публикации. Полный check, release validation/build, PR и независимый Review.
