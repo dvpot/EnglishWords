@@ -51,6 +51,7 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 - [Подготовка staging и Telegram Device QA](docs/STAGING_AND_DEVICE_QA.md)
 - [Отчёт 005A — локальная подготовка](codex/reports/005a-staging-preflight.md)
 - [Отчёт 005B — локальный staging identity preflight](codex/reports/005b-staging-preflight.md)
+- [Отчёт 005B — staging worktree и локальные release gates](codex/reports/005b-staging-worktree.md)
 - [Контрольная точка 004A](codex/reports/004a-learning-modes-checkpoint.md)
 - [Технический план 004B/004C](codex/tasks/004b-004c-animation-plan.md)
 - [SHA Review schema 004C](codex/tasks/004c-b11-sha-review.schema.json)
@@ -75,4 +76,4 @@ Preflight немедленно завершается при наличии `TGC
 
 ## Актуальная контрольная точка — подготовка staging identity
 
-Локальный 005B принят (PR #6 comment 7950547160, exact HEAD `f94bc8cf156771c0fdbe4f33fb1e010e2b67c704`) и объединён в main коммитом `037e446b17a9988dead39440a1abc7f3d8c6f912`. Владелец разрешил подготовку реального staging Bot/App, но не удалённые операции. Рабочая ветка `task/005b-staging-setup`. Следующий шаг: владелец подтверждает наличие отдельного staging bot/app либо отдельно разрешает его создание; фиксирует identity приватно, без токенов в чате/Git. Codex может подготовить локальный worktree на принятом merge commit, закреплённые Node/npm, npm ci, check и release build, без credentials и без Telegram CLI. Полный identity preflight остаётся BLOCKED до отдельного разрешения login и появления credentials. Два тестовых аккаунта обязательны, отсутствие второго означает BLOCKED. Login/fetch/push/migrate/run, BotFather configuration, webhook, Deploy и publication не разрешены. Эта контрольная точка заменяет предыдущие статусы.
+Локальный 005B принят (PR #6 comment 7950547160, exact HEAD `f94bc8cf156771c0fdbe4f33fb1e010e2b67c704`) и объединён в main коммитом `037e446b17a9988dead39440a1abc7f3d8c6f912`. Отдельный staging worktree на этом commit подготовлен; `npm ci`, `npm run check`, `npm run validate:release` и `npm run build:release` прошли под Node.js 26.15.1/npm 11.21.3. Подробности и SHA payload: [отчёт 005B](codex/reports/005b-staging-worktree.md). CLI state, credentials и App ID отсутствуют, поэтому настоящий identity preflight пока BLOCKED. Владелец должен приватно подтвердить App ID и изоляцию staging от production; перед account-switch нужны два test accounts. Login/fetch/push/migrate/run, BotFather configuration, webhook, Deploy, publication и Merge не разрешены.

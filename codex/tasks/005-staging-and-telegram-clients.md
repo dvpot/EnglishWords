@@ -1,6 +1,6 @@
 # Спецификация Task 005 — staging и реальные Telegram-клиенты
 
-**Статус:** локальный 005B закрыт; подготовка реальной staging identity активна, внешние операции запрещены.
+**Статус:** локальный 005B и подготовка staging worktree завершены; проверки и payload описаны в [отчёте](../reports/005b-staging-worktree.md). Проверка удалённой identity и все внешние Telegram операции остаются заблокированы.
 
 ## Цель
 
@@ -94,4 +94,4 @@
 
 ## Визуальная проверка BotFather — 22.12.2026
 
-Владелец выбрал существующий bot. По предоставленным скриншотам Serverless включён, CLI Access доступен, активных handlers, endpoints, tasks, library files и deployed Mini App files нет; webhook In sync, schema — пустой шаблон, database In sync. Это визуальная проверка, не подтверждение отсутствия исторических данных или удалённой identity. Реальные идентификаторы и credentials не сохраняются в репозитории. Push CI #384 на e10d6223b484391005d1b9ed34b9dd18ecdf0898 успешен. Отчёт Codex о локальном staging worktree пока отсутствует. Следующий шаг — завершить ранее заданную локальную подготовку на merge commit 037e446b17a9988dead39440a1abc7f3d8c6f912. Удалённые Telegram операции по-прежнему запрещены. Перед login/fetch подтвердить отсутствие production пользователей и ожидаемый App ID приватно; запросить отдельное разрешение.
+Владелец выбрал существующий bot. По предоставленным скриншотам Serverless включён, CLI Access доступен, активных handlers, endpoints, tasks, library files и deployed Mini App files нет; webhook In sync, schema — пустой шаблон, database In sync. Это визуальная проверка, не подтверждение отсутствия исторических данных, production use или удалённой identity. Локальный staging worktree подготовлен на merge commit `037e446b17a9988dead39440a1abc7f3d8c6f912`; проверки и SHA payload приведены в [отчёте](../reports/005b-staging-worktree.md). Реальные идентификаторы и credentials не сохранены. Перед login/fetch приватно сверить App ID и подтвердить staging isolation; каждое удалённое действие требует отдельного разрешения.
