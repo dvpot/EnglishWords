@@ -1,6 +1,6 @@
 # Спецификация Task 005 — staging и реальные Telegram-клиенты
 
-**Статус:** локальный 005B и подготовка staging worktree завершены; проверки и payload описаны в [отчёте](../reports/005b-staging-worktree.md). Проверка удалённой identity и все внешние Telegram операции остаются заблокированы.
+**Статус:** локальный 005B и read-only staging identity preflight пройдены; удалённый code state пуст. Итоги и план будущего push/migration: [отчёт 005B](../reports/005b-staging-connect.md). Push, migrate, run и Telegram configuration не разрешены.
 
 ## Цель
 
@@ -98,4 +98,4 @@
 
 ## Актуальная контрольная точка — 005B подключение staging
 
-PR #7 принят и объединён в main коммитом `b8bd89eebfbd37488818f30b7ab2f2c5e611589a`. Владелец подтвердил отсутствие действующих пользователей у выбранного staging bot. Разрешены только tgcloud login, fetch, status, diff и локальный staging preflight. Push, migrate, run, Deploy, webhook changes, BotFather configuration и публикация запрещены. Рабочая ветка `task/005b-staging-connect`. Сохранить существующий проверенный staging worktree на source HEAD 037e446b17a9988dead39440a1abc7f3d8c6f912 (PR7 меняет только документацию/CI). Перед login владелец приватно сверяет ожидаемый App ID с CLI Access выбранного bot, вводит токен интерактивно локально; не передавать секрет в чат, аргументы, логи или Git. Проверить отсутствие TGCLOUD_TOKEN и чужого CLI state. После login выполнить локальный preflight с ожидаемым App ID, source HEAD и принятым payload digest; только после PASS выполнить fetch и status/diff. При несовпадении identity, неожиданных remote modules/schema/files, ошибке или неоднозначности остановиться. Сохранить санитизированный отчёт, без токенов, реальных ID или приватных данных. Fetch не доказывает отсутствие исторических DB records. Два тестовых аккаунта обязательны до account-switch acceptance. Эта контрольная точка заменяет предыдущие запреты на login/fetch только в явно разрешённом объёме.
+PR #7 принят и объединён в main коммитом `b8bd89eebfbd37488818f30b7ab2f2c5e611589a`. Владелец подтвердил отсутствие действующих пользователей у выбранного staging bot. Ветка `task/005b-staging-connect`; source worktree остаётся на `037e446b17a9988dead39440a1abc7f3d8c6f912`. После приватной сверки App ID локальный preflight прошёл, fetch/status/diff показали revision 0, пустые remote modules/schema/schedules/Mini App Files и webhook in sync. Локально к будущему push подготовлены 13 modules и 162 static files; план migration — в [санитизированном отчёте](../reports/005b-staging-connect.md). Credentials и App ID в Git не сохраняются. SQLite rows не проверялись. Push, migrate, run, Deploy, webhook changes, BotFather configuration, Merge и публикация запрещены.
