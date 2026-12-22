@@ -32,3 +32,7 @@ Task 004 закрыт и PR #4 merged в `main` коммитом `24c3153fbe3bfa
 Владелец разрешил необходимые GitHub fetch/push и создание PR для этой работы. Внешние Telegram/Serverless действия остаются запрещены: BotFather configuration, `tgcloud login/fetch/push/migrate/run`, webhook changes, Merge, Deploy и публикация. Реальные credentials и Bot/App identity в 005B не добавлять. Два test accounts обязательны перед будущим account-switch QA; Main Mini App URL после разрешённого staging push не нужен для локального 005B.
 
 Подробные статусы: [ROADMAP](docs/ROADMAP.md), [WORKFLOW](docs/WORKFLOW.md), [архитектура](docs/ARCHITECTURE.md), [Task 004](codex/tasks/004-learning-modes.md) и [Task 005](codex/tasks/005-staging-and-telegram-clients.md).
+
+## Актуальная контрольная точка — подготовка staging identity
+
+Локальный 005B принят (PR #6 comment 7950547160, exact HEAD `f94bc8cf156771c0fdbe4f33fb1e010e2b67c704`) и объединён в main коммитом `037e446b17a9988dead39440a1abc7f3d8c6f912`. Отдельный staging worktree на этом commit подготовлен; `npm ci`, `npm run check`, `npm run validate:release` и `npm run build:release` прошли под Node.js 26.15.1/npm 11.21.3. Подробности и SHA payload: [отчёт 005B](codex/reports/005b-staging-worktree.md). CLI state, credentials и App ID отсутствуют, поэтому настоящий identity preflight пока BLOCKED. Владелец должен приватно подтвердить App ID и изоляцию staging от production; перед account-switch нужны два test accounts. Login/fetch/push/migrate/run, BotFather configuration, webhook, Deploy, publication и Merge не разрешены.

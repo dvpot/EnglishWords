@@ -1,6 +1,6 @@
 # Спецификация Task 005 — staging и реальные Telegram-клиенты
 
-**Статус:** 005A принят независимым Review ([PR #5 comment 7947839487](https://github.com/dvpot/EnglishWords/pull/5#issuecomment-7947839487)) и merged в `main` коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. Локальный этап 005B АКТИВЕН в ветке `task/005b-staging-identity`. Владелец разрешил GitHub fetch/push и PR для этой ветки; BotFather configuration, Telegram Serverless CLI, Telegram staging, Merge, Deploy и публикация в 005B запрещены. Два test accounts обязательны для будущего account-switch QA; staging URL не требуется для локального 005B.
+**Статус:** локальный 005B и подготовка staging worktree завершены; проверки и payload описаны в [отчёте](../reports/005b-staging-worktree.md). Проверка удалённой identity и все внешние Telegram операции остаются заблокированы.
 
 ## Цель
 
@@ -87,3 +87,11 @@
 ## Контрольная точка 005B — локальная подготовка
 
 Подготовить минимальный owner checklist для отдельного staging bot/app и локальный fail-closed preflight без сети: при наличии TGCLOUD_TOKEN немедленно остановиться, проверить изолированный checkout/CLI state, expected App ID, закреплённые Node/npm, reviewed source HEAD и release digest. Принимать любой branch только при точном expected HEAD. Не читать или выводить секреты; не создавать credentials. Проверить поведение CLI precedence и JSON credential format по закреплённым исходникам CLI 0.3.0. Тестировать только синтетические fixtures. Не считать локальный guard подтверждением remote identity. Разделить параметры, доступные до первого push, и URL, который появится после него. Документировать запуск после merge из отдельного worktree на принятом commit без временной feature branch. Два тестовых аккаунта обязательны для account-switch acceptance; отсутствие означает BLOCKED. Подготовить короткую инструкцию владельцу и отдельный запрос разрешения на login/fetch после подтверждения identity. Никаких BotFather действий, login/fetch/push/migrate/run, webhook, Bot API, Deploy или публикации. Полный check, release validation/build, PR и независимый Review.
+
+## Актуальная контрольная точка — подготовка staging identity
+
+Локальный 005B принят (PR #6 comment 7950547160, exact HEAD `f94bc8cf156771c0fdbe4f33fb1e010e2b67c704`) и объединён в main коммитом `037e446b17a9988dead39440a1abc7f3d8c6f912`. Владелец разрешил подготовку реального staging Bot/App, но не удалённые операции. Рабочая ветка `task/005b-staging-setup`. Следующий шаг: владелец подтверждает наличие отдельного staging bot/app либо отдельно разрешает его создание; фиксирует identity приватно, без токенов в чате/Git. Codex может подготовить локальный worktree на принятом merge commit, закреплённые Node/npm, npm ci, check и release build, без credentials и без Telegram CLI. Полный identity preflight остаётся BLOCKED до отдельного разрешения login и появления credentials. Два тестовых аккаунта обязательны, отсутствие второго означает BLOCKED. Login/fetch/push/migrate/run, BotFather configuration, webhook, Deploy и publication не разрешены. Эта контрольная точка заменяет предыдущие статусы.
+
+## Визуальная проверка BotFather — 22.12.2026
+
+Владелец выбрал существующий bot. По предоставленным скриншотам Serverless включён, CLI Access доступен, активных handlers, endpoints, tasks, library files и deployed Mini App files нет; webhook In sync, schema — пустой шаблон, database In sync. Это визуальная проверка, не подтверждение отсутствия исторических данных, production use или удалённой identity. Локальный staging worktree подготовлен на merge commit `037e446b17a9988dead39440a1abc7f3d8c6f912`; проверки и SHA payload приведены в [отчёте](../reports/005b-staging-worktree.md). Реальные идентификаторы и credentials не сохранены. Перед login/fetch приватно сверить App ID и подтвердить staging isolation; каждое удалённое действие требует отдельного разрешения.

@@ -51,6 +51,7 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 - [Подготовка staging и Telegram Device QA](docs/STAGING_AND_DEVICE_QA.md)
 - [Отчёт 005A — локальная подготовка](codex/reports/005a-staging-preflight.md)
 - [Отчёт 005B — локальный staging identity preflight](codex/reports/005b-staging-preflight.md)
+- [Отчёт 005B — staging worktree и локальные release gates](codex/reports/005b-staging-worktree.md)
 - [Контрольная точка 004A](codex/reports/004a-learning-modes-checkpoint.md)
 - [Технический план 004B/004C](codex/tasks/004b-004c-animation-plan.md)
 - [SHA Review schema 004C](codex/tasks/004c-b11-sha-review.schema.json)
@@ -72,3 +73,7 @@ Task 004 закрыт и PR #4 merged в main коммитом `24c3153fbe3bfa4d
 Preflight немедленно завершается при наличии `TGCLOUD_TOKEN`, не читая credentials и не запуская subprocess. Он не печатает token или App ID и проверяет credentials как owner-only файл текущего пользователя без symlink/hardlink. После merge владелец создаёт отдельный worktree на принятом commit, устанавливает только staging CLI state и передаёт ожидаемые App ID, source HEAD и payload SHA. Перед будущим account-switch QA владелец подтверждает два test accounts; Main Mini App URL появится после отдельно разрешённого staging push и не блокирует локальную подготовку 005B.
 
 Владелец разрешил необходимые GitHub fetch/push и PR. BotFather configuration, `tgcloud login/fetch/push/migrate/run`, webhook changes, Merge, Deploy и публикация в 005B запрещены. Каталог 150 ID, SRS v1, B11 media, schema и Task 003 storage/security guarantees не менялись.
+
+## Актуальная контрольная точка — подготовка staging identity
+
+Локальный 005B принят (PR #6 comment 7950547160, exact HEAD `f94bc8cf156771c0fdbe4f33fb1e010e2b67c704`) и объединён в main коммитом `037e446b17a9988dead39440a1abc7f3d8c6f912`. Отдельный staging worktree на этом commit подготовлен; `npm ci`, `npm run check`, `npm run validate:release` и `npm run build:release` прошли под Node.js 26.15.1/npm 11.21.3. Подробности и SHA payload: [отчёт 005B](codex/reports/005b-staging-worktree.md). CLI state, credentials и App ID отсутствуют, поэтому настоящий identity preflight пока BLOCKED. Владелец должен приватно подтвердить App ID и изоляцию staging от production; перед account-switch нужны два test accounts. Login/fetch/push/migrate/run, BotFather configuration, webhook, Deploy, publication и Merge не разрешены.
