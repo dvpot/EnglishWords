@@ -113,17 +113,23 @@ try {
     'attribution should provide the complete CMUdict license in the Mini App payload');
   assert.equal(await attribution.locator('a[href*="wiktionary.org"], a[href*="dictionary.cambridge.org"], a[href*="cmudict-ipa-candidate-v1.json"]').count(), 0,
     'attribution should not expose historical source sets or the pre-acceptance candidate');
-  assert.equal(await page.locator('#wordText').textContent(), 'apple', 'seeded selection should start on the approved image fixture');
-  await page.locator('#imageArea img').waitFor();
-  assert.deepEqual(await page.locator('#imageArea img').evaluate((image) => ({
+  assert.equal(await page.locator('#wordText').textContent(), '', 'the English answer should be absent in the initial RU→EN prompt');
+  assert.equal(await page.locator('#translationText').textContent(), appleEntry.meaning.ru, 'the Russian prompt should be visible');
+  assert.equal(await page.locator('#imageArea').isVisible(), false, 'the approved image must stay hidden before reveal');
+  assert.equal(imageRequests.some((url) => url.includes(`${appleId}.webp`)), false, 'the answer image must not load before reveal');
+  await page.locator('#showAnswerBtn').focus();
+  await page.keyboard.press('Enter');
+  assert.equal(await page.locator('#wordText').textContent(), 'apple', 'revealing should display the English answer');
+  const approvedImage = page.locator('#imageArea img');
+  await approvedImage.waitFor();
+  await approvedImage.evaluate((image) => image.decode());
+  assert.deepEqual(await approvedImage.evaluate((image) => ({
     complete: image.complete,
     width: image.naturalWidth,
     height: image.naturalHeight,
   })), { complete: true, width: 512, height: 512 }, 'approved WebP should decode and render in Chromium');
   assert.match(await page.locator('#exampleRu').textContent(), /[А-Яа-яЁё]/, 'Russian example should render');
 
-  await page.locator('#wordField').focus();
-  await page.keyboard.press('Enter');
   assert.equal(await page.locator('#wordField').getAttribute('aria-expanded'), 'true', 'Enter should reveal the card');
   assert.ok((await page.locator('#wordText').getAttribute('class')).includes('visible'));
   assert.ok((await page.locator('#exampleEn').getAttribute('class')).includes('visible'));
@@ -134,18 +140,22 @@ try {
 
   await page.locator('#rememberedBtn').click();
   await page.locator('#nextBtn').click();
-  assert.equal(await page.locator('#wordText').textContent(), 'book');
-  assert.equal(await page.locator('#imageArea .image-placeholder').textContent(), 'Иллюстрация готовится');
-  assert.equal(await page.locator('#imageArea img').count(), 0, 'planned asset should stay a placeholder');
+  assert.equal(await page.locator('#wordText').textContent(), '');
+  assert.equal(await page.locator('#translationText').textContent(), bookEntry.meaning.ru);
+  assert.equal(await page.locator('#imageArea').isVisible(), false);
+  assert.equal(await page.locator('#imageArea img').count(), 0, 'planned asset should stay absent before reveal');
   assert.equal(imageRequests.some((url) => url.includes(`${bookId}.webp`)), false, 'planned image must not be requested');
-  await page.locator('#wordField').focus();
+  await page.locator('#showAnswerBtn').focus();
   await page.keyboard.press('Space');
   assert.equal(await page.locator('#wordField').getAttribute('aria-expanded'), 'true', 'Space should reveal the card');
+  assert.equal(await page.locator('#imageArea .image-placeholder').textContent(), 'Иллюстрация готовится');
   assert.equal(await page.locator('#transText').textContent(), bookEntry.pronunciation.ipa, 'accepted cards should display their reviewed IPA');
 
   await page.locator('#rememberedBtn').click();
   await page.locator('#nextBtn').click();
-  assert.equal(await page.locator('#wordText').textContent(), 'run');
+  assert.equal(await page.locator('#wordText').textContent(), '');
+  assert.equal(await page.locator('#translationText').textContent(), runEntry.meaning.ru);
+  await page.locator('#showAnswerBtn').click();
   await page.locator('#imageArea .image-placeholder').waitFor();
   assert.equal(await page.locator('#imageArea img').count(), 0, 'failed approved image should fall back to the placeholder');
   assert.ok(imageRequests.some((url) => url.includes(`${runId}.webp`)), 'approved image failure scenario should make one request');
@@ -166,18 +176,18 @@ try {
   });
   await stalePage.addInitScript(() => { Math.random = () => 0; });
   await stalePage.goto(previewUrl, { waitUntil: 'domcontentloaded' });
+  await stalePage.locator('#showAnswerBtn').click();
   await staleRequestSeen;
   assert.equal(await stalePage.locator('#username').textContent(), 'Привет!', 'browser-only context should use the fallback greeting');
   await stalePage.locator('#imageArea img').evaluate((image) => { window.__staleImage = image; });
-  await stalePage.locator('#wordField').click();
   await stalePage.locator('#rememberedBtn').click();
   await stalePage.locator('#nextBtn').click();
-  assert.equal(await stalePage.locator('#wordText').textContent(), 'book');
+  assert.equal(await stalePage.locator('#translationText').textContent(), bookEntry.meaning.ru);
   await stalePage.evaluate(() => window.__staleImage.dispatchEvent(new Event('error')));
-  assert.equal(await stalePage.locator('#imageArea .image-placeholder').count(), 1, 'stale error callback must not replace the current card visual');
+  assert.equal(await stalePage.locator('#imageArea').isVisible(), false, 'stale error callback must not reveal or replace the current card visual');
   releaseStaleRequest();
   await delay(200);
-  assert.equal(await stalePage.locator('#wordText').textContent(), 'book');
+  assert.equal(await stalePage.locator('#translationText').textContent(), bookEntry.meaning.ru);
   assert.equal(await stalePage.locator('#imageArea img').count(), 0);
   await stalePage.close();
 

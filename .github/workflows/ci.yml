@@ -4,7 +4,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, redesign/serverless-foundation, task/002-content-production, task/003-telegram-progress]
+    branches: [main, redesign/serverless-foundation, task/002-content-production, task/003-telegram-progress, task/004-learning-modes]
 
 permissions:
   contents: read

@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <title>English Words</title>
 
   <link rel="stylesheet" href="./src/styles.css">
@@ -25,42 +25,88 @@
         <p id="progressStatus" class="progress-status" role="status" aria-live="polite"></p>
         <p id="privacyNotice" class="privacy-notice" role="note"></p>
 
-        <div id="imageArea" class="image-area" aria-live="polite">
-          <div class="image-placeholder">Иллюстрация готовится</div>
-        </div>
+        <nav class="mode-switch" aria-label="Режим обучения">
+          <button id="modeEnRu" class="mode-button" type="button" aria-pressed="false">EN → RU</button>
+          <button id="modeRuEn" class="mode-button" type="button" aria-pressed="true">RU → EN</button>
+          <button id="modeChoice" class="mode-button" type="button" aria-pressed="false">Выбор ответа</button>
+          <button id="modeListening" class="mode-button" type="button" aria-pressed="false">Аудирование</button>
+          <button id="modeSummary" class="mode-button" type="button" aria-pressed="false">Сводка</button>
+        </nav>
+        <label class="animation-preference" for="animationEnabled">
+          <input id="animationEnabled" type="checkbox" checked />
+          <span>Разрешить анимации</span>
+        </label>
 
-        <div class="center">
+        <div id="learningView">
+          <p id="queueStatus" class="queue-status" aria-live="polite"></p>
+          <div id="imageArea" class="image-area" hidden>
+            <div id="mediaFrame" class="media-frame">
+              <div id="imagePlaceholder" class="image-placeholder" role="img" aria-label="Иллюстрация загружается">Иллюстрация готовится</div>
+              <div id="animationOverlay" class="animation-overlay" aria-hidden="true" hidden></div>
+            </div>
+          </div>
+          <div id="animationControls" class="animation-controls" hidden>
+            <button id="animationStop" class="animation-control" type="button">Остановить анимацию</button>
+            <button id="animationReplay" class="animation-control" type="button">Повторить анимацию</button>
+            <p id="animationStatus" class="animation-status" role="status" aria-live="polite"></p>
+          </div>
 
-          <div id="wordField" class="field" role="button" tabindex="0" aria-expanded="false">
-            <div class="field-row">
-              <div class="word-col">
-                <p id="wordText" class="word-text">---</p>
-                <p id="transText" class="trans-text">---</p>
-                <p id="exampleEn" class="example-text example-en" aria-hidden="true"></p>
+          <div class="center">
+
+            <div id="wordField" class="field" role="button" tabindex="0" aria-expanded="false">
+              <div class="field-row">
+                <div class="word-col">
+                  <p id="wordText" class="word-text"></p>
+                  <p id="transText" class="trans-text" aria-hidden="true"></p>
+                  <p id="exampleEn" class="example-text example-en" aria-hidden="true"></p>
+                </div>
+
+                <button id="speakEN_small" class="tts-btn small" aria-label="Произнести английское слово" disabled>🔊</button>
               </div>
-
-              <button id="speakEN_small" class="tts-btn small" aria-label="Произнести английское слово" disabled>🔊</button>
             </div>
+
+            <div id="translationField" class="translation-field">
+              <div>
+                <p id="translationText" class="translation-text"></p>
+                <p id="exampleRu" class="example-text"></p>
+              </div>
+              <button id="speakRU_small" class="tts-btn small" aria-label="Произнести русский перевод">🔊</button>
+            </div>
+
           </div>
 
-          <div class="translation-field">
-            <div>
-              <p id="translationText" class="translation-text">---</p>
-              <p id="exampleRu" class="example-text"></p>
-            </div>
-            <button id="speakRU_small" class="tts-btn small" aria-label="Произнести русский перевод">🔊</button>
+          <div id="choiceArea" class="choice-area" hidden>
+            <p id="choicePrompt" class="choice-prompt"></p>
+            <button id="listeningButton" class="listening-button" type="button" hidden>Прослушать слово</button>
+            <p id="listeningNote" class="listening-note" hidden>Используется только локальный синтез en-US; удалённые голоса не запускаются. Это синтез, не запись носителя.</p>
+            <div id="choiceOptions" class="choice-options"></div>
+            <p id="choiceFeedback" class="choice-feedback" role="status" aria-live="polite"></p>
           </div>
 
+          <button id="showAnswerBtn" class="show-answer" type="button">Показать ответ</button>
+
+          <div id="ratingActions" class="rating-actions" hidden>
+            <p class="rating-hint">Правильность ответа не меняет интервал автоматически. Оцените, как вы вспомнили слово.</p>
+            <button id="rememberedBtn" class="rating-btn" type="button">Запомнил</button>
+            <button id="againBtn" class="rating-btn rating-btn--secondary" type="button">Повторить</button>
+          </div>
+          <button id="nextBtn" class="btn" type="button">Следующая карточка</button>
         </div>
 
-        <div id="ratingActions" class="rating-actions" hidden>
-          <button id="rememberedBtn" class="rating-btn" type="button">Запомнил</button>
-          <button id="againBtn" class="rating-btn rating-btn--secondary" type="button">Повторить</button>
-        </div>
+        <section id="summaryView" class="summary-view" aria-labelledby="summaryTitle" hidden>
+          <h2 id="summaryTitle">Сводка прогресса</h2>
+          <p id="summaryStatus" role="status" aria-live="polite"></p>
+          <dl class="summary-list">
+            <div><dt>Изучено</dt><dd id="summaryReviewed"></dd></div>
+            <div><dt>Новые карточки</dt><dd id="summaryNew"></dd></div>
+            <div><dt>Срочные повторы</dt><dd id="summaryDue"></dd></div>
+            <div><dt>Всего оценок</dt><dd id="summaryReviews"></dd></div>
+            <div><dt>Оценок «Повторить»</dt><dd id="summaryAgain"></dd></div>
+          </dl>
+        </section>
+
         <button id="deleteProgressBtn" class="delete-progress" type="button" hidden>Удалить прогресс</button>
       </div>
-
-      <button id="nextBtn" class="btn">Следующее слово</button>
 
       <details class="pronunciation-attribution" id="pronunciationAttribution">
         <summary>Источники произношения и лицензии</summary>

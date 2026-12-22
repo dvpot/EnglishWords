@@ -22,8 +22,20 @@
 
 Перед разрешённым внешним QA сверить Bot/App ID, целевую identity, runtime modules, `dist/`, pending migration и план отката. Не хранить credentials или пользовательские записи в Git. Не считать зелёный CI разрешением на Merge, Release, Deploy или Telegram publication.
 
-## Текущий статус
+## Исторический статус Task 003
 
-Task 001 и Task 002 завершены. PR #2 merged; 150/150 статических ресурсов приняты, B14 post-import Review — ACCEPT 9/9. Task 003 активен в `task/003-telegram-progress`; SRS v1 утверждён. PR #3 повторно проходит независимый Review после устранения R1–R3. Каждый новый commit требует полного локального `npm run check` и Push/PR CI на exact HEAD.
+Task 001 и Task 002 завершены. PR #2 merged; 150/150 статических ресурсов приняты, B14 post-import Review — ACCEPT 9/9. Task 003 закрыт в локальном scope и объединён в main коммитом `77701e3a230bf45bde86fdf2e4ff5a85dfae844f`; SRS v1 утверждён. Production privacy, account-switch и remote QA остаются отдельными gates.
 
-Runtime для принятых SVG `ew-0040`/`ew-0133` и схема/runtime/import Animated WebP `fast/slow` не входят в Task 003. Сохранять эти отдельные animation gates в ROADMAP.
+## Task 004 — локальный scope завершён
+
+Task 004 активен в `task/004-learning-modes`, PR #4. 004A Review CHANGES REQUIRED R1–R4 (comment 7920826886) исправлен: полный ответ раскрывается после выбора, summary защищена от stale response и обновляется после удаления, аудирование ограничено локальным en-US voice с async error/lifecycle handling, а реальные 150 карточек проверяются на 3,359 same-POS pairs и fallback.
+
+004B исправляет Review 7922572663: SVG runtime сверяет реальные poster bytes, проверяет persisted visibility/Telegram/page lifecycle перед activate/replay/mount, сохраняет явный Stop для той же карточки и даёт ручной Replay после возврата из reduced motion. Добавлена сохраняемая общая настройка «Разрешить анимации».
+
+Для 004C независимый B11 Review принят по 23/23 SHA ([comment 7940543018](https://github.com/dvpot/EnglishWords/pull/4#issuecomment-7940543018)). SHA-bound record закреплён за implementation `reviewedHead` `99dba5aa714364d5d52848f1faa89fe674db2535` и добавлен commit `27dee6da6e5a02cf9239ffafe1f261b09bbd6926`. Существующий importer создал production manifest и все шесть Animated WebP. SVG и WebP runtime отслеживают pending poster Blob URL как владельца: Stop, deactivation и Replay возвращают исходный `src` только если image всё ещё указывает на этот URL; stale decode не может отозвать или заменить URL нового Replay. Проверки R14 покрывают обе реализации. [Пакет B11](../codex/reviews/004c-b11-animated-webp-review-request.md) содержит candidate links, SHA и portable review bundle.
+
+Release gate реализован в `scripts/release-content-validation.mjs`. Vite передаёт optional Animated WebP manifest, SHA Review record и digest точных Review bytes; gate вызывает import-state validator, проверяет шесть production bytes и отклоняет partial/orphan state. Итоговая static payload validation повторяет binding Review SHA и проверку каждого output SHA. Без Review/manifest/output закрытый gate остаётся валидным. Исторически checksum-bound `scripts/content-validation.mjs` оставлен без изменений; его B14 SHA проходит прежний verifier.
+
+Mobile-first Chromium preflight прошёл 48 сочетаний viewport×DPR×system color-scheme preference: шесть viewports, DPR 1–4, light и dark. Light/dark — эмулированное системное предпочтение; приложение не заявляет полноценную dark theme. Проверены короткий viewport и медленный stale request. Результаты и границы указаны в [отчёте 004D](../codex/reports/004d-mobile-preflight.md). Chromium не заменяет физическое устройство/Telegram WebView QA.
+
+После импорта `npm run check` прошёл: 184/184 unit tests, validators, B11 Runtime, 48-case mobile Chromium и animation browser QA. `npm run validate:release` проверил 150 entries, 150 static assets, 2 SVG и 6 Animated WebP; `npm run build:release` создал и проверил локальный payload. `scripts/content-validation.mjs` сохранён byte-for-byte; его npm alias использует release-aware wrapper в draft mode. Task 004 завершён в локальном scope; физические Telegram WebView/device, safe-area, keyboard, production privacy и account-switch проверки описаны как будущий gate в [проекте Task 005](../codex/tasks/005-staging-and-telegram-clients.md). CI exact HEAD указан в [контрольной точке Task 004](../codex/reports/004-final-checkpoint.md). CI не разрешает Merge, migration, Release, Deploy или Telegram publication.

@@ -4,7 +4,6 @@ import { createHash } from 'node:crypto';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { approvedAssetPath, isCurrentImageRequest, pickEntry, toCard } from '../app/src/engine.js';
 import { initializeTelegram } from '../app/src/platform.js';
 import { CMUDICT_REVISION, CMUDICT_SHA256, rebuildCandidateIPA } from '../scripts/cmudict-ipa.mjs';
@@ -12,12 +11,14 @@ import { ipaNormalizationRules, normalizeIpa } from '../scripts/ipa-normalizatio
 import { inspectWebp, validateContent } from '../scripts/content-validation.mjs';
 import {
   approveFixtureEntries,
+  createStaticContentValidationRoot,
   decodedWebpFixtures,
   plannedContentFixture,
   writeFixtureAssets,
 } from './helpers/content-fixtures.mjs';
 
-const rootDir = fileURLToPath(new URL('..', import.meta.url));
+const rootDir = createStaticContentValidationRoot();
+test.after(() => rmSync(rootDir, { recursive: true, force: true }));
 const liveCatalog = JSON.parse(readFileSync(new URL('../data/content/starter-v1.json', import.meta.url), 'utf8'));
 const liveManifest = JSON.parse(readFileSync(new URL('../data/content/assets-v1.json', import.meta.url), 'utf8'));
 const livePronunciationEvidence = JSON.parse(readFileSync(new URL('../data/content/pronunciation-evidence-v2.json', import.meta.url), 'utf8'));

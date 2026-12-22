@@ -18,6 +18,13 @@ export function prepareProjectSandbox(root) {
   cpSync(join(sourceRoot, 'vite.config.js'), join(root, 'vite.config.js'));
   cpSync(join(sourceRoot, 'package.json'), join(root, 'package.json'));
   cpSync(join(sourceRoot, 'scripts/content-validation.mjs'), join(root, 'scripts/content-validation.mjs'));
+  writeFileSync(join(root, 'scripts/release-content-validation.mjs'), [
+    "import { validateContent } from './content-validation.mjs';",
+    'export async function validateContentWithAnimatedWebp(options) {',
+    '  return { ...await validateContent(options), approvedAnimatedWebpCount: 0 };',
+    '}',
+    '',
+  ].join('\n'));
   cpSync(join(sourceRoot, 'scripts/cmudict-ipa.mjs'), join(root, 'scripts/cmudict-ipa.mjs'));
   cpSync(join(sourceRoot, 'scripts/cmudict-evidence.mjs'), join(root, 'scripts/cmudict-evidence.mjs'));
   cpSync(join(sourceRoot, 'scripts/ipa-normalization.mjs'), join(root, 'scripts/ipa-normalization.mjs'));

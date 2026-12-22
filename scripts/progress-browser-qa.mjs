@@ -168,16 +168,16 @@ try {
   await page.goto(baseUrl, { waitUntil: 'networkidle' });
 
   await page.locator('#rememberedBtn').waitFor({ state: 'hidden' });
-  await page.locator('#wordField').click();
+  await page.locator('#showAnswerBtn').click();
   await page.locator('#rememberedBtn').waitFor({ state: 'visible' });
   await page.locator('#rememberedBtn').click();
   assert.match(await page.locator('#progressStatus').textContent(), /синхронизирована/i);
   assert.equal(await page.locator('#nextBtn').isEnabled(), true);
   await page.locator('#nextBtn').click();
-  await page.waitForFunction((lemma) => document.querySelector('#wordText')?.textContent === lemma, sourceCatalog.entries[1].lemma);
+  await page.waitForFunction((meaning) => document.querySelector('#translationText')?.textContent === meaning, sourceCatalog.entries[1].meaning.ru);
 
   await page.evaluate(() => window.__progressMock.setConflict());
-  await page.locator('#wordField').click();
+  await page.locator('#showAnswerBtn').click();
   await page.locator('#againBtn').click();
   assert.match(await page.locator('#progressStatus').textContent(), /другом устройстве/i);
   assert.equal(await page.locator('#nextBtn').isEnabled(), true);
@@ -207,7 +207,7 @@ try {
   assert.match(await page.locator('#progressStatus').textContent(), /предыдущая очистка завершена.*новые записи сохранены/i);
   const deleteCalls = await page.evaluate(() => window.__progressMock.calls.filter((call) => call.name === 'deleteProgress'));
   assert.deepEqual(deleteCalls.map((call) => [call.input.expectedGeneration, call.input.retryCleanupOnly]), [[0, false], [0, true]]);
-  await page.waitForFunction((lemma) => document.querySelector('#wordText')?.textContent === lemma, sourceCatalog.entries[0].lemma);
+  await page.waitForFunction((meaning) => document.querySelector('#translationText')?.textContent === meaning, sourceCatalog.entries[0].meaning.ru);
 
   await page.evaluate(() => window.__progressMock.setDeleteResponseLostAfterAdvance());
   page.once('dialog', async (dialog) => { await dialog.accept(); });
@@ -228,7 +228,7 @@ try {
   ]);
 
   await page.evaluate(() => window.__progressMock.setFailure());
-  await page.locator('#wordField').click();
+  await page.locator('#showAnswerBtn').click();
   await page.locator('#rememberedBtn').click();
   assert.match(await page.locator('#progressStatus').textContent(), /изменения не записаны/i);
   assert.equal(await page.locator('#nextBtn').isEnabled(), false, 'failed writes must not be presented as completed progress');
@@ -249,13 +249,13 @@ try {
   await browserOnly.locator('#ratingActions').waitFor({ state: 'hidden' });
   assert.match(await browserOnly.locator('#progressStatus').textContent(), /локальный прогресс: изучено 0/i);
   assert.match(await browserOnly.locator('#privacyNotice').textContent(), /localStorage этого браузерного профиля/i);
-  await browserOnly.locator('#wordField').click();
+  await browserOnly.locator('#showAnswerBtn').click();
   await browserOnly.locator('#rememberedBtn').click();
   assert.match(await browserOnly.locator('#progressStatus').textContent(), /оценка сохранена локально/i);
   assert.equal(await browserOnly.evaluate(() => JSON.parse(localStorage.getItem('englishwords:progress:starter-v1')).entries['ew-0001'].reviewCount), 1);
   await browserOnly.reload({ waitUntil: 'networkidle' });
   assert.match(await browserOnly.locator('#progressStatus').textContent(), /локальный прогресс: изучено 1/i);
-  await browserOnly.waitForFunction((lemma) => document.querySelector('#wordText')?.textContent === lemma, sourceCatalog.entries[1].lemma);
+  await browserOnly.waitForFunction((meaning) => document.querySelector('#translationText')?.textContent === meaning, sourceCatalog.entries[1].meaning.ru);
 
   const isolatedBrowser = await browser.newPage({ viewport: { width: 390, height: 844 } });
   await isolatedBrowser.route('https://telegram.org/js/telegram-web-app.js', (route) => route.fulfill({ status: 200, body: '' }));

@@ -78,7 +78,23 @@ function buildRelease() {
     const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
     const animationManifestPath = resolve(root, 'data/content/animations-v1.json');
     const animationManifest = existsSync(animationManifestPath) ? JSON.parse(readFileSync(animationManifestPath, 'utf8')) : null;
-    const payload = validateStaticPayload(stage, manifest, animationManifest);
+    const animatedWebpManifestPath = resolve(root, 'data/content/animated-webp-v1.json');
+    const animatedWebpManifest = existsSync(animatedWebpManifestPath)
+      ? JSON.parse(readFileSync(animatedWebpManifestPath, 'utf8'))
+      : null;
+    const animatedWebpReviewPath = resolve(root, 'codex/reviews/004c-b11-animated-webp-sha-review.json');
+    const animatedWebpReviewBytes = existsSync(animatedWebpReviewPath)
+      ? readFileSync(animatedWebpReviewPath)
+      : null;
+    const animatedWebpReview = animatedWebpReviewBytes ? JSON.parse(animatedWebpReviewBytes.toString('utf8')) : null;
+    const payload = validateStaticPayload(
+      stage,
+      manifest,
+      animationManifest,
+      animatedWebpManifest,
+      animatedWebpReview,
+      animatedWebpReviewBytes,
+    );
     renameSync(stage, deployDir);
     console.log(`Release payload published locally after validation: ${payload.files.join(', ')}; SHA-256 ${payload.digest}.`);
   } catch (error) {

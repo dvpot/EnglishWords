@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "task": "Task 004C",
+  "status": "ACCEPT",
+  "reviewer": "ChatGPT",
+  "reviewedHead": "99dba5aa714364d5d52848f1faa89fe674db2535",
+  "candidateManifestPath": "assets/batches/B11/v1/animation/manifest.json",
+  "candidateManifestSha256": "b231473860e1abddd1f5186498c14e9614e83eeae3430cf480e37e19f4e49737",
+  "sceneConfigSha256": "6e129b082cc9e1b9cd88880e86a23bb5fa0b53bd6aa73b002fa966707930ab05",
+  "staticManifestSha256": "902706b826612dc17b912728687b2a990ec26b8b6726a877b0325ef1c6b443f1",
+  "entries": [
+    {
+      "candidateId": "ew-0117",
+      "posterSha256": "c6782ae05fa3cc58295ba9d4e2186838a845ba4502c8fcc692f46dfd806bdc95",
+      "sourceArtworkSha256": "e634ded78ce3926aebb3f078dce6463de83d0341c9a3bd9d40c9cbfc637d3f70",
+      "sourceFrameSha256s": [
+        "c231c6a271fc071363fbf19bc28003e6e2265999732b917c91b7e0155d9683a0",
+        "3075e7841f2d23451697e8cc87c3e5723e730f4e0b6834f1f5c30c0808908d0c",
+        "14562e5939847c3b7a89424e74145cd2d6dddaf8c2f439fe998bc17709a35d8f",
+        "d5d6c553c90d39de0a889205c6e819527bd5260ea4bdd2ea9f9d542876bc8221"
+      ],
+      "variantSha256s": [
+        "2c375b10724142fbf866a237b1b56c953ff43427b48042813a304af9394c668f",
+        "90e1107ab3be490b927c1539087efad6b9a99032707dbd6a5124f7a61e8cdefa",
+        "4c993f272375d0218c2f31ea9e2de8021b8affbdac7f7fd8892bd65b4183395b"
+      ]
+    },
+    {
+      "candidateId": "ew-0118",
+      "posterSha256": "59fcc4b48c6a6791acf39e2ea58d476a44b8f9a70836f57a682ed436d757593a",
+      "sourceArtworkSha256": "1740522aa0cf3b77f4bbe2dc7f50c5abc41b720e280a44fab4dd1ebbbc8ee0c8",
+      "sourceFrameSha256s": [
+        "26e0a5fab084ad0e66ec288d426bf0582ae59d60922f5e271eba514edc00d566",
+        "547efc9d2ffc7cb1c517844c7a0668b5296d0610a94db28b49228a84c9fbb2e0",
+        "40d2a06a13559774ef3f2e778d9a3ee8f7f879bc851f9f801e291275fe5d60b9",
+        "ff52bca64e2b25073cdeb2aea9791c18ec7ea4f91353a7e4f1e31c60a57512ad"
+      ],
+      "variantSha256s": [
+        "6a6651b99f1931be51f038586f92525e2acf2d41b40af433ebab9505f7c7ea48",
+        "d93304dc7b597d936d5ecadef54d2d0965a583ad128413de01c7dfa3e684c830",
+        "5dff99444d050f23c76dce6c5121136fbe73bf0eb4aba39fc0c02fc23b13bcec"
+      ]
+    }
+  ]
+}
