@@ -64,4 +64,4 @@ Mobile-first Chromium preflight прошёл по всем 48 сочетания
 
 ## Версии
 
-Разработка закреплена на Node.js 26.15.0 и npm 11.21.3. CLI `@tgcloud/cli` 0.3.0 и его SDK contract проверяются отдельно от Telegram Serverless runtime версии. Для платформы сохраняются локальный тест и GitHub Actions; реальный Bot/App ID и staging пока не подтверждены.
+Разработка закреплена на Node.js 26.15.1 и npm 11.21.3. CLI `@tgcloud/cli` 0.3.0 и его SDK contract проверяются отдельно от Telegram Serverless runtime версии. Node.js 26.15.1 — актуальный LTS security update на 22.12.2026. Локальная среда текущего исполнителя использует Node.js 24.24.0 и не соответствует `engines.node`; её проверки не заменяют запуск на закреплённой версии. Реальный Bot/App ID и staging пока не подтверждены.

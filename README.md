@@ -8,7 +8,7 @@ Task 002 завершён и объединён в `main` коммитом `68f8
 
 Task 003 закрыт в локальном scope и объединён в `main` коммитом `77701e3a230bf45bde86fdf2e4ff5a85dfae844f`; SRS v1 и гарантии Task 003 сохранены. `/start`, `/help`, Mini App endpoints, SQLite и browser-only прогресс не менялись в Task 004A. Реальные Telegram ID, приложение и база не подключались.
 
-Task 004 закрыт в локальном scope PR #4, ветка `task/004-learning-modes`. 004A Review R1–R4 исправлен: полный ответ раскрывается после quiz selection, summary защищена от устаревших запросов, аудирование использует только локальный en-US voice и учитывает async errors/lifecycle, а фактический каталог проверяется по всем 3,359 same-POS pairs. Девять неоднозначных пар исключены; `up`/ew-0149 и `down`/ew-0150 используют fallback с раскрытием в обоих направлениях.
+Task 004 закрыт в локальном scope и PR #4 объединён в main коммитом `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`. 004A Review R1–R4 исправлен: полный ответ раскрывается после quiz selection, summary защищена от устаревших запросов, аудирование использует только локальный en-US voice и учитывает async errors/lifecycle, а фактический каталог проверяется по всем 3,359 same-POS pairs. Девять неоднозначных пар исключены; `up`/ew-0149 и `down`/ew-0150 используют fallback с раскрытием в обоих направлениях.
 
 004B закрывает замечания Review 7922572663: lifecycle gate проверяется перед запуском, загрузкой и Replay; runtime подтверждает SHA фактически показанных poster bytes; общий выключатель анимаций сохраняется в localStorage; Stop сохраняется при рендере той же карточки; после снятия reduced motion доступен ручной Replay без autoplay. SHA и timing clock/three не менялись.
 
@@ -18,11 +18,11 @@ Release validation проверяет точные Review bytes и шесть и
 
 Mobile-first Chromium preflight прошёл все 48 комбинаций: шесть portrait/landscape viewports × DPR 1–4 × light/dark system color-scheme preference. Проверены полный reveal flow, отсутствие горизонтального overflow, answer privacy, controls, короткая высота и медленный устаревающий запрос. Dark preference не означает реализованную тёмную тему приложения. Матрица и ограничения описаны в [отчёте 004D](codex/reports/004d-mobile-preflight.md). Реальный Telegram WebView/device QA остаётся отдельным gate.
 
-Итоговые локальные проверки под Node.js 26.15.1: `npm run check` — PASS, 184/184 unit tests и все browser QA; `npm run validate:release` — PASS, 150 карточек, 150 статических ресурсов, 2 SVG и 6 SHA-bound Animated WebP; `npm run build:release` создал локальный проверенный payload. Физический Telegram/WebView, safe-area, keyboard, production privacy и account-switch QA вынесены в [проект спецификации Task 005](codex/tasks/005-staging-and-telegram-clients.md). Результаты — в [финальной контрольной точке 004](codex/reports/004-final-checkpoint.md).
+Итоговые локальные проверки под Node.js 26.15.1: `npm run check` — PASS, 184/184 unit tests и все browser QA; `npm run validate:release` — PASS, 150 карточек, 150 статических ресурсов, 2 SVG и 6 SHA-bound Animated WebP; `npm run build:release` создал локальный проверенный payload. Физический Telegram/WebView, safe-area, keyboard, production privacy и account-switch QA вынесены в активный [Task 005](codex/tasks/005-staging-and-telegram-clients.md), пока только в локальный scope. Конфигурация, rollback и Device QA описаны в [плане staging](docs/STAGING_AND_DEVICE_QA.md). Результаты Task 004 — в [финальной контрольной точке](codex/reports/004-final-checkpoint.md).
 
 ## Разработка
 
-Закреплённая среда: Node.js 26.15.0, npm 11.21.3, Vite 8.4.3, Ajv 8.20.0, `@tgcloud/cli` 0.3.0 и Playwright 1.66.0. Зависимости устанавливаются через `npm ci`; Chromium при необходимости — `npx playwright install chromium`.
+Закреплённая среда: Node.js 26.15.1, npm 11.21.3, Vite 8.4.3, Ajv 8.20.0, `@tgcloud/cli` 0.3.0 и Playwright 1.66.0. Зависимости устанавливаются через `npm ci`; Chromium при необходимости — `npx playwright install chromium`.
 
 - `npm run check` — полный набор тестов, контентных и runtime-проверок, сборочных и браузерных QA.
 - `npm run dev` и `npm run build` работают с черновым приложением; результат `build` — `dist-draft/`.
@@ -46,7 +46,9 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 - [Перенос данных](docs/DATA_MIGRATION.md)
 - [Task 003 — Telegram Bot, Serverless API, SQLite и прогресс](codex/tasks/003-telegram-progress.md)
 - [Task 004 — учебные режимы и анимации](codex/tasks/004-learning-modes.md)
-- [Проект спецификации Task 005 — staging и реальные Telegram-клиенты](codex/tasks/005-staging-and-telegram-clients.md)
+- [Task 005 — staging и реальные Telegram-клиенты](codex/tasks/005-staging-and-telegram-clients.md)
+- [Подготовка staging и Telegram Device QA](docs/STAGING_AND_DEVICE_QA.md)
+- [Отчёт 005A — локальная подготовка](codex/reports/005a-staging-preflight.md)
 - [Контрольная точка 004A](codex/reports/004a-learning-modes-checkpoint.md)
 - [Технический план 004B/004C](codex/tasks/004b-004c-animation-plan.md)
 - [SHA Review schema 004C](codex/tasks/004c-b11-sha-review.schema.json)

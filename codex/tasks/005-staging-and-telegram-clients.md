@@ -1,6 +1,6 @@
 # Спецификация Task 005 — staging и реальные Telegram-клиенты
 
-**Статус:** АКТИВНО — только 005A, локальная подготовка. Владелец разрешил Merge PR #4, закрытие Task 004 и активацию Task 005 в локальном объёме. База: 24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5. Review: PR #4 comment 7942157783. Внешние операции не разрешены.
+**Статус:** АКТИВНО — только 005A, локальная подготовка. Владелец разрешил Merge PR #4, закрытие Task 004 и активацию Task 005 в локальном объёме. База: `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`. Review: PR #4 comment 7942157783. Внешние операции не разрешены.
 
 ## Цель
 
@@ -8,7 +8,7 @@
 
 ## Условия перехода к внешним операциям
 
-До внешних операций владелец подтверждает в Task 005 review:
+До начала владелец подтверждает в Task 005 review:
 
 - Bot ID, bot username, Mini App/App ID, целевую Telegram organization и staging URL.
 - Staging-окружение и его отличия от production; удостовериться, что проверка не пишет в production DB и не меняет production webhook.
@@ -20,14 +20,16 @@
 
 Без подтверждённых Bot/App identity и изолированной staging среды запрещены внешние операции. Локальная подготовка не блокируется.
 
-## Предлагаемый scope
+## Scope
 
 ### 005A. Локальная подготовка и план preflight
 
 - Проверить актуальные официальные документы Telegram Serverless, SDK/CLI, поддерживаемые версии и семантику команд; указать ссылки, даты и подтверждённые ограничения. Не выполнять команды с удалённым доступом.
 - Проверить локальные конфигурации, release payload, migration files, тесты, секреты и отсутствие production identifiers по умолчанию. Подготовить безопасный шаблон staging без credentials, план rollback и матрицу QA с ожидаемыми результатами.
 - Подготовить пошаговую инструкцию владельцу по созданию/выбору изолированного staging Bot/App, минимальные недостающие параметры и отдельные запросы разрешений. Не запрашивать токены в чате или Git.
-- Выполнить npm run check, validate:release, build:release локально; зафиксировать точный HEAD, версии, digest и CI. Первый PR — 005A, независимый Review до любых внешних операций.
+- Выполнить `npm run check`, `npm run validate:release` и `npm run build:release` локально; зафиксировать точный HEAD, версии, digest и CI. Первый PR — 005A, независимый Review до любых внешних операций.
+
+Подробные staging настройки, rollback и Device QA находятся в [инструкции](../../docs/STAGING_AND_DEVICE_QA.md).
 
 ### 005B. Target identity и read-only preflight
 
@@ -50,6 +52,8 @@
 - Проверить privacy notice, реальные retention последствия и процедуру удаления staging test data до теста destructive actions.
 - После каждого прогона удалить или оставить тестовые записи согласно заранее утверждённому staging retention plan.
 
+### 005F. Итоговая приёмка staging
+
 ## Gates и порядок
 
 1. **Activation gate:** 005A разрешён владельцем. Для 005B–005F отдельно подтвердить identity, devices, accounts, staging isolation, retention, rollback и необходимые разрешения.
@@ -58,8 +62,6 @@
 4. **Schema gate:** если staging schema требует миграцию, сначала представить миграционный diff и rollback. Remote `tgcloud migrate` выполняется только по отдельному разрешению. Если migration не нужна, зафиксировать это без команды.
 5. **Telegram QA gate:** `tgcloud run`, webhook changes и любые Bot API calls выполняются только после отдельных разрешений и на подтверждённых staging accounts. Пройти физическую матрицу и проверить DB isolation.
 6. **Review/closure gate:** сохранить проверяемые результаты, точные device/Telegram versions, payload SHA, known gaps и cleanup outcome. Независимый Review принимает Task 005 отдельно.
-
-## 005F. Итоговая приёмка staging
 
 ## Критерии приёмки
 
