@@ -51,3 +51,7 @@ Preflight сначала требует полного отсутствия `TGC
 Два тестовых Telegram accounts обязательны перед будущим account-switch QA. Main Mini App URL появится только после отдельно разрешённого staging push и не является предварительным условием 005B. Владелец разрешил GitHub fetch/push и PR. BotFather configuration, `tgcloud login/fetch/push/migrate/run`, webhook changes, staging, Merge, Deploy и Telegram publication остаются запрещены.
 
 Проект закреплён на Node.js 26.15.1/npm 11.21.3; текущий локальный runtime Node.js 24.24.0 помечается как неподдерживаемый.
+
+## Актуальная контрольная точка — подготовка staging identity
+
+Локальный 005B принят (PR #6 comment 7950547160, exact HEAD `f94bc8cf156771c0fdbe4f33fb1e010e2b67c704`) и объединён в main коммитом `037e446b17a9988dead39440a1abc7f3d8c6f912`. Владелец разрешил подготовку реального staging Bot/App, но не удалённые операции. Рабочая ветка `task/005b-staging-setup`. Следующий шаг: владелец подтверждает наличие отдельного staging bot/app либо отдельно разрешает его создание; фиксирует identity приватно, без токенов в чате/Git. Codex может подготовить локальный worktree на принятом merge commit, закреплённые Node/npm, npm ci, check и release build, без credentials и без Telegram CLI. Полный identity preflight остаётся BLOCKED до отдельного разрешения login и появления credentials. Два тестовых аккаунта обязательны, отсутствие второго означает BLOCKED. Login/fetch/push/migrate/run, BotFather configuration, webhook, Deploy и publication не разрешены. Эта контрольная точка заменяет предыдущие статусы.
