@@ -1,10 +1,26 @@
 import { createHash } from 'node:crypto';
-import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { cpSync, copyFileSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join, relative, sep } from 'node:path';
 import { chromium } from 'playwright';
 import { fileURLToPath } from 'node:url';
 
 const sourceRoot = fileURLToPath(new URL('../../', import.meta.url));
+
+export function createStaticContentValidationRoot() {
+  const root = mkdtempSync(join(tmpdir(), 'englishwords-static-content-'));
+  const sourcePublic = join(sourceRoot, 'app/public');
+  cpSync(sourcePublic, join(root, 'app/public'), {
+    recursive: true,
+    filter(source) {
+      const relativePath = relative(sourcePublic, source).split(sep).join('/');
+      return relativePath !== 'assets/animations/webp'
+        && !relativePath.startsWith('assets/animations/webp/');
+    },
+  });
+  cpSync(join(sourceRoot, 'data/content'), join(root, 'data/content'), { recursive: true });
+  return root;
+}
 
 export function plannedContentFixture() {
   const catalog = JSON.parse(readFileSync(join(sourceRoot, 'data/content/starter-v1.json'), 'utf8'));

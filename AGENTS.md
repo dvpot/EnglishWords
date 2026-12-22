@@ -19,12 +19,10 @@
 - Task 003 закрыт и объединён в `main` коммитом `77701e3a230bf45bde86fdf2e4ff5a85dfae844f`; SRS v1 утверждён. Сохранять revision/generation CAS, cleanup-only retry, browser/Telegram isolation и privacy notice.
 - Без отдельного разрешения запрещены `tgcloud push`, удалённая `tgcloud migrate`, `tgcloud run`, webhook changes, Release, Deploy и Telegram publication.
 
-## Актуальная контрольная точка — Task 004
+## Task 004 — локальный scope завершён
 
-Task 004 активен в `task/004-learning-modes`, PR #4. Review 004A R1–R4 ([comment 7920826886](https://github.com/dvpot/EnglishWords/pull/4#issuecomment-7920826886)) исправлен. R14/R15 из [Review comment 7925036585](https://github.com/dvpot/EnglishWords/pull/4#issuecomment-7925036585) исправлены: poster Blob URL восстанавливаются по безопасному ownership при Stop/deactivation/Replay во время decode, а release validation проверяет Animated WebP import state, exact Review bytes и все production SHA.
+Task 004 реализован в `task/004-learning-modes`, PR #4 открыт. Review 004A R1–R4 и R14/R15 исправлены. Независимый B11 SHA-bound Review принят по 23/23 bindings ([comment 7940543018](https://github.com/dvpot/EnglishWords/pull/4#issuecomment-7940543018)); record commit `27dee6da6e5a02cf9239ffafe1f261b09bbd6926` закреплён за reviewed HEAD `99dba5aa714364d5d52848f1faa89fe674db2535`. Существующий importer создал manifest и все шесть fast/slow production variants.
 
-SVG и Animated WebP Runtime, production wiring за закрытым gate, candidate SHA validation и mobile-first Chromium QA реализованы. Все 48 viewport/DPR/system preference комбинаций прошли; B11 fast/slow и шесть production variants остаются вне production до независимого SHA-bound ACCEPT Review.
+`npm run check` прошёл (184/184 tests, browser QA и validators); `npm run validate:release` подтвердил 150 static assets, 2 SVG и 6 SHA-bound WebP; локальная `npm run build:release` прошла. SHA production files и результаты описаны в [финальной контрольной точке](codex/reports/004-final-checkpoint.md). `scripts/content-validation.mjs` сохранён с B14 SHA без изменений. Физические Telegram WebView/device, privacy/account-switch, safe-area и native keyboard проверки вынесены в [проект Task 005](codex/tasks/005-staging-and-telegram-clients.md), который пока не активирован. Каталог 150 ID, SRS v1 и Task 003 security guarantees не менять. Merge, remote migration, Release, Deploy и публикация требуют отдельного разрешения.
 
-Полный `npm run check` (184/184 unit tests и browser QA), `npm run validate:release` (150 entries, 150 static assets, 2 SVG, WebP gate closed) и итог Task 004 описаны в [финальной контрольной точке](codex/reports/004-final-checkpoint.md). Push/PR CI проверяется на exact HEAD после push. Каталог 150 ID, статические ресурсы, SRS v1 и Task 003 security guarantees не менять. Production privacy, account-switch и реальный Telegram QA остаются gates. Merge, remote migration, Release, Deploy и публикация требуют отдельного разрешения.
-
-Подробные статусы: [ROADMAP](docs/ROADMAP.md), [WORKFLOW](docs/WORKFLOW.md), [архитектура](docs/ARCHITECTURE.md) и [Task 004](codex/tasks/004-learning-modes.md).
+Подробные статусы: [ROADMAP](docs/ROADMAP.md), [WORKFLOW](docs/WORKFLOW.md), [архитектура](docs/ARCHITECTURE.md), [Task 004](codex/tasks/004-learning-modes.md) и [Task 005 draft](codex/tasks/005-staging-and-telegram-clients.md).

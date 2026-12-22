@@ -38,7 +38,7 @@
     "pilot:animation:v2:benchmark": "node scripts/animation-pilot-v2-benchmark.mjs",
     "pilot:animation:v2:qa": "node scripts/animation-pilot-v2-qa.mjs",
     "validate:animation-pilot": "node scripts/validate-animation-pilot.mjs",
-    "validate:content": "node scripts/content-validation.mjs --mode draft",
+    "validate:content": "node scripts/release-content-validation.mjs --mode draft",
     "validate:release": "node scripts/release-content-validation.mjs --mode release",
     "validate:server-catalog": "node scripts/generate-server-catalog.mjs --check",
     "validate:tgcloud": "node scripts/validate-tgcloud-modules.mjs",

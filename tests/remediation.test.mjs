@@ -1,10 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
+import { readFileSync, rmSync } from 'node:fs';
 import { validateContent } from '../scripts/content-validation.mjs';
+import { createStaticContentValidationRoot } from './helpers/content-fixtures.mjs';
 
-const rootDir = fileURLToPath(new URL('..', import.meta.url));
+const rootDir = createStaticContentValidationRoot();
+test.after(() => rmSync(rootDir, { recursive: true, force: true }));
 const catalog = JSON.parse(readFileSync(new URL('../data/content/starter-v1.json', import.meta.url), 'utf8'));
 const manifest = JSON.parse(readFileSync(new URL('../data/content/assets-v1.json', import.meta.url), 'utf8'));
 const activeEvidence = JSON.parse(readFileSync(new URL('../data/content/pronunciation-evidence-v2.json', import.meta.url), 'utf8'));

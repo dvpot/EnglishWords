@@ -1,6 +1,6 @@
 # Task 004C — пакет для SHA-bound Review Animated WebP B11
 
-**Статус:** подготовлен запрос независимого Review; решение `ACCEPT` отсутствует. Файл не является Review record по schema и не открывает import gate.
+**Статус:** независимый SHA-bound Review — `ACCEPT` 23/23 ([comment 7940543018](https://github.com/dvpot/EnglishWords/pull/4#issuecomment-7940543018)). Авторитетная [Review record](004c-b11-animated-webp-sha-review.json) закреплена за `reviewedHead` `99dba5aa714364d5d52848f1faa89fe674db2535` и добавлена commit `27dee6da6e5a02cf9239ffafe1f261b09bbd6926`. Этот Markdown остаётся описанием кандидатов и пакета, а не машинным Review record.
 
 Проверяемые кандидаты `fast` / `ew-0117` и `slow` / `ew-0118`:
 
@@ -17,7 +17,7 @@
 
 [Скачать пакет](004c-b11-final-review-bundle.zip) — шесть оригинальных Animated WebP, 24 декодированных display-frame PNG, шесть движущихся GIF-preview, два contact sheet и source context. Встроенный полный manifest содержит 23 исходные SHA-256 привязки и SHA всех материалов пакета; он закреплён за implementation HEAD `93a79edc79a7babc0abceedcc6acb1d495f54f31`. Для проверки самого архива: [SHA-256](004c-b11-final-review-bundle.zip.sha256).
 
-Пакет подготовлен для независимой визуальной приёмки. Он не является Review record, не содержит `ACCEPT` и не открывает production import gate.
+Пакет был подготовлен для независимой визуальной приёмки по запросу [comment 7926451201](https://github.com/dvpot/EnglishWords/pull/4#issuecomment-7926451201). Он не является Review record и не содержит решения; итог `ACCEPT` хранится отдельно в JSON record выше.
 
 ## SHA-256, необходимые для Review
 
@@ -52,7 +52,7 @@
 ## Gate
 
 - Review schema: [`004c-b11-sha-review.schema.json`](../tasks/004c-b11-sha-review.schema.json).
-- Для открытия importer нужен отдельный файл `codex/reviews/004c-b11-animated-webp-sha-review.json` с результатом `ACCEPT` и теми же SHA.
-- В текущей ветке Review record отсутствует. `data/content/animated-webp-v1.json` и production WebP output не создавались.
-- `app/src/animated-webp.js` подключён из production `main.js`, но resolver остаётся fail-closed до появления импортированного manifest и отдельного SHA-bound `ACCEPT` record.
-- Перед независимым Review зафиксировать PR head SHA; поле `reviewedHead` будущего record должно совпасть с проверенным head. Ссылки на движущиеся файлы остаются pinned на candidate commit выше.
+- Независимая SHA-256 проверка подтвердила 23/23 bindings; record содержит шесть candidate hashes и `reviewedHead` выше.
+- `npm run assets:import:animated-webp` выполнен через существующий importer. Созданы `data/content/animated-webp-v1.json` и шесть файлов в `app/public/assets/animations/webp/`.
+- `npm run validate:animated-webp-import` подтвердил `sha-bound-import-validated`, точный digest Review bytes и все шесть production SHA. Release validation и payload validation также прошли.
+- Runtime в production `main.js` по-прежнему fail-closed, если imported manifest или SHA-bound record отсутствует либо расходится. Ссылки на candidate bytes закреплены на commit выше.

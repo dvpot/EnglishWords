@@ -38,12 +38,13 @@ const expectedReview = {
   })),
 };
 
-test('Animated WebP import remains blocked without the separate SHA-bound ACCEPT Review', () => {
+test('Animated WebP import remains blocked without the separate SHA-bound ACCEPT Review', (t) => {
+  const root = makeValidationRoot(t);
   assert.throws(
-    () => createAnimatedWebpImportPlan({ root: new URL('..', import.meta.url).pathname }),
+    () => createAnimatedWebpImportPlan({ root }),
     /separate Task 004C SHA-bound ACCEPT Review is required/u,
   );
-  assert.deepEqual(validateAnimatedWebpImportState({ root: new URL('..', import.meta.url).pathname }), {
+  assert.deepEqual(validateAnimatedWebpImportState({ root }), {
     status: 'candidate-validated-import-gate-closed',
     sourceManifestSha256: sha256(sourceBytes),
     currentStaticManifestSha256: sha256(staticBytes),
@@ -101,6 +102,9 @@ function makeValidationRoot(t) {
   for (const directory of ['assets/batches/B11', 'assets/animation-pilot/v2', 'app/public', 'data/content', 'codex/reviews', 'codex/tasks']) {
     cpSync(new URL(`../${directory}`, import.meta.url), join(root, directory), { recursive: true });
   }
+  rmSync(join(root, 'codex/reviews/004c-b11-animated-webp-sha-review.json'), { force: true });
+  rmSync(join(root, 'data/content/animated-webp-v1.json'), { force: true });
+  rmSync(join(root, 'app/public/assets/animations/webp'), { recursive: true, force: true });
   return root;
 }
 
