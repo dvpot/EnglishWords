@@ -60,3 +60,7 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 - [Атрибуция произношения](data/content/PRONUNCIATION_ATTRIBUTION.md)
 
 Публикация, Release, Deploy, удалённые миграции БД и запуск `tgcloud run` требуют отдельного разрешения владельца. Без согласования эти действия не выполнять.
+
+## Актуальная контрольная точка Task 005
+
+Task 004 закрыт в локальном scope, PR #4 merged: `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`, Review ACCEPT exact HEAD `7dac66bdc98e88026dade64ec01eeb070b697032`, comment 7942157783. Владелец разрешил активацию Task 005 только локально. Активная ветка `task/005-staging-and-telegram-clients`; задание `codex/tasks/005-staging-and-telegram-clients.md`. Следующий исполнитель Codex: 005A, локальная подготовка, официальная документация SDK/CLI, staging/rollback/QA plan, полный check и PR. Никаких внешних команд, удалённых изменений, Merge, Deploy или публикации без отдельного разрешения. Реальные Telegram QA и production privacy остаются gates.
