@@ -1,6 +1,6 @@
 # Спецификация Task 005 — staging и реальные Telegram-клиенты
 
-**Статус:** локальный 005B и подготовка staging worktree завершены; проверки и payload описаны в [отчёте](../reports/005b-staging-worktree.md). Проверка удалённой identity и все внешние Telegram операции остаются заблокированы.
+**Статус:** локальный 005B и read-only staging identity preflight пройдены; удалённый code state пуст. Итоги и план будущего push/migration: [отчёт 005B](../reports/005b-staging-connect.md). Push, migrate, run и Telegram configuration не разрешены.
 
 ## Цель
 
@@ -95,3 +95,7 @@
 ## Визуальная проверка BotFather — 22.12.2026
 
 Владелец выбрал существующий bot. По предоставленным скриншотам Serverless включён, CLI Access доступен, активных handlers, endpoints, tasks, library files и deployed Mini App files нет; webhook In sync, schema — пустой шаблон, database In sync. Это визуальная проверка, не подтверждение отсутствия исторических данных, production use или удалённой identity. Локальный staging worktree подготовлен на merge commit `037e446b17a9988dead39440a1abc7f3d8c6f912`; проверки и SHA payload приведены в [отчёте](../reports/005b-staging-worktree.md). Реальные идентификаторы и credentials не сохранены. Перед login/fetch приватно сверить App ID и подтвердить staging isolation; каждое удалённое действие требует отдельного разрешения.
+
+## Актуальная контрольная точка — 005B подключение staging
+
+PR #7 принят и объединён в main коммитом `b8bd89eebfbd37488818f30b7ab2f2c5e611589a`. Владелец подтвердил отсутствие действующих пользователей у выбранного staging bot. Ветка `task/005b-staging-connect`; source worktree остаётся на `037e446b17a9988dead39440a1abc7f3d8c6f912`. После приватной сверки App ID локальный preflight прошёл, fetch/status/diff показали revision 0, пустые remote modules/schema/schedules/Mini App Files и webhook in sync. Локально к будущему push подготовлены 13 modules и 162 static files; план migration — в [санитизированном отчёте](../reports/005b-staging-connect.md). Credentials и App ID в Git не сохраняются. SQLite rows не проверялись. Push, migrate, run, Deploy, webhook changes, BotFather configuration, Merge и публикация запрещены.

@@ -52,6 +52,7 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 - [Отчёт 005A — локальная подготовка](codex/reports/005a-staging-preflight.md)
 - [Отчёт 005B — локальный staging identity preflight](codex/reports/005b-staging-preflight.md)
 - [Отчёт 005B — staging worktree и локальные release gates](codex/reports/005b-staging-worktree.md)
+- [Отчёт 005B — staging identity и read-only preflight](codex/reports/005b-staging-connect.md)
 - [Контрольная точка 004A](codex/reports/004a-learning-modes-checkpoint.md)
 - [Технический план 004B/004C](codex/tasks/004b-004c-animation-plan.md)
 - [SHA Review schema 004C](codex/tasks/004c-b11-sha-review.schema.json)
@@ -77,3 +78,7 @@ Preflight немедленно завершается при наличии `TGC
 ## Актуальная контрольная точка — подготовка staging identity
 
 Локальный 005B принят (PR #6 comment 7950547160, exact HEAD `f94bc8cf156771c0fdbe4f33fb1e010e2b67c704`) и объединён в main коммитом `037e446b17a9988dead39440a1abc7f3d8c6f912`. Отдельный staging worktree на этом commit подготовлен; `npm ci`, `npm run check`, `npm run validate:release` и `npm run build:release` прошли под Node.js 26.15.1/npm 11.21.3. Подробности и SHA payload: [отчёт 005B](codex/reports/005b-staging-worktree.md). CLI state, credentials и App ID отсутствуют, поэтому настоящий identity preflight пока BLOCKED. Владелец должен приватно подтвердить App ID и изоляцию staging от production; перед account-switch нужны два test accounts. Login/fetch/push/migrate/run, BotFather configuration, webhook, Deploy, publication и Merge не разрешены.
+
+## Актуальная контрольная точка — 005B подключение staging
+
+PR #7 принят и объединён в main коммитом `b8bd89eebfbd37488818f30b7ab2f2c5e611589a`. Локальный staging preflight прошёл после приватной сверки expected App ID. Fetch/status/diff показали пустой remote module/schema/schedule/static state на revision 0 и webhook in sync; локально к отдельному push подготовлены 13 modules и 162 static files. Сводка и план SQLite migration: [отчёт 005B](codex/reports/005b-staging-connect.md). Значение App ID и credentials не сохранены. SQLite data не читались; исторические записи не исключены. `tgcloud push/migrate/run`, webhook changes, BotFather configuration, Deploy, Merge и публикация запрещены. Перед account-switch QA нужны два test accounts.

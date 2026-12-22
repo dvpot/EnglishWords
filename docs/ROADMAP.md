@@ -62,3 +62,7 @@ Node.js 26.15.1 и npm 11.21.3 закреплены. Локальная сред
 ## Актуальная контрольная точка — подготовка staging identity
 
 Локальный 005B принят (PR #6 comment 7950547160, exact HEAD `f94bc8cf156771c0fdbe4f33fb1e010e2b67c704`) и объединён в main коммитом `037e446b17a9988dead39440a1abc7f3d8c6f912`. Отдельный staging worktree на этом commit подготовлен; `npm ci`, `npm run check`, `npm run validate:release` и `npm run build:release` прошли под Node.js 26.15.1/npm 11.21.3. Полный SHA-256 payload и состояние CLI описаны в [отчёте staging worktree 005B](../codex/reports/005b-staging-worktree.md). Настоящий identity preflight заблокирован до приватной сверки App ID, изоляции staging и отдельного разрешения login. Для account-switch нужны два тестовых аккаунта.
+
+## Актуальная контрольная точка — 005B подключение staging
+
+PR #7 принят и объединён в main коммитом `b8bd89eebfbd37488818f30b7ab2f2c5e611589a`. Staging preflight прошёл на source HEAD `037e446b17a9988dead39440a1abc7f3d8c6f912`; read-only fetch/status/diff подтвердили пустые remote modules, schema, schedules и Mini App Files, revision 0 и webhook in sync. Локальный проект содержит 13 modules и 162 static files для будущего разрешённого push. Подробности и migration plan — в [отчёте](../codex/reports/005b-staging-connect.md). Исторические DB records не проверялись. Push, migrate, run, Deploy, webhook changes, BotFather configuration, Merge и публикация запрещены.
