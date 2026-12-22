@@ -27,6 +27,10 @@ Task 004 реализован в `task/004-learning-modes`, PR #4 объедин
 
 ## Актуальная контрольная точка Task 005
 
-Task 004 закрыт в локальном scope, PR #4 merged: `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`; Review ACCEPT exact HEAD `7dac66bdc98e88026dade64ec01eeb070b697032`, comment 7942157783. Владелец разрешил активацию Task 005 только локально. Активная ветка `task/005-staging-and-telegram-clients`; следующий этап — 005A, локальная подготовка, официальная документация SDK/CLI, staging/rollback/QA plan, полный check и PR. Никаких внешних команд, удалённых изменений, Merge, Deploy или публикации без отдельного разрешения.
+Task 004 закрыт в локальном scope, PR #4 merged: `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`; Review ACCEPT exact HEAD `7dac66bdc98e88026dade64ec01eeb070b697032`, comment 7942157783. Владелец разрешил активацию Task 005 только локально. Активная ветка `task/005b-staging-identity`; следующий этап — 005A, локальная подготовка, официальная документация SDK/CLI, staging/rollback/QA plan, полный check и PR. Никаких внешних команд, удалённых изменений, Merge, Deploy или публикации без отдельного разрешения.
 
 Подробные статусы: [ROADMAP](docs/ROADMAP.md), [WORKFLOW](docs/WORKFLOW.md), [архитектура](docs/ARCHITECTURE.md), [Task 004](codex/tasks/004-learning-modes.md) и [Task 005](codex/tasks/005-staging-and-telegram-clients.md).
+
+## Актуальная контрольная точка 005B
+
+005A принят (PR #5 comment 7947839487) и объединён в main коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. 005B активен только для локальной подготовки staging Bot/App; удалённые операции явно не разрешены владельцем. Ветка `task/005b-staging-identity`. Codex готовит fail-closed локальный preflight, проверку отсутствия TGCLOUD_TOKEN и изоляции CLI state, owner checklist и тесты. Два тестовых аккаунта обязательны для account-switch QA. URL после первого push не является предварительным условием подготовки. Реальные identity, login/fetch, BotFather, push/migrate/run и публикация требуют отдельных разрешений. Эта контрольная точка заменяет прежние статусы 005A.
