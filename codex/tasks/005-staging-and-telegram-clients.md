@@ -1,14 +1,14 @@
-# Проект спецификации Task 005 — staging и реальные Telegram-клиенты
+# Спецификация Task 005 — staging и реальные Telegram-клиенты
 
-**Статус:** черновик для последующей активации. Task 005 не начат; внешняя среда не выбрана и ни одна команда staging не разрешена этим документом.
+**Статус:** АКТИВНО — только 005A, локальная подготовка. Владелец разрешил Merge PR #4, закрытие Task 004 и активацию Task 005 в локальном объёме. База: 24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5. Review: PR #4 comment 7942157783. Внешние операции не разрешены.
 
 ## Цель
 
 Проверить EnglishWords на согласованной staging-конфигурации Telegram и физических клиентах после закрытия локального scope Task 004. Проверки должны подтвердить Mini App identity, lifecycle анимаций, клавиатуру и safe areas, доступность речи, изоляцию прогресса и понятность privacy disclosure. Staging acceptance не разрешает production deployment или publication.
 
-## Условия активации
+## Условия перехода к внешним операциям
 
-До начала владелец подтверждает в Task 005 review:
+До внешних операций владелец подтверждает в Task 005 review:
 
 - Bot ID, bot username, Mini App/App ID, целевую Telegram organization и staging URL.
 - Staging-окружение и его отличия от production; удостовериться, что проверка не пишет в production DB и не меняет production webhook.
@@ -18,17 +18,24 @@
 - Отдельное разрешение на каждое действие, которое может изменить удалённую среду: `tgcloud push`, `tgcloud migrate`, `tgcloud run`, webhook changes. Разрешение на одно действие не подразумевает остальные.
 - План отката для runtime/static files, конфигурации и schema, если отдельная migration будет разрешена.
 
-Без подтверждённых Bot/App identity и изолированной staging среды работу не начинать.
+Без подтверждённых Bot/App identity и изолированной staging среды запрещены внешние операции. Локальная подготовка не блокируется.
 
 ## Предлагаемый scope
 
-### A. Target identity и read-only preflight
+### 005A. Локальная подготовка и план preflight
+
+- Проверить актуальные официальные документы Telegram Serverless, SDK/CLI, поддерживаемые версии и семантику команд; указать ссылки, даты и подтверждённые ограничения. Не выполнять команды с удалённым доступом.
+- Проверить локальные конфигурации, release payload, migration files, тесты, секреты и отсутствие production identifiers по умолчанию. Подготовить безопасный шаблон staging без credentials, план rollback и матрицу QA с ожидаемыми результатами.
+- Подготовить пошаговую инструкцию владельцу по созданию/выбору изолированного staging Bot/App, минимальные недостающие параметры и отдельные запросы разрешений. Не запрашивать токены в чате или Git.
+- Выполнить npm run check, validate:release, build:release локально; зафиксировать точный HEAD, версии, digest и CI. Первый PR — 005A, независимый Review до любых внешних операций.
+
+### 005B. Target identity и read-only preflight
 
 - Сверить Bot/App ID, bot username, Main Mini App URL, branch/commit и все target environments.
 - Проверить планируемые static payload bytes и состояние миграций без записи в удалённые системы.
 - Подтвердить, что тестовые users и прогресс изолированы от production; зафиксировать ожидаемый rollback.
 
-### B. Физические клиенты
+### 005C–005D. Запуск staging и физические клиенты
 
 - Android и iOS Telegram WebView: поддерживаемые версии Telegram/OS, portrait/landscape, short viewport, safe-area insets и native keyboard.
 - Учебные режимы: EN→RU, RU→EN, quiz reveal, SRS rating и summary refresh; answer privacy до reveal.
@@ -36,7 +43,7 @@
 - Проверить selection variant по CSS size × DPR, poster-first переход, frame 1, одноразовое завершение анимации и fallback на poster при ошибке.
 - Проверить локальный en-US speech voice и ручной запуск. Не считать системные тестовые записи voice-проигрыванием приложения.
 
-### C. Progress, privacy и account-switch
+### 005E. Progress, privacy и account-switch
 
 - Использовать только выделенные тестовые accounts. Не записывать Telegram ID, init data, access tokens или пользовательские записи в Git, CI artifacts, screenshots либо отчёты.
 - Проверить revision/generation CAS, повторную отправку rating, cleanup-only retry, account-switch marker и отсутствие browser-only fallback при доступной, но ошибочной Telegram API.
@@ -45,12 +52,14 @@
 
 ## Gates и порядок
 
-1. **Activation gate:** владелец подтвердил identity, devices, accounts, staging isolation, retention и rollback. Без этого Task 005 остаётся draft.
+1. **Activation gate:** 005A разрешён владельцем. Для 005B–005F отдельно подтвердить identity, devices, accounts, staging isolation, retention, rollback и необходимые разрешения.
 2. **Static preflight gate:** точный source HEAD, PR CI, `npm run check`, `npm run validate:release` и локальный `npm run build:release` зелёные; payload SHA сохранены в отчёте.
 3. **Remote code gate:** только после отдельного разрешения выполнить staging `tgcloud push`; затем подтвердить deployed commit и static payload. Это не production deploy.
 4. **Schema gate:** если staging schema требует миграцию, сначала представить миграционный diff и rollback. Remote `tgcloud migrate` выполняется только по отдельному разрешению. Если migration не нужна, зафиксировать это без команды.
 5. **Telegram QA gate:** `tgcloud run`, webhook changes и любые Bot API calls выполняются только после отдельных разрешений и на подтверждённых staging accounts. Пройти физическую матрицу и проверить DB isolation.
 6. **Review/closure gate:** сохранить проверяемые результаты, точные device/Telegram versions, payload SHA, known gaps и cleanup outcome. Независимый Review принимает Task 005 отдельно.
+
+## 005F. Итоговая приёмка staging
 
 ## Критерии приёмки
 
