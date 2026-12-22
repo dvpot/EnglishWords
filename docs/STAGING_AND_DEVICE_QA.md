@@ -8,7 +8,7 @@
 
 1. Владелец создаёт отдельного staging bot через `@BotFather` (`/newbot`) или выделяет существующий bot, который не обслуживает production. Записывает Bot ID и username вне репозитория.
 2. Для этого bot включает Serverless и создаёт/выбирает отдельный app. Приватно фиксирует Serverless App ID. CLI access token отличается от Bot API token; его не отправляет в чат, issue, аргумент команды или Git.
-3. До device QA владелец назначает два staging test accounts (если проверяется account switch), iOS/Android модели и версии клиентов, retention и ответственного за очистку. Main Mini App URL фиксирует только после отдельно разрешённого staging push.
+3. До device QA владелец назначает два обязательных staging test accounts, iOS/Android модели и версии клиентов, retention и ответственного за очистку. Main Mini App URL фиксирует только после отдельно разрешённого staging push.
 4. Для локального preflight владелец передаёт несекретные expected App ID, полный reviewed source HEAD и release payload SHA-256; staging CLI credentials находятся только в отдельном staging worktree. Ни один токен не вводится в команду preflight.
 
 | Параметр владельца | Для чего нужен |
@@ -94,7 +94,7 @@ Staging должен быть отдельным Telegram bot, привязан�
 | iOS Telegram | Не менее одного физического iPhone с текущей поддерживаемой iOS/Telegram и одного меньшего viewport/модели, если доступны | Launch, portrait/landscape если клиент разрешает, notch/dynamic island, home indicator, короткая высота, шторка/сворачивание, возврат из inactive |
 | Android Telegram | Не менее одного физического Android устройства с текущей поддерживаемой OS/Telegram; включить устройство с вырезом/системной навигацией | Launch, portrait/landscape, top/bottom safe areas, короткая высота, back navigation, смена фокуса приложения и возврат |
 | Browser-only | Safari/iOS и Chromium/Android либо доступные эквиваленты | Отдельный localStorage progress, отсутствие Telegram identity, reveal/summary, отсутствие автоматического Telegram fallback |
-| Telegram аккаунты | Два заранее выделенных тестовых аккаунта, если account-switch доступен | Раздельный прогресс и privacy notice; не копировать ID в отчёт |
+| Telegram аккаунты | Два заранее выделенных тестовых аккаунта; отсутствие второго — BLOCKED | Раздельный прогресс и privacy notice; не копировать ID в отчёт |
 
 По каждому устройству пройти:
 
@@ -121,3 +121,7 @@ Staging должен быть отдельным Telegram bot, привязан�
 ## Актуальная контрольная точка 005B
 
 005A принят (PR #5 comment 7947839487) и объединён в main коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`. 005B остаётся локальной подготовкой staging Bot/App. Preflight привязывается к указанному reviewed source HEAD, а не имени временной ветки. Он немедленно останавливается при `TGCLOUD_TOKEN`, не читает credentials или arguments в этом случае, отвергает symlink/hardlink, проверяет владельца credentials на поддерживающих UID ОС и выдаёт sanitised errors. После merge его можно выполнять в отдельном worktree на принятом commit с отдельным staging CLI state. Два тестовых аккаунта обязательны для account-switch QA. URL после первого push не является предварительным условием подготовки. Любые Telegram-действия требуют отдельных разрешений. Эта контрольная точка заменяет прежние статусы 005A.
+
+## Актуальная контрольная точка — подготовка staging identity
+
+Локальный 005B принят (PR #6 comment 7950547160, exact HEAD `f94bc8cf156771c0fdbe4f33fb1e010e2b67c704`) и объединён в main коммитом `037e446b17a9988dead39440a1abc7f3d8c6f912`. Владелец разрешил подготовку реального staging Bot/App, но не удалённые операции. Рабочая ветка `task/005b-staging-setup`. Следующий шаг: владелец подтверждает наличие отдельного staging bot/app либо отдельно разрешает его создание; фиксирует identity приватно, без токенов в чате/Git. Codex может подготовить локальный worktree на принятом merge commit, закреплённые Node/npm, npm ci, check и release build, без credentials и без Telegram CLI. Полный identity preflight остаётся BLOCKED до отдельного разрешения login и появления credentials. Два тестовых аккаунта обязательны, отсутствие второго означает BLOCKED. Login/fetch/push/migrate/run, BotFather configuration, webhook, Deploy и publication не разрешены. Эта контрольная точка заменяет предыдущие статусы.
