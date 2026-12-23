@@ -8,7 +8,7 @@
 | Task 002 — каталог и статические иллюстрации | Завершено и объединено; 150/150 карточек и assets приняты, B14 Review ACCEPT 9/9 | Нет |
 | Task 003 — Telegram Bot, Serverless API, SQLite и прогресс | Завершено и объединено (локальный scope) | Production QA отдельно |
 | Task 004 — учебные режимы и анимации | Локальный scope завершён и PR #4 объединён в main коммитом `24c3153fbe3bfa4d96ea1ec3ae99462da9818aa5`; B11 ACCEPT 23/23, шесть вариантов импортированы и проверены | Нет |
-| Task 005 — staging и реальные Telegram-клиенты | 005A принят independent Review и PR #5 merged в main коммитом `9785d1ec8f6175ca57ed977f8021d15152db2fc4`; активен локальный 005B | Пройти синтетические и проектные preflight checks, зафиксировать отчёт и Review; не переходить к Telegram/Serverless действиям |
+| Task 005 — staging и реальные Telegram-клиенты | Первый staging push принят; двухэтапная staging SQLite migration выполнена, metadata/schema sync подтверждены | Завершить физические Telegram/WebView и progress/privacy/account-switch QA по отдельным gates |
 
 Task 002 объединён в `main` коммитом `68f8987bc55afb69ad9b475723bb6d839cd4f3ed`. Итоговый B14 post-import Review — ACCEPT 9/9 на import HEAD `075b1e635ea6616801106b319cd6d914631989af`, [PR #2 comment 7892280814](https://github.com/dvpot/EnglishWords/pull/2#issuecomment-7892280814). Полный scope и критерии зафиксированы в [отчёте закрытия](../codex/reports/002-final-closure.md).
 
@@ -70,3 +70,7 @@ PR #7 принят и объединён в main коммитом `b8bd89eebfbd3
 ## Актуальная контрольная точка — 005C первый staging push
 
 Первый staging push выполнен один раз без force после PASS preflight и проверки ожидаемого remote revision 0. Post-push snapshot: revision 1, 13 modules, 162 static files up to date, diff clean, webhook in sync. CLI оставил schema out of sync по двум новым таблицам (`progress_generations`, `user_progress`); migration не выполнялась. Подробный результат и следующий план — в [отчёте 005C](../codex/reports/005c-first-staging-push.md). URL Mini App передан владельцу отдельно; SQLite rows не проверялись.
+
+## Актуальная контрольная точка — 005C SQLite migration
+
+PR #9 первого staging push merged в `main` коммитом `b3633d3c4dc1562cb9f0c65398bab60bb0fa4afc`. Повторный preflight прошёл под Node.js 26.15.1/npm 11.21.3; fetch/status/diff подтвердили revision 1, 13 modules, 162 static files up to date, clean diff и webhook in sync. До migration metadata-only query показал отсутствие SQLite application objects; dry-run — ровно две ожидаемые create_table операции с PK/UNIQUE и 12 CHECK. Они применены одним batch. Post-check подтвердил физический индекс `user_progress_user_generation_due_idx` по `(user_id, generation, due_at)` и schema sync; повторные fetch/status/diff не выявили изменений. Подробности — в [отчёте 005C SQLite migration](../codex/reports/005c-sqlite-migration.md). Production publication и остальные внешние операции не выполнялись.

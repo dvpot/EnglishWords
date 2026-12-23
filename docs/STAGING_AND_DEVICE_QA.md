@@ -133,3 +133,7 @@ PR #7 принят и объединён в main коммитом `b8bd89eebfbd3
 ## Актуальная контрольная точка — 005C первый staging push
 
 Первый staging push выполнен один раз. После него CLI snapshot показывает revision 1, 13 modules, все 162 static files up to date, чистый diff и webhook in sync. Push оставил две create-only schema changes; SQLite migration требует отдельного разрешения и не выполнялась. URL сообщён владельцу отдельно. Подробный санитизированный отчёт: [005C](../codex/reports/005c-first-staging-push.md). SQLite rows не проверялись; historical data не исключены.
+
+## Актуальная контрольная точка — 005C SQLite migration
+
+PR #9 первого staging push merged в `main` коммитом `b3633d3c4dc1562cb9f0c65398bab60bb0fa4afc`. Повторные preflight и fetch/status/diff подтвердили staging identity, revision 1, 13 modules, 162 static files, clean diff и webhook in sync. CLI 0.3.0 dry-run показал только две `create_table` операции, без существующих/незадекларированных таблиц. В плане отсутствует `CREATE INDEX` для объявленного `user_progress_user_generation_due_idx`, поэтому migration BLOCKED и `tgcloud migrate` не запускался; schema остаётся out of sync. CLI не предоставляет отдельный SQL/count command; `tgcloud run` запрещён. См. [санитизированный отчёт](../codex/reports/005c-sqlite-migration.md). Повторный push, `tgcloud run`, BotFather configuration, webhook changes, Merge, Deploy и production publication запрещены.

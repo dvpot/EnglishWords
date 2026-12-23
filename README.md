@@ -18,7 +18,7 @@ Release validation проверяет точные Review bytes и шесть и
 
 Mobile-first Chromium preflight прошёл все 48 комбинаций: шесть portrait/landscape viewports × DPR 1–4 × light/dark system color-scheme preference. Проверены полный reveal flow, отсутствие горизонтального overflow, answer privacy, controls, короткая высота и медленный устаревающий запрос. Dark preference не означает реализованную тёмную тему приложения. Матрица и ограничения описаны в [отчёте 004D](codex/reports/004d-mobile-preflight.md). Реальный Telegram WebView/device QA остаётся отдельным gate.
 
-Итоговые локальные проверки под Node.js 26.15.1: `npm run check` — PASS, 184/184 unit tests и все browser QA; `npm run validate:release` — PASS, 150 карточек, 150 статических ресурсов, 2 SVG и 6 SHA-bound Animated WebP; `npm run build:release` создал локальный проверенный payload. Физический Telegram/WebView, safe-area, keyboard, production privacy и account-switch QA вынесены в активный [Task 005](codex/tasks/005-staging-and-telegram-clients.md), пока только в локальный scope. Конфигурация, rollback и Device QA описаны в [плане staging](docs/STAGING_AND_DEVICE_QA.md). Результаты Task 004 — в [финальной контрольной точке](codex/reports/004-final-checkpoint.md).
+Итоговые локальные проверки под Node.js 26.15.1: `npm run check` — PASS, 184/184 unit tests и все browser QA; `npm run validate:release` — PASS, 150 карточек, 150 статических ресурсов, 2 SVG и 6 SHA-bound Animated WebP; `npm run build:release` создал локальный проверенный payload. Первый staging push 005C принят, PR #9 объединён в `main`. Двухэтапная staging SQLite migration завершена: созданы две schema tables, read-only metadata подтвердила 12 CHECK и индекс `user_progress_user_generation_due_idx`, schema sync PASS. Физический Telegram/WebView, safe-area, keyboard, production privacy и account-switch QA остаются в [Task 005](codex/tasks/005-staging-and-telegram-clients.md). Конфигурация, rollback и Device QA описаны в [плане staging](docs/STAGING_AND_DEVICE_QA.md). Результаты Task 004 — в [финальной контрольной точке](codex/reports/004-final-checkpoint.md).
 
 ## Разработка
 
@@ -54,6 +54,7 @@ Mobile-first Chromium preflight прошёл все 48 комбинаций: ш�
 - [Отчёт 005B — staging worktree и локальные release gates](codex/reports/005b-staging-worktree.md)
 - [Отчёт 005B — staging identity и read-only preflight](codex/reports/005b-staging-connect.md)
 - [Отчёт 005C — первое staging-развёртывание](codex/reports/005c-first-staging-push.md)
+- [Отчёт 005C — staging SQLite migration и metadata verification](codex/reports/005c-sqlite-migration.md)
 - [Контрольная точка 004A](codex/reports/004a-learning-modes-checkpoint.md)
 - [Технический план 004B/004C](codex/tasks/004b-004c-animation-plan.md)
 - [SHA Review schema 004C](codex/tasks/004c-b11-sha-review.schema.json)
@@ -87,3 +88,7 @@ PR #7 принят и объединён в main коммитом `b8bd89eebfbd3
 ## Актуальная контрольная точка — 005C первый staging push
 
 Первый staging push завершён: после повторного preflight и сверки revision 0 выполнен один обычный push без force. Post-push fetch/status/diff подтверждают revision 1, 13 modules, 162 static files up to date, чистый diff и webhook in sync. Schema migration не выполнялась; CLI сообщил о двух новых таблицах. URL передан владельцу отдельно. Санитизированный отчёт и следующий этап — в [отчёте 005C](codex/reports/005c-first-staging-push.md). Migrate, run, BotFather configuration, webhook changes, Deploy, Merge и production publication остаются запрещены.
+
+## Актуальная контрольная точка — 005C SQLite migration
+
+PR #9 первого staging push merged в `main` коммитом `b3633d3c4dc1562cb9f0c65398bab60bb0fa4afc`. Повторный preflight подтвердил staging identity, source HEAD и release payload. Read-only metadata до migration показала отсутствие application objects; dry-run — ровно две ожидаемые `create_table` операции с PK/UNIQUE и 12 CHECK. `tgcloud migrate` применил обе операции один раз. Физический metadata check подтвердил таблицы и индекс `user_progress_user_generation_due_idx` по `(user_id, generation, due_at)`; post-migration dry-run вернул `No schema changes`, fetch/status/diff подтвердили revision 1, 13 modules, 162 files up to date, clean diff и webhook in sync. Подробности — в [санитизированном отчёте](codex/reports/005c-sqlite-migration.md). Повторный `tgcloud push`, BotFather configuration, webhook changes, Merge, Deploy и production publication не выполнялись.
