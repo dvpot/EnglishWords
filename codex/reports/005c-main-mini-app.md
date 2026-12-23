@@ -48,3 +48,7 @@
 - Локальные тесты не запускались: изменены только отчёт и контрольные точки документации.
 
 Официальные инструкции: [Telegram Mini Apps](https://core.telegram.org/bots/webapps) описывает Main Mini App и BotFather; [Telegram Serverless](https://core.telegram.org/bots/serverless/) описывает hosting и URL приложения.
+
+## Подтверждение владельца — 23.12.2026
+
+Main Mini App настроен. Первичный Smoke Test — PASS, все шесть проверок подтверждены владельцем: запуск внутри Telegram, главный экран, изображения, учебные режимы, навигация, повторное открытие. Это owner-reported smoke evidence, не независимый device QA. Платформа, версия клиента, account isolation и отсутствие записей не подтверждены. Production publication не разрешена. Следующий gate — Review/Merge PR #11 и активация 005D, физические iOS/Android проверки отдельно.
