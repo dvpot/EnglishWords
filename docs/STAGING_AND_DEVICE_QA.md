@@ -89,6 +89,8 @@ Staging должен быть отдельным Telegram bot, привязан�
 
 До 005C владелец задаёт точные модели устройств и минимальные поддерживаемые версии. На каждом прогоне записывать дату, commit, OS/build, Telegram client/version, app viewport/orientation и результат. В отчёт не включать Telegram ID, username, init data, CLI tokens или незамаскированные личные чаты.
 
+После завершённого owner smoke test использовать более подробный [Task 005D checklist](../codex/tasks/005d-device-qa-checklist.md): имеющиеся CI/Playwright checks закрывают автоматизируемые browser случаи; реальный Telegram WebView, системный голос, OS lifecycle и safe areas владелец проверяет на физических iOS/Android устройствах.
+
 | Группа | Минимальная матрица | Проверки |
 | --- | --- | --- |
 | iOS Telegram | Не менее одного физического iPhone с текущей поддерживаемой iOS/Telegram и одного меньшего viewport/модели, если доступны | Launch, portrait/landscape если клиент разрешает, notch/dynamic island, home indicator, короткая высота, шторка/сворачивание, возврат из inactive |
@@ -140,4 +142,4 @@ PR #9 первого staging push merged в `main` коммитом `b3633d3c4dc
 
 ## Актуальная контрольная точка — 005C Main Mini App
 
-В `task/005c-main-mini-app` повторный `staging:preflight`, fetch/status/diff и migration dry-run прошли: staging identity подтверждена, revision 1, 13 modules, 162 static files up to date, clean diff, webhook и database in sync. Фактический HTTPS hosting URL подтверждён через CLI status и передан владельцу отдельно в чате; App ID и URL не включены в Git. Владелец самостоятельно настраивает Main Mini App через BotFather и затем сообщает результат. До запуска учесть, что entry point доступен всем, кто знает bot username. Первый staging smoke test ожидает подтверждения настройки; подробный checklist — в [отчёте](../codex/reports/005c-main-mini-app.md). Push, migrate, run, webhook changes, самостоятельная BotFather configuration Codex, Merge и production publication запрещены.
+005C staging activation завершена: владелец настроил Main Mini App и сообщил PASS по всем шести первичным smoke checks ([PR #11 comment 7994927097](https://github.com/dvpot/EnglishWords/pull/11#issuecomment-7994927097)). Smoke evidence не подтверждает платформы/версии клиентов, account isolation или отсутствие DB writes. Физический QA 005D остаётся pending; см. [checklist](../codex/tasks/005d-device-qa-checklist.md). PR #11 ждёт final Review; Merge требует owner approval и зелёный CI exact HEAD. App ID и actual hosting URL в Git не сохранять; deployment, schema, webhook и production publication не менять.

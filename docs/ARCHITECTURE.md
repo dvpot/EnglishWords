@@ -64,4 +64,4 @@ Mobile-first Chromium preflight прошёл по всем 48 сочетания
 
 ## Версии
 
-Разработка закреплена на Node.js 26.15.1 и npm 11.21.3. CLI `@tgcloud/cli` 0.3.0 и его SDK contract проверяются отдельно от Telegram Serverless runtime версии. Node.js 26.15.1 — актуальный LTS security update на 22.12.2026. Task 005A закрыт; локальный 005B preflight не зависит от временной branch и связывает staging checkout с явным reviewed HEAD. Реальный Bot/App ID и staging пока не подтверждены. Локальная среда Codex использует Node.js 24.24.0, но CI выполняет полный suite на закреплённой Node.js 26.
+Разработка закреплена на Node.js 26.15.1 и npm 11.21.3. CLI `@tgcloud/cli` 0.3.0 и его SDK contract проверяются отдельно от Telegram Serverless runtime версии. Task 005A/B закрыты; staging push и двухэтапная SQLite migration 005C завершены, schema sync подтверждён. Main Mini App настроен владельцем; первичный smoke test PASS по шести owner-reported checks, physical device QA остаётся Task 005D. CI работает на закреплённой Node.js 26; текущая локальная среда Codex — Node.js 24.24.0.
