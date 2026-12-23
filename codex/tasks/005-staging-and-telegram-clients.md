@@ -1,6 +1,6 @@
 # Спецификация Task 005 — staging и реальные Telegram-клиенты
 
-**Статус:** Task 005B закрыт; первый staging push и двухэтапная SQLite migration 005C завершены, schema sync подтверждён. Физические Telegram/WebView и progress/privacy/account-switch QA остаются отдельными gates. Результат migration: [отчёт 005C SQLite migration](../reports/005c-sqlite-migration.md).
+**Статус:** Task 005B и staging activation 005C завершены; migration/schema sync подтверждены, владелец настроил Main Mini App и сообщил PASS по шести первичным smoke checks. Task 005D physical iOS/Android QA pending; см. [checklist](005d-device-qa-checklist.md). Progress/privacy/account-switch QA остаются отдельными gates 005E.
 
 ## Цель
 
@@ -40,13 +40,18 @@
 - Дать короткую owner-инструкцию по отдельному staging Bot/App и списку необходимых параметров. В 005B не создавать Bot/App и не получать token. Не выполнять `tgcloud login/fetch/push/migrate/run`, BotFather configuration или remote staging checks.
 - Выполнить `npm run check`, `npm run validate:release` и `npm run build:release`, зафиксировать environment limitations, base/source HEAD и payload digest в отчёте. GitHub push и PR разрешены; Merge и Telegram/Deploy действия нет.
 
-### 005C–005D. Запуск staging и физические клиенты
+### 005C. Staging activation — завершено
 
-- Android и iOS Telegram WebView: поддерживаемые версии Telegram/OS, portrait/landscape, short viewport, safe-area insets и native keyboard.
-- Учебные режимы: EN→RU, RU→EN, quiz reveal, SRS rating и summary refresh; answer privacy до reveal.
-- SVG/WebP lifecycle: hidden/inactive page, Telegram deactivate/reactivate, reduced motion, global disable, Stop, manual Replay; не допускать autoresume.
-- Проверить selection variant по CSS size × DPR, poster-first переход, frame 1, одноразовое завершение анимации и fallback на poster при ошибке.
-- Проверить локальный en-US speech voice и ручной запуск. Не считать системные тестовые записи voice-проигрыванием приложения.
+Первый staging push и двухэтапная SQLite migration завершены; revision/schema sync подтверждены в санитизированных отчётах 005C. Владелец настроил Main Mini App и сообщил PASS по шести первичным проверкам в [PR #11 comment 7994927097](https://github.com/dvpot/EnglishWords/pull/11#issuecomment-7994927097): запуск в Telegram, главный экран, изображения, учебные режимы, навигация и повторное открытие. Это owner-reported smoke evidence, не physical device QA; OS/client versions, account isolation и наличие/отсутствие DB writes не подтверждены. App ID/URL и credentials в отчёт не включать.
+
+### 005D. Physical iOS/Android QA — checklist подготовлен
+
+- Сначала использовать точный зелёный CI и текущие Playwright/unit/release checks; повторно тестировать browser cases вручную не нужно. Покрытие и команды описаны в [005D checklist](005d-device-qa-checklist.md).
+- Владелец проводит проверки на согласованных физических iPhone и Android: Telegram WebView, portrait/landscape и короткий viewport, notch/status/navigation/home areas, Telegram back/close, background/resume.
+- Проверить EN→RU, RU→EN, quiz reveal/privacy, summary refresh, ручное `en-US` listening и штатную ошибку, SVG/WebP poster/Start/frame/one-shot/Stop/Replay, global toggle и reduced-motion/lifecycle без autoplay.
+- Клавиатуру отметить `N/A`: текущий UI не содержит text fields; проверить, что controls не вызывают её неожиданно.
+- SRS write разрешён только после согласованного test account, retention и cleanup. Account-switch и CAS acceptance оставить для 005E с двумя выделенными аккаунтами.
+- Записать PASS/FAIL/N/A/BLOCKED отдельно для iOS и Android с OS/Telegram versions и tested commit; не включать Telegram identity, записи прогресса или непроверенные screenshots.
 
 ### 005E. Progress, privacy и account-switch
 
@@ -115,3 +120,7 @@ PR #7 принят и объединён в main коммитом `b8bd89eebfbd3
 ## Результат двухэтапной migration 005C
 
 Повторный preflight прошёл на pinned Node.js 26.15.1/npm 11.21.3; подтверждены staging identity, source HEAD и release payload. Fetch/status/diff подтвердили revision 1, 13 modules, 162 static files up to date, clean diff и webhook in sync. До migration metadata-only pre-check показал пустую SQLite application schema. Dry-run содержал ровно две ожидаемые `create_table` операции с PK/UNIQUE и 12 CHECK; они применены одним batch один раз. После apply metadata подтвердила обе таблицы и индекс `user_progress_user_generation_due_idx` по `(user_id, generation, due_at)`; post-migration dry-run вернул `No schema changes`, deployment state остался clean. Полный результат — в [санитизированном отчёте](../reports/005c-sqlite-migration.md). Повторный `tgcloud push`, BotFather configuration, webhook changes, Merge и production publication не выполнялись.
+
+## Актуальная контрольная точка — 005C Main Mini App
+
+005C staging activation завершена: migration/schema sync подтверждены, владелец настроил Main Mini App и сообщил PASS по шести первичным smoke checks ([comment 7994927097](https://github.com/dvpot/EnglishWords/pull/11#issuecomment-7994927097)). Проверка owner-reported; device/OS versions, account isolation и наличие/отсутствие DB writes не установлены. PR #11 ожидает окончательный Review; перед Merge нужны owner approval и зелёный CI exact HEAD. Task 005D physical iOS/Android QA pending; см. [checklist](005d-device-qa-checklist.md). App ID, credentials и actual hosting URL в Git не сохранять. `tgcloud push/migrate/run`, webhook changes, самостоятельная BotFather configuration Codex, Merge и production publication запрещены.

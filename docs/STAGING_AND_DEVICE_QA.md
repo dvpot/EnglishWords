@@ -89,6 +89,8 @@ Staging должен быть отдельным Telegram bot, привязан�
 
 До 005C владелец задаёт точные модели устройств и минимальные поддерживаемые версии. На каждом прогоне записывать дату, commit, OS/build, Telegram client/version, app viewport/orientation и результат. В отчёт не включать Telegram ID, username, init data, CLI tokens или незамаскированные личные чаты.
 
+После завершённого owner smoke test использовать более подробный [Task 005D checklist](../codex/tasks/005d-device-qa-checklist.md): имеющиеся CI/Playwright checks закрывают автоматизируемые browser случаи; реальный Telegram WebView, системный голос, OS lifecycle и safe areas владелец проверяет на физических iOS/Android устройствах.
+
 | Группа | Минимальная матрица | Проверки |
 | --- | --- | --- |
 | iOS Telegram | Не менее одного физического iPhone с текущей поддерживаемой iOS/Telegram и одного меньшего viewport/модели, если доступны | Launch, portrait/landscape если клиент разрешает, notch/dynamic island, home indicator, короткая высота, шторка/сворачивание, возврат из inactive |
@@ -137,3 +139,7 @@ PR #7 принят и объединён в main коммитом `b8bd89eebfbd3
 ## Актуальная контрольная точка — 005C SQLite migration
 
 PR #9 первого staging push merged в `main` коммитом `b3633d3c4dc1562cb9f0c65398bab60bb0fa4afc`. Повторные preflight и fetch/status/diff подтвердили staging identity, revision 1, 13 modules, 162 static files, clean diff и webhook in sync. CLI 0.3.0 dry-run показал только две `create_table` операции, без существующих/незадекларированных таблиц. В плане отсутствует `CREATE INDEX` для объявленного `user_progress_user_generation_due_idx`, поэтому migration BLOCKED и `tgcloud migrate` не запускался; schema остаётся out of sync. CLI не предоставляет отдельный SQL/count command; `tgcloud run` запрещён. См. [санитизированный отчёт](../codex/reports/005c-sqlite-migration.md). Повторный push, `tgcloud run`, BotFather configuration, webhook changes, Merge, Deploy и production publication запрещены.
+
+## Актуальная контрольная точка — 005C Main Mini App
+
+005C staging activation завершена: владелец настроил Main Mini App и сообщил PASS по всем шести первичным smoke checks ([PR #11 comment 7994927097](https://github.com/dvpot/EnglishWords/pull/11#issuecomment-7994927097)). Smoke evidence не подтверждает платформы/версии клиентов, account isolation или отсутствие DB writes. Физический QA 005D остаётся pending; см. [checklist](../codex/tasks/005d-device-qa-checklist.md). PR #11 ждёт final Review; Merge требует owner approval и зелёный CI exact HEAD. App ID и actual hosting URL в Git не сохранять; deployment, schema, webhook и production publication не менять.

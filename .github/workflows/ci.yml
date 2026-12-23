@@ -4,7 +4,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, redesign/serverless-foundation, task/002-content-production, task/003-telegram-progress, task/004-learning-modes, task/005-staging-and-telegram-clients, task/005b-staging-identity, task/005b-staging-setup, task/005b-staging-connect, task/005c-staging-push, task/005c-sqlite-migration]
+    branches: [main, redesign/serverless-foundation, task/002-content-production, task/003-telegram-progress, task/004-learning-modes, task/005-staging-and-telegram-clients, task/005b-staging-identity, task/005b-staging-setup, task/005b-staging-connect, task/005c-staging-push, task/005c-sqlite-migration, task/005c-main-mini-app]
 
 permissions:
   contents: read
